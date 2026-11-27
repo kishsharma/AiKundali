@@ -251,4 +251,6 @@ export interface KutaScore {
   maxScore: number;
   grade: string;
   detail: string;
+  nadiExceptionApplied?: boolean;
+  nadiExceptionReasons?: string[];
 }

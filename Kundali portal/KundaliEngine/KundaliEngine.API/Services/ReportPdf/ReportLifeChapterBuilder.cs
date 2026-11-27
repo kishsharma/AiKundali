@@ -33,7 +33,7 @@ public sealed class ReportLifeChapterBuilder
         _mapper = mapper;
     }
 
-    public IReadOnlyList<ReportLifeChapter> Build(JsonElement birthProfile, GenerateKundaliResponse report)
+    public IReadOnlyList<ReportLifeChapter> Build(JsonElement birthProfile, GenerateKundaliResponse report, string language = "en")
     {
         var context = _mapper.Map(report);
         var referenceDate = DateTimeOffset.UtcNow;
@@ -51,10 +51,10 @@ public sealed class ReportLifeChapterBuilder
 
             chapters.Add(new ReportLifeChapter
             {
-                Title = spec.Title,
-                Tone = ToneLabel(possibility.Answer.Outcome),
-                Summary = BuildSummary(spec, possibility.Answer, timing?.Answer),
-                Window = FormatWindow(timing?.Answer, referenceDate)
+                Title = ReportPdfLocalization.LocalizeLifeArea(spec.Title, language),
+                Tone = ToneLabel(possibility.Answer.Outcome, language),
+                Summary = BuildSummary(spec, possibility.Answer, timing?.Answer, language),
+                Window = FormatWindow(timing?.Answer, referenceDate, language)
             });
         }
 
@@ -87,37 +87,26 @@ public sealed class ReportLifeChapterBuilder
         }
     }
 
-    private static string BuildSummary(ChapterSpec spec, PredictionAnswer possibility, PredictionAnswer? timing)
+    private static string BuildSummary(ChapterSpec spec, PredictionAnswer possibility, PredictionAnswer? timing, string language)
     {
         var hasPressure = possibility.ReasonKeys.Any(key =>
             key.Contains("weak", StringComparison.OrdinalIgnoreCase) ||
             key.Contains("malefic", StringComparison.OrdinalIgnoreCase) ||
             key.Contains("challenging", StringComparison.OrdinalIgnoreCase));
 
-        var reading = possibility.Outcome switch
-        {
-            "Supported" => hasPressure
-                ? $"{spec.Title} looks supportive overall, with a stable base and some manageable pressure."
-                : $"{spec.Title} looks supportive overall, with the core foundation holding well.",
-            "Challenging" => $"{spec.Title} shows more pressure than support in the core foundation right now.",
-            _ => $"{spec.Title} shows a mixed pattern of support and pressure."
-        };
-
-        var ageNote = string.Empty;
-        if (timing?.ReasonKeys.Any(key => key.EndsWith(".age.before_ready", StringComparison.Ordinal)) == true)
-        {
-            ageNote = "Timing starts at the 18th birthday. ";
-        }
-        else if (timing?.ReasonKeys.Any(key => key.EndsWith(".age.later_years", StringComparison.Ordinal)) == true)
-        {
-            ageNote = "Timing includes later-year periods for this age. ";
-        }
-
-        var caveat = string.IsNullOrWhiteSpace(spec.Caveat) ? string.Empty : " " + spec.Caveat;
-        return ageNote + reading + caveat;
+        var beforeReady = timing?.ReasonKeys.Any(key => key.EndsWith(".age.before_ready", StringComparison.Ordinal)) == true;
+        var laterYears = timing?.ReasonKeys.Any(key => key.EndsWith(".age.later_years", StringComparison.Ordinal)) == true;
+        return ReportPdfLocalization.LifeChapterSummary(
+            ReportPdfLocalization.LocalizeLifeArea(spec.Title, language),
+            possibility.Outcome,
+            hasPressure,
+            beforeReady,
+            laterYears,
+            spec.Caveat,
+            language);
     }
 
-    private static string? FormatWindow(PredictionAnswer? timing, DateTimeOffset referenceDate)
+    private static string? FormatWindow(PredictionAnswer? timing, DateTimeOffset referenceDate, string language)
     {
         var window = timing?.TimingWindows
             .Where(item => item.EndDate > item.StartDate && item.StartDate >= referenceDate)
@@ -129,17 +118,18 @@ public sealed class ReportLifeChapterBuilder
             return null;
         }
 
-        return $"{window.StartDate.ToString("dd MMM yyyy", CultureInfo.InvariantCulture)} - {window.EndDate.ToString("dd MMM yyyy", CultureInfo.InvariantCulture)}";
+        return $"{ReportPdfLocalization.FormatReportDate(window.StartDate, language)} - {ReportPdfLocalization.FormatReportDate(window.EndDate, language)}";
     }
 
-    private static string ToneLabel(string outcome)
+    private static string ToneLabel(string outcome, string language)
     {
-        return outcome switch
+        var label = outcome switch
         {
             "Supported" => "Supported",
             "Challenging" => "Needs care",
             _ => "Mixed"
         };
+        return ReportPdfLocalization.LocalizeTone(label, language);
     }
 
     private static DateTimeOffset? ReadBirthDate(JsonElement birthProfile)

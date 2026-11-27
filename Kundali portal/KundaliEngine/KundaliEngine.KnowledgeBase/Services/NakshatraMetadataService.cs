@@ -54,15 +54,22 @@ namespace KundaliEngine.KnowledgeBase.Services
             return padaMeta?.Syllable ?? padaMeta?.Akshara ?? string.Empty;
         }
 
-        public NakshatraMeta? GetNakshatra(string nakshatraName)
+        public NakshatraMeta? GetNakshatra(string nakshatraName) => GetNakshatra(nakshatraName, "en");
+
+        public NakshatraMeta? GetNakshatra(string nakshatraName, string? language)
         {
             if (string.IsNullOrWhiteSpace(nakshatraName))
             {
                 return null;
             }
 
-            var path = Path.Combine(_nakshatraDataPath, $"{nakshatraName}.json");
-            if (!File.Exists(path))
+            var basePath = Path.Combine(_nakshatraDataPath, $"{nakshatraName}.json");
+            string path;
+            try
+            {
+                path = LocalizedJsonFileResolver.Resolve(basePath, language);
+            }
+            catch (FileNotFoundException)
             {
                 return null;
             }

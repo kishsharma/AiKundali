@@ -3,16 +3,17 @@ using System.Net;
 using System.Text;
 using System.Text.Json;
 using KundaliEngine.API.DTOs.Responses;
+using KundaliEngine.API.Services.Localization;
 using KundaliEngine.API.Services.ReportPdf;
 
 namespace KundaliEngine.API.Services.ReportPdf.Html;
 
 public interface IReportHtmlTemplateService
 {
-    string BuildDesktopColorHtml(JsonElement birthProfile, GenerateKundaliResponse report, bool includePremiumReadings, IReadOnlyList<ReportLifeChapter> chapters, ReportPdfAdditions additions);
-    string BuildMobileFriendlyHtml(JsonElement birthProfile, GenerateKundaliResponse report, bool includePremiumReadings, IReadOnlyList<ReportLifeChapter> chapters, ReportPdfAdditions additions);
-    string BuildCorporateHtml(JsonElement birthProfile, GenerateKundaliResponse report, bool includePremiumReadings, IReadOnlyList<ReportLifeChapter> chapters, ReportPdfAdditions additions);
-    string BuildPrintBlackWhiteHtml(JsonElement birthProfile, GenerateKundaliResponse report, bool includePremiumReadings, IReadOnlyList<ReportLifeChapter> chapters, ReportPdfAdditions additions);
+    string BuildDesktopColorHtml(JsonElement birthProfile, GenerateKundaliResponse report, bool includePremiumReadings, IReadOnlyList<ReportLifeChapter> chapters, ReportPdfAdditions additions, string language = "en");
+    string BuildMobileFriendlyHtml(JsonElement birthProfile, GenerateKundaliResponse report, bool includePremiumReadings, IReadOnlyList<ReportLifeChapter> chapters, ReportPdfAdditions additions, string language = "en");
+    string BuildCorporateHtml(JsonElement birthProfile, GenerateKundaliResponse report, bool includePremiumReadings, IReadOnlyList<ReportLifeChapter> chapters, ReportPdfAdditions additions, string language = "en");
+    string BuildPrintBlackWhiteHtml(JsonElement birthProfile, GenerateKundaliResponse report, bool includePremiumReadings, IReadOnlyList<ReportLifeChapter> chapters, ReportPdfAdditions additions, string language = "en");
 }
 
 public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
@@ -30,12 +31,12 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
         return BuildDesktopColorHtml(birthProfile, report, includePremiumReadings, chapters, new ReportPdfAdditions());
     }
 
-    public string BuildDesktopColorHtml(JsonElement birthProfile, GenerateKundaliResponse report, bool includePremiumReadings, IReadOnlyList<ReportLifeChapter> chapters, ReportPdfAdditions additions)
+    public string BuildDesktopColorHtml(JsonElement birthProfile, GenerateKundaliResponse report, bool includePremiumReadings, IReadOnlyList<ReportLifeChapter> chapters, ReportPdfAdditions additions, string language = "en")
     {
         return ComposeHtml(
             "HoraLife Kundali Report",
             ReadCss("base.css") + Environment.NewLine + ReadCss("desktop-color.css"),
-            BuildReaderBody(birthProfile, report, includePremiumReadings, chapters, additions, ReportSkin.Desktop));
+            BuildReaderBody(birthProfile, report, includePremiumReadings, chapters, additions, ReportSkin.Desktop, language), language);
     }
 
     public string BuildMobileFriendlyHtml(JsonElement birthProfile, GenerateKundaliResponse report, bool includePremiumReadings, IReadOnlyList<ReportLifeChapter> chapters)
@@ -43,12 +44,12 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
         return BuildMobileFriendlyHtml(birthProfile, report, includePremiumReadings, chapters, new ReportPdfAdditions());
     }
 
-    public string BuildMobileFriendlyHtml(JsonElement birthProfile, GenerateKundaliResponse report, bool includePremiumReadings, IReadOnlyList<ReportLifeChapter> chapters, ReportPdfAdditions additions)
+    public string BuildMobileFriendlyHtml(JsonElement birthProfile, GenerateKundaliResponse report, bool includePremiumReadings, IReadOnlyList<ReportLifeChapter> chapters, ReportPdfAdditions additions, string language = "en")
     {
         return ComposeHtml(
             "HoraLife Mobile Friendly Kundali Report",
             ReadCss("base.css") + Environment.NewLine + ReadCss("desktop-color.css") + Environment.NewLine + ReadCss("mobile-friendly.css"),
-            BuildReaderBody(birthProfile, report, includePremiumReadings, chapters, additions, ReportSkin.Mobile));
+            BuildReaderBody(birthProfile, report, includePremiumReadings, chapters, additions, ReportSkin.Mobile, language), language);
     }
 
     public string BuildCorporateHtml(JsonElement birthProfile, GenerateKundaliResponse report, bool includePremiumReadings, IReadOnlyList<ReportLifeChapter> chapters)
@@ -56,12 +57,12 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
         return BuildCorporateHtml(birthProfile, report, includePremiumReadings, chapters, new ReportPdfAdditions());
     }
 
-    public string BuildCorporateHtml(JsonElement birthProfile, GenerateKundaliResponse report, bool includePremiumReadings, IReadOnlyList<ReportLifeChapter> chapters, ReportPdfAdditions additions)
+    public string BuildCorporateHtml(JsonElement birthProfile, GenerateKundaliResponse report, bool includePremiumReadings, IReadOnlyList<ReportLifeChapter> chapters, ReportPdfAdditions additions, string language = "en")
     {
         return ComposeHtml(
             "Personal Vedic Astrology Advisory Report",
             ReadCss("base.css") + Environment.NewLine + ReadCss("corporate-advisory.css"),
-            BuildReaderBody(birthProfile, report, includePremiumReadings, chapters, additions, ReportSkin.Corporate));
+            BuildReaderBody(birthProfile, report, includePremiumReadings, chapters, additions, ReportSkin.Corporate, language), language);
     }
 
     public string BuildPrintBlackWhiteHtml(JsonElement birthProfile, GenerateKundaliResponse report, bool includePremiumReadings, IReadOnlyList<ReportLifeChapter> chapters)
@@ -69,21 +70,23 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
         return BuildPrintBlackWhiteHtml(birthProfile, report, includePremiumReadings, chapters, new ReportPdfAdditions());
     }
 
-    public string BuildPrintBlackWhiteHtml(JsonElement birthProfile, GenerateKundaliResponse report, bool includePremiumReadings, IReadOnlyList<ReportLifeChapter> chapters, ReportPdfAdditions additions)
+    public string BuildPrintBlackWhiteHtml(JsonElement birthProfile, GenerateKundaliResponse report, bool includePremiumReadings, IReadOnlyList<ReportLifeChapter> chapters, ReportPdfAdditions additions, string language = "en")
     {
         return ComposeHtml(
             "HoraLife Kundali Report",
             ReadCss("base.css") + Environment.NewLine + ReadCss("desktop-color.css") + Environment.NewLine + ReadCss("print-black-white.css"),
-            BuildReaderBody(birthProfile, report, includePremiumReadings, chapters, additions, ReportSkin.Print));
+            BuildReaderBody(birthProfile, report, includePremiumReadings, chapters, additions, ReportSkin.Print, language), language);
     }
 
-    private string ComposeHtml(string title, string styles, string body)
+    private string ComposeHtml(string title, string styles, string body, string language)
     {
         var template = ReadTemplate("kundali-report.html");
-        return template
+        var html = template
+            .Replace("{{Language}}", Html(language), StringComparison.Ordinal)
             .Replace("{{Title}}", Html(title), StringComparison.Ordinal)
             .Replace("{{Styles}}", styles, StringComparison.Ordinal)
             .Replace("{{Body}}", body, StringComparison.Ordinal);
+        return ReportPdfLocalization.LocalizeHtml(html, language);
     }
 
     private string BuildReaderBody(
@@ -92,13 +95,15 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
         bool includePremiumReadings,
         IReadOnlyList<ReportLifeChapter> chapters,
         ReportPdfAdditions additions,
-        ReportSkin skin)
+        ReportSkin skin,
+        string language)
     {
         var name = ValueOrDash(BuildPersonDisplayName(birthProfile, report.Summary?.Name));
         var birthDate = ValueOrDash(GetString(birthProfile, "birthDate", "dateOfBirth"));
         var birthTime = ValueOrDash(GetString(birthProfile, "birthTime", "timeOfBirth"));
         var birthPlace = ValueOrDash(GetString(birthProfile, "birthPlace", "placeOfBirth", "birthplace"));
-        var generatedOn = DateTime.Now.ToString("dd MMM yyyy, hh:mm tt", CultureInfo.InvariantCulture);
+        var culture = ReportPdfLocalization.CultureFor(language);
+        var generatedOn = DateTime.Now.ToString("dd MMM yyyy, hh:mm tt", culture);
         var branding = GetObject(birthProfile, "branding", "whiteLabel", "astrologerBranding");
         var hasBranding = branding.ValueKind == JsonValueKind.Object;
         var astrologerName = hasBranding
@@ -132,37 +137,79 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
         }
 
         html.AppendLine(BuildReportHeader(headerClass, title, tagline, name, birthDate, birthTime, birthPlace, generatedOn, astrologerName, astrologerDesignation, astrologerAddress, astrologerContact, logoUrl, birthProfile, GaneshaMark()));
-        html.AppendLine($"<p class=\"cover-line\">{Html(BuildCoverSentence(report))}</p>");
-        AppendContents(html, includePremiumReadings);
-        AppendGlance(html, report);
-        if (includePremiumReadings)
-        {
-            AppendLifeNow(html, report.CurrentDasha, report.MahadashaPeriods);
-            AppendLifeChapters(html, chapters);
-        }
-
-        AppendCharts(html, report);
-        AppendPlanetAndHouseTables(html, report.Planets, report.Houses);
-        AppendYogasDoshas(html, report, namesOnly: !includePremiumReadings);
-        AppendDasha(html, report.CurrentDasha, report.MahadashaPeriods, report.AdvancedStrengthTables, report.Planets);
-        AppendRemedies(html, report.RemediesRecommendation);
         AppendCoreIdentity(html, report);
         AppendMetadataInsights(html, report.RashiInsight, report.NakshatraInsight);
+        AppendCharts(html, report);
+        html.AppendLine($"<p class=\"cover-line\">{Html(BuildCoverSentence(report, language))}</p>");
+        AppendGlance(html, report, language);
+        if (includePremiumReadings)
+        {
+            AppendStorySignals(html, additions.StorySignals, language);
+            AppendLifeNow(html, report.CurrentDasha, report.MahadashaPeriods, language);
+            AppendLifeChapters(html, chapters);
+            AppendPersonality(html, additions.Personality);
+            AppendTwoYearForecast(html, additions.TwoYearForecast);
+        }
+
+        AppendRemedies(html, report.RemediesRecommendation);
+        if (includePremiumReadings)
+        {
+            AppendFormationFocus(html, report, language);
+        }
+        AppendYogasDoshas(html, report, namesOnly: !includePremiumReadings);
+        AppendPlanetAndHouseTables(html, report.Planets, report.Houses, language);
+        AppendDasha(html, report.CurrentDasha, report.MahadashaPeriods, report.AdvancedStrengthTables, report.Planets);
         AppendScores(html, report.Scores);
-        AppendBhavaScores(html, report.Houses);
         AppendTransit(html, report.TransitInsight);
         AppendStrength(html, report.AdvancedStrengthTables);
         if (includePremiumReadings)
         {
             AppendSudarshan(html, report);
-            AppendPersonality(html, additions.Personality);
-            AppendLifeAreaReadings(html, additions.LifeAreaReadings);
-            AppendTwoYearForecast(html, additions.TwoYearForecast);
+            AppendSudarshanBhavaDetails(html, report);
         }
+        AppendBhavaScores(html, report.Houses, language);
 
         html.AppendLine($"<footer class=\"report-footer\"><span>Confidential - generated by HoraLife</span><span>{Html(footerNote)}</span></footer>");
         html.AppendLine("</main>");
         return html.ToString();
+    }
+
+    private static void AppendStorySignals(StringBuilder html, IReadOnlyList<ReportStorySignal> signals, string language)
+    {
+        if (signals.Count == 0)
+        {
+            return;
+        }
+
+        var intro = KundaliReportMessageCatalog.Format("report.story.intro", language);
+        var connectionLabel = KundaliReportMessageCatalog.Format("report.story.chart_connection_label", language);
+        var formationLabel = KundaliReportMessageCatalog.Format("report.story.formation_label", language);
+        var periodLabel = KundaliReportMessageCatalog.Format("report.story.period_label", language);
+        var timingLabel = KundaliReportMessageCatalog.Format("report.story.timing_label", language);
+        var cards = signals.Select(signal =>
+        {
+            var evidence = signal.HouseConnections.Count == 0
+                ? string.Empty
+                : StoryList(connectionLabel, signal.HouseConnections);
+            var formations = signal.RelatedFormations.Count == 0
+                ? string.Empty
+                : StoryList(formationLabel, signal.RelatedFormations);
+            var periods = signal.PeriodEvidence.Count == 0
+                ? string.Empty
+                : StoryList(periodLabel, signal.PeriodEvidence);
+            var timing = signal.TimingWindows.Count == 0
+                ? string.Empty
+                : StoryList(timingLabel, signal.TimingWindows);
+            return $"<article class=\"story-signal\"><div class=\"story-signal-head\"><h3>{Html(signal.LifeArea)}</h3><strong>{Html(signal.Tone)}</strong></div><div class=\"story-signal-detail\"><p class=\"report-text\">{Html(signal.Finding)}</p>{evidence}{formations}{periods}{timing}</div></article>";
+        });
+        AppendSection(html, KundaliReportMessageCatalog.Format("report.story.title", language),
+            $"<p class=\"report-text story-intro\">{Html(intro)}</p><div class=\"story-signal-grid\">{string.Join(string.Empty, cards)}</div>");
+    }
+
+    private static string StoryList(string label, IReadOnlyList<string> values)
+    {
+        var items = string.Join(string.Empty, values.Select(value => $"<li>{Html(value)}</li>"));
+        return $"<div class=\"story-evidence\"><strong>{Html(label)}</strong><ul>{items}</ul></div>";
     }
 
     private static (string MainClass, string HeaderClass, string Title, string Tagline, string FooterNote) SkinChrome(ReportSkin skin)
@@ -200,42 +247,7 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
         "rest and expenses"
     ];
 
-    private static void AppendContents(StringBuilder html, bool includePremiumReadings)
-    {
-        var titles = new List<string> { "At a glance" };
-        if (includePremiumReadings)
-        {
-            titles.Add("Your life now");
-            titles.Add("Life chapters");
-        }
-
-        titles.Add("Yogas");
-        titles.Add("Doshas");
-        titles.Add("Panchang");
-        titles.Add("Rashi & Nakshatra Insights");
-        titles.Add("Kundali Charts");
-        titles.Add("Planet Positions & House Highlights");
-        titles.Add("Mahadasha & Antardasha");
-        titles.Add("Remedies");
-        titles.Add("Kundali Scores");
-        titles.Add("12 Bhava Score");
-        titles.Add("Transit Insight");
-        titles.Add("Strength Summary");
-        titles.Add("Shadbala");
-        titles.Add("Ashtakavarga Support");
-        if (includePremiumReadings)
-        {
-            titles.Add("Sudarshan Chakra");
-            titles.Add("Personality Profile");
-            titles.Add("Life Area Readings");
-            titles.Add("Two-Year Outlook");
-        }
-
-        var items = string.Join(string.Empty, titles.Select(title => $"<li>{Html(title)}</li>"));
-        AppendSection(html, "Contents", $"<ol class=\"report-contents\">{items}</ol>");
-    }
-
-    private static void AppendGlance(StringBuilder html, GenerateKundaliResponse report)
+    private static void AppendGlance(StringBuilder html, GenerateKundaliResponse report, string language)
     {
         var strongest = report.Houses?.OrderByDescending(house => house.Score).ThenBy(house => house.HouseNumber).FirstOrDefault();
         var sensitive = report.Houses?.OrderBy(house => house.Score).ThenBy(house => house.HouseNumber).FirstOrDefault();
@@ -243,14 +255,19 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
             ? "-"
             : $"{ValueOrDash(report.Summary.CurrentMahadasha)} / {ValueOrDash(report.Summary.CurrentAntardasha)}";
         var nextStep = strongest is null || sensitive is null
-            ? "Read the current period alongside the strongest and most sensitive houses."
-            : $"Use the strength in {HouseLabel(strongest.HouseNumber)}; give extra care to {HouseLabel(sensitive.HouseNumber)}.";
+            ? language switch
+            {
+                "hi" => "वर्तमान अवधि को सबसे मजबूत और संवेदनशील भावों के साथ समझें।",
+                "kn" => "ಪ್ರಸ್ತುತ ಅವಧಿಯನ್ನು ಅತ್ಯಂತ ಬಲವಾದ ಮತ್ತು ಸೂಕ್ಷ್ಮ ಭಾವಗಳೊಂದಿಗೆ ಪರಿಶೀಲಿಸಿ.",
+                _ => "Read the current period alongside the strongest and most sensitive houses."
+            }
+            : ReportPdfLocalization.NextStep(language, HouseLabel(strongest.HouseNumber, language), HouseLabel(sensitive.HouseNumber, language));
 
-        var content = $"<div class=\"glance-grid\">{Fact("Strongest theme", strongest is null ? "-" : HouseLabel(strongest.HouseNumber))}{Fact("Needs care", sensitive is null ? "-" : HouseLabel(sensitive.HouseNumber))}{Fact("Current period", period)}{Fact("Next step", nextStep)}</div>";
+        var content = $"<div class=\"glance-grid\">{Fact("Strongest theme", strongest is null ? "-" : HouseLabel(strongest.HouseNumber, language))}{Fact("Needs care", sensitive is null ? "-" : HouseLabel(sensitive.HouseNumber, language))}{Fact("Current period", period)}{Fact("Next step", nextStep)}</div>";
         AppendSection(html, "At a glance", content);
     }
 
-    private static void AppendLifeNow(StringBuilder html, CurrentDashaDto? current, List<MahadashaPeriodDto>? periods)
+    private static void AppendLifeNow(StringBuilder html, CurrentDashaDto? current, List<MahadashaPeriodDto>? periods, string language)
     {
         if (current is null && (periods is null || periods.Count == 0))
         {
@@ -261,13 +278,11 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
         var content = new StringBuilder();
         if (current is not null)
         {
-            var continues = current.StartDate <= now
-                ? $"The {ValueOrDash(current.Mahadasha)} Mahadasha continues until {FormatDate(current.EndDate)}"
-                : $"The {ValueOrDash(current.Mahadasha)} Mahadasha runs {FormatDate(current.StartDate)} - {FormatDate(current.EndDate)}";
-            var antar = current.AntardashaStartDate <= now
-                ? $"with {ValueOrDash(current.Antardasha)} Antardasha continuing until {FormatDate(current.AntardashaEndDate)}"
-                : $"with {ValueOrDash(current.Antardasha)} Antardasha from {FormatDate(current.AntardashaStartDate)} to {FormatDate(current.AntardashaEndDate)}";
-            content.Append($"<p class=\"report-text\">{Html($"{continues}, {antar}.")}</p>");
+            var summary = ReportPdfLocalization.CurrentDashaSentence(
+                ValueOrDash(current.Mahadasha), FormatDate(current.StartDate, language), FormatDate(current.EndDate, language), current.StartDate <= now,
+                ValueOrDash(current.Antardasha), FormatDate(current.AntardashaStartDate, language), FormatDate(current.AntardashaEndDate, language), current.AntardashaStartDate <= now,
+                language);
+            content.Append($"<p class=\"report-text\">{Html(summary)}</p>");
             if (!string.IsNullOrWhiteSpace(current.Summary))
             {
                 content.Append($"<p class=\"report-text\">{Html(Trim(current.Summary, 420))}</p>");
@@ -283,8 +298,13 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
             var rows = openPeriods.Select(period =>
             {
                 var when = period.Start <= now
-                    ? $"Continues until {FormatDate(period.End)}"
-                    : $"{FormatDate(period.Start)} - {FormatDate(period.End)}";
+                    ? language switch
+                    {
+                        "hi" => $"{FormatDate(period.End, language)} तक जारी",
+                        "kn" => $"{FormatDate(period.End, language)} ರವರೆಗೆ ಮುಂದುವರಿಯುತ್ತದೆ",
+                        _ => $"Continues until {FormatDate(period.End, language)}"
+                    }
+                    : $"{FormatDate(period.Start, language)} - {FormatDate(period.End, language)}";
                 return $"<tr><td>{Html(period.Planet)}</td><td>{Html(when)}</td></tr>";
             });
             content.Append($"<table class=\"compact-table\"><thead><tr><th>Mahadasha</th><th>When</th></tr></thead><tbody>{string.Join(string.Empty, rows)}</tbody></table>");
@@ -301,36 +321,30 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
             return;
         }
 
-        var cards = chapters.Select(chapter =>
+        var rows = chapters.Select(chapter =>
         {
-            var toneClass = chapter.Tone switch
-            {
-                "Supported" => "tone-supported",
-                "Needs care" => "tone-needs-care",
-                _ => "tone-mixed"
-            };
             var window = string.IsNullOrWhiteSpace(chapter.Window)
                 ? string.Empty
-                : $"<p class=\"report-text life-window\">Next window: {Html(chapter.Window)}</p>";
-            return $"<article class=\"life-chapter {toneClass}\"><div class=\"insight-head\"><span>{Html(chapter.Title)}</span><strong>{Html(chapter.Tone)}</strong></div><p class=\"report-text\">{Html(chapter.Summary)}</p>{window}</article>";
+                : $"<p class=\"report-text life-window\"><strong>Next window:</strong> {Html(chapter.Window)}</p>";
+            return $"<article class=\"life-chapter\"><div class=\"life-chapter-lead\"><strong>{Html(chapter.Title)}</strong><span>{Html(chapter.Tone)}</span></div><div class=\"life-chapter-detail\"><p class=\"report-text\">{Html(chapter.Summary)}</p>{window}</div></article>";
         });
-        AppendSection(html, "Life chapters", $"<div class=\"life-chapter-grid\">{string.Join(string.Empty, cards)}</div>");
+        AppendSection(html, "Life chapters", $"<div class=\"life-chapter-list\">{string.Join(string.Empty, rows)}</div>");
     }
 
-    private static string BuildCoverSentence(GenerateKundaliResponse report)
+    private static string BuildCoverSentence(GenerateKundaliResponse report, string language)
     {
         var lagna = ValueOrDash(report.Summary?.Ascendant);
         var moon = ValueOrDash(report.Summary?.MoonSign);
         var period = report.Summary is null
             ? "-"
             : $"{ValueOrDash(report.Summary.CurrentMahadasha)} / {ValueOrDash(report.Summary.CurrentAntardasha)}";
-        return $"This chart is read from {lagna} lagna with the Moon in {moon}. The current period is {period}.";
+        return ReportPdfLocalization.CoverSentence(lagna, moon, period, language);
     }
 
-    private static string HouseLabel(int houseNumber)
+    private static string HouseLabel(int houseNumber, string language = "en")
     {
         var meaning = houseNumber is >= 1 and <= 12 ? HouseMeanings[houseNumber - 1] : "life theme";
-        return $"H{houseNumber}, {meaning}";
+        return ReportPdfLocalization.LocalizeHouseMeaning($"H{houseNumber}, {meaning}", language);
     }
 
     private static void AppendCoreIdentity(StringBuilder html, GenerateKundaliResponse report)
@@ -369,11 +383,6 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
             panels.Add(ChartPanel("D9 Navamsa Kundali", FirstNonEmpty(report.D9Chart.Description, report.D9Chart.Ascendant), report.D9Chart.Planets, report.D9Chart.Ascendant));
         }
 
-
-        if (report.TransitInsight?.Planets?.Count > 0)
-        {
-            panels.Add(ChartPanel("Gochar Kundali", BuildGocharNote(report.TransitInsight), report.TransitInsight.Planets, report.TransitInsight.NatalAscendant));
-        }
 
         if (panels.Count == 0)
         {
@@ -424,7 +433,7 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
         AppendSection(html, "Rashi & Nakshatra Insights", $"<div class=\"insight-grid\">{string.Join(string.Empty, cards)}</div>");
     }
 
-    private static void AppendBhavaScores(StringBuilder html, List<HouseDto>? houses)
+    private static void AppendBhavaScores(StringBuilder html, List<HouseDto>? houses, string language)
     {
         if (houses is null || houses.Count == 0) return;
         var cards = houses
@@ -434,13 +443,15 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
             {
                 var score = Math.Clamp(h.Score, 0, 100);
                 var occupants = JoinCompact(h.Occupants, null, 55);
-                var themes = JoinCompact(h.DominantThemes, h.LifeAreas, 70);
+                var themes = JoinCompact(h.DominantThemes?.Select(theme => ReportPdfLocalization.LocalizeHouseMeaning(theme, language)), h.LifeAreas?.Select(theme => ReportPdfLocalization.LocalizeHouseMeaning(theme, language)), 70);
                 var factors = JoinCompact(h.Factors, h.AspectedBy, 80);
-                return $"<article class=\"bhava-card\"><div class=\"bhava-top\"><strong>H{h.HouseNumber}</strong><span>{score}</span></div><div class=\"score-meter\"><i style=\"width:{score}%\"></i></div><div class=\"bhava-meta\"><span>{Html(FirstNonEmpty(h.HouseName, h.Sign))}</span><span>{Html(FirstNonEmpty(h.HouseOwner, h.HouseSwamy, "-"))}</span></div><p>{Html(themes)}</p><small>Occupants: {Html(occupants)}</small><small>{Html(factors)}</small></article>";
-            });
-        AppendSection(html, "12 Bhava Score", $"<div class=\"bhava-score-grid\">{string.Join(string.Empty, cards)}</div>");
+                return $"<article class=\"bhava-card\"><div class=\"bhava-top\"><strong>H{h.HouseNumber}</strong><span>{score}</span></div><div class=\"score-meter\"><i style=\"width:{score}%\"></i></div><div class=\"bhava-meta\"><span>{Html(ReportPdfLocalization.LocalizeHouseMeaning(FirstNonEmpty(h.HouseName, h.Sign), language))}</span><span>{Html(FirstNonEmpty(h.HouseOwner, h.HouseSwamy, "-"))}</span></div><p>{Html(themes)}</p><small>Occupants: {Html(occupants)}</small><small>{Html(factors)}</small></article>";
+            })
+            .ToList();
+        var rows = cards.Chunk(4).Select(row => $"<div class=\"bhava-score-row\">{string.Join(string.Empty, row)}</div>");
+        AppendSection(html, "12 Bhava Score", $"<div class=\"bhava-score-grid\">{string.Join(string.Empty, rows)}</div>");
     }
-    private static void AppendPlanetAndHouseTables(StringBuilder html, List<PlanetDto>? planets, List<HouseDto>? houses)
+    private static void AppendPlanetAndHouseTables(StringBuilder html, List<PlanetDto>? planets, List<HouseDto>? houses, string language)
     {
         var content = new StringBuilder();
         if (planets?.Count > 0)
@@ -451,7 +462,7 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
 
         if (houses?.Count > 0)
         {
-            var houseRows = houses.OrderBy(h => h.HouseNumber).Take(12).Select(h => $"<tr><td>{Html(HouseLabel(h.HouseNumber))}</td><td>{Html(ValueOrDash(h.Sign))}</td><td>{Html(FirstNonEmpty(h.HouseOwner, h.HouseSwamy))}</td><td>{Html(JoinCompact(h.Occupants, null, 80))}</td><td>{h.Score}</td></tr>");
+            var houseRows = houses.OrderBy(h => h.HouseNumber).Take(12).Select(h => $"<tr><td>{Html(HouseLabel(h.HouseNumber, language))}</td><td>{Html(ValueOrDash(h.Sign))}</td><td>{Html(FirstNonEmpty(h.HouseOwner, h.HouseSwamy))}</td><td>{Html(JoinCompact(h.Occupants, null, 80))}</td><td>{h.Score}</td></tr>");
             content.Append($"<div><h3 class=\"table-subtitle\">House Highlights</h3><table class=\"compact-table house-highlight-table\"><thead><tr><th>House</th><th>Sign</th><th>Owner</th><th>Occupants</th><th>Score</th></tr></thead><tbody>{string.Join(string.Empty, houseRows)}</tbody></table></div>");
         }
 
@@ -480,18 +491,27 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
         var doshas = report.Doshas ?? new List<DoshaDto>();
         if (namesOnly)
         {
-            var yogaNames = yogas.Where(yoga => !string.IsNullOrWhiteSpace(yoga.Name)).Select(yoga => $"<article class=\"bullet-item\"><strong>{Html(yoga.Name)}</strong></article>");
-            var doshaNames = doshas.Where(dosha => !string.IsNullOrWhiteSpace(dosha.Name)).Select(dosha => $"<article class=\"bullet-item\"><strong>{Html(dosha.Name)}</strong></article>");
-            if (yogaNames.Any()) AppendSection(html, "Yogas", $"<div class=\"bullet-list compact-bullet-list\">{string.Join(string.Empty, yogaNames)}</div>");
-            if (doshaNames.Any()) AppendSection(html, "Doshas", $"<div class=\"bullet-list compact-bullet-list\">{string.Join(string.Empty, doshaNames)}</div>");
+            var yogaNames = yogas.Where(yoga => !string.IsNullOrWhiteSpace(yoga.Name)).Select(yoga => $"<article class=\"formation-row formation-name-only\"><div class=\"formation-row-lead\"><span>Yoga</span><strong>{Html(yoga.Name)}</strong></div></article>");
+            var doshaNames = doshas.Where(dosha => !string.IsNullOrWhiteSpace(dosha.Name)).Select(dosha => $"<article class=\"formation-row formation-name-only\"><div class=\"formation-row-lead\"><span>Dosha</span><strong>{Html(dosha.Name)}</strong></div></article>");
+            if (yogaNames.Any()) AppendSection(html, "Yogas", $"<div class=\"formation-list\">{string.Join(string.Empty, yogaNames)}</div>");
+            if (doshaNames.Any()) AppendSection(html, "Doshas", $"<div class=\"formation-list\">{string.Join(string.Empty, doshaNames)}</div>");
             return;
         }
 
         var yogaItems = yogas.Select(BuildYogaCard).Where(item => item.Length > 0).ToList();
         var doshaItems = doshas.Select(BuildDoshaCard).Where(item => item.Length > 0).ToList();
-        var focus = BuildPremiumFormationFocus(report);
-        if (yogaItems.Count > 0) AppendSection(html, "Yogas", $"{focus}<div class=\"bullet-list compact-bullet-list\">{string.Join(string.Empty, yogaItems)}</div>");
-        if (doshaItems.Count > 0) AppendSection(html, "Doshas", $"<div class=\"bullet-list compact-bullet-list\">{string.Join(string.Empty, doshaItems)}</div>");
+        if (yogaItems.Count > 0) AppendSection(html, "Yogas", $"<div class=\"formation-list\">{string.Join(string.Empty, yogaItems)}</div>");
+        if (doshaItems.Count > 0) AppendSection(html, "Doshas", $"<div class=\"formation-list\">{string.Join(string.Empty, doshaItems)}</div>");
+    }
+
+    private static void AppendFormationFocus(StringBuilder html, GenerateKundaliResponse report, string language)
+    {
+        var focus = BuildPremiumFormationFocus(report, language);
+        if (!string.IsNullOrWhiteSpace(focus))
+        {
+            var title = KundaliReportMessageCatalog.Format("report.formation_focus.title", language);
+            AppendSection(html, title, focus);
+        }
     }
 
     private static void AppendDasha(
@@ -719,13 +739,23 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
     {
         var sudarshan = report.SudarshanChakra;
         if (sudarshan is null) return;
-        var rows = sudarshan.HouseEmphasis.OrderByDescending(h => h.TotalPlanetCount).Select(h => $"<tr><td>H{h.HouseNumber}</td><td>{Html(h.Theme)}</td><td>{h.TotalPlanetCount}</td><td>{Html(Trim(h.Prediction, 160))}</td></tr>");
         var interpretations = sudarshan.Interpretations
             .Select(item => $"<article class=\"insight-card\"><div class=\"insight-head\"><span>{Html(item.Area)}</span><strong>{item.Score}/100</strong></div><p class=\"report-text\">{Html(ValueOrDash(item.Tone))}</p><p class=\"report-text\">{Html(Trim(item.Prediction, 220))}</p></article>");
         var interpretationGrid = sudarshan.Interpretations.Count == 0
             ? string.Empty
             : $"<div class=\"insight-grid\">{string.Join(string.Empty, interpretations)}</div><div style=\"height:8px\"></div>";
-        AppendSection(html, "Sudarshan Chakra", $"<div class=\"sudarshan-large-wrap\">{SudarshanChakraSvg(report.Planets, report.Summary?.Ascendant)}</div><div style=\"height:10px\"></div><div class=\"grid-2\">{Fact("Overall Score", sudarshan.OverallScore.ToString(CultureInfo.InvariantCulture))}{Fact("Purpose", FirstNonEmpty(sudarshan.Purpose, sudarshan.Usage))}</div><p class=\"report-text\">{Html(Trim(FirstNonEmpty(sudarshan.OverallPrediction, sudarshan.CalculationMethod), 600))}</p>{interpretationGrid}<table class=\"compact-table\"><thead><tr><th>House</th><th>Theme</th><th>Total</th><th>Prediction</th></tr></thead><tbody>{string.Join(string.Empty, rows)}</tbody></table>");
+        AppendSection(html, "Sudarshan Chakra", $"<div class=\"sudarshan-overview\"><div class=\"sudarshan-large-wrap\">{SudarshanChakraSvg(report.Planets, report.Summary?.Ascendant)}</div><div style=\"height:10px\"></div><div class=\"grid-2\">{Fact("Overall Score", sudarshan.OverallScore.ToString(CultureInfo.InvariantCulture))}{Fact("Purpose", FirstNonEmpty(sudarshan.Purpose, sudarshan.Usage))}</div><p class=\"report-text\">{Html(Trim(FirstNonEmpty(sudarshan.OverallPrediction, sudarshan.CalculationMethod), 600))}</p>{interpretationGrid}</div>");
+    }
+
+    private static void AppendSudarshanBhavaDetails(StringBuilder html, GenerateKundaliResponse report)
+    {
+        var rows = report.SudarshanChakra?.HouseEmphasis
+            .OrderByDescending(house => house.TotalPlanetCount)
+            .Select(house => $"<tr><td>H{house.HouseNumber}</td><td>{Html(house.Theme)}</td><td>{house.TotalPlanetCount}</td><td>{Html(Trim(house.Prediction, 160))}</td></tr>")
+            .ToList();
+        if (rows is not { Count: > 0 }) return;
+
+        AppendSection(html, "Bhava Details", $"<table class=\"compact-table sudarshan-emphasis-table\"><thead><tr><th>House</th><th>Theme</th><th>Total</th><th>Prediction</th></tr></thead><tbody>{string.Join(string.Empty, rows)}</tbody></table>");
     }
 
     private static void AppendRemedies(StringBuilder html, RemediesRecommendationDto? remedies)
@@ -936,15 +966,6 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
         return $"<article class=\"chart-panel\"><div class=\"chart-title\">{Html(title)}<span>{Html(Trim(note, 56))}</span></div>{NorthChartSvg(planets, ascendant)}</article>";
     }
 
-    private static string BuildGocharNote(TransitInsightDto transit)
-    {
-        var date = transit.CalculatedAtUtc == default
-            ? string.Empty
-            : transit.CalculatedAtUtc.ToString("dd MMM yyyy", CultureInfo.InvariantCulture);
-
-        return FirstNonEmpty($"{date} {transit.Place}".Trim(), transit.LocationMode, "Current transit placements");
-    }
-
     private static string SudarshanChartPanel(GenerateKundaliResponse report)
     {
         var score = report.SudarshanChakra?.OverallScore.ToString(CultureInfo.InvariantCulture) ?? "-";
@@ -976,7 +997,6 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
         sb.Append("<svg class=\"north-chart\" viewBox=\"35 35 430 430\" preserveAspectRatio=\"xMidYMid meet\" shape-rendering=\"geometricPrecision\" text-rendering=\"geometricPrecision\" role=\"img\" aria-label=\"Kundali chart\">");
         sb.Append("<rect x=\"40\" y=\"40\" width=\"420\" height=\"420\" rx=\"2\" ry=\"2\" class=\"chart-outline\"/>");
         sb.Append("<polygon points=\"250,40 460,250 250,460 40,250\" class=\"chart-secondary-outline\"/>");
-        sb.Append("<path d=\"M 250 182 Q 250 180 252 182 L 318 248 Q 320 250 318 252 L 252 318 Q 250 320 248 318 L 182 252 Q 180 250 182 248 L 248 182 Q 250 180 250 182 Z\" class=\"chart-outline center-diamond\"/>");
         sb.Append("<line x1=\"250\" y1=\"40\" x2=\"250\" y2=\"460\" class=\"chart-line\"/>");
         sb.Append("<line x1=\"40\" y1=\"250\" x2=\"460\" y2=\"250\" class=\"chart-line\"/>");
         sb.Append("<line x1=\"145\" y1=\"145\" x2=\"41\" y2=\"41\" class=\"chart-line\"/>");
@@ -1226,7 +1246,7 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
         return -1;
     }
 
-    private static string BuildPremiumFormationFocus(GenerateKundaliResponse report)
+    private static string BuildPremiumFormationFocus(GenerateKundaliResponse report, string language)
     {
         var hasTiming = (report.Doshas ?? new List<DoshaDto>()).Any(item => item.ActivationPeriods is not null)
             || (report.Yogas ?? new List<YogaDto>()).Any(item => item.ActivationPeriods is not null);
@@ -1242,7 +1262,7 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
             return string.Empty;
         }
 
-        var cards = new StringBuilder("<div class=\"formation-focus\">");
+        var cards = new StringBuilder("<div class=\"formation-focus-rows\">");
         if (doshas.Count > 0)
         {
             var focus = doshas[0];
@@ -1251,7 +1271,8 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
                 ? string.Empty
                 : $"<p class=\"report-text\">Start remedies with: {Html(string.Join("; ", focus.Remedies.Take(3)))}</p>";
             var alsoLine = string.IsNullOrWhiteSpace(also) ? string.Empty : $"<p class=\"report-text\">Also watch: {Html(also)}</p>";
-            cards.Append($"<article class=\"insight-card\"><div class=\"insight-head\"><span>Needs attention</span><strong>{Html(focus.Name)}</strong></div><p class=\"report-text\">{Html(focus.Analysis)}</p>{remedies}{alsoLine}</article>");
+            var label = KundaliReportMessageCatalog.Format("report.formation_focus.dosha_label", language);
+            cards.Append($"<article class=\"formation-focus-row\"><div class=\"formation-row-lead\"><span>{Html(label)}</span><strong>{Html(focus.Name)}</strong></div><div class=\"formation-row-detail\"><p class=\"report-text\">{Html(focus.Analysis)}</p>{remedies}{alsoLine}</div></article>");
         }
 
         if (yogas.Count > 0)
@@ -1259,7 +1280,8 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
             var focus = yogas[0];
             var also = string.Join(", ", yogas.Skip(1).Take(2).Select(item => item.Name));
             var alsoLine = string.IsNullOrWhiteSpace(also) ? string.Empty : $"<p class=\"report-text\">Also supportive now: {Html(also)}</p>";
-            cards.Append($"<article class=\"insight-card\"><div class=\"insight-head\"><span>Most influential yoga</span><strong>{Html(focus.Name)}</strong></div><p class=\"report-text\">{Html(focus.Analysis)}</p>{alsoLine}</article>");
+            var label = KundaliReportMessageCatalog.Format("report.formation_focus.yoga_label", language);
+            cards.Append($"<article class=\"formation-focus-row\"><div class=\"formation-row-lead\"><span>{Html(label)}</span><strong>{Html(focus.Name)}</strong></div><div class=\"formation-row-detail\"><p class=\"report-text\">{Html(focus.Analysis)}</p>{alsoLine}</div></article>");
         }
 
         cards.Append("</div>");
@@ -1473,7 +1495,7 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
             yoga.Strength
         }.Where(value => !string.IsNullOrWhiteSpace(value)));
         var text = FirstNonEmpty(yoga.Description, yoga.Reason, yoga.Impact);
-        return $"<article class=\"insight-card\"><div class=\"insight-head\"><span>Yoga</span><strong>{Html(yoga.Name)}</strong></div><p class=\"report-text\">{Html(meta)}</p><p class=\"report-text\">{Html(Trim(text, 500))}</p>{ActivationLines(yoga.ActivationPeriods)}{ImpactLines(yoga.Impact, yoga.ImpactAreas)}</article>";
+        return $"<article class=\"formation-row\"><div class=\"formation-row-lead\"><span>Yoga</span><strong>{Html(yoga.Name)}</strong></div><div class=\"formation-row-detail\"><p class=\"formation-meta\">{Html(meta)}</p><p class=\"report-text\">{Html(Trim(text, 500))}</p>{ActivationLines(yoga.ActivationPeriods)}{ImpactLines(yoga.Impact, yoga.ImpactAreas)}</div></article>";
     }
 
     private static string BuildDoshaCard(DoshaDto dosha)
@@ -1489,7 +1511,7 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
             dosha.Severity,
             dosha.InvolvedPlanets?.Count > 0 ? string.Join(", ", dosha.InvolvedPlanets) : string.Empty
         }.Where(value => !string.IsNullOrWhiteSpace(value)));
-        return $"<article class=\"insight-card\"><div class=\"insight-head\"><span>Dosha</span><strong>{Html(dosha.Name)}</strong></div><p class=\"report-text\">{Html(meta)}</p><p class=\"report-text\">{Html(Trim(FirstNonEmpty(dosha.Description, dosha.Reason), 500))}</p>{ActivationLines(dosha.ActivationPeriods)}{DoshaImpactLines(dosha)}</article>";
+        return $"<article class=\"formation-row\"><div class=\"formation-row-lead\"><span>Dosha</span><strong>{Html(dosha.Name)}</strong></div><div class=\"formation-row-detail\"><p class=\"formation-meta\">{Html(meta)}</p><p class=\"report-text\">{Html(Trim(FirstNonEmpty(dosha.Description, dosha.Reason), 500))}</p>{ActivationLines(dosha.ActivationPeriods)}{DoshaImpactLines(dosha)}</div></article>";
     }
 
     private static string ActivationLines(FormationActivationPeriodsDto? periods)
@@ -1620,9 +1642,14 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
             return;
         }
 
-        var cards = forecasts.Select(forecast =>
-            $"<article class=\"insight-card\"><div class=\"insight-head\"><span>{Html(forecast.LifeArea)}</span><strong>{Html(forecast.Tone)}</strong></div><p class=\"report-text\">{Html(forecast.Summary)}</p>{BuildBulletSubsection("Windows", forecast.Windows)}</article>");
-        AppendSection(html, "Two-Year Outlook", $"<div class=\"insight-grid\">{string.Join(string.Empty, cards)}</div><p class=\"report-text\">This outlook is based on available chart timing evidence for the next two years. It is guidance, not a guarantee.</p>");
+        var rows = forecasts.Select(forecast =>
+        {
+            var windows = forecast.Windows.Count == 0
+                ? string.Empty
+                : $"<p class=\"report-text forecast-windows\"><strong>Windows:</strong> {Html(string.Join(" · ", forecast.Windows))}</p>";
+            return $"<article class=\"forecast-row\"><div class=\"forecast-row-lead\"><strong>{Html(forecast.LifeArea)}</strong><span>{Html(forecast.Tone)}</span></div><div class=\"forecast-row-detail\"><p class=\"report-text\">{Html(forecast.Summary)}</p>{windows}</div></article>";
+        });
+        AppendSection(html, "Two-Year Outlook", $"<div class=\"forecast-list\">{string.Join(string.Empty, rows)}</div><p class=\"report-text\">This outlook is based on available chart timing evidence for the next two years. It is guidance, not a guarantee.</p>");
     }
 
     private static string BuildBulletSubsection(string title, IReadOnlyList<string> values)
@@ -1648,18 +1675,6 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
         foreach (var group in planets.Where(p => p.House >= 1 && p.House <= 12).GroupBy(p => p.House))
         {
             houses[group.Key - 1] = string.Join(" ", group.Take(5).Select(PlanetShortName));
-        }
-        return houses;
-    }
-
-    private static string[] BuildGocharHouseCells(TransitInsightDto? transit)
-    {
-        var houses = BuildPlanetHouseCells(transit?.Planets);
-        if (houses.Any(h => h != "-")) return houses;
-        if (transit?.Activations is null) return houses;
-        foreach (var group in transit.Activations.Where(a => a.NatalHouse >= 1 && a.NatalHouse <= 12).GroupBy(a => a.NatalHouse))
-        {
-            houses[group.Key - 1] = string.Join(" ", group.Take(5).Select(a => PlanetShortName(a.Planet)));
         }
         return houses;
     }
@@ -1793,6 +1808,7 @@ public sealed class ReportHtmlTemplateService : IReportHtmlTemplateService
     private static string ValueOrDash(string? value) => string.IsNullOrWhiteSpace(value) ? "-" : value.Trim();
     private static string Trim(string? value, int max) => string.IsNullOrWhiteSpace(value) ? "-" : (value.Trim().Length <= max ? value.Trim() : value.Trim()[..Math.Max(0, max - 3)].TrimEnd() + "...");
     private static string FormatDate(DateTime value) => value == default ? "-" : value.ToString("dd MMM yyyy", CultureInfo.InvariantCulture);
+    private static string FormatDate(DateTime value, string language) => value == default ? "-" : ReportPdfLocalization.FormatReportDate(new DateTimeOffset(value), language);
     private static string BuildCoordinates(JsonElement birthProfile) => string.Join(", ", new[] { GetString(birthProfile, "latitude"), GetString(birthProfile, "longitude") }.Where(v => !string.IsNullOrWhiteSpace(v))).Trim();
     private static string PlanetStatus(PlanetDto planet) => string.Join(" ", new[] { planet.IsRetrograde ? "R" : null, planet.IsCombust ? "C" : null, ValueOrDash(planet.ConditionTone) }.Where(v => !string.IsNullOrWhiteSpace(v)));
     private static string PlanetShortName(PlanetDto planet) => PlanetShortName(planet.Planet) + (planet.IsRetrograde ? "R" : string.Empty);

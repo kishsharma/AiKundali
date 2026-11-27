@@ -80,6 +80,7 @@ export class CompatibilityComponent {
   private readonly dhruvaNarration = inject(DhruvaNarrationService);
   private readonly userActivityTracking = inject(UserActivityTrackingService);
   private readonly brandingSettingsService = inject(AstrologerBrandingSettingsService);
+  private readonly pdfStyleSnapshots = new Map<HTMLElement, string | null>();
   private brandingSettings: AstrologerBrandingSetting | null = null;
 
   get reportBrandLogoSrc(): string {
@@ -325,6 +326,20 @@ export class CompatibilityComponent {
     return this.t('compatibility.needsReview');
   }
 
+  get nadiExceptionApplied(): boolean {
+    return this.result?.ashtakoota?.scores?.some(
+      (item) => item.name.trim().toLowerCase() === 'nadi' && item.nadiExceptionApplied === true
+    ) ?? false;
+  }
+
+  get nadiExceptionReasons(): string[] {
+    const nadiScore = this.result?.ashtakoota?.scores?.find(
+      (item) => item.name.trim().toLowerCase() === 'nadi' && item.nadiExceptionApplied === true
+    );
+
+    return (nadiScore?.nadiExceptionReasons ?? []).map((reason) => `compatibility.nadiException.${reason}`);
+  }
+
   get kutaScores() {
     return (this.result?.ashtakoota?.scores ?? []).map((item, index) => ({
       name: this.translateCompatibilityTerm(item.name),
@@ -332,6 +347,7 @@ export class CompatibilityComponent {
       max: item.maxScore,
       grade: this.translateCompatibilityTerm(item.grade),
       detail: item.detail,
+      nadiExceptionApplied: item.nadiExceptionApplied === true,
       tone: this.kutaTones[index % this.kutaTones.length],
     }));
   }
@@ -395,29 +411,6 @@ export class CompatibilityComponent {
     };
   }
 
-  private buildRelationshipEvidenceSummary(): string {
-    if (!this.result?.relationshipHouseAnalysis?.length) return '';
-
-    const formatPartner = (name: string, evidence: CompatibilityRelationshipHouseAnalysis['personA']): string => {
-      if (!evidence.isAvailable) return `${name}: evidence unavailable`;
-      const details = [
-        `${evidence.concernLevel.toLowerCase()} concern`,
-        evidence.supportScore === null ? '' : `support ${evidence.supportScore}/100`,
-        evidence.houseLord ? `lord ${evidence.houseLord}${evidence.houseLordStrength === null ? '' : ` (${evidence.houseLordStrength}/100)`}` : '',
-        evidence.occupants.length ? `occupants ${evidence.occupants.join(', ')}` : '',
-        evidence.beneficInfluences.length ? `supportive influences ${evidence.beneficInfluences.join(', ')}` : '',
-        evidence.maleficInfluences.length ? `challenging influences ${evidence.maleficInfluences.join(', ')}` : '',
-        evidence.mitigatingFactors.length ? `mitigating factors ${evidence.mitigatingFactors.join(', ')}` : '',
-        evidence.factors.length ? `chart factors ${evidence.factors.join('; ')}` : '',
-      ].filter(Boolean);
-      return `${name}: ${details.join('; ')}`;
-    };
-
-    return this.result.relationshipHouseAnalysis.map(item =>
-      `House ${item.houseNumber} (${this.t(item.themeKey)}; combined concern ${item.concernLevel}; ${item.combinedScore === null ? 'combined support unavailable' : `combined support ${item.combinedScore}/100`}). ${formatPartner(this.result!.personAName, item.personA)}. ${formatPartner(this.result!.personBName, item.personB)}.`
-    ).join('\n');
-  }
-
   expandHouseSummaryWithAi(): void {
     if (!this.result?.relationshipHouseAnalysis?.length || this.isHouseSummaryAiLoading) return;
     if (!this.isPremiumUser) {
@@ -427,20 +420,91 @@ export class CompatibilityComponent {
 
     this.isHouseSummaryAiLoading = true;
     this.houseSummaryAiError = '';
+    const trimEvidence = (value: string | null | undefined, limit = 160): string =>
+      (value ?? '').trim().slice(0, limit);
+    const trimEvidenceList = (values: string[] | null | undefined, maxItems = 2, itemLimit = 90): string[] =>
+      (values ?? []).slice(0, maxItems).map(value => trimEvidence(value, itemLimit));
     const relationshipHouseAnalysis = this.result.relationshipHouseAnalysis.map(item => ({
-      ...item,
+      houseNumber: item.houseNumber,
       theme: this.t(item.themeKey),
+      concernLevel: item.concernLevel,
+      combinedScore: item.combinedScore,
+      personA: {
+        isAvailable: item.personA.isAvailable,
+        supportScore: item.personA.supportScore,
+        concernLevel: item.personA.concernLevel,
+        houseLord: trimEvidence(item.personA.houseLord, 60),
+        houseLordStrength: item.personA.houseLordStrength,
+        occupants: trimEvidenceList(item.personA.occupants, 2, 50),
+        beneficInfluences: trimEvidenceList(item.personA.beneficInfluences, 2, 70),
+        maleficInfluences: trimEvidenceList(item.personA.maleficInfluences, 2, 70),
+        mitigatingFactors: trimEvidenceList(item.personA.mitigatingFactors, 2, 90),
+        factors: trimEvidenceList(item.personA.factors, 2, 110),
+      },
+      personB: {
+        isAvailable: item.personB.isAvailable,
+        supportScore: item.personB.supportScore,
+        concernLevel: item.personB.concernLevel,
+        houseLord: trimEvidence(item.personB.houseLord, 60),
+        houseLordStrength: item.personB.houseLordStrength,
+        occupants: trimEvidenceList(item.personB.occupants, 2, 50),
+        beneficInfluences: trimEvidenceList(item.personB.beneficInfluences, 2, 70),
+        maleficInfluences: trimEvidenceList(item.personB.maleficInfluences, 2, 70),
+        mitigatingFactors: trimEvidenceList(item.personB.mitigatingFactors, 2, 90),
+        factors: trimEvidenceList(item.personB.factors, 2, 110),
+      },
     }));
+    const ashtakoota = this.result.ashtakoota;
+    const doshaAnalysis = this.result.doshaAnalysis;
     this.dhruvaNarration.narrate({
       mode: 'compatibility',
       tone: 'friendly',
       locale: this.transloco.getActiveLang(),
-      question: 'Write a specific, plain-language interpretation of the supplied relationship house evidence in 4 to 6 short sentences. Refer to actual house numbers and themes, and use the named partners\' evidence and concern levels where available. Identify the clearest supportive themes and one or two areas the partners may want to discuss. Mention unavailable information only for houses marked unavailable. Do not say that evidence is missing when house entries or partner details are present. Do not infer marriage outcomes, fertility, or child outcomes, and do not treat support scores as a verdict.',
+      question: 'Write a warm, balanced compatibility consultation using the supplied Ashtakoota (Guna) scores, dosha findings, and relationship-house evidence. Explain the total Guna score in context, point out the strongest and lowest-scoring kootas when useful, and explain only detected doshas using their supplied evidence. If the Nadi exception is marked applied, do not describe Nadi dosha as active. Refer to actual house themes, named partners, and concern levels. End with two practical suggestions for respectful conversation or shared planning. Use five concise sentences. Treat scores as context, never as a verdict; do not predict marriage, fertility, or child outcomes, and do not claim facts absent from the evidence.',
       chart: {
         personAName: this.result.personAName,
         personBName: this.result.personBName,
+        overallCompatibilityScore: this.result.overallCompatibilityScore,
+        ashtakoota: {
+          totalScore: ashtakoota.totalScore,
+          maxScore: ashtakoota.maxScore,
+          scores: ashtakoota.scores.map(item => ({
+            name: this.translateCompatibilityTerm(item.name),
+            score: item.score,
+            maxScore: item.maxScore,
+            grade: this.translateCompatibilityTerm(item.grade),
+            nadiExceptionApplied: item.nadiExceptionApplied === true,
+            nadiExceptionReasons: (item.nadiExceptionReasons ?? [])
+              .slice(0, 2)
+              .map(reason => this.t(`compatibility.nadiException.${reason}`)),
+          })),
+        },
+        doshaAnalysis: {
+          overallDoshaScore: doshaAnalysis.overallDoshaScore,
+          overallDoshaStatus: doshaAnalysis.overallDoshaStatus,
+          items: doshaAnalysis.items.filter(item => this.isDoshaDetected(item)).map(item => ({
+            key: item.key,
+            name: this.translateCompatibilityTerm(item.name),
+            severity: this.translateCompatibilityTerm(item.severity),
+            detected: true,
+            reason: trimEvidence(item.reason, 240),
+            personA: {
+              isPresent: !!item.personA?.isPresent,
+              reason: trimEvidence(item.personA?.reason, 140),
+              involvedPlanets: trimEvidenceList(item.personA?.involvedPlanets, 3, 40),
+              mitigatingFactors: trimEvidenceList(item.personA?.mitigatingFactors, 2, 90),
+            },
+            personB: {
+              isPresent: !!item.personB?.isPresent,
+              reason: trimEvidence(item.personB?.reason, 140),
+              involvedPlanets: trimEvidenceList(item.personB?.involvedPlanets, 3, 40),
+              mitigatingFactors: trimEvidenceList(item.personB?.mitigatingFactors, 2, 90),
+            },
+            factors: trimEvidenceList(item.factors, 2, 100),
+            remedies: trimEvidenceList(item.remedies, 2, 100),
+          })),
+        },
         relationshipHouseAnalysis,
-        relationshipEvidenceSummary: this.buildRelationshipEvidenceSummary(),
       },
     }).subscribe({
       next: response => {
@@ -464,6 +528,8 @@ export class CompatibilityComponent {
             ? this.t('compatibility.houseSummaryAiProviderAuth')
             : providerStatus === 429
               ? this.t('compatibility.houseSummaryAiRateLimited')
+              : providerStatus === 413
+                ? this.t('compatibility.houseSummaryAiPayloadTooLarge')
               : providerStatus === 400
                 ? this.t('compatibility.houseSummaryAiProviderRequest')
                 : this.t('compatibility.houseSummaryAiProviderUnavailable');
@@ -943,6 +1009,11 @@ export class CompatibilityComponent {
     await new Promise((resolve) => setTimeout(resolve, 350));
     await this.waitForPdfFonts();
     document.body.classList.add('compatibility-pdf-mode');
+    // Component-scoped styles cannot reliably target a class placed on <body>.
+    // Put the same mode on the report root so print-only sections are visible
+    // before getPdfElementSize() measures their expanded height.
+    report.classList.add('compatibility-pdf-mode');
+    this.applyLivePdfCaptureStyles(report);
     this.cdr.detectChanges();
     await this.waitForPdfFonts();
     await new Promise((resolve) => setTimeout(resolve, 180));
@@ -951,7 +1022,7 @@ export class CompatibilityComponent {
       orientation: 'p',
       unit: 'mm',
       format: 'a4',
-      compress: false,
+      compress: true,
     });
 
     const pdfWidth = pdf.internal.pageSize.getWidth();
@@ -959,9 +1030,15 @@ export class CompatibilityComponent {
     const elementsToRender = Array.from(
       report.querySelectorAll<HTMLElement>(':scope > .compatibility-report-intro, :scope > .hero-report, :scope > .report-section, :scope > .report-note')
     );
+    const doshaPageStart = elementsToRender.find((element) => element.classList.contains('dosha-analysis-section'));
+    const finalPageStart = elementsToRender.find((element) => element.classList.contains('pdf-last-page-start'));
 
     let pageHeightUsed = 0;
     for (const element of elementsToRender) {
+      if ((element === doshaPageStart || element === finalPageStart) && pageHeightUsed > 0) {
+        pdf.addPage();
+        pageHeightUsed = 0;
+      }
       pageHeightUsed = await this.addElementToPdf(pdf, element, pdfWidth, pdfHeight, 6, pageHeightUsed, 4);
     }
 
@@ -969,13 +1046,54 @@ export class CompatibilityComponent {
   }
 
   private resetPdfExportState(): void {
+    this.restoreLivePdfCaptureStyles();
     document.body.classList.remove('compatibility-pdf-mode');
+    document.getElementById('compatibility-report')?.classList.remove('compatibility-pdf-mode');
     this.exportingPdf = false;
     this.cdr.detectChanges();
   }
 
+  private applyLivePdfCaptureStyles(report: HTMLElement): void {
+    const setTemporaryStyle = (element: HTMLElement, name: string, value: string): void => {
+      if (!this.pdfStyleSnapshots.has(element)) {
+        this.pdfStyleSnapshots.set(element, element.getAttribute('style'));
+      }
+      element.style.setProperty(name, value, 'important');
+    };
+
+    report.querySelectorAll<HTMLElement>('.pdf-detailed-remedies').forEach((element) => {
+      setTemporaryStyle(element, 'display', 'block');
+      setTemporaryStyle(element, 'visibility', 'visible');
+      setTemporaryStyle(element, 'height', 'auto');
+      setTemporaryStyle(element, 'overflow', 'visible');
+    });
+    report.querySelectorAll<HTMLElement>('.remedies-section, .dosha-analysis-section, .relationship-house-section, .pdf-house-rationale').forEach((section) => {
+      setTemporaryStyle(section, 'height', 'auto');
+      setTemporaryStyle(section, 'max-height', 'none');
+      setTemporaryStyle(section, 'overflow', 'visible');
+      setTemporaryStyle(section, 'contain', 'none');
+    });
+    report.querySelectorAll<HTMLElement>(
+      '.report-shell button, .house-rationale-disclosure, .house-evidence-popover, .remedy-evidence-popover, .cosmic-export-overlay'
+    ).forEach((element) => setTemporaryStyle(element, 'display', 'none'));
+  }
+
+  private restoreLivePdfCaptureStyles(): void {
+    for (const [element, originalStyle] of this.pdfStyleSnapshots) {
+      if (originalStyle === null) {
+        element.removeAttribute('style');
+      } else {
+        element.setAttribute('style', originalStyle);
+      }
+    }
+    this.pdfStyleSnapshots.clear();
+  }
+
   private getPdfImageData(canvas: HTMLCanvasElement): string {
-    return canvas.toDataURL('image/png');
+    // Every report section is rasterized before it is added to the PDF. JPEG keeps
+    // the colorful charts and text readable while avoiding the very large PNGs
+    // that made a short report exceed 100 MB.
+    return canvas.toDataURL('image/jpeg', 0.92);
   }
 
   private getPdfElementSize(element: HTMLElement): { width: number; height: number } {
@@ -1035,6 +1153,168 @@ export class CompatibilityComponent {
         background: #ffffff !important;
         color: #2a170f !important;
         box-shadow: none !important;
+      }
+
+      body.compatibility-pdf-mode .report-shell,
+      body.compatibility-pdf-mode .report-shell h1,
+      body.compatibility-pdf-mode .report-shell h2,
+      body.compatibility-pdf-mode .report-shell h3,
+      body.compatibility-pdf-mode .report-shell h4,
+      body.compatibility-pdf-mode .report-shell p,
+      body.compatibility-pdf-mode .report-shell li,
+      body.compatibility-pdf-mode .report-shell dt,
+      body.compatibility-pdf-mode .report-shell dd,
+      body.compatibility-pdf-mode .report-shell small,
+      body.compatibility-pdf-mode .report-shell summary,
+      body.compatibility-pdf-mode .report-shell span {
+        font-family: 'Nirmala UI', 'Noto Sans Devanagari', 'Noto Sans Kannada', 'Mangal', 'Tunga', 'Segoe UI', Arial, sans-serif !important;
+        letter-spacing: normal !important;
+      }
+
+      body.compatibility-pdf-mode .report-shell p,
+      body.compatibility-pdf-mode .report-shell li,
+      body.compatibility-pdf-mode .report-shell dd,
+      body.compatibility-pdf-mode .report-shell summary {
+        line-height: 1.65 !important;
+      }
+
+      body.compatibility-pdf-mode .report-shell h1,
+      body.compatibility-pdf-mode .report-shell h2,
+      body.compatibility-pdf-mode .report-shell h3,
+      body.compatibility-pdf-mode .report-shell h4 {
+        line-height: 1.4 !important;
+      }
+
+      body.compatibility-pdf-mode .report-shell button,
+      body.compatibility-pdf-mode .house-evidence-popover,
+      body.compatibility-pdf-mode .remedy-evidence-popover,
+      body.compatibility-pdf-mode .house-rationale-disclosure,
+      body.compatibility-pdf-mode .ai-insights-heading,
+      body.compatibility-pdf-mode .house-summary-ai-error,
+      body.compatibility-pdf-mode .report-section--placeholder {
+        display: none !important;
+      }
+
+      body.compatibility-pdf-mode .pdf-detailed-remedies {
+        display: block !important;
+      }
+
+      body.compatibility-pdf-mode .pdf-house-rationale,
+      body.compatibility-pdf-mode .pdf-house-rationale-item {
+        color: #2a170f !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      body.compatibility-pdf-mode .pdf-house-rationale-intro,
+      body.compatibility-pdf-mode .pdf-house-rationale-item p,
+      body.compatibility-pdf-mode .pdf-house-rationale-caution {
+        color: #3d342f !important;
+        font-size: 10.5px !important;
+        line-height: 1.65 !important;
+        white-space: normal !important;
+        overflow-wrap: anywhere !important;
+      }
+
+      body.compatibility-pdf-mode .pdf-house-rationale-item {
+        margin: 0 0 8px !important;
+        padding: 8px 10px !important;
+        border: 1px solid #eadfce !important;
+        border-left: 3px solid #c78c45 !important;
+        border-radius: 7px !important;
+        background: #fffdf9 !important;
+      }
+
+      body.compatibility-pdf-mode .pdf-house-rationale-item h3 {
+        margin: 0 0 3px !important;
+        color: #49372c !important;
+        font-size: 11px !important;
+        line-height: 1.45 !important;
+      }
+
+      body.compatibility-pdf-mode .pdf-detailed-remedies .detailed-dosha-remedy,
+      body.compatibility-pdf-mode .pdf-remedy-evidence,
+      body.compatibility-pdf-mode .house-tradition-note,
+      body.compatibility-pdf-mode .house-analysis-summary,
+      body.compatibility-pdf-mode .ai-insights-panel,
+      body.compatibility-pdf-mode .house-summary-ai-result {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      body.compatibility-pdf-mode .house-rationale-list {
+        display: block !important;
+        padding-left: 24px !important;
+      }
+
+      body.compatibility-pdf-mode .house-rationale-list li {
+        margin: 0 0 8px !important;
+        font-size: 10.5px !important;
+      }
+
+      body.compatibility-pdf-mode .house-analysis-intro,
+      body.compatibility-pdf-mode .house-tradition-note > p,
+      body.compatibility-pdf-mode .house-tradition-note small {
+        margin: 0 0 10px !important;
+        font-size: 10.5px !important;
+      }
+
+      body.compatibility-pdf-mode .relationship-house-grid,
+      body.compatibility-pdf-mode .house-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      }
+
+      body.compatibility-pdf-mode details > summary {
+        list-style: none !important;
+      }
+
+      body.compatibility-pdf-mode details > summary::-webkit-details-marker {
+        display: none !important;
+      }
+
+      body.compatibility-pdf-mode .kundali-svg {
+        background: #ffffff !important;
+      }
+
+      body.compatibility-pdf-mode .kundali-svg .chart-outline {
+        fill: #ffffff !important;
+        stroke: #a75e45 !important;
+        stroke-width: 2 !important;
+      }
+
+      body.compatibility-pdf-mode .kundali-svg .chart-secondary-outline,
+      body.compatibility-pdf-mode .kundali-svg .chart-muted-line {
+        fill: none !important;
+        stroke: #c6a395 !important;
+        stroke-width: 1.35 !important;
+        opacity: 1 !important;
+      }
+
+      body.compatibility-pdf-mode .kundali-svg polygon.house {
+        fill: #ffffff !important;
+        stroke: #c6a395 !important;
+        stroke-width: 1.35 !important;
+      }
+
+      body.compatibility-pdf-mode .kundali-svg polygon.house.active {
+        fill: #fbf3eb !important;
+      }
+
+      body.compatibility-pdf-mode .kundali-svg .planet-text.tone-supportive,
+      body.compatibility-pdf-mode .kundali-svg .planet-text.tone-special {
+        fill: #176b43 !important;
+      }
+
+      body.compatibility-pdf-mode .kundali-svg .planet-text.tone-neutral {
+        fill: #245d96 !important;
+      }
+
+      body.compatibility-pdf-mode .kundali-svg .planet-text.tone-mixed {
+        fill: #8a5000 !important;
+      }
+
+      body.compatibility-pdf-mode .kundali-svg .planet-text.tone-challenging {
+        fill: #962e3c !important;
       }
 
       body.compatibility-pdf-mode .compatibility-report-intro.premium-report-header {
@@ -1119,6 +1399,40 @@ export class CompatibilityComponent {
   }
 
   private sanitizePdfClone(clonedDocument: Document): void {
+    // Apply PDF mode inside html2canvas's isolated clone as well. A body class
+    // added only to the live document is not consistently copied by every
+    // html2canvas/browser combination; print-only remedies then stay hidden and
+    // interactive controls leak into the captured report.
+    clonedDocument.body.classList.add('compatibility-pdf-mode');
+    clonedDocument.querySelectorAll<HTMLElement>('#compatibility-report .pdf-detailed-remedies').forEach((node) => {
+      node.style.setProperty('display', 'block', 'important');
+      node.style.setProperty('visibility', 'visible', 'important');
+      node.style.setProperty('height', 'auto', 'important');
+      node.style.setProperty('max-height', 'none', 'important');
+      node.style.setProperty('overflow', 'visible', 'important');
+    });
+    clonedDocument.querySelectorAll<HTMLElement>('#compatibility-report .remedies-section, #compatibility-report .dosha-analysis-section, #compatibility-report .relationship-house-section, #compatibility-report .pdf-house-rationale').forEach((section) => {
+      section.style.setProperty('height', 'auto', 'important');
+      section.style.setProperty('max-height', 'none', 'important');
+      section.style.setProperty('overflow', 'visible', 'important');
+      section.style.setProperty('contain', 'none', 'important');
+    });
+    clonedDocument.querySelectorAll<HTMLElement>('#compatibility-report .remedies-section button').forEach((button) => {
+      button.style.setProperty('display', 'none', 'important');
+    });
+    clonedDocument.querySelectorAll<HTMLElement>('#compatibility-report .relationship-house-section, #compatibility-report .pdf-house-rationale').forEach((section) => {
+      section.style.setProperty('background', '#ffffff', 'important');
+      section.style.setProperty('background-color', '#ffffff', 'important');
+      section.style.setProperty('color', '#2a170f', 'important');
+      section.style.setProperty('filter', 'none', 'important');
+      section.style.setProperty('opacity', '1', 'important');
+    });
+    clonedDocument.querySelectorAll<HTMLElement>('#compatibility-report .house-rationale-disclosure').forEach((disclosure) => {
+      disclosure.style.setProperty('display', 'none', 'important');
+    });
+    clonedDocument.querySelectorAll<HTMLDetailsElement>('#compatibility-report details.dosha-evidence-toggle').forEach((details) => {
+      details.open = true;
+    });
     clonedDocument.body.removeAttribute('data-theme');
     clonedDocument.body.classList.remove('dark-theme', 'theme-dark');
     clonedDocument.documentElement.classList.remove('dark-theme', 'theme-dark');
@@ -1141,6 +1455,62 @@ export class CompatibilityComponent {
 
     clonedDocument.body.style.setProperty('background-color', '#fffaf5', 'important');
     clonedDocument.body.style.setProperty('color', '#2a170f', 'important');
+    this.applyPdfSafeChartStyles(clonedDocument);
+  }
+
+  private applyPdfSafeChartStyles(clonedDocument: Document): void {
+    const chartSvgs = clonedDocument.querySelectorAll<SVGSVGElement>('#compatibility-report .kundali-svg');
+    for (const svg of chartSvgs) {
+      svg.style.setProperty('background-color', '#ffffff', 'important');
+
+      const outline = svg.querySelector<SVGRectElement>('.chart-outline');
+      outline?.style.setProperty('fill', '#ffffff', 'important');
+      outline?.style.setProperty('stroke', '#a75e45', 'important');
+      outline?.style.setProperty('stroke-width', '2px', 'important');
+
+      svg.querySelectorAll<SVGPolygonElement>('.chart-secondary-outline').forEach((shape) => {
+        shape.style.setProperty('fill', 'none', 'important');
+        shape.style.setProperty('stroke', '#c6a395', 'important');
+        shape.style.setProperty('stroke-width', '1.35px', 'important');
+        shape.style.setProperty('opacity', '1', 'important');
+      });
+
+      svg.querySelectorAll<SVGPolygonElement>('polygon.house').forEach((shape) => {
+        shape.style.setProperty('fill', shape.classList.contains('active') ? '#fbf3eb' : '#ffffff', 'important');
+        shape.style.setProperty('stroke', '#c6a395', 'important');
+        shape.style.setProperty('stroke-width', '1.35px', 'important');
+      });
+
+      svg.querySelectorAll<SVGLineElement>('line.chart-line').forEach((line) => {
+        line.style.setProperty('fill', 'none', 'important');
+        line.style.setProperty('stroke', '#c6a395', 'important');
+        line.style.setProperty('stroke-width', '1.35px', 'important');
+        line.style.setProperty('opacity', '1', 'important');
+      });
+
+      svg.querySelectorAll<SVGTextElement>('text').forEach((label) => {
+        label.style.setProperty('font-family', "'Nirmala UI', 'Noto Sans Devanagari', 'Noto Sans Kannada', 'Mangal', 'Tunga', 'Segoe UI', Arial, sans-serif", 'important');
+        if (label.classList.contains('house-label')) {
+          label.style.setProperty('fill', '#176b43', 'important');
+          label.style.setProperty('stroke', '#ffffff', 'important');
+          label.style.setProperty('stroke-width', '2.5px', 'important');
+          label.style.setProperty('paint-order', 'stroke', 'important');
+          return;
+        }
+
+        const toneColor = label.classList.contains('tone-supportive') || label.classList.contains('tone-special')
+          ? '#176b43'
+          : label.classList.contains('tone-neutral')
+            ? '#245d96'
+            : label.classList.contains('tone-mixed')
+              ? '#8a5000'
+              : label.classList.contains('tone-challenging')
+                ? '#962e3c'
+                : '#2a170f';
+        label.style.setProperty('fill', toneColor, 'important');
+        label.style.setProperty('stroke', 'none', 'important');
+      });
+    }
   }
   private async addElementToPdf(
     pdf: jsPDF,
@@ -1159,7 +1529,9 @@ export class CompatibilityComponent {
     }
 
     const canvas = await html2canvas(element, {
-      scale: 4,
+      // At 2.5x, an A4 page still renders at roughly 240 dpi, which is sharp on
+      // screen and in print without multiplying the PDF size unnecessarily.
+      scale: 2.5,
       backgroundColor: '#ffffff',
       useCORS: true,
       logging: false,
@@ -1215,7 +1587,7 @@ export class CompatibilityComponent {
           break;
         }
 
-        pdf.addImage(this.getPdfImageData(sliceCanvas), 'PNG', margin, margin + currentPageHeight, usableWidth, sliceHeightMm);
+        pdf.addImage(this.getPdfImageData(sliceCanvas), 'JPEG', margin, margin + currentPageHeight, usableWidth, sliceHeightMm);
 
         currentPageHeight = sliceHeightMm;
         startY += sliceHeight;
@@ -1229,7 +1601,7 @@ export class CompatibilityComponent {
       currentPageHeight = 0;
     }
 
-    pdf.addImage(this.getPdfImageData(canvas), 'PNG', margin, margin + currentPageHeight, usableWidth, renderedHeight);
+    pdf.addImage(this.getPdfImageData(canvas), 'JPEG', margin, margin + currentPageHeight, usableWidth, renderedHeight);
 
     return currentPageHeight + renderedHeight + spacing;
   }

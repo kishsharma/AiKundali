@@ -18,6 +18,9 @@
 
         public string BirthPlace { get; set; }
 
+        // Optional for backwards compatibility. The API falls back to the user's saved preference.
+        public string? Language { get; set; }
+
         public double Latitude { get; set; }
 
         public double Longitude { get; set; }

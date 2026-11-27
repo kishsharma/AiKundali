@@ -684,7 +684,8 @@ constructor(private translocoService: TranslocoService,private cdr: ChangeDetect
       birthPlace: value.birthPlace ?? '',
       latitude: this.toNumber(value.latitude),
       longitude: this.toNumber(value.longitude),
-      timeZoneOffset: 5.5
+      timeZoneOffset: 5.5,
+      language: this.translocoService.getActiveLang()
     };
   }
 
@@ -3918,7 +3919,8 @@ console.log('scoreslog'  , this.kundaliResponse?.scores);
       },
       report: this.kundaliResponse,
       fileName: this.getPdfFilename(mode),
-      mode
+      mode,
+      language: this.translocoService.getActiveLang()
     };
   }
 

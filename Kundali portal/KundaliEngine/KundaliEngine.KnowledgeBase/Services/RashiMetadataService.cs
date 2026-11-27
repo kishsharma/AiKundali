@@ -33,7 +33,9 @@ namespace KundaliEngine.KnowledgeBase.Services
             _rashiDataPath = rashiDataPath;
         }
 
-        public RashiMeta? GetRashiBySign(string signName)
+        public RashiMeta? GetRashiBySign(string signName) => GetRashiBySign(signName, "en");
+
+        public RashiMeta? GetRashiBySign(string signName, string? language)
         {
             if (string.IsNullOrWhiteSpace(signName))
             {
@@ -44,8 +46,13 @@ namespace KundaliEngine.KnowledgeBase.Services
                 ? mappedName
                 : signName;
 
-            var path = Path.Combine(_rashiDataPath, $"{fileName}.json");
-            if (!File.Exists(path))
+            var basePath = Path.Combine(_rashiDataPath, $"{fileName}.json");
+            string path;
+            try
+            {
+                path = LocalizedJsonFileResolver.Resolve(basePath, language);
+            }
+            catch (FileNotFoundException)
             {
                 return null;
             }

@@ -16,5 +16,7 @@ namespace KundaliEngine.Domain.Models
         public double MaxScore { get; set; }
         public string Grade { get; set; } = string.Empty;
         public string Detail { get; set; } = string.Empty;
+        public bool NadiExceptionApplied { get; set; }
+        public List<string> NadiExceptionReasons { get; set; } = new();
     }
 }

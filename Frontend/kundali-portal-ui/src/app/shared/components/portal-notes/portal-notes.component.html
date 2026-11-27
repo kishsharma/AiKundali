@@ -93,9 +93,21 @@
         </span>
         <div class="portal-notes__actions">
           <button type="button" class="portal-notes__ghost" (click)="clear()" [disabled]="loading || saving || deleting || (!hasSavedNote && !content && !pendingVoiceRecordings.length)">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M4 7h16"></path>
+              <path d="M10 11v6"></path>
+              <path d="M14 11v6"></path>
+              <path d="m5 7 1 14h12l1-14"></path>
+              <path d="M9 7V4h6v3"></path>
+            </svg>
             {{ deleting ? 'Clearing...' : 'Clear' }}
           </button>
           <button type="button" class="portal-notes__primary" (click)="save()" [disabled]="loading || saving || uploadingVoice || deleting || !canPersistNotes || (!hasChanges && !pendingVoiceRecordings.length)">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M5 4h12l3 3v13H4V4z"></path>
+              <path d="M8 4v6h8V4"></path>
+              <path d="M8 20v-6h8v6"></path>
+            </svg>
             {{ saving || uploadingVoice ? 'Saving...' : 'Save Notes' }}
           </button>
         </div>

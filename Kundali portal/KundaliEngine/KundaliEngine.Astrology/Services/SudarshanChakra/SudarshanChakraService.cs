@@ -1,6 +1,7 @@
 using KundaliEngine.Astrology.Services.Astrology;
 using KundaliEngine.Domain.Enums;
 using KundaliEngine.Domain.Models;
+using KundaliEngine.KnowledgeBase.Services;
 
 namespace KundaliEngine.Astrology.Services.SudarshanChakra
 {
@@ -13,7 +14,7 @@ namespace KundaliEngine.Astrology.Services.SudarshanChakra
             _aspectService = aspectService;
         }
 
-        public SudarshanChakraResult Calculate(List<PlanetPosition> planets, ZodiacSign ascendantSign)
+        public SudarshanChakraResult Calculate(List<PlanetPosition> planets, ZodiacSign ascendantSign, string? language = "en")
         {
             if (planets == null || planets.Count == 0)
             {
@@ -27,34 +28,36 @@ namespace KundaliEngine.Astrology.Services.SudarshanChakra
 
             var wheels = new List<SudarshanChakraWheel>
             {
-                BuildWheel("lagna", "Lagna Chakra", "Ascendant", ascendantSign, "Body, life direction and visible events", planets),
-                BuildWheel("chandra", "Chandra Chakra", "Moon", moon.Sign, "Mind, emotions, public experience and timing sensitivity", planets),
-                BuildWheel("surya", "Surya Chakra", "Sun", sun.Sign, "Soul purpose, authority, vitality and father/government themes", planets)
+                BuildWheel("lagna", "sudarshan.wheel.lagna.name", "Lagna", ascendantSign, "sudarshan.wheel.lagna.focus", planets, language),
+                BuildWheel("chandra", "sudarshan.wheel.chandra.name", "Moon", moon.Sign, "sudarshan.wheel.chandra.focus", planets, language),
+                BuildWheel("surya", "sudarshan.wheel.surya.name", "Sun", sun.Sign, "sudarshan.wheel.surya.focus", planets, language)
             };
 
-            var emphasis = BuildHouseEmphasis(wheels);
-            var interpretations = BuildInterpretations(planets, emphasis);
+            var emphasis = BuildHouseEmphasis(wheels, language);
+            var interpretations = BuildInterpretations(planets, emphasis, language);
 
             return new SudarshanChakraResult
             {
-                Purpose = "Sudarshan Chakra combines Lagna, Moon and Sun reference charts to confirm whether a life area is supported repeatedly from body, mind and soul perspectives.",
-                Usage = "Use it as a confirmation layer after the main Rashi chart. Repeated emphasis across Lagna, Chandra and Surya houses makes a prediction stronger; conflict between the three makes the result mixed and timing-dependent.",
-                CalculationMethod = "The same planetary longitudes are kept. Houses are recalculated three times: from the Ascendant sign, from the Moon sign and from the Sun sign. Planet clusters, aspects and repeated house activation are then summarized.",
-                OverallScore = CalculateOverallScore(interpretations, emphasis),
+                Name = Message("sudarshan.title", language),
+                Purpose = Message("sudarshan.purpose", language),
+                Usage = Message("sudarshan.usage", language),
+                CalculationMethod = Message("sudarshan.calculation_method", language),
+                OverallScore = CalculateOverallScore(interpretations, emphasis, language),
                 Wheels = wheels,
                 HouseEmphasis = emphasis,
                 Interpretations = interpretations,
-                OverallPrediction = BuildOverallPrediction(interpretations, emphasis)
+                OverallPrediction = BuildOverallPrediction(interpretations, emphasis, language)
             };
         }
 
         private SudarshanChakraWheel BuildWheel(
             string key,
-            string name,
+            string nameKey,
             string reference,
             ZodiacSign referenceSign,
-            string focus,
-            List<PlanetPosition> sourcePlanets)
+            string focusKey,
+            List<PlanetPosition> sourcePlanets,
+            string? language)
         {
             var wheelPlanets = sourcePlanets
                 .Select(planet => CloneWithHouse(planet, CalculateHouseFromReference(planet.Sign, referenceSign)))
@@ -69,7 +72,7 @@ namespace KundaliEngine.Astrology.Services.SudarshanChakra
                 {
                     HouseNumber = house,
                     Sign = sign,
-                    Theme = GetHouseTheme(house),
+                    Theme = GetHouseTheme(house, language),
                     Planets = wheelPlanets
                         .Where(planet => (int)planet.House == house)
                         .Select(MapPlacement)
@@ -85,15 +88,15 @@ namespace KundaliEngine.Astrology.Services.SudarshanChakra
             return new SudarshanChakraWheel
             {
                 Key = key,
-                Name = name,
+                Name = Message(nameKey, language),
                 Reference = reference,
                 ReferenceSign = referenceSign,
-                Focus = focus,
+                Focus = Message(focusKey, language),
                 Houses = houses
             };
         }
 
-        private static List<SudarshanHouseEmphasis> BuildHouseEmphasis(List<SudarshanChakraWheel> wheels)
+        private static List<SudarshanHouseEmphasis> BuildHouseEmphasis(List<SudarshanChakraWheel> wheels, string? language)
         {
             var lagna = wheels.First(wheel => wheel.Key == "lagna");
             var moon = wheels.First(wheel => wheel.Key == "chandra");
@@ -111,13 +114,13 @@ namespace KundaliEngine.Astrology.Services.SudarshanChakra
                     return new SudarshanHouseEmphasis
                     {
                         HouseNumber = house,
-                        Theme = GetHouseTheme(house),
+                        Theme = GetHouseTheme(house, language),
                         LagnaPlanetCount = lagnaCount,
                         MoonPlanetCount = moonCount,
                         SunPlanetCount = sunCount,
                         TotalPlanetCount = total,
                         IsRepeatedAcrossReferences = activeReferences >= 2,
-                        Prediction = BuildHousePrediction(house, total, activeReferences)
+                        Prediction = BuildHousePrediction(house, total, activeReferences, language)
                     };
                 })
                 .OrderByDescending(item => item.IsRepeatedAcrossReferences)
@@ -128,30 +131,35 @@ namespace KundaliEngine.Astrology.Services.SudarshanChakra
 
         private static List<SudarshanChakraInterpretation> BuildInterpretations(
             List<PlanetPosition> planets,
-            List<SudarshanHouseEmphasis> emphasis)
+            List<SudarshanHouseEmphasis> emphasis,
+            string? language)
         {
             var interpretations = new List<SudarshanChakraInterpretation>
             {
                 BuildAreaInterpretation(
-                    "Kendra Support",
+                    "sudarshan.area.kendra",
                     emphasis,
                     new[] { 1, 4, 7, 10 },
-                    "Core stability, relationships, home and career are reinforced when Kendra houses repeat."),
+                    "sudarshan.prediction.kendra",
+                    language),
                 BuildAreaInterpretation(
-                    "Trikona Fortune",
+                    "sudarshan.area.trikona",
                     emphasis,
                     new[] { 1, 5, 9 },
-                    "Dharma, intelligence, grace and long-term opportunity improve when Trikona houses repeat."),
+                    "sudarshan.prediction.trikona",
+                    language),
                 BuildAreaInterpretation(
-                    "Upachaya Growth",
+                    "sudarshan.area.upachaya",
                     emphasis,
                     new[] { 3, 6, 10, 11 },
-                    "Effort, service, profession and gains grow stronger through persistence when Upachaya houses repeat."),
+                    "sudarshan.prediction.upachaya",
+                    language),
                 BuildAreaInterpretation(
-                    "Dusthana Pressure",
+                    "sudarshan.area.dusthana",
                     emphasis,
                     new[] { 6, 8, 12 },
-                    "Health, debts, sudden changes and expenses need careful handling when Dusthana houses repeat.",
+                    "sudarshan.prediction.dusthana",
+                    language,
                     isPressureScore: true)
             };
 
@@ -159,17 +167,17 @@ namespace KundaliEngine.Astrology.Services.SudarshanChakra
             var challengingCount = planets.Count(planet => IsNaturalMaleficOrShadow(planet) || planet.IsCombust);
             interpretations.Add(new SudarshanChakraInterpretation
             {
-                Area = "Planet Condition",
+                Area = Message("sudarshan.area.planet_condition", language),
                 Score = Math.Clamp(50 + (beneficCount * 6) - (challengingCount * 5), 0, 100),
-                Tone = beneficCount >= challengingCount ? "Supportive" : "Mixed",
+                Tone = Message(beneficCount >= challengingCount ? "sudarshan.tone.supportive" : "sudarshan.tone.mixed", language),
                 Factors = new List<string>
                 {
-                    $"{beneficCount} natural benefic placements considered",
-                    $"{challengingCount} malefic, shadow or combust placements considered"
+                    Message("sudarshan.factor.benefic", language, new Dictionary<string, string> { ["count"] = beneficCount.ToString() }),
+                    Message("sudarshan.factor.challenging", language, new Dictionary<string, string> { ["count"] = challengingCount.ToString() })
                 },
                 Prediction = beneficCount >= challengingCount
-                    ? "The Chakra has enough benefic support to convert repeated house emphasis into constructive outcomes."
-                    : "The Chakra needs careful timing and remedies because repeated themes may arrive with pressure before results stabilize."
+                    ? Message("sudarshan.prediction.planet_support", language)
+                    : Message("sudarshan.prediction.planet_pressure", language)
             });
 
             return interpretations;
@@ -179,7 +187,8 @@ namespace KundaliEngine.Astrology.Services.SudarshanChakra
             string area,
             List<SudarshanHouseEmphasis> emphasis,
             int[] houses,
-            string prediction,
+            string predictionKey,
+            string? language,
             bool isPressureScore = false)
         {
             var selected = emphasis.Where(item => houses.Contains(item.HouseNumber)).ToList();
@@ -188,22 +197,27 @@ namespace KundaliEngine.Astrology.Services.SudarshanChakra
 
             return new SudarshanChakraInterpretation
             {
-                Area = area,
+                Area = Message(area, language),
                 Score = score,
                 Tone = isPressureScore
-                    ? score >= 70 ? "High Pressure" : score >= 50 ? "Moderate Pressure" : "Low Pressure"
-                    : score >= 70 ? "Strong" : score >= 50 ? "Moderate" : "Low",
+                    ? Message(score >= 70 ? "sudarshan.tone.high_pressure" : score >= 50 ? "sudarshan.tone.moderate_pressure" : "sudarshan.tone.low_pressure", language)
+                    : Message(score >= 70 ? "sudarshan.tone.strong" : score >= 50 ? "sudarshan.tone.moderate" : "sudarshan.tone.low", language),
                 Factors = selected
                     .Where(item => item.TotalPlanetCount > 0)
-                    .Select(item => $"{item.Theme}: {item.TotalPlanetCount} combined placements")
+                    .Select(item => Message("sudarshan.factor.house_placements", language, new Dictionary<string, string>
+                    {
+                        ["theme"] = item.Theme,
+                        ["count"] = item.TotalPlanetCount.ToString()
+                    }))
                     .ToList(),
-                Prediction = prediction
+                Prediction = Message(predictionKey, language)
             };
         }
 
         private static int CalculateOverallScore(
             List<SudarshanChakraInterpretation> interpretations,
-            List<SudarshanHouseEmphasis> emphasis)
+            List<SudarshanHouseEmphasis> emphasis,
+            string? language)
         {
             if (interpretations.Count == 0)
             {
@@ -211,14 +225,14 @@ namespace KundaliEngine.Astrology.Services.SudarshanChakra
             }
 
             var supportiveScores = interpretations
-                .Where(item => !string.Equals(item.Area, "Dusthana Pressure", StringComparison.OrdinalIgnoreCase))
+                .Where(item => !string.Equals(item.Area, Message("sudarshan.area.dusthana", language), StringComparison.OrdinalIgnoreCase))
                 .Select(item => item.Score)
                 .ToList();
             var interpretationAverage = supportiveScores.Count == 0
                 ? interpretations.Average(item => item.Score)
                 : supportiveScores.Average();
             var dusthanaPressure = interpretations
-                .FirstOrDefault(item => string.Equals(item.Area, "Dusthana Pressure", StringComparison.OrdinalIgnoreCase))
+                .FirstOrDefault(item => string.Equals(item.Area, Message("sudarshan.area.dusthana", language), StringComparison.OrdinalIgnoreCase))
                 ?.Score ?? 0;
             var repeatedBonus = Math.Min(15, emphasis.Count(item => item.IsRepeatedAcrossReferences) * 3);
             var pressurePenalty = Math.Max(0, dusthanaPressure - 50) / 3;
@@ -226,7 +240,8 @@ namespace KundaliEngine.Astrology.Services.SudarshanChakra
         }
         private static string BuildOverallPrediction(
             List<SudarshanChakraInterpretation> interpretations,
-            List<SudarshanHouseEmphasis> emphasis)
+            List<SudarshanHouseEmphasis> emphasis,
+            string? language)
         {
             var strongestArea = interpretations
                 .OrderByDescending(item => item.Score)
@@ -239,10 +254,15 @@ namespace KundaliEngine.Astrology.Services.SudarshanChakra
 
             if (strongestArea == null || topHouse == null)
             {
-                return "Sudarshan Chakra is available, but no concentrated house emphasis was found.";
+                return Message("sudarshan.prediction.empty", language);
             }
 
-            return $"{strongestArea.Area} is the leading pattern. The {topHouse.HouseNumber} house ({topHouse.Theme}) receives the clearest repeated emphasis, so predictions connected to this area carry higher confidence.";
+            return Message("sudarshan.prediction.overall", language, new Dictionary<string, string>
+            {
+                ["area"] = strongestArea.Area,
+                ["house"] = topHouse.HouseNumber.ToString(),
+                ["theme"] = topHouse.Theme
+            });
         }
 
         private static PlanetPosition CloneWithHouse(PlanetPosition source, HouseNumber house)
@@ -314,36 +334,31 @@ namespace KundaliEngine.Astrology.Services.SudarshanChakra
             return counts.Count(count => count > 0);
         }
 
-        private static string BuildHousePrediction(int house, int total, int activeReferences)
+        private static string BuildHousePrediction(int house, int total, int activeReferences, string? language)
         {
+            var theme = GetHouseTheme(house, language);
             if (total == 0)
             {
-                return $"No direct planet cluster is present for {GetHouseTheme(house)}; judge this area mainly through lordship and aspects.";
+                return Message("sudarshan.prediction.no_cluster", language, new Dictionary<string, string> { ["theme"] = theme });
             }
 
-            var confidence = activeReferences >= 2 ? "high confidence" : "moderate confidence";
-            return $"{GetHouseTheme(house)} is activated with {confidence} because {total} combined planet placements appear across {activeReferences} reference chart(s).";
+            var confidence = Message(activeReferences >= 2 ? "sudarshan.confidence.high" : "sudarshan.confidence.moderate", language);
+            return Message("sudarshan.prediction.house", language, new Dictionary<string, string>
+            {
+                ["theme"] = theme,
+                ["confidence"] = confidence,
+                ["total"] = total.ToString(),
+                ["references"] = activeReferences.ToString()
+            });
         }
 
-        private static string GetHouseTheme(int house)
+        private static string GetHouseTheme(int house, string? language)
         {
-            return house switch
-            {
-                1 => "Self, vitality and personality",
-                2 => "Wealth, family and speech",
-                3 => "Courage, communication and siblings",
-                4 => "Home, mother and inner peace",
-                5 => "Education, creativity and children",
-                6 => "Health, debts and competition",
-                7 => "Marriage, partnership and agreements",
-                8 => "Longevity, transformation and hidden matters",
-                9 => "Fortune, dharma and guidance",
-                10 => "Career, karma and status",
-                11 => "Gains, networks and fulfillment",
-                12 => "Expenses, sleep and spiritual release",
-                _ => string.Empty
-            };
+            return house is >= 1 and <= 12 ? Message($"sudarshan.theme.{house}", language) : string.Empty;
         }
+
+        private static string Message(string key, string? language, IReadOnlyDictionary<string, string>? arguments = null)
+            => KundaliReportTextCatalog.Format(key, language, arguments);
 
         private static bool IsNaturalBenefic(PlanetPosition planet)
         {

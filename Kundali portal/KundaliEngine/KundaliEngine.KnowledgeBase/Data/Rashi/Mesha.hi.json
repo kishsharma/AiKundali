@@ -1,0 +1,85 @@
+{
+  "id": 1,
+  "name": "Mesha",
+  "englishName": "Aries",
+  "symbol": "♈",
+  "element": "अग्नि",
+  "modality": "Movable",
+  "gender": "Male",
+  "nature": "Cruel",
+  "ruler": "Mars",
+  "direction": "पूर्व",
+  "bodyPart": "Head",
+  "quality": "Leadership, courage, initiative",
+  "personality": "Energetic, confident, ambitious, independent, action-oriented.",
+  "strengths": [
+    "साहसी",
+    "Confident",
+    "नेतृत्व",
+    "Energetic",
+    "दृढ़संकल्पी"
+  ],
+  "weaknesses": [
+    "आवेगी",
+    "Impatient",
+    "Aggressive",
+    "Short-tempered"
+  ],
+  "career": [
+    "Military",
+    "Police",
+    "Engineering",
+    "Sports",
+    "Entrepreneurship",
+    "Administration"
+  ],
+  "relationships": "Passionate, protective, loyal, but may dominate relationships.",
+  "health": "Head, brain, migraines, blood pressure.",
+  "color": "#D32F2F",
+  "gemstone": "मूंगा",
+  "metal": "तांबा",
+  "luckyNumbers": [
+    1,
+    9
+  ],
+  "favorableDirection": "पूर्व",
+  "favorableDay": "मंगलवार",
+  "associatedNakshatras": [
+    {
+      "nakshatraId": 1,
+      "padas": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "nakshatraId": 2,
+      "padas": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "nakshatraId": 3,
+      "padas": [
+        1
+      ]
+    }
+  ],
+  "description": "Mesha is the first sign of the zodiac, representing beginnings, courage, initiative, and dynamic energy. Ruled by Mars, it symbolizes action, determination, and pioneering spirit.",
+  "ghatChakra": {
+    "month": "kartik",
+    "tithi": "nanda",
+    "tithiNumbers": "1, 6, 11",
+    "weekday": "रविवार",
+    "nakshatra": "Magha",
+    "yoga": "vishkambha",
+    "karana": "bava",
+    "moonMale": "Aries",
+    "moonFemale": "Aries"
+  }
+}

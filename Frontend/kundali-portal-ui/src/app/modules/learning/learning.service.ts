@@ -10,12 +10,14 @@ export class LearningService {
 
   constructor(private readonly http: HttpClient) {}
 
-  getLevels(): Observable<LearningLevelSummary[]> {
-    return this.http.get<LearningLevelSummary[]>(`${this.baseUrl}/levels`);
+  getLevels(language: LearningLanguage = 'en'): Observable<LearningLevelSummary[]> {
+    const params = new HttpParams().set('language', language);
+    return this.http.get<LearningLevelSummary[]>(`${this.baseUrl}/levels`, { params });
   }
 
-  getLevel(levelCode: string): Observable<LearningLevelManifest> {
-    return this.http.get<LearningLevelManifest>(`${this.baseUrl}/levels/${encodeURIComponent(levelCode)}`);
+  getLevel(levelCode: string, language: LearningLanguage = 'en'): Observable<LearningLevelManifest> {
+    const params = new HttpParams().set('language', language);
+    return this.http.get<LearningLevelManifest>(`${this.baseUrl}/levels/${encodeURIComponent(levelCode)}`, { params });
   }
 
   getSession(sessionGuid: string, language: LearningLanguage): Observable<LearningSessionResponse> {

@@ -272,6 +272,7 @@ builder.Services.PostConfigure<DhruvaNarrationOptions>(options =>
         options.ApiKey = apiKey;
     }
 });
+builder.Services.AddSingleton<IDhruvaProviderUsageTracker, DhruvaProviderUsageTracker>();
 builder.Services.AddHttpClient<IDhruvaNarrationService, DhruvaNarrationService>((serviceProvider, client) =>
 {
     var options = serviceProvider.GetRequiredService<Microsoft.Extensions.Options.IOptions<DhruvaNarrationOptions>>().Value;
@@ -482,6 +483,15 @@ builder.Services.AddAuthorization();
 
 
 var app = builder.Build();
+
+var reportCatalogLogger = app.Services.GetRequiredService<ILoggerFactory>().CreateLogger("KundaliReportCatalog");
+foreach (var locale in new[] { "hi", "kn" })
+{
+    foreach (var missingKey in KundaliEngine.API.Services.Localization.KundaliReportMessageCatalog.GetMissingKeys(locale))
+    {
+        reportCatalogLogger.LogWarning("Missing Kundali report translation for locale {Locale}, key {MessageKey}.", locale, missingKey);
+    }
+}
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())

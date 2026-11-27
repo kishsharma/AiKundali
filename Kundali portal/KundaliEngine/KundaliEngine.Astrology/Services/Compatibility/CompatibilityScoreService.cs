@@ -97,6 +97,12 @@ namespace KundaliEngine.Astrology.Services.Compatibility
             var girlGana = MetaValue(girlNakMeta?.Gana, Gana(girlNak));
             var boyNadi = MetaValue(boyNakMeta?.Nadi, Nadi(boyNak));
             var girlNadi = MetaValue(girlNakMeta?.Nadi, Nadi(girlNak));
+            var nadiExceptionReasons = GetNadiExceptionReasons(boyMoon, girlMoon);
+            var nadiExceptionApplied = nadiExceptionReasons.Count > 0;
+            var nadiScore = nadiExceptionApplied || boyNadi != girlNadi ? 8 : 0;
+            var nadiKuta = Score("Nadi", nadiScore, 8, Detail(boyNadi, girlNadi));
+            nadiKuta.NadiExceptionApplied = nadiExceptionApplied;
+            nadiKuta.NadiExceptionReasons = nadiExceptionReasons;
             var scores = new List<KutaScore>
             {
                 Score("Varna", VarnaScore(boyVarna, girlVarna), 1, Detail(boyVarna, girlVarna)),
@@ -106,9 +112,37 @@ namespace KundaliEngine.Astrology.Services.Compatibility
                 Score("Graha Maitri", GrahaMaitriScore(Lord(boySign), Lord(girlSign)), 5, Detail(Lord(boySign), Lord(girlSign))),
                 Score("Gana", GanaScore(boyGana, girlGana), 6, Detail(boyGana, girlGana)),
                 Score("Bhakoot", BhakootScore(boySign, girlSign), 7, Detail(boyMoon.Sign.ToString(), girlMoon.Sign.ToString())),
-                Score("Nadi", boyNadi == girlNadi ? 0 : 8, 8, Detail(boyNadi, girlNadi))
+                nadiKuta
             };
             return new AshtakootaResult { Scores = scores, TotalScore = scores.Sum(x => x.Score) };
+        }
+
+        private static List<string> GetNadiExceptionReasons(PlanetPosition boyMoon, PlanetPosition girlMoon)
+        {
+            var reasons = new List<string>();
+            var sameNakshatraDifferentCharan =
+                boyMoon.Nakshatra == girlMoon.Nakshatra && boyMoon.Pada != girlMoon.Pada;
+            var sameNakshatraDifferentRashi =
+                boyMoon.Nakshatra == girlMoon.Nakshatra && boyMoon.Sign != girlMoon.Sign;
+            var sameRashiDifferentNakshatra =
+                boyMoon.Sign == girlMoon.Sign && boyMoon.Nakshatra != girlMoon.Nakshatra;
+
+            if (sameNakshatraDifferentCharan)
+            {
+                reasons.Add("sameNakshatraDifferentCharan");
+            }
+
+            if (sameNakshatraDifferentRashi)
+            {
+                reasons.Add("sameNakshatraDifferentRashi");
+            }
+
+            if (sameRashiDifferentNakshatra)
+            {
+                reasons.Add("sameRashiDifferentNakshatra");
+            }
+
+            return reasons;
         }
 
         private static KutaScore Score(string name, double score, double max, string detail) => new() { Name = name, Score = score, MaxScore = max, Detail = detail, Grade = score >= max ? "Excellent" : score >= max * .65 ? "Good" : score > 0 ? "Average" : "Challenging" };

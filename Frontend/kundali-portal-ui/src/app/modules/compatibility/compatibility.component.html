@@ -271,17 +271,56 @@
       </article>
     </div>
 
+    <section class="report-section chart-section">
+      <h2>{{ 'compatibility.chartComparisonTitle' | transloco }}</h2>
+      <div class="chart-comparison">
+        <div class="chart-person-panel boy-chart-panel">
+          <h3>{{ 'compatibility.boyKundali' | transloco }}</h3>
+          <div class="kundali-placeholder boy-chart">
+            <app-north-indian-chart
+              [planets]="personAplanetPositions"
+              [ascendant]="personAchart?.ascendantSignAndNumber"
+              [housesData]="personAhouses">
+            </app-north-indian-chart>
+          </div>
+        </div>
+
+        <strong class="vs-badge">{{ 'compatibility.vs' | transloco }}</strong>
+
+        <div class="chart-person-panel girl-chart-panel">
+          <h3>{{ 'compatibility.girlKundali' | transloco }}</h3>
+          <div class="kundali-placeholder girl-chart">
+            <app-north-indian-chart
+              [planets]="personBplanetPositions"
+              [ascendant]="personBchart?.ascendantSignAndNumber"
+              [housesData]="personBhouses">
+            </app-north-indian-chart>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="report-section">
       <h2>{{ 'compatibility.ashtakootaScoreTitle' | transloco }}</h2>
       <div class="kuta-grid">
         <article class="kuta-card" *ngFor="let item of kutaScores" [class]="'tone-' + item.tone" [title]="item.detail">
 
           <div class="kuta-icon">{{ item.name }}</div>
-          <strong [title]="item.detail">{{ item.score }} <span>/ {{ item.max }}</span></strong>
+          <strong [title]="item.detail">
+            {{ item.score }}<sup *ngIf="item.nadiExceptionApplied" class="nadi-exception-marker" [attr.title]="'compatibility.nadiExceptionMarker' | transloco">*</sup>
+            <span>/ {{ item.max }}</span>
+          </strong>
           <small>{{ 'compatibility.max' | transloco }} {{ item.max }}</small>
           <em>{{ item.grade }}</em>
         </article>
       </div>
+      <aside class="nadi-exception-info" *ngIf="nadiExceptionApplied" role="note">
+        <strong>{{ 'compatibility.nadiExceptionTitle' | transloco }}</strong>
+        <p>{{ 'compatibility.nadiExceptionIntro' | transloco }}</p>
+        <ul>
+          <li *ngFor="let reasonKey of nadiExceptionReasons">{{ reasonKey | transloco }}</li>
+        </ul>
+      </aside>
       <div class="total-score-row">
         <strong>{{ 'compatibility.totalScore' | transloco }}: {{ totalKutaScore }} / 36</strong>
         <div class="score-track"><span [style.width.%]="(totalKutaScore / 36) * 100"></span></div>
@@ -289,7 +328,7 @@
       </div>
     </section>
 
-    <section class="report-section">
+    <section class="report-section aspects-report-section" [class.report-section--placeholder]="!result?.dimensions?.length">
       <h2>{{ 'compatibility.aspectsTitle' | transloco }}</h2>
       <div class="coming-soon-preview" [class.is-coming-soon]="!result?.dimensions?.length">
       <div class="preview-content" [class.preview-content-blurred]="!result?.dimensions?.length" [attr.aria-hidden]="!result?.dimensions?.length">
@@ -331,7 +370,7 @@
       </ng-container>
     </section>
 
-    <section class="report-section">
+    <section class="report-section dosha-analysis-section">
       <h2>{{ 'compatibility.doshaAnalysisTitle' | transloco }}</h2>
       <div class="dosha-summary" *ngIf="result?.doshaAnalysis as doshaSummary">
         <strong>{{ 'compatibility.doshaOverallAssessment' | transloco }}: {{ getOverallDoshaAssessmentLabel(doshaSummary.overallDoshaScore) }}</strong>
@@ -494,42 +533,25 @@
         <p class="house-summary-caution">{{ 'compatibility.houseSummaryCaution' | transloco }}</p>
       </section>
     </section>
+    <section class="report-section pdf-house-rationale" *ngIf="isPremiumUser && exportingPdf && result?.relationshipHouseAnalysis?.length">
+      <h2>{{ 'compatibility.houseRationaleTitle' | transloco }}</h2>
+      <p class="pdf-house-rationale-intro">{{ 'compatibility.houseRationaleIntro' | transloco }}</p>
+      <article class="pdf-house-rationale-item" *ngFor="let house of result?.relationshipHouseAnalysis">
+        <h3>{{ 'compatibility.houseLabel' | transloco }} {{ house.houseNumber }} · {{ house.themeKey | transloco }}</h3>
+        <p>{{ ('compatibility.houseRationale.' + house.houseNumber) | transloco }}</p>
+      </article>
+      <p class="pdf-house-rationale-caution">
+        {{ 'compatibility.houseRationaleCaution' | transloco }}
+        <strong>{{ 'compatibility.houseRationaleReference' | transloco }}</strong>
+      </p>
+    </section>
     <section class="report-section house-analysis-locked" *ngIf="!isPremiumUser">
       <h2 class="house-analysis-title">{{ 'compatibility.houseAnalysisTitle' | transloco }}</h2>
       <p>{{ 'compatibility.houseAnalysisPremium' | transloco }}</p>
       <button type="button" class="outline-btn" (click)="openPremiumHouseAnalysis()">{{ 'compatibility.viewHouseAnalysis' | transloco }}</button>
     </section>
 
-    <section class="report-section chart-section">
-      <h2>{{ 'compatibility.chartComparisonTitle' | transloco }}</h2>
-      <div class="chart-comparison">
-        <div class="chart-person-panel boy-chart-panel">
-          <h3>{{ 'compatibility.boyKundali' | transloco }}</h3>
-          <div class="kundali-placeholder boy-chart">
-            <app-north-indian-chart
-              [planets]="personAplanetPositions"
-              [ascendant]="personAchart?.ascendantSignAndNumber"
-              [housesData]="personAhouses">
-            </app-north-indian-chart>
-          </div>
-        </div>
-
-        <strong class="vs-badge">{{ 'compatibility.vs' | transloco }}</strong>
-
-        <div class="chart-person-panel girl-chart-panel">
-          <h3>{{ 'compatibility.girlKundali' | transloco }}</h3>
-          <div class="kundali-placeholder girl-chart">
-            <app-north-indian-chart
-              [planets]="personBplanetPositions"
-              [ascendant]="personBchart?.ascendantSignAndNumber"
-              [housesData]="personBhouses">
-            </app-north-indian-chart>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="report-section ai-insights-section" *ngIf="isPremiumUser">
+    <section class="report-section ai-insights-section pdf-last-page-start" *ngIf="isPremiumUser && (!exportingPdf || houseSummaryAiText)">
       <h2>{{ 'compatibility.aiInsightsTitle' | transloco }}</h2>
       <div class="ai-insights-panel">
         <div class="ai-insights-heading">
@@ -541,7 +563,16 @@
         <p *ngIf="!result?.relationshipHouseAnalysis?.length" class="house-summary-ai-error" role="status">{{ 'compatibility.houseSummaryAiUnavailable' | transloco }}</p>
         <p *ngIf="houseSummaryAiError" class="house-summary-ai-error" role="status">{{ houseSummaryAiError }}</p>
         <div *ngIf="houseSummaryAiText" class="house-summary-ai-result" aria-live="polite">
-          <h3>{{ 'compatibility.houseSummaryAiTitle' | transloco }}</h3>
+          <h3>
+            <span class="ai-summary-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M12 2.5 14.4 9.6 21.5 12l-7.1 2.4L12 21.5l-2.4-7.1L2.5 12l7.1-2.4L12 2.5Z" />
+                <path d="m19 2 .8 2.2L22 5l-2.2.8L19 8l-.8-2.2L16 5l2.2-.8L19 2Z" />
+              </svg>
+              <span>AI</span>
+            </span>
+            {{ 'compatibility.houseSummaryAiTitle' | transloco }}
+          </h3>
           <p>{{ houseSummaryAiText }}</p>
         </div>
       </div>
@@ -561,7 +592,7 @@
       </div>
     </section>
 
-    <section class="report-section remedies-section">
+    <section class="report-section remedies-section pdf-last-page-start">
       <h2>{{ 'compatibility.remediesTitle' | transloco }}</h2>
       <div class="remedy-box">
         <div class="remedy-art">ॐ</div>
@@ -575,6 +606,60 @@
           </ng-template>
         </div>
         <button type="button" class="outline-btn" (click)="openDetailedRemedies()">{{ 'compatibility.viewDetailedRemedies' | transloco }}</button>
+      </div>
+      <div class="pdf-detailed-remedies">
+      <h3>{{ 'compatibility.detailedRemediesTitle' | transloco }}</h3>
+      <p class="remedies-caution">{{ 'compatibility.remediesCaution' | transloco }}</p>
+      <ng-container *ngIf="activeDoshaItems.length; else noActivePdfRemedies">
+      <article class="detailed-dosha-remedy" *ngFor="let dosha of activeDoshaItems">
+        <h3>{{ dosha.name }} · {{ translateCompatibilityTerm(dosha.status) }}</h3>
+        <p>{{ dosha.reason }}</p>
+        <div *ngIf="dosha.remedies.length">
+          <h4>{{ 'compatibility.traditionalPractices' | transloco }}</h4>
+          <ul><li *ngFor="let remedy of dosha.remedies">{{ remedy }}</li></ul>
+        </div>
+        <div class="pdf-remedy-evidence">
+          <h4>{{ 'compatibility.remedyEvidenceToggle' | transloco }}</h4>
+          <div class="remedy-person-pair">
+            <div *ngFor="let evidence of [dosha.personA, dosha.personB]; let index = index">
+              <strong>{{ index === 0 ? result?.personAName : result?.personBName }}</strong>
+              <p>{{ evidence.isPresent ? evidence.reason : ('compatibility.noActiveDoshaForPerson' | transloco) }}</p>
+              <ng-container *ngIf="evidence.isPresent">
+                <p *ngIf="evidence.involvedPlanets.length"><strong>{{ 'compatibility.planets' | transloco }}:</strong> {{ evidence.involvedPlanets.join(', ') }}</p>
+                <p *ngIf="evidence.involvedHouses.length"><strong>{{ 'compatibility.houses' | transloco }}:</strong> {{ evidence.involvedHouses.join(', ') }}</p>
+                <div *ngIf="evidence.mitigatingFactors.length">
+                  <strong>{{ 'compatibility.mitigatingFactors' | transloco }}</strong>
+                  <ul><li *ngFor="let factor of evidence.mitigatingFactors">{{ factor }}</li></ul>
+                </div>
+              </ng-container>
+            </div>
+          </div>
+        </div>
+        <div *ngIf="dosha.references.length">
+          <h4>{{ 'compatibility.basisAndReferences' | transloco }}</h4>
+          <ul><li *ngFor="let reference of dosha.references">{{ reference }}</li></ul>
+        </div>
+        <ng-container *ngIf="dosha.parasharaReference as source">
+          <div class="parashara-reference">
+            <h4>{{ 'compatibility.parasharaSource' | transloco }} · {{ source.sourceText }}, {{ 'compatibility.chapter' | transloco }} {{ source.chapter }}:{{ source.verses }}</h4>
+            <p><strong>{{ 'compatibility.simpleMeaning' | transloco }}:</strong> {{ source.simpleMeaning }}</p>
+            <p *ngIf="source.scopeNote"><strong>{{ 'compatibility.scopeNote' | transloco }}:</strong> {{ source.scopeNote }}</p>
+            <p *ngIf="source.editionNote"><strong>{{ 'compatibility.editionNote' | transloco }}:</strong> {{ source.editionNote }}</p>
+            <p *ngIf="source.sanskrit" lang="sa"><strong>{{ 'compatibility.originalVerse' | transloco }}:</strong> {{ source.sanskrit }}</p>
+            <p *ngIf="source.transliteration"><em>{{ source.transliteration }}</em></p>
+          </div>
+        </ng-container>
+      </article>
+      </ng-container>
+      <ng-template #noActivePdfRemedies><p>{{ 'compatibility.noActiveRemedies' | transloco }}</p></ng-template>
+      <section class="practical-remedy-steps">
+        <h3>{{ 'compatibility.practicalSteps' | transloco }}</h3>
+        <ul>
+          <li>{{ 'compatibility.practicalStepCommunication' | transloco }}</li>
+          <li>{{ 'compatibility.practicalStepExpectations' | transloco }}</li>
+          <li>{{ 'compatibility.practicalStepSupport' | transloco }}</li>
+        </ul>
+      </section>
       </div>
     </section>
 

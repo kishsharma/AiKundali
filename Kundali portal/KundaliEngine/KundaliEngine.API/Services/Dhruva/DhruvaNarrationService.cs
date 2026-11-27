@@ -3,6 +3,7 @@ using System.Net.Http.Json;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 using KundaliEngine.API.Services.Auth;
+using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 
 namespace KundaliEngine.API.Services.Dhruva;
@@ -28,15 +29,21 @@ public sealed class DhruvaNarrationService : IDhruvaNarrationService
     private readonly HttpClient _httpClient;
     private readonly DhruvaNarrationOptions _options;
     private readonly IWebHostEnvironment _environment;
+    private readonly ILogger<DhruvaNarrationService> _logger;
+    private readonly IDhruvaProviderUsageTracker _providerUsage;
 
     public DhruvaNarrationService(
         HttpClient httpClient,
         IOptions<DhruvaNarrationOptions> options,
-        IWebHostEnvironment environment)
+        IWebHostEnvironment environment,
+        ILogger<DhruvaNarrationService> logger,
+        IDhruvaProviderUsageTracker providerUsage)
     {
         _httpClient = httpClient;
         _options = options.Value;
         _environment = environment;
+        _logger = logger;
+        _providerUsage = providerUsage;
     }
 
     public static bool IsSupportedMode(string? mode) =>
@@ -68,7 +75,12 @@ public sealed class DhruvaNarrationService : IDhruvaNarrationService
         {
             Model = _options.Model,
             Temperature = _options.Temperature,
-            MaxCompletionTokens = profile.MaxCompletionTokens,
+            // gpt-oss counts reasoning tokens against max_completion_tokens. Compatibility
+            // consultations carry several evidence sources, so leave enough budget for both
+            // its reasoning and the five-sentence user-facing response.
+            MaxCompletionTokens = mode == "compatibility"
+                ? Math.Max(profile.MaxCompletionTokens, 1000)
+                : profile.MaxCompletionTokens,
             ReasoningEffort = UsesReasoningEffort ? _options.ReasoningEffort.Trim() : null,
             Messages =
             [
@@ -80,8 +92,14 @@ public sealed class DhruvaNarrationService : IDhruvaNarrationService
         try
         {
             using var response = await _httpClient.PostAsJsonAsync(ChatCompletionsUri(), payload, cancellationToken);
+            _providerUsage.Capture(response, _options.BaseUrl, _options.Model, _options.UsagePool);
             if (!response.IsSuccessStatusCode)
             {
+                _logger.LogWarning(
+                    "Dhruva provider returned HTTP {StatusCode} for mode {Mode} using model {Model}.",
+                    (int)response.StatusCode,
+                    mode,
+                    _options.Model);
                 throw new DhruvaNarrationUnavailableException(
                     "Chart narration is unavailable right now.",
                     upstreamStatusCode: (int)response.StatusCode);
@@ -89,13 +107,15 @@ public sealed class DhruvaNarrationService : IDhruvaNarrationService
 
             await using var stream = await response.Content.ReadAsStreamAsync(cancellationToken);
             using var document = await JsonDocument.ParseAsync(stream, cancellationToken: cancellationToken);
-            var narration = document.RootElement
-                .GetProperty("choices")[0]
-                .GetProperty("message")
-                .GetProperty("content")
-                .GetString();
+            var narration = ReadNarrationContent(document.RootElement);
             if (string.IsNullOrWhiteSpace(narration))
             {
+                _logger.LogWarning(
+                    "Dhruva provider returned no narration for mode {Mode} using model {Model}. Finish reason: {FinishReason}; completion tokens: {CompletionTokens}.",
+                    mode,
+                    _options.Model,
+                    ReadFinishReason(document.RootElement),
+                    ReadTokenUsage(document.RootElement).CompletionTokens);
                 throw new DhruvaNarrationUnavailableException("Chart narration is unavailable right now.");
             }
 
@@ -120,9 +140,58 @@ public sealed class DhruvaNarrationService : IDhruvaNarrationService
         }
         catch (Exception exception) when (exception is HttpRequestException or TaskCanceledException or JsonException)
         {
+            _logger.LogWarning(
+                exception,
+                "Dhruva provider request failed for mode {Mode} using model {Model}.",
+                mode,
+                _options.Model);
             throw new DhruvaNarrationUnavailableException("Chart narration is unavailable right now.", exception);
         }
     }
+
+    private static string? ReadNarrationContent(JsonElement root)
+    {
+        if (!root.TryGetProperty("choices", out var choices)
+            || choices.ValueKind != JsonValueKind.Array
+            || choices.GetArrayLength() == 0)
+        {
+            return null;
+        }
+
+        var firstChoice = choices[0];
+        if (firstChoice.ValueKind != JsonValueKind.Object
+            || !firstChoice.TryGetProperty("message", out var message)
+            || message.ValueKind != JsonValueKind.Object
+            || !message.TryGetProperty("content", out var content))
+        {
+            return null;
+        }
+
+        if (content.ValueKind == JsonValueKind.String)
+        {
+            return content.GetString();
+        }
+
+        if (content.ValueKind == JsonValueKind.Array)
+        {
+            return string.Concat(content.EnumerateArray()
+                .Where(part => part.ValueKind == JsonValueKind.Object
+                    && part.TryGetProperty("text", out var text)
+                    && text.ValueKind == JsonValueKind.String)
+                .Select(part => part.GetProperty("text").GetString()));
+        }
+
+        return null;
+    }
+
+    private static string? ReadFinishReason(JsonElement root) =>
+        root.TryGetProperty("choices", out var choices)
+        && choices.ValueKind == JsonValueKind.Array
+        && choices.GetArrayLength() > 0
+        && choices[0].ValueKind == JsonValueKind.Object
+        && choices[0].TryGetProperty("finish_reason", out var reason)
+            ? reason.ToString()
+            : null;
 
     public static DhruvaNarrateResponseDto CreateMinorMarriageResponse(string? locale)
     {

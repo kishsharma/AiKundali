@@ -1,0 +1,3630 @@
+{
+  "entries": [
+    {
+      "source": "The birth chart carries this dosha at high strength, so it can affect life beyond a single dasha.",
+      "key": "report.yoga_dosha.888bc129b7094c71",
+      "text": "The birth chart carries this dosha at high strength, so it can affect life beyond a single dasha."
+    },
+    {
+      "source": "This yoga is strong in the birth chart, so it shapes life even when the current dasha is not triggering it.",
+      "key": "report.yoga_dosha.0048653b0624b8a3",
+      "text": "This yoga is strong in the birth chart, so it shapes life even when the current dasha is not triggering it."
+    },
+    {
+      "source": "Traditionally formed when the Moon and Mars are in conjunction or mutually aspect each other.",
+      "key": "report.yoga_dosha.55fa6a6883b6525a",
+      "text": "Traditionally formed when the Moon and Mars are in conjunction or mutually aspect each other."
+    },
+    {
+      "source": "Traditionally associated with enterprise and financial initiative.",
+      "key": "report.yoga_dosha.99787e67863303bb",
+      "text": "Traditionally associated with enterprise and financial initiative."
+    },
+    {
+      "source": "Traditional combination involving strong fortune and trinal lords.",
+      "key": "report.yoga_dosha.1ae4f858fa6190ff",
+      "text": "Traditional combination involving strong fortune and trinal lords."
+    },
+    {
+      "source": "Traditionally associated with prosperity and good fortune.",
+      "key": "report.yoga_dosha.9ce3151f5d5caed5",
+      "text": "Traditionally associated with prosperity and good fortune."
+    },
+    {
+      "source": "A benefic planet in the 10th from the Ascendant or Moon.",
+      "key": "report.yoga_dosha.eef41794a304b2c6",
+      "text": "A benefic planet in the 10th from the Ascendant or Moon."
+    },
+    {
+      "source": "Traditionally associated with reputation and righteous conduct.",
+      "key": "report.yoga_dosha.d183c75ee2eb6766",
+      "text": "Traditionally associated with reputation and righteous conduct."
+    },
+    {
+      "source": "A house or planet hemmed between benefic planets.",
+      "key": "report.yoga_dosha.84d310eb5e9680bf",
+      "text": "A house or planet hemmed between benefic planets."
+    },
+    {
+      "source": "Traditionally strengthens the protected house or planet.",
+      "key": "report.yoga_dosha.a22d3d6737827751",
+      "text": "Traditionally strengthens the protected house or planet."
+    },
+    {
+      "source": "A house or planet hemmed between malefic planets.",
+      "key": "report.yoga_dosha.f1802255dd1d6d6a",
+      "text": "A house or planet hemmed between malefic planets."
+    },
+    {
+      "source": "Traditionally weakens the affected house or planet.",
+      "key": "report.yoga_dosha.03bb11e1adba358e",
+      "text": "Traditionally weakens the affected house or planet."
+    },
+    {
+      "source": "Chandra-Mangala Yoga can support earning ability, initiative, and prosperity when strong.",
+      "key": "report.yoga_dosha.57c2cc55903ab44d",
+      "text": "Chandra-Mangala Yoga can support earning ability, initiative, and prosperity when strong."
+    },
+    {
+      "source": "Lakshmi Yoga can support earning ability, initiative, and prosperity when strong.",
+      "key": "report.yoga_dosha.295e5d765e042227",
+      "text": "Lakshmi Yoga can support earning ability, initiative, and prosperity when strong."
+    },
+    {
+      "source": "Shubha Kartari Yoga can protect or strengthen the affected house or planet.",
+      "key": "report.yoga_dosha.f0c4f74b619ce72b",
+      "text": "Shubha Kartari Yoga can protect or strengthen the affected house or planet."
+    },
+    {
+      "source": "Amala Yoga can support knowledge, refinement, and positive conduct.",
+      "key": "report.yoga_dosha.3877b4778fff2fc0",
+      "text": "Amala Yoga can support knowledge, refinement, and positive conduct."
+    },
+    {
+      "source": "Manglik Dosha is considered when Mars influences sensitive houses connected with marriage, domestic harmony, and longevity of partnership.",
+      "key": "report.yoga_dosha.137ee559690d0ff8",
+      "text": "Manglik Dosha is considered when Mars influences sensitive houses connected with marriage, domestic harmony, and longevity of partnership."
+    },
+    {
+      "source": "Shani Dosha is considered when Saturn strongly pressures sensitive houses or Moon, indicating delay, responsibility, fear, burden, discipline, and karmic correction.",
+      "key": "report.yoga_dosha.ed65ab4b413bd014",
+      "text": "Shani Dosha is considered when Saturn strongly pressures sensitive houses or Moon, indicating delay, responsibility, fear, burden, discipline, and karmic correction."
+    },
+    {
+      "source": "Money decisions may improve through practical effort and timing.",
+      "key": "report.yoga_dosha.ea59fcc88f633f35",
+      "text": "Money decisions may improve through practical effort and timing."
+    },
+    {
+      "source": "Wealth results depend on the strength of involved houses and planets.",
+      "key": "report.yoga_dosha.cedd944c0cf4a207",
+      "text": "Wealth results depend on the strength of involved houses and planets."
+    },
+    {
+      "source": "Business sense, initiative, or productive action may increase.",
+      "key": "report.yoga_dosha.a08963275fda1dcd",
+      "text": "Business sense, initiative, or productive action may increase."
+    },
+    {
+      "source": "The native may benefit from using skills actively rather than waiting passively.",
+      "key": "report.yoga_dosha.6d869ef02e501ce5",
+      "text": "The native may benefit from using skills actively rather than waiting passively."
+    },
+    {
+      "source": "Results improve when ambition is balanced with planning.",
+      "key": "report.yoga_dosha.c1dc804afd314905",
+      "text": "Results improve when ambition is balanced with planning."
+    },
+    {
+      "source": "Family resources or support systems may become important.",
+      "key": "report.yoga_dosha.40959dc5503ea925",
+      "text": "Family resources or support systems may become important."
+    },
+    {
+      "source": "Financial stability improves through consistency and disciplined habits.",
+      "key": "report.yoga_dosha.e12e462531e97fe4",
+      "text": "Financial stability improves through consistency and disciplined habits."
+    },
+    {
+      "source": "Prosperity is stronger when emotional decisions are managed well.",
+      "key": "report.yoga_dosha.af928d0b23444fbd",
+      "text": "Prosperity is stronger when emotional decisions are managed well."
+    },
+    {
+      "source": "Reputation may improve through skill, integrity, or service.",
+      "key": "report.yoga_dosha.fd8ebb6fe9bad62c",
+      "text": "Reputation may improve through skill, integrity, or service."
+    },
+    {
+      "source": "Professional support can come through clean conduct and competence.",
+      "key": "report.yoga_dosha.f511f0e2f3fa355e",
+      "text": "Professional support can come through clean conduct and competence."
+    },
+    {
+      "source": "Results become stronger during supportive planetary periods.",
+      "key": "report.yoga_dosha.502c0681dab48208",
+      "text": "Results become stronger during supportive planetary periods."
+    },
+    {
+      "source": "Social goodwill may create practical opportunities.",
+      "key": "report.yoga_dosha.1c01d74155bdadee",
+      "text": "Social goodwill may create practical opportunities."
+    },
+    {
+      "source": "Stable prosperity improves through ethical action and discipline.",
+      "key": "report.yoga_dosha.f48c308590252a54",
+      "text": "Stable prosperity improves through ethical action and discipline."
+    },
+    {
+      "source": "Benefits depend on the complete horoscope and dasha timing.",
+      "key": "report.yoga_dosha.ab132ce23f35374b",
+      "text": "Benefits depend on the complete horoscope and dasha timing."
+    },
+    {
+      "source": "The native may benefit through education, values, or wise guidance.",
+      "key": "report.yoga_dosha.73fb65717f61a3a6",
+      "text": "The native may benefit through education, values, or wise guidance."
+    },
+    {
+      "source": "Good judgment improves when benefic planets are strong.",
+      "key": "report.yoga_dosha.6eaac09257447872",
+      "text": "Good judgment improves when benefic planets are strong."
+    },
+    {
+      "source": "Partnerships may need patience, direct communication, and conscious anger management.",
+      "key": "report.yoga_dosha.673b479c21f730d5",
+      "text": "Partnerships may need patience, direct communication, and conscious anger management."
+    },
+    {
+      "source": "There can be intensity in emotional reactions during conflict.",
+      "key": "report.yoga_dosha.133962847e5c2166",
+      "text": "There can be intensity in emotional reactions during conflict."
+    },
+    {
+      "source": "Marriage decisions benefit from careful compatibility review and maturity.",
+      "key": "report.yoga_dosha.d0d3dd1736761af3",
+      "text": "Marriage decisions benefit from careful compatibility review and maturity."
+    },
+    {
+      "source": "Domestic peace may fluctuate when decisions are rushed or ego-driven.",
+      "key": "report.yoga_dosha.7e0d944fa2742651",
+      "text": "Domestic peace may fluctuate when decisions are rushed or ego-driven."
+    },
+    {
+      "source": "Family adjustment can require active listening and steady boundaries.",
+      "key": "report.yoga_dosha.130fb0e30ca9b4db",
+      "text": "Family adjustment can require active listening and steady boundaries."
+    },
+    {
+      "source": "A disciplined lifestyle helps reduce friction at home.",
+      "key": "report.yoga_dosha.c39abc6281a6eea6",
+      "text": "A disciplined lifestyle helps reduce friction at home."
+    },
+    {
+      "source": "Growth may be slow but durable when effort is consistent.",
+      "key": "report.yoga_dosha.e863cefcd5873afb",
+      "text": "Growth may be slow but durable when effort is consistent."
+    },
+    {
+      "source": "Responsibility can arrive early or feel heavier than expected.",
+      "key": "report.yoga_dosha.a84ea87d367c0cfd",
+      "text": "Responsibility can arrive early or feel heavier than expected."
+    },
+    {
+      "source": "Long-term work, systems, service, and discipline support success.",
+      "key": "report.yoga_dosha.23125305aa76783a",
+      "text": "Long-term work, systems, service, and discipline support success."
+    },
+    {
+      "source": "Relationships may require patience, loyalty, and practical commitment.",
+      "key": "report.yoga_dosha.3b0f5dc98d158fdb",
+      "text": "Relationships may require patience, loyalty, and practical commitment."
+    },
+    {
+      "source": "Emotional distance can appear when fear is not expressed clearly.",
+      "key": "report.yoga_dosha.ba01725be6dfb9b0",
+      "text": "Emotional distance can appear when fear is not expressed clearly."
+    },
+    {
+      "source": "Stable bonds improve through trust built over time.",
+      "key": "report.yoga_dosha.e5e51ca9933cb38d",
+      "text": "Stable bonds improve through trust built over time."
+    },
+    {
+      "source": "The native may receive help at the right time.",
+      "key": "report.yoga_dosha.ea15db4b7a240e15",
+      "text": "The native may receive help at the right time."
+    },
+    {
+      "source": "Progress can become smoother in the matters represented by the protected house.",
+      "key": "report.yoga_dosha.4447757e5511c5aa",
+      "text": "Progress can become smoother in the matters represented by the protected house."
+    },
+    {
+      "source": "Stable routines help preserve the benefit.",
+      "key": "report.yoga_dosha.def7b7e6d5bfe09e",
+      "text": "Stable routines help preserve the benefit."
+    },
+    {
+      "source": "Supportive influences may reduce pressure around the protected area.",
+      "key": "report.yoga_dosha.1b43218f6abdf349",
+      "text": "Supportive influences may reduce pressure around the protected area."
+    },
+    {
+      "source": "Results improve when the surrounding benefics are strong.",
+      "key": "report.yoga_dosha.28e4f2c8c4aa690e",
+      "text": "Results improve when the surrounding benefics are strong."
+    },
+    {
+      "source": "Helpful people may support the native in key situations.",
+      "key": "report.yoga_dosha.6f095de422a4d714",
+      "text": "Helpful people may support the native in key situations."
+    },
+    {
+      "source": "The protected area may feel less isolated or pressured.",
+      "key": "report.yoga_dosha.1c0814d3cba5914b",
+      "text": "The protected area may feel less isolated or pressured."
+    },
+    {
+      "source": "Good counsel and balanced decisions improve outcomes.",
+      "key": "report.yoga_dosha.7e50b7efefb8786e",
+      "text": "Good counsel and balanced decisions improve outcomes."
+    },
+    {
+      "source": "Progress may require extra effort and patience.",
+      "key": "report.yoga_dosha.bced20706a00b3aa",
+      "text": "Progress may require extra effort and patience."
+    },
+    {
+      "source": "External constraints can delay results in the affected area.",
+      "key": "report.yoga_dosha.93ec0761795fda65",
+      "text": "External constraints can delay results in the affected area."
+    },
+    {
+      "source": "Careful planning reduces avoidable stress.",
+      "key": "report.yoga_dosha.7f74cd4c37350d4c",
+      "text": "Careful planning reduces avoidable stress."
+    },
+    {
+      "source": "Cooperation may feel limited until the pressure is consciously managed.",
+      "key": "report.yoga_dosha.0eec76a4483e13cb",
+      "text": "Cooperation may feel limited until the pressure is consciously managed."
+    },
+    {
+      "source": "Communication and patience help reduce conflict.",
+      "key": "report.yoga_dosha.358d7ad2fea8d566",
+      "text": "Communication and patience help reduce conflict."
+    },
+    {
+      "source": "Remedial discipline can soften the challenging expression.",
+      "key": "report.yoga_dosha.01ca13d877d46312",
+      "text": "Remedial discipline can soften the challenging expression."
+    },
+    {
+      "source": "Surya Grahan Dosha is considered when Sun is closely associated with Rahu or Ketu, affecting confidence, authority, fatherly support, visibility, and inner clarity.",
+      "key": "report.yoga_dosha.cfb9e220cf261f56",
+      "text": "Surya Grahan Dosha is considered when Sun is closely associated with Rahu or Ketu, affecting confidence, authority, fatherly support, visibility, and inner clarity."
+    },
+    {
+      "source": "Pitra Dosha is considered when Sun, the 9th house, or the 9th lord is afflicted, indicating pressure connected with father, ancestors, lineage blessings, duty, and inherited karmic patterns.",
+      "key": "report.yoga_dosha.02f1de0afe3ca287",
+      "text": "Pitra Dosha is considered when Sun, the 9th house, or the 9th lord is afflicted, indicating pressure connected with father, ancestors, lineage blessings, duty, and inherited karmic patterns."
+    },
+    {
+      "source": "Daridra Dosha is considered when wealth lords or wealth houses are under dusthana, Saturn, or node pressure, indicating instability in savings, gains, and material comfort.",
+      "key": "report.yoga_dosha.c9d6f10b98189d76",
+      "text": "Daridra Dosha is considered when wealth lords or wealth houses are under dusthana, Saturn, or node pressure, indicating instability in savings, gains, and material comfort."
+    },
+    {
+      "source": "Confidence may fluctuate between strong ambition and self-doubt.",
+      "key": "report.yoga_dosha.2fa2d33105794c9f",
+      "text": "Confidence may fluctuate between strong ambition and self-doubt."
+    },
+    {
+      "source": "The native may feel unseen or misunderstood by authority figures.",
+      "key": "report.yoga_dosha.cd5b97e6acca0744",
+      "text": "The native may feel unseen or misunderstood by authority figures."
+    },
+    {
+      "source": "Identity becomes stronger when ego, duty, and discipline are aligned.",
+      "key": "report.yoga_dosha.f62b58a27918621c",
+      "text": "Identity becomes stronger when ego, duty, and discipline are aligned."
+    },
+    {
+      "source": "Recognition may come after delays or unusual turns.",
+      "key": "report.yoga_dosha.1dc88b45b275786f",
+      "text": "Recognition may come after delays or unusual turns."
+    },
+    {
+      "source": "Authority conflicts can arise when decisions are ego-driven.",
+      "key": "report.yoga_dosha.e2e3a29fea58d72c",
+      "text": "Authority conflicts can arise when decisions are ego-driven."
+    },
+    {
+      "source": "Leadership improves when transparency and accountability are practiced.",
+      "key": "report.yoga_dosha.99c09d4c51702586",
+      "text": "Leadership improves when transparency and accountability are practiced."
+    },
+    {
+      "source": "Relationship with father, mentors, or senior figures may need healing.",
+      "key": "report.yoga_dosha.9b2a79e387edde7b",
+      "text": "Relationship with father, mentors, or senior figures may need healing."
+    },
+    {
+      "source": "Family expectations can feel heavy during Sun, Rahu, or Ketu periods.",
+      "key": "report.yoga_dosha.a5641a35e1c49b85",
+      "text": "Family expectations can feel heavy during Sun, Rahu, or Ketu periods."
+    },
+    {
+      "source": "Respectful communication reduces pride-based distance.",
+      "key": "report.yoga_dosha.d0a8c5bb91e43466",
+      "text": "Respectful communication reduces pride-based distance."
+    },
+    {
+      "source": "Blessings and opportunities may improve after discipline and service.",
+      "key": "report.yoga_dosha.232897d4c39fabaf",
+      "text": "Blessings and opportunities may improve after discipline and service."
+    },
+    {
+      "source": "Luck can feel delayed when duties are neglected.",
+      "key": "report.yoga_dosha.eab508b9a0bc8627",
+      "text": "Luck can feel delayed when duties are neglected."
+    },
+    {
+      "source": "Respecting tradition while acting ethically supports dharma.",
+      "key": "report.yoga_dosha.eff371ab2381a6b5",
+      "text": "Respecting tradition while acting ethically supports dharma."
+    },
+    {
+      "source": "Mentor support may fluctuate or arrive later in life.",
+      "key": "report.yoga_dosha.1861691bf3fab02d",
+      "text": "Mentor support may fluctuate or arrive later in life."
+    },
+    {
+      "source": "Professional stability improves when commitments are honored.",
+      "key": "report.yoga_dosha.45032648fe3d837c",
+      "text": "Professional stability improves when commitments are honored."
+    },
+    {
+      "source": "Work connected with public duty, service, or guidance may activate growth.",
+      "key": "report.yoga_dosha.593556ee3038cf9a",
+      "text": "Work connected with public duty, service, or guidance may activate growth."
+    },
+    {
+      "source": "Ancestral remembrance and gratitude become important remedies.",
+      "key": "report.yoga_dosha.da8c2e4194ba6bfd",
+      "text": "Ancestral remembrance and gratitude become important remedies."
+    },
+    {
+      "source": "Pitru-related rituals may help bring emotional closure.",
+      "key": "report.yoga_dosha.ec27486e3fb4b49d",
+      "text": "Pitru-related rituals may help bring emotional closure."
+    },
+    {
+      "source": "Charity in the name of ancestors supports lineage healing.",
+      "key": "report.yoga_dosha.6afa6b3993f5774d",
+      "text": "Charity in the name of ancestors supports lineage healing."
+    },
+    {
+      "source": "Maintain disciplined budgeting and avoid speculative financial decisions.",
+      "key": "report.yoga_dosha.2eb335b6a15b68e8",
+      "text": "Maintain disciplined budgeting and avoid speculative financial decisions."
+    },
+    {
+      "source": "Worship Goddess Lakshmi or Lord Vishnu on Fridays or Thursdays.",
+      "key": "report.yoga_dosha.d6a5d6d85ad5017c",
+      "text": "Worship Goddess Lakshmi or Lord Vishnu on Fridays or Thursdays."
+    },
+    {
+      "source": "Donate food, grains, or practical support to needy people according to capacity.",
+      "key": "report.yoga_dosha.20b7d0fa54a4a982",
+      "text": "Donate food, grains, or practical support to needy people according to capacity."
+    },
+    {
+      "source": "Serve father, teachers, elders, or public causes without pride.",
+      "key": "report.yoga_dosha.4b73ba9da5ed747b",
+      "text": "Serve father, teachers, elders, or public causes without pride."
+    },
+    {
+      "source": "Regular movement and disciplined sleep support Saturn balance.",
+      "key": "report.yoga_dosha.52b62783fd169146",
+      "text": "Regular movement and disciplined sleep support Saturn balance."
+    },
+    {
+      "source": "Neglected habits can become long-term burdens.",
+      "key": "report.yoga_dosha.45ac158def80f440",
+      "text": "Neglected habits can become long-term burdens."
+    },
+    {
+      "source": "Worship Lord Hanuman or Lord Subramanya on Tuesdays.",
+      "key": "report.yoga_dosha.be79df2f026d71c3",
+      "text": "Worship Lord Hanuman or Lord Subramanya on Tuesdays."
+    },
+    {
+      "source": "Recite Mangal mantra or Hanuman Chalisa with discipline.",
+      "key": "report.yoga_dosha.67f908d54b293807",
+      "text": "Recite Mangal mantra or Hanuman Chalisa with discipline."
+    },
+    {
+      "source": "Match with another Manglik chart or review cancellation factors before final judgment.",
+      "key": "report.yoga_dosha.f450137e20f2f53b",
+      "text": "Match with another Manglik chart or review cancellation factors before final judgment."
+    },
+    {
+      "source": "Serve elderly people, workers, or the poor on Saturdays.",
+      "key": "report.yoga_dosha.30a8ebfba58a39e5",
+      "text": "Serve elderly people, workers, or the poor on Saturdays."
+    },
+    {
+      "source": "Recite Shani mantra or Hanuman Chalisa with discipline.",
+      "key": "report.yoga_dosha.7fe7a5bb14e6492d",
+      "text": "Recite Shani mantra or Hanuman Chalisa with discipline."
+    },
+    {
+      "source": "Donate black sesame, oil, blankets, or footwear according to capacity.",
+      "key": "report.yoga_dosha.3106f0bf968f6c39",
+      "text": "Donate black sesame, oil, blankets, or footwear according to capacity."
+    },
+    {
+      "key": "yoga.gajakesari.description",
+      "source": "Traditionally formed when Jupiter occupies a Kendra (1st, 4th, 7th or 10th house) from the Moon.",
+      "text": "Traditionally formed when Jupiter occupies a Kendra (1st, 4th, 7th or 10th house) from the Moon."
+    },
+    {
+      "key": "yoga.budha_aditya.description",
+      "source": "Traditionally formed by the conjunction of the Sun and Mercury.",
+      "text": "Traditionally formed by the conjunction of the Sun and Mercury."
+    },
+    {
+      "key": "yoga.kemadruma.description",
+      "source": "Traditionally formed when no qualifying planets occupy the 2nd and 12th from the Moon, subject to cancellation rules.",
+      "text": "Traditionally formed when no qualifying planets occupy the 2nd and 12th from the Moon, subject to cancellation rules."
+    },
+    {
+      "key": "yoga.ruchaka.description",
+      "source": "Mars in own or exaltation sign in a Kendra from the Ascendant.",
+      "text": "Mars in own or exaltation sign in a Kendra from the Ascendant."
+    },
+    {
+      "key": "yoga.bhadra.description",
+      "source": "Mercury in own or exaltation sign in a Kendra from the Ascendant.",
+      "text": "Mercury in own or exaltation sign in a Kendra from the Ascendant."
+    },
+    {
+      "key": "yoga.hamsa.description",
+      "source": "Jupiter in own or exaltation sign in a Kendra from the Ascendant.",
+      "text": "Jupiter in own or exaltation sign in a Kendra from the Ascendant."
+    },
+    {
+      "key": "yoga.malavya.description",
+      "source": "Venus in own or exaltation sign in a Kendra from the Ascendant.",
+      "text": "Venus in own or exaltation sign in a Kendra from the Ascendant."
+    },
+    {
+      "key": "yoga.sasa.description",
+      "source": "Saturn in own or exaltation sign in a Kendra from the Ascendant.",
+      "text": "Saturn in own or exaltation sign in a Kendra from the Ascendant."
+    },
+    {
+      "key": "yoga.viparita_raja.description",
+      "source": "Traditionally formed through specific relationships among the lords of the 6th, 8th and 12th houses.",
+      "text": "Traditionally formed through specific relationships among the lords of the 6th, 8th and 12th houses."
+    },
+    {
+      "key": "yoga.neecha_bhanga_raja.description",
+      "source": "Traditional cancellation of planetary debilitation according to classical rules.",
+      "text": "Traditional cancellation of planetary debilitation according to classical rules."
+    },
+    {
+      "key": "yoga.parivartana.description",
+      "source": "Exchange of signs between two planetary lords.",
+      "text": "Exchange of signs between two planetary lords."
+    },
+    {
+      "key": "yoga.kendra_trikona_raja.description",
+      "source": "Formed when a lord of a Kendra house associates with a lord of a Trikona house through conjunction, mutual aspect or exchange.",
+      "text": "Formed when a lord of a Kendra house associates with a lord of a Trikona house through conjunction, mutual aspect or exchange."
+    },
+    {
+      "key": "yoga.saraswati.description",
+      "source": "Traditional combination involving Jupiter, Venus and Mercury under favourable conditions.",
+      "text": "Traditional combination involving Jupiter, Venus and Mercury under favourable conditions."
+    },
+    {
+      "key": "yoga.adhi.description",
+      "source": "Benefic planets occupying the 6th, 7th and/or 8th from the Moon under classical rules.",
+      "text": "Benefic planets occupying the 6th, 7th and/or 8th from the Moon under classical rules."
+    },
+    {
+      "key": "yoga.durdhara.description",
+      "source": "Qualifying planets on both sides of the Moon according to classical rules.",
+      "text": "Qualifying planets on both sides of the Moon according to classical rules."
+    },
+    {
+      "key": "yoga.shakata.description",
+      "source": "Traditionally formed when Jupiter is in the 6th or 8th from the Moon.",
+      "text": "Traditionally formed when Jupiter is in the 6th or 8th from the Moon."
+    },
+    {
+      "key": "dosha.kaal_sarpa.description",
+      "source": "Kaal Sarpa Dosha is indicated when all visible planets are enclosed within the Rahu-Ketu axis.",
+      "text": "Kaal Sarpa Dosha is indicated when all visible planets are enclosed within the Rahu-Ketu axis."
+    },
+    {
+      "key": "dosha.chandra_grahan.description",
+      "source": "Chandra Grahan Dosha is considered when Moon is closely associated with Rahu or Ketu, affecting emotional clarity, peace of mind, and mental steadiness.",
+      "text": "Chandra Grahan Dosha is considered when Moon is closely associated with Rahu or Ketu, affecting emotional clarity, peace of mind, and mental steadiness."
+    },
+    {
+      "key": "dosha.guru_chandal.description",
+      "source": "Guru Chandal Dosha is considered when Jupiter is closely associated with Rahu or Ketu, affecting judgment, faith, teachers, ethics, and guidance.",
+      "text": "Guru Chandal Dosha is considered when Jupiter is closely associated with Rahu or Ketu, affecting judgment, faith, teachers, ethics, and guidance."
+    },
+    {
+      "key": "dosha.kemadruma.description",
+      "source": "Kemadruma Dosha is considered when Moon lacks supportive planets in adjacent houses, showing emotional isolation, inconsistent support, and difficulty feeling settled.",
+      "text": "Kemadruma Dosha is considered when Moon lacks supportive planets in adjacent houses, showing emotional isolation, inconsistent support, and difficulty feeling settled."
+    },
+    {
+      "key": "yoga.impact.b154833374dae73b",
+      "source": "Adhi Yoga can support rise in status when the involved planets are strong.",
+      "text": "Adhi Yoga can support rise in status when the involved planets are strong."
+    },
+    {
+      "key": "yoga.impact.4856846d1db443f8",
+      "source": "Authority or respect can increase during supportive periods.",
+      "text": "Authority or respect can increase during supportive periods."
+    },
+    {
+      "key": "yoga.impact.5c73bc99d467dded",
+      "source": "Balance is needed so strong planetary traits do not become excess.",
+      "text": "Balance is needed so strong planetary traits do not become excess."
+    },
+    {
+      "key": "yoga.impact.d70cee76fcc01330",
+      "source": "Benefits are stronger when the related houses are unafflicted.",
+      "text": "Benefits are stronger when the related houses are unafflicted."
+    },
+    {
+      "key": "yoga.impact.d26ebc0ff9058b8d",
+      "source": "Benefits increase when emotional choices remain balanced.",
+      "text": "Benefits increase when emotional choices remain balanced."
+    },
+    {
+      "key": "yoga.impact.bd3cb11030f36cdd",
+      "source": "Better opportunities can improve financial stability over time.",
+      "text": "Better opportunities can improve financial stability over time."
+    },
+    {
+      "key": "yoga.impact.9f938aee3c0fa8fe",
+      "source": "Bhadra Yoga can strengthen the planet natural qualities in the native.",
+      "text": "Bhadra Yoga can strengthen the planet natural qualities in the native."
+    },
+    {
+      "key": "yoga.impact.73ea715770ba1fed",
+      "source": "Budha-Aditya Yoga can support rise in status when the involved planets are strong.",
+      "text": "Budha-Aditya Yoga can support rise in status when the involved planets are strong."
+    },
+    {
+      "key": "yoga.impact.397ffab7a2e09ba3",
+      "source": "Cancellations and benefic influences can reduce the challenging effects.",
+      "text": "Cancellations and benefic influences can reduce the challenging effects."
+    },
+    {
+      "key": "yoga.impact.eebac952d557d228",
+      "source": "Close relationships improve with patience and emotional discipline.",
+      "text": "Close relationships improve with patience and emotional discipline."
+    },
+    {
+      "key": "yoga.impact.a04cb9e40c3bee7c",
+      "source": "Communication and emotional responsiveness can improve.",
+      "text": "Communication and emotional responsiveness can improve."
+    },
+    {
+      "key": "yoga.impact.2ee60e5551be9cc1",
+      "source": "Confidence, capability, and self-expression may become more visible.",
+      "text": "Confidence, capability, and self-expression may become more visible."
+    },
+    {
+      "key": "yoga.impact.cd105057469b9955",
+      "source": "Confidence, judgment, and capacity for responsibility may strengthen.",
+      "text": "Confidence, judgment, and capacity for responsibility may strengthen."
+    },
+    {
+      "key": "yoga.impact.3696ba23efc80b5b",
+      "source": "Consistent effort helps convert potential into visible achievement.",
+      "text": "Consistent effort helps convert potential into visible achievement."
+    },
+    {
+      "key": "yoga.impact.0de8de0b50e93444",
+      "source": "Durdhara Yoga can support emotional steadiness and inner confidence.",
+      "text": "Durdhara Yoga can support emotional steadiness and inner confidence."
+    },
+    {
+      "key": "yoga.impact.d4656bfa52b58ba5",
+      "source": "Family or emotional support may feel inconsistent at times.",
+      "text": "Family or emotional support may feel inconsistent at times."
+    },
+    {
+      "key": "yoga.impact.088ca86f255b5c09",
+      "source": "Family support may become a stabilizing influence.",
+      "text": "Family support may become a stabilizing influence."
+    },
+    {
+      "key": "yoga.impact.8886996359692eee",
+      "source": "Financial results may fluctuate before stabilizing.",
+      "text": "Financial results may fluctuate before stabilizing."
+    },
+    {
+      "key": "yoga.impact.f2a1b38188149340",
+      "source": "Fortune and resources may fluctuate before becoming stable.",
+      "text": "Fortune and resources may fluctuate before becoming stable."
+    },
+    {
+      "key": "yoga.impact.23587a44af6f497f",
+      "source": "Gajakesari Yoga can support rise in status when the involved planets are strong.",
+      "text": "Gajakesari Yoga can support rise in status when the involved planets are strong."
+    },
+    {
+      "key": "yoga.impact.c69cc4778814d688",
+      "source": "Hamsa Yoga can strengthen the planet natural qualities in the native.",
+      "text": "Hamsa Yoga can strengthen the planet natural qualities in the native."
+    },
+    {
+      "key": "yoga.impact.9ae03202becaeb8a",
+      "source": "Inner maturity is important for the yoga to give constructive results.",
+      "text": "Inner maturity is important for the yoga to give constructive results."
+    },
+    {
+      "key": "yoga.impact.c82a11c38ada5494",
+      "source": "Kemadruma Yoga may create emotional or material fluctuations if not cancelled.",
+      "text": "Kemadruma Yoga may create emotional or material fluctuations if not cancelled."
+    },
+    {
+      "key": "yoga.impact.b31bf3ae26037e25",
+      "source": "Kendra-Trikona Raja Yoga can support rise in status when the involved planets are strong.",
+      "text": "Kendra-Trikona Raja Yoga can support rise in status when the involved planets are strong."
+    },
+    {
+      "key": "yoga.impact.20449ab1e15d66d4",
+      "source": "Leadership, authority, and public respect may improve during supportive dashas.",
+      "text": "Leadership, authority, and public respect may improve during supportive dashas."
+    },
+    {
+      "key": "yoga.impact.c146111135c752d8",
+      "source": "Malavya Yoga can strengthen the planet natural qualities in the native.",
+      "text": "Malavya Yoga can strengthen the planet natural qualities in the native."
+    },
+    {
+      "key": "yoga.impact.5699c6178981bfe1",
+      "source": "Material stability may improve through steady support and planning.",
+      "text": "Material stability may improve through steady support and planning."
+    },
+    {
+      "key": "yoga.impact.af9de1fecdf06ddf",
+      "source": "Maturity helps convert this yoga into stable achievement.",
+      "text": "Maturity helps convert this yoga into stable achievement."
+    },
+    {
+      "key": "yoga.impact.bb63c87cbe8a8a9f",
+      "source": "Mental steadiness improves through routine, grounding, and mature decisions.",
+      "text": "Mental steadiness improves through routine, grounding, and mature decisions."
+    },
+    {
+      "key": "yoga.impact.1ab020fbf74a22b7",
+      "source": "Neechabhanga Raja Yoga can support rise in status when the involved planets are strong.",
+      "text": "Neechabhanga Raja Yoga can support rise in status when the involved planets are strong."
+    },
+    {
+      "key": "yoga.impact.0c02f13762894cc1",
+      "source": "Papa Kartari Yoga may create pressure around the affected house or planet.",
+      "text": "Papa Kartari Yoga may create pressure around the affected house or planet."
+    },
+    {
+      "key": "yoga.impact.1980c49be4c59a83",
+      "source": "Parivartana Yoga may give success after obstacles, reversals, or unusual circumstances.",
+      "text": "Parivartana Yoga may give success after obstacles, reversals, or unusual circumstances."
+    },
+    {
+      "key": "yoga.impact.15b694ab63becabe",
+      "source": "Peace improves when the Moon and related planets are strong.",
+      "text": "Peace improves when the Moon and related planets are strong."
+    },
+    {
+      "key": "yoga.impact.d57cdaf4e426e374",
+      "source": "Professional growth improves when crisis is handled with discipline.",
+      "text": "Professional growth improves when crisis is handled with discipline."
+    },
+    {
+      "key": "yoga.impact.f6b14c30a7fe27c8",
+      "source": "Professional growth may improve through the planet skills and discipline.",
+      "text": "Professional growth may improve through the planet skills and discipline."
+    },
+    {
+      "key": "yoga.impact.54fd6396c20036e0",
+      "source": "Recognition can come through persistence during difficult periods.",
+      "text": "Recognition can come through persistence during difficult periods."
+    },
+    {
+      "key": "yoga.impact.975c4fbc9bd19b58",
+      "source": "Relief improves when benefic aspects or cancellation factors are present.",
+      "text": "Relief improves when benefic aspects or cancellation factors are present."
+    },
+    {
+      "key": "yoga.impact.aceccdf940154114",
+      "source": "Results become clearer when effort, timing, and planetary dignity align.",
+      "text": "Results become clearer when effort, timing, and planetary dignity align."
+    },
+    {
+      "key": "yoga.impact.9c01dc68af20b37c",
+      "source": "Results depend on the houses, planets and dignity involved.",
+      "text": "Results depend on the houses, planets and dignity involved."
+    },
+    {
+      "key": "yoga.impact.ae07294132da16cb",
+      "source": "Risky shortcuts should be avoided even when opportunities appear suddenly.",
+      "text": "Risky shortcuts should be avoided even when opportunities appear suddenly."
+    },
+    {
+      "key": "yoga.impact.4295bf89111335a2",
+      "source": "Ruchaka Yoga can strengthen the planet natural qualities in the native.",
+      "text": "Ruchaka Yoga can strengthen the planet natural qualities in the native."
+    },
+    {
+      "key": "yoga.impact.880ff87fb49a1719",
+      "source": "Saraswati Yoga can support knowledge, refinement, and positive conduct.",
+      "text": "Saraswati Yoga can support knowledge, refinement, and positive conduct."
+    },
+    {
+      "key": "yoga.impact.ecc2aadb129feb96",
+      "source": "Sasa Yoga can strengthen the planet natural qualities in the native.",
+      "text": "Sasa Yoga can strengthen the planet natural qualities in the native."
+    },
+    {
+      "key": "yoga.impact.f99bd916c4987631",
+      "source": "Savings and planning are important during uncertain periods.",
+      "text": "Savings and planning are important during uncertain periods."
+    },
+    {
+      "key": "yoga.impact.68e61f02d97c43b7",
+      "source": "Setbacks can become turning points when handled patiently.",
+      "text": "Setbacks can become turning points when handled patiently."
+    },
+    {
+      "key": "yoga.impact.5dfb190a330aa363",
+      "source": "Shakata Yoga may create emotional or material fluctuations if not cancelled.",
+      "text": "Shakata Yoga may create emotional or material fluctuations if not cancelled."
+    },
+    {
+      "key": "yoga.impact.87678151be046a86",
+      "source": "Social reputation may become a source of support.",
+      "text": "Social reputation may become a source of support."
+    },
+    {
+      "key": "yoga.impact.2844b85611e38905",
+      "source": "Support may come from unexpected people or situations.",
+      "text": "Support may come from unexpected people or situations."
+    },
+    {
+      "key": "yoga.impact.27179974650c783b",
+      "source": "Support may feel limited until the pressure is consciously managed.",
+      "text": "Support may feel limited until the pressure is consciously managed."
+    },
+    {
+      "key": "yoga.impact.8ebd5d30ed676c2d",
+      "source": "Supportive dashas can make the results more noticeable.",
+      "text": "Supportive dashas can make the results more noticeable."
+    },
+    {
+      "key": "yoga.impact.1708b743d077c3a7",
+      "source": "Supportive relationships may help the native feel secure.",
+      "text": "Supportive relationships may help the native feel secure."
+    },
+    {
+      "key": "yoga.impact.a221b2774c2c6e07",
+      "source": "The mind may receive support from people, resources, or circumstances.",
+      "text": "The mind may receive support from people, resources, or circumstances."
+    },
+    {
+      "key": "yoga.impact.556a1546580d7a9f",
+      "source": "The native may feel blocked or squeezed in related life matters.",
+      "text": "The native may feel blocked or squeezed in related life matters."
+    },
+    {
+      "key": "yoga.impact.3d8e587c57225be4",
+      "source": "The native may feel unsupported during sensitive periods.",
+      "text": "The native may feel unsupported during sensitive periods."
+    },
+    {
+      "key": "yoga.impact.803b02f25e11a987",
+      "source": "The native may learn resilience through pressure and responsibility.",
+      "text": "The native may learn resilience through pressure and responsibility."
+    },
+    {
+      "key": "yoga.impact.0d7e2c408d7dc1bb",
+      "source": "The native may manage home and resources with better consistency.",
+      "text": "The native may manage home and resources with better consistency."
+    },
+    {
+      "key": "yoga.impact.899228117b8dae25",
+      "source": "The native may need to communicate needs clearly.",
+      "text": "The native may need to communicate needs clearly."
+    },
+    {
+      "key": "yoga.impact.39a38d7da7beabe6",
+      "source": "The native may receive support from mentors, seniors, or fortunate circumstances.",
+      "text": "The native may receive support from mentors, seniors, or fortunate circumstances."
+    },
+    {
+      "key": "yoga.impact.a7e3e571ee800d18",
+      "source": "The results depend on dignity, house placement, and affliction.",
+      "text": "The results depend on dignity, house placement, and affliction."
+    },
+    {
+      "key": "yoga.impact.b01ecc95c0336fbd",
+      "source": "The yoga can influence habits, preferences, and relationship style.",
+      "text": "The yoga can influence habits, preferences, and relationship style."
+    },
+    {
+      "key": "yoga.impact.04d91d7c5e351893",
+      "source": "Traditionally associated with comforts, beauty and artistic ability.",
+      "text": "Traditionally associated with comforts, beauty and artistic ability."
+    },
+    {
+      "key": "yoga.impact.53d110dcb0bfa461",
+      "source": "Traditionally associated with courage, authority and leadership.",
+      "text": "Traditionally associated with courage, authority and leadership."
+    },
+    {
+      "key": "yoga.impact.9fa0e8658539e936",
+      "source": "Traditionally associated with discipline, endurance and authority.",
+      "text": "Traditionally associated with discipline, endurance and authority."
+    },
+    {
+      "key": "yoga.impact.497f0f74bcac5867",
+      "source": "Traditionally associated with emotional and material challenges. Cancellation rules must always be checked.",
+      "text": "Traditionally associated with emotional and material challenges. Cancellation rules must always be checked."
+    },
+    {
+      "key": "yoga.impact.e4bd6d55deb2fe54",
+      "source": "Traditionally associated with fluctuations in fortune.",
+      "text": "Traditionally associated with fluctuations in fortune."
+    },
+    {
+      "key": "yoga.impact.37751465c2cac7b6",
+      "source": "Traditionally associated with intellect, communication and administrative ability. Results depend on Mercury's dignity and afflictions.",
+      "text": "Traditionally associated with intellect, communication and administrative ability. Results depend on Mercury's dignity and afflictions."
+    },
+    {
+      "key": "yoga.impact.20723a5a1aeb76c9",
+      "source": "Traditionally associated with intelligence, eloquence and analytical ability.",
+      "text": "Traditionally associated with intelligence, eloquence and analytical ability."
+    },
+    {
+      "key": "yoga.impact.27af6bd40053281c",
+      "source": "Traditionally associated with learning, knowledge and eloquence.",
+      "text": "Traditionally associated with learning, knowledge and eloquence."
+    },
+    {
+      "key": "yoga.impact.42052ef0861df419",
+      "source": "Traditionally associated with recovery from setbacks and eventual rise.",
+      "text": "Traditionally associated with recovery from setbacks and eventual rise."
+    },
+    {
+      "key": "yoga.impact.40cae3239bcccd08",
+      "source": "Traditionally associated with rise, authority, fortune and capacity for accomplishment. Strength depends on dignity, combustion, house placement and supporting or afflicting influences.",
+      "text": "Traditionally associated with rise, authority, fortune and capacity for accomplishment. Strength depends on dignity, combustion, house placement and supporting or afflicting influences."
+    },
+    {
+      "key": "yoga.impact.eaf14df95f6c4873",
+      "source": "Traditionally associated with stability and support.",
+      "text": "Traditionally associated with stability and support."
+    },
+    {
+      "key": "yoga.impact.8c8ca20670f3e134",
+      "source": "Traditionally associated with status, comfort and respect.",
+      "text": "Traditionally associated with status, comfort and respect."
+    },
+    {
+      "key": "yoga.impact.dbd737306fffe4dd",
+      "source": "Traditionally associated with success emerging through adversity when classical conditions are satisfied.",
+      "text": "Traditionally associated with success emerging through adversity when classical conditions are satisfied."
+    },
+    {
+      "key": "yoga.impact.ed81e7aa007949a4",
+      "source": "Traditionally associated with wisdom, reputation, learning and prosperity. Actual results depend on the complete horoscope, planetary dignity, aspects and dasha.",
+      "text": "Traditionally associated with wisdom, reputation, learning and prosperity. Actual results depend on the complete horoscope, planetary dignity, aspects and dasha."
+    },
+    {
+      "key": "yoga.impact.c880c93be0381151",
+      "source": "Traditionally associated with wisdom, spirituality and respect.",
+      "text": "Traditionally associated with wisdom, spirituality and respect."
+    },
+    {
+      "key": "yoga.impact.f3d73a67c548e4a4",
+      "source": "Viparita Raja Yoga may give success after obstacles, reversals, or unusual circumstances.",
+      "text": "Viparita Raja Yoga may give success after obstacles, reversals, or unusual circumstances."
+    },
+    {
+      "key": "dosha.statement.3380c4fccdb24ea4",
+      "source": "A practical support system helps avoid impulsive choices.",
+      "text": "A practical support system helps avoid impulsive choices."
+    },
+    {
+      "key": "dosha.statement.5db0c72f13995816",
+      "source": "Advisory, teaching, legal, financial, or spiritual roles need extra ethical clarity.",
+      "text": "Advisory, teaching, legal, financial, or spiritual roles need extra ethical clarity."
+    },
+    {
+      "key": "dosha.statement.e61c68718b7e6209",
+      "source": "Anger and impatience can affect sleep and physical recovery.",
+      "text": "Anger and impatience can affect sleep and physical recovery."
+    },
+    {
+      "key": "dosha.statement.3d73b0bb5c08e94e",
+      "source": "Beliefs may become unconventional, intense, or frequently questioned.",
+      "text": "Beliefs may become unconventional, intense, or frequently questioned."
+    },
+    {
+      "key": "dosha.statement.9d51d4e32726ef5e",
+      "source": "Bones, joints, chronic fatigue, or stress stiffness may need care.",
+      "text": "Bones, joints, chronic fatigue, or stress stiffness may need care."
+    },
+    {
+      "key": "dosha.statement.fe718035a29e88de",
+      "source": "Calming routines and emotional regulation support overall health.",
+      "text": "Calming routines and emotional regulation support overall health."
+    },
+    {
+      "key": "dosha.statement.ebe4e7d722a13bdf",
+      "source": "Charity and gratitude help reduce scarcity thinking.",
+      "text": "Charity and gratitude help reduce scarcity thinking."
+    },
+    {
+      "key": "dosha.statement.ff2940a3c0cfaabc",
+      "source": "Clear agreements reduce financial misunderstandings.",
+      "text": "Clear agreements reduce financial misunderstandings."
+    },
+    {
+      "key": "dosha.statement.f6ccebb53047aa4d",
+      "source": "Clear communication reduces misunderstandings during stressful periods.",
+      "text": "Clear communication reduces misunderstandings during stressful periods."
+    },
+    {
+      "key": "dosha.statement.ce577d9bb1506ef4",
+      "source": "Daily prayer at sunrise may stabilize the Sun principle.",
+      "text": "Daily prayer at sunrise may stabilize the Sun principle."
+    },
+    {
+      "key": "dosha.statement.0d8a2cea2e9f9108",
+      "source": "Decision-making may feel confused when emotions and fear dominate judgment.",
+      "text": "Decision-making may feel confused when emotions and fear dominate judgment."
+    },
+    {
+      "key": "dosha.statement.6d886ad35126a71f",
+      "source": "Differences in values or belief systems may affect close relationships.",
+      "text": "Differences in values or belief systems may affect close relationships."
+    },
+    {
+      "key": "dosha.statement.eeeeedd592f27e0c",
+      "source": "Discipline, humility, and restraint become important spiritual remedies.",
+      "text": "Discipline, humility, and restraint become important spiritual remedies."
+    },
+    {
+      "key": "dosha.statement.906117224c24e50c",
+      "source": "Donate food, clothes, or essentials in the name of ancestors.",
+      "text": "Donate food, clothes, or essentials in the name of ancestors."
+    },
+    {
+      "key": "dosha.statement.ab08a72043cc06ed",
+      "source": "Donate rice, milk, or white food according to capacity.",
+      "text": "Donate rice, milk, or white food according to capacity."
+    },
+    {
+      "key": "dosha.statement.23700ce62556790a",
+      "source": "Donate white items such as rice, milk, or cloth on Mondays.",
+      "text": "Donate white items such as rice, milk, or cloth on Mondays."
+    },
+    {
+      "key": "dosha.statement.8c5be5b528df011a",
+      "source": "Donate yellow food, books, or education support according to capacity.",
+      "text": "Donate yellow food, books, or education support according to capacity."
+    },
+    {
+      "key": "dosha.statement.b618ad3566b64277",
+      "source": "Earnings may improve after delays, skill-building, and consistent work.",
+      "text": "Earnings may improve after delays, skill-building, and consistent work."
+    },
+    {
+      "key": "dosha.statement.86c6881a3cae0c67",
+      "source": "Emotional stability improves through structure and spiritual grounding.",
+      "text": "Emotional stability improves through structure and spiritual grounding."
+    },
+    {
+      "key": "dosha.statement.a98c8fc4512e1275",
+      "source": "Emotional ups and downs, overthinking, or excessive worry may be more noticeable.",
+      "text": "Emotional ups and downs, overthinking, or excessive worry may be more noticeable."
+    },
+    {
+      "key": "dosha.statement.ad83c57e5507e380",
+      "source": "Exercise and disciplined routines help channel excess Mars energy.",
+      "text": "Exercise and disciplined routines help channel excess Mars energy."
+    },
+    {
+      "key": "dosha.statement.c4d81cd3260649f6",
+      "source": "Expressing feelings clearly may require conscious effort and maturity.",
+      "text": "Expressing feelings clearly may require conscious effort and maturity."
+    },
+    {
+      "key": "dosha.statement.c723ec1d16ce9c62",
+      "source": "Family patterns may repeat until consciously addressed.",
+      "text": "Family patterns may repeat until consciously addressed."
+    },
+    {
+      "key": "dosha.statement.dbb079a5cfd3f406",
+      "source": "Family responsibilities may influence savings and resources.",
+      "text": "Family responsibilities may influence savings and resources."
+    },
+    {
+      "key": "dosha.statement.1863f0476ea1d46d",
+      "source": "Financial decisions may be influenced by mood, anxiety, or impulse.",
+      "text": "Financial decisions may be influenced by mood, anxiety, or impulse."
+    },
+    {
+      "key": "dosha.statement.9ef46fa0e0625096",
+      "source": "Financial discipline, budgeting, and conservative planning become important.",
+      "text": "Financial discipline, budgeting, and conservative planning become important."
+    },
+    {
+      "key": "dosha.statement.9d24a9f2529b43db",
+      "source": "Financial judgment improves through verified information.",
+      "text": "Financial judgment improves through verified information."
+    },
+    {
+      "key": "dosha.statement.7f70af35c08eca0d",
+      "source": "Financial patterns may show sudden gains and sudden expenses.",
+      "text": "Financial patterns may show sudden gains and sudden expenses."
+    },
+    {
+      "key": "dosha.statement.b617dbf84ed2e004",
+      "source": "Giving within one's means is more important than display.",
+      "text": "Giving within one's means is more important than display."
+    },
+    {
+      "key": "dosha.statement.f3716ce8ad17f0db",
+      "source": "Gratitude routines reduce the feeling of lack.",
+      "text": "Gratitude routines reduce the feeling of lack."
+    },
+    {
+      "key": "dosha.statement.379a99a4bb0a1c22",
+      "source": "Guru worship and service to teachers support correction.",
+      "text": "Guru worship and service to teachers support correction."
+    },
+    {
+      "key": "dosha.statement.31d9127e11a12df2",
+      "source": "Healthy emotional communication reduces isolation.",
+      "text": "Healthy emotional communication reduces isolation."
+    },
+    {
+      "key": "dosha.statement.8906d0331b9d4a78",
+      "source": "Humility and steady duty are important spiritual remedies.",
+      "text": "Humility and steady duty are important spiritual remedies."
+    },
+    {
+      "key": "dosha.statement.94d480f85caf3221",
+      "source": "Impulsive professional choices may create avoidable stress.",
+      "text": "Impulsive professional choices may create avoidable stress."
+    },
+    {
+      "key": "dosha.statement.c0a4f4a62ce65121",
+      "source": "Income and savings can fluctuate if emotional decisions drive spending.",
+      "text": "Income and savings can fluctuate if emotional decisions drive spending."
+    },
+    {
+      "key": "dosha.statement.8d17362c8d8e4624",
+      "source": "Inner steadiness grows through routine, community, and self-nourishment.",
+      "text": "Inner steadiness grows through routine, community, and self-nourishment."
+    },
+    {
+      "key": "dosha.statement.5e98fae16815194b",
+      "source": "Lakshmi and Vishnu worship may support prosperity discipline.",
+      "text": "Lakshmi and Vishnu worship may support prosperity discipline."
+    },
+    {
+      "key": "dosha.statement.9b50d2722a64a615",
+      "source": "Leadership improves when energy is directed through planning.",
+      "text": "Leadership improves when energy is directed through planning."
+    },
+    {
+      "key": "dosha.statement.52963b10d2e522ac",
+      "source": "Life can feel extreme during Rahu and Ketu periods.",
+      "text": "Life can feel extreme during Rahu and Ketu periods."
+    },
+    {
+      "key": "dosha.statement.d5cb5b20396d8427",
+      "source": "Long-term planning helps reduce Rahu-Ketu volatility.",
+      "text": "Long-term planning helps reduce Rahu-Ketu volatility."
+    },
+    {
+      "key": "dosha.statement.0f859527a86c42e8",
+      "source": "Long-term planning is better than promises of sudden growth.",
+      "text": "Long-term planning is better than promises of sudden growth."
+    },
+    {
+      "key": "dosha.statement.0a119220df8c184c",
+      "source": "Mars can give strong ambition, courage, and ability to act under pressure.",
+      "text": "Mars can give strong ambition, courage, and ability to act under pressure."
+    },
+    {
+      "key": "dosha.statement.bf1eac3b4f54d14f",
+      "source": "Mental steadiness improves through structure and realistic expectations.",
+      "text": "Mental steadiness improves through structure and realistic expectations."
+    },
+    {
+      "key": "dosha.statement.e5e51b855387d3c6",
+      "source": "Mood and confidence can fluctuate with environment.",
+      "text": "Mood and confidence can fluctuate with environment."
+    },
+    {
+      "key": "dosha.statement.69db5e9877367cb6",
+      "source": "Mood swings, sleep disturbance, or vivid dreams can appear when the Moon is activated.",
+      "text": "Mood swings, sleep disturbance, or vivid dreams can appear when the Moon is activated."
+    },
+    {
+      "key": "dosha.statement.5572e9b58e0faf2a",
+      "source": "Moon remedies and meditation help stabilize the mind.",
+      "text": "Moon remedies and meditation help stabilize the mind."
+    },
+    {
+      "key": "dosha.statement.8aee5c0f75f3a966",
+      "source": "Moon-strengthening practices help build emotional steadiness.",
+      "text": "Moon-strengthening practices help build emotional steadiness."
+    },
+    {
+      "key": "dosha.statement.86576920a09f44ae",
+      "source": "Offer water to the rising Sun with discipline and humility.",
+      "text": "Offer water to the rising Sun with discipline and humility."
+    },
+    {
+      "key": "dosha.statement.de02e337a55b855e",
+      "source": "Overwork can reduce natural radiance and confidence.",
+      "text": "Overwork can reduce natural radiance and confidence."
+    },
+    {
+      "key": "dosha.statement.2bd4eeeb12957232",
+      "source": "Patience becomes a key life lesson.",
+      "text": "Patience becomes a key life lesson."
+    },
+    {
+      "key": "dosha.statement.8e053b8296c3d2e3",
+      "source": "Perform ancestor remembrance, tarpan, or Pitru shanti with proper guidance.",
+      "text": "Perform ancestor remembrance, tarpan, or Pitru shanti with proper guidance."
+    },
+    {
+      "key": "dosha.statement.517ab1efb465512f",
+      "source": "Perform Rahu-Ketu shanti or Navagraha shanti with a qualified priest.",
+      "text": "Perform Rahu-Ketu shanti or Navagraha shanti with a qualified priest."
+    },
+    {
+      "key": "dosha.statement.f138a87b7fd28831",
+      "source": "Practice moon-strengthening routines such as meditation, water offerings, and disciplined sleep.",
+      "text": "Practice moon-strengthening routines such as meditation, water offerings, and disciplined sleep."
+    },
+    {
+      "key": "dosha.statement.2a2b81f7a02cea28",
+      "source": "Progress improves through qualified mentors and disciplined study.",
+      "text": "Progress improves through qualified mentors and disciplined study."
+    },
+    {
+      "key": "dosha.statement.4ca6469b413c288d",
+      "source": "Progress may come after delays, reversals, or unusual turns.",
+      "text": "Progress may come after delays, reversals, or unusual turns."
+    },
+    {
+      "key": "dosha.statement.8aa87a622decbc35",
+      "source": "Rahu-Ketu remedies and mantra practice may bring steadiness.",
+      "text": "Rahu-Ketu remedies and mantra practice may bring steadiness."
+    },
+    {
+      "key": "dosha.statement.b14de156e4ff23ae",
+      "source": "Recite Aditya Hridayam or Surya mantra on Sundays.",
+      "text": "Recite Aditya Hridayam or Surya mantra on Sundays."
+    },
+    {
+      "key": "dosha.statement.6b0e76a562c41a09",
+      "source": "Recite Guru mantra or Vishnu Sahasranama on Thursdays.",
+      "text": "Recite Guru mantra or Vishnu Sahasranama on Thursdays."
+    },
+    {
+      "key": "dosha.statement.da6b1a41d519cd4b",
+      "source": "Recognition can be delayed despite effort, especially during Rahu or Ketu periods.",
+      "text": "Recognition can be delayed despite effort, especially during Rahu or Ketu periods."
+    },
+    {
+      "key": "dosha.statement.e77b4a4176d361fa",
+      "source": "Recognition can improve once focus and direction become stable.",
+      "text": "Recognition can improve once focus and direction become stable."
+    },
+    {
+      "key": "dosha.statement.1097a247996dc4fd",
+      "source": "Regular prayer and service can soften harsh Mars expression.",
+      "text": "Regular prayer and service can soften harsh Mars expression."
+    },
+    {
+      "key": "dosha.statement.ec2586f012aaad68",
+      "source": "Regular routine and sunlight discipline support steadiness.",
+      "text": "Regular routine and sunlight discipline support steadiness."
+    },
+    {
+      "key": "dosha.statement.9cbb9c30d0fe3404",
+      "source": "Relationship with father or paternal elders can require maturity and forgiveness.",
+      "text": "Relationship with father or paternal elders can require maturity and forgiveness."
+    },
+    {
+      "key": "dosha.statement.a2ccfd8b082beb54",
+      "source": "Relationships can feel karmic, intense, or transformative.",
+      "text": "Relationships can feel karmic, intense, or transformative."
+    },
+    {
+      "key": "dosha.statement.3d3376d30b5cd369",
+      "source": "Respect and serve genuine teachers, elders, and spiritual guides.",
+      "text": "Respect and serve genuine teachers, elders, and spiritual guides."
+    },
+    {
+      "key": "dosha.statement.be74824875e890ae",
+      "source": "Respecting wisdom traditions without blind faith brings balance.",
+      "text": "Respecting wisdom traditions without blind faith brings balance."
+    },
+    {
+      "key": "dosha.statement.f51df2dd17fe12c7",
+      "source": "Saturday discipline can bring calm and endurance.",
+      "text": "Saturday discipline can bring calm and endurance."
+    },
+    {
+      "key": "dosha.statement.6b9edb7417ba10df",
+      "source": "Savings habits can become inconsistent without a clear plan.",
+      "text": "Savings habits can become inconsistent without a clear plan."
+    },
+    {
+      "key": "dosha.statement.99f4096a1ff31079",
+      "source": "Savings may fluctuate due to pressure on income or family resources.",
+      "text": "Savings may fluctuate due to pressure on income or family resources."
+    },
+    {
+      "key": "dosha.statement.f23f951c564250c8",
+      "source": "Serve parents, elders, and needy people with sincerity.",
+      "text": "Serve parents, elders, and needy people with sincerity."
+    },
+    {
+      "key": "dosha.statement.ea1adcda2780d476",
+      "source": "Service connected with food, water, or care-giving supports emotional healing.",
+      "text": "Service connected with food, water, or care-giving supports emotional healing."
+    },
+    {
+      "key": "dosha.statement.00c6f50c8c0a3cb2",
+      "source": "Service to fatherly figures, teachers, or elders can be beneficial.",
+      "text": "Service to fatherly figures, teachers, or elders can be beneficial."
+    },
+    {
+      "key": "dosha.statement.832f0ac6172b3c55",
+      "source": "Service to the poor, elderly, workers, and disadvantaged people reduces harshness.",
+      "text": "Service to the poor, elderly, workers, and disadvantaged people reduces harshness."
+    },
+    {
+      "key": "dosha.statement.555e87de40562cc1",
+      "source": "Service, charity, and disciplined routines reduce karmic pressure.",
+      "text": "Service, charity, and disciplined routines reduce karmic pressure."
+    },
+    {
+      "key": "dosha.statement.3ede46fb66c547e1",
+      "source": "Shortcuts or exaggerated promises should be avoided.",
+      "text": "Shortcuts or exaggerated promises should be avoided."
+    },
+    {
+      "key": "dosha.statement.1497aeee37498bff",
+      "source": "Sleep disorders or psychosomatic complaints can arise under emotional pressure.",
+      "text": "Sleep disorders or psychosomatic complaints can arise under emotional pressure."
+    },
+    {
+      "key": "dosha.statement.e34d572225da18ba",
+      "source": "Speculative decisions based on hype or overconfidence can create risk.",
+      "text": "Speculative decisions based on hype or overconfidence can create risk."
+    },
+    {
+      "key": "dosha.statement.c38494715c8b9fcd",
+      "source": "Speculative decisions should be handled carefully.",
+      "text": "Speculative decisions should be handled carefully."
+    },
+    {
+      "key": "dosha.statement.b45cc85e65dd69fc",
+      "source": "Speculative or unclear financial opportunities should be reviewed carefully.",
+      "text": "Speculative or unclear financial opportunities should be reviewed carefully."
+    },
+    {
+      "key": "dosha.statement.03a3efb878230fd7",
+      "source": "Speech, values, and money habits may need conscious correction.",
+      "text": "Speech, values, and money habits may need conscious correction."
+    },
+    {
+      "key": "dosha.statement.8193a20e5464deeb",
+      "source": "Spend time near water and practice calming daily routines.",
+      "text": "Spend time near water and practice calming daily routines."
+    },
+    {
+      "key": "dosha.statement.6274f790af9e94fb",
+      "source": "Stability improves through simple budgeting and repeated habits.",
+      "text": "Stability improves through simple budgeting and repeated habits."
+    },
+    {
+      "key": "dosha.statement.6dfb8cbedeb34da3",
+      "source": "Stable income grows through practical planning rather than shortcuts.",
+      "text": "Stable income grows through practical planning rather than shortcuts."
+    },
+    {
+      "key": "dosha.statement.792e52b1e524fe5a",
+      "source": "Strengthen disciplined service, charity, and spiritual practice during Rahu/Ketu periods.",
+      "text": "Strengthen disciplined service, charity, and spiritual practice during Rahu/Ketu periods."
+    },
+    {
+      "key": "dosha.statement.f5505db0c85e482d",
+      "source": "Strengthen Moon through Monday prayer, meditation, and disciplined sleep.",
+      "text": "Strengthen Moon through Monday prayer, meditation, and disciplined sleep."
+    },
+    {
+      "key": "dosha.statement.b5845058fe4f7565",
+      "source": "Stress-related issues, headaches, or migraines may need attention.",
+      "text": "Stress-related issues, headaches, or migraines may need attention."
+    },
+    {
+      "key": "dosha.statement.50f140b799e497e6",
+      "source": "Stress, heat, inflammation, or accident-prone tendencies may need attention.",
+      "text": "Stress, heat, inflammation, or accident-prone tendencies may need attention."
+    },
+    {
+      "key": "dosha.statement.bbbd6867262373ac",
+      "source": "Success often improves after mental maturity and stable direction develop.",
+      "text": "Success often improves after mental maturity and stable direction develop."
+    },
+    {
+      "key": "dosha.statement.d023edfaa697a06e",
+      "source": "Sudden expenses or unstable gains can appear during difficult periods.",
+      "text": "Sudden expenses or unstable gains can appear during difficult periods."
+    },
+    {
+      "key": "dosha.statement.839880ba21ef4fc6",
+      "source": "Sun-related discipline supports humility and clarity.",
+      "text": "Sun-related discipline supports humility and clarity."
+    },
+    {
+      "key": "dosha.statement.1e758882ca573944",
+      "source": "Support from family or close friends may feel inconsistent.",
+      "text": "Support from family or close friends may feel inconsistent."
+    },
+    {
+      "key": "dosha.statement.10e9da42d95f4143",
+      "source": "The native may attract unusual teachers, guides, or advisors.",
+      "text": "The native may attract unusual teachers, guides, or advisors."
+    },
+    {
+      "key": "dosha.statement.4eda34deb7e01d54",
+      "source": "The native may feel emotionally unsupported even when people are present.",
+      "text": "The native may feel emotionally unsupported even when people are present."
+    },
+    {
+      "key": "dosha.statement.1ebb1ab4edb3fc78",
+      "source": "The native may feel heaviness, loneliness, fear, or delayed emotional ease.",
+      "text": "The native may feel heaviness, loneliness, fear, or delayed emotional ease."
+    },
+    {
+      "key": "dosha.statement.d7bbeb946466a2f4",
+      "source": "The native may feel inner pressure, restlessness, or repeated mental loops.",
+      "text": "The native may feel inner pressure, restlessness, or repeated mental loops."
+    },
+    {
+      "key": "dosha.statement.00a973a63b68023d",
+      "source": "The native may feel unresolved responsibility toward family or ancestors.",
+      "text": "The native may feel unresolved responsibility toward family or ancestors."
+    },
+    {
+      "key": "dosha.statement.75ffefe3aaa2e7fe",
+      "source": "The native may find it difficult to maintain mental peace during stressful periods.",
+      "text": "The native may find it difficult to maintain mental peace during stressful periods."
+    },
+    {
+      "key": "dosha.statement.c615b28de4c4ee91",
+      "source": "The native may prefer independence but still need emotional reassurance.",
+      "text": "The native may prefer independence but still need emotional reassurance."
+    },
+    {
+      "key": "dosha.statement.09ab822f7af20718",
+      "source": "The native may struggle to trust teachers or traditional guidance.",
+      "text": "The native may struggle to trust teachers or traditional guidance."
+    },
+    {
+      "key": "dosha.statement.c19c1ae3eb107ecd",
+      "source": "The placement can create deep spiritual inquiry after confusion.",
+      "text": "The placement can create deep spiritual inquiry after confusion."
+    },
+    {
+      "key": "dosha.statement.64acd458753a0e64",
+      "source": "The relationship with mother or maternal figures may feel emotionally fluctuating.",
+      "text": "The relationship with mother or maternal figures may feel emotionally fluctuating."
+    },
+    {
+      "key": "dosha.statement.2595637cea1cfdbd",
+      "source": "This dosha can push the native toward deeper self-study and detachment.",
+      "text": "This dosha can push the native toward deeper self-study and detachment."
+    },
+    {
+      "key": "dosha.statement.a4bf07e6d17136bd",
+      "source": "This placement can increase interest in meditation, mantra, and inner healing.",
+      "text": "This placement can increase interest in meditation, mantra, and inner healing."
+    },
+    {
+      "key": "dosha.statement.6cf2af6d32bae241",
+      "source": "Trust and expectations may need conscious management.",
+      "text": "Trust and expectations may need conscious management."
+    },
+    {
+      "key": "dosha.statement.46775e8e56eb090d",
+      "source": "Trust issues, emotional dependency, or emotional detachment may appear in close bonds.",
+      "text": "Trust issues, emotional dependency, or emotional detachment may appear in close bonds."
+    },
+    {
+      "key": "dosha.statement.3c1006c759666b4d",
+      "source": "Truthfulness and charity strengthen Jupiter's higher expression.",
+      "text": "Truthfulness and charity strengthen Jupiter's higher expression."
+    },
+    {
+      "key": "dosha.statement.830209fb09863db3",
+      "source": "Tuesday-based worship routines may support emotional balance.",
+      "text": "Tuesday-based worship routines may support emotional balance."
+    },
+    {
+      "key": "dosha.statement.a7524c1625164aa0",
+      "source": "Unconventional fields, research, technology, or hidden domains may attract the native.",
+      "text": "Unconventional fields, research, technology, or hidden domains may attract the native."
+    },
+    {
+      "key": "dosha.statement.900386551b2e064e",
+      "source": "Unexpected gains and losses may appear during Rahu or Ketu periods.",
+      "text": "Unexpected gains and losses may appear during Rahu or Ketu periods."
+    },
+    {
+      "key": "dosha.statement.28841a28443509eb",
+      "source": "Vitality, eyes, headaches, or heat-related stress may need attention.",
+      "text": "Vitality, eyes, headaches, or heat-related stress may need attention."
+    },
+    {
+      "key": "dosha.statement.e1e6bd67f49babba",
+      "source": "Wisdom matures when curiosity is balanced with humility.",
+      "text": "Wisdom matures when curiosity is balanced with humility."
+    },
+    {
+      "key": "dosha.statement.620984fc18785614",
+      "source": "Worship Lord Shiva and recite Mahamrityunjaya mantra.",
+      "text": "Worship Lord Shiva and recite Mahamrityunjaya mantra."
+    },
+    {
+      "key": "dosha.statement.9afabc45e81d7f28",
+      "source": "Worship of Lord Shiva and disciplined Monday observances may support peace of mind.",
+      "text": "Worship of Lord Shiva and disciplined Monday observances may support peace of mind."
+    },
+    {
+      "key": "report.transit.hint",
+      "source": "{planet} is transiting your {house} house{activation}, bringing focus to {focus}{dasha}.",
+      "text": "{planet} is transiting your {house} house{activation}, bringing focus to {focus}{dasha}."
+    },
+    {
+      "key": "report.transit.activation",
+      "source": " activating natal {planets}",
+      "text": " activating natal {planets}"
+    },
+    {
+      "key": "report.transit.dasha_link",
+      "source": " with an active Dasha link",
+      "text": " with an active Dasha link"
+    },
+    {
+      "key": "transit.focus.1",
+      "source": "Self, vitality and direction",
+      "text": "Self, vitality and direction"
+    },
+    {
+      "key": "transit.focus.2",
+      "source": "Money, family and speech",
+      "text": "Money, family and speech"
+    },
+    {
+      "key": "transit.focus.3",
+      "source": "Communication, courage and effort",
+      "text": "Communication, courage and effort"
+    },
+    {
+      "key": "transit.focus.4",
+      "source": "Home, peace and emotional base",
+      "text": "Home, peace and emotional base"
+    },
+    {
+      "key": "transit.focus.5",
+      "source": "Learning, creativity and children",
+      "text": "Learning, creativity and children"
+    },
+    {
+      "key": "transit.focus.6",
+      "source": "Work, health and problem solving",
+      "text": "Work, health and problem solving"
+    },
+    {
+      "key": "transit.focus.7",
+      "source": "Partnerships and agreements",
+      "text": "Partnerships and agreements"
+    },
+    {
+      "key": "transit.focus.8",
+      "source": "Transformation, research and shared matters",
+      "text": "Transformation, research and shared matters"
+    },
+    {
+      "key": "transit.focus.9",
+      "source": "Fortune, dharma and guidance",
+      "text": "Fortune, dharma and guidance"
+    },
+    {
+      "key": "transit.focus.10",
+      "source": "Career, karma and public role",
+      "text": "Career, karma and public role"
+    },
+    {
+      "key": "transit.focus.11",
+      "source": "Gains, networks and ambitions",
+      "text": "Gains, networks and ambitions"
+    },
+    {
+      "key": "transit.focus.12",
+      "source": "Rest, expenses and spiritual release",
+      "text": "Rest, expenses and spiritual release"
+    },
+    {
+      "key": "strength.method_note",
+      "source": "Shadbala uses six-fold strength in virupas from dignity, direction, time, motion, natural force and aspects. Ashtakavarga house points remain estimated from house scores.",
+      "text": "Shadbala uses six-fold strength in virupas from dignity, direction, time, motion, natural force and aspects. Ashtakavarga house points remain estimated from house scores."
+    },
+    {
+      "key": "strength.planet_interpretation",
+      "source": "{planet} {delivery} from house {house}{conditions}; Drik Bala is {drik}.",
+      "text": "{planet} {delivery} from house {house}{conditions}; Drik Bala is {drik}."
+    },
+    {
+      "key": "strength.delivery.very_strong",
+      "source": "can deliver results strongly",
+      "text": "can deliver results strongly"
+    },
+    {
+      "key": "strength.delivery.supportive",
+      "source": "can deliver results with good support",
+      "text": "can deliver results with good support"
+    },
+    {
+      "key": "strength.delivery.mixed",
+      "source": "delivers mixed but workable results",
+      "text": "delivers mixed but workable results"
+    },
+    {
+      "key": "strength.delivery.care",
+      "source": "needs care before depending on its results",
+      "text": "needs care before depending on its results"
+    },
+    {
+      "key": "strength.delivery.caution",
+      "source": "is sensitive and should be judged with caution",
+      "text": "is sensitive and should be judged with caution"
+    },
+    {
+      "key": "strength.conditions.combust",
+      "source": " with combustion",
+      "text": " with combustion"
+    },
+    {
+      "key": "strength.conditions.retrograde",
+      "source": " with retrograde motion",
+      "text": " with retrograde motion"
+    },
+    {
+      "key": "strength.conditions.both",
+      "source": " with combustion and retrograde motion",
+      "text": " with combustion and retrograde motion"
+    },
+    {
+      "key": "strength.shadbala_interpretation",
+      "source": "{planet} holds {percent}% of required Shadbala ({total}/{required} virupas) from house {house}.",
+      "text": "{planet} holds {percent}% of required Shadbala ({total}/{required} virupas) from house {house}."
+    },
+    {
+      "key": "strength.transit.very",
+      "source": "Very supportive for transits activating {house}.",
+      "text": "Very supportive for transits activating {house}."
+    },
+    {
+      "key": "strength.transit.supportive",
+      "source": "Generally supportive for {house} results.",
+      "text": "Generally supportive for {house} results."
+    },
+    {
+      "key": "strength.transit.mixed",
+      "source": "Usable with mixed outcomes for {house}.",
+      "text": "Usable with mixed outcomes for {house}."
+    },
+    {
+      "key": "strength.transit.patience",
+      "source": "Requires patience when {house} is activated.",
+      "text": "Requires patience when {house} is activated."
+    },
+    {
+      "key": "strength.transit.caution",
+      "source": "Sensitive for transits; avoid over-reliance on {house} timing.",
+      "text": "Sensitive for transits; avoid over-reliance on {house} timing."
+    },
+    {
+      "key": "strength.status.supported",
+      "source": "Supported",
+      "text": "Supported"
+    },
+    {
+      "key": "strength.status.pressured",
+      "source": "Pressured",
+      "text": "Pressured"
+    },
+    {
+      "key": "strength.status.neutral",
+      "source": "Neutral",
+      "text": "Neutral"
+    },
+    {
+      "key": "strength.status.mixed",
+      "source": "Mixed",
+      "text": "Mixed"
+    },
+    {
+      "key": "strength.level.very_strong",
+      "source": "Very Strong",
+      "text": "Very Strong"
+    },
+    {
+      "key": "strength.level.strong",
+      "source": "Strong",
+      "text": "Strong"
+    },
+    {
+      "key": "strength.level.moderate",
+      "source": "Moderate",
+      "text": "Moderate"
+    },
+    {
+      "key": "strength.level.weak",
+      "source": "Weak",
+      "text": "Weak"
+    },
+    {
+      "key": "strength.level.very_weak",
+      "source": "Very Weak",
+      "text": "Very Weak"
+    },
+    {
+      "key": "strength.kala.combust",
+      "source": "Combust pressure",
+      "text": "Combust pressure"
+    },
+    {
+      "key": "strength.kala.unafflicted",
+      "source": "Unafflicted by combustion",
+      "text": "Unafflicted by combustion"
+    },
+    {
+      "key": "strength.cheshta.retrograde",
+      "source": "Retrograde emphasis",
+      "text": "Retrograde emphasis"
+    },
+    {
+      "key": "strength.cheshta.direct",
+      "source": "Direct motion",
+      "text": "Direct motion"
+    },
+    {
+      "key": "remedy.reason",
+      "source": "{gemstone} is selected because {planet} has the strongest overall remedy suitability after checking Lagna, Chandra Rashi, dasha, strength, and caution factors.",
+      "text": "{gemstone} is selected because {planet} has the strongest overall remedy suitability after checking Lagna, Chandra Rashi, dasha, strength, and caution factors."
+    },
+    {
+      "key": "remedy.summary.none",
+      "source": "No gemstone is strongly recommended from the current first-pass remedy analysis; use yantra, daan, japa, or expert review before wearing gemstones.",
+      "text": "No gemstone is strongly recommended from the current first-pass remedy analysis; use yantra, daan, japa, or expert review before wearing gemstones."
+    },
+    {
+      "key": "remedy.summary.no_candidate",
+      "source": "No gemstone passed the suitability and safety checks with the available chart evidence.",
+      "text": "No gemstone passed the suitability and safety checks with the available chart evidence."
+    },
+    {
+      "key": "remedy.summary.primary",
+      "source": "Primary remedy recommendation is {gemstone} for {planet}.",
+      "text": "Primary remedy recommendation is {gemstone} for {planet}."
+    },
+    {
+      "key": "remedy.summary.alternative",
+      "source": " Alternative consideration is {gemstone} for {planet}.",
+      "text": " Alternative consideration is {gemstone} for {planet}."
+    },
+    {
+      "key": "remedy.no_candidate_reason",
+      "source": "No candidate met the minimum recommendation score after the safety checks. Consider non-gem practices or ask a qualified astrologer to review the chart.",
+      "text": "No candidate met the minimum recommendation score after the safety checks. Consider non-gem practices or ask a qualified astrologer to review the chart."
+    },
+    {
+      "key": "sudarshan.wheel.lagna.name",
+      "source": "Lagna Chakra",
+      "text": "Lagna Chakra"
+    },
+    {
+      "key": "sudarshan.wheel.chandra.name",
+      "source": "Chandra Chakra",
+      "text": "Chandra Chakra"
+    },
+    {
+      "key": "sudarshan.wheel.surya.name",
+      "source": "Surya Chakra",
+      "text": "Surya Chakra"
+    },
+    {
+      "key": "sudarshan.wheel.lagna.focus",
+      "source": "Body, life direction and visible events",
+      "text": "Body, life direction and visible events"
+    },
+    {
+      "key": "sudarshan.wheel.chandra.focus",
+      "source": "Mind, emotions, public experience and timing sensitivity",
+      "text": "Mind, emotions, public experience and timing sensitivity"
+    },
+    {
+      "key": "sudarshan.wheel.surya.focus",
+      "source": "Soul purpose, authority, vitality and father/government themes",
+      "text": "Soul purpose, authority, vitality and father/government themes"
+    },
+    {
+      "key": "sudarshan.purpose",
+      "source": "Sudarshan Chakra combines Lagna, Moon and Sun reference charts to confirm whether a life area is supported repeatedly from body, mind and soul perspectives.",
+      "text": "Sudarshan Chakra combines Lagna, Moon and Sun reference charts to confirm whether a life area is supported repeatedly from body, mind and soul perspectives."
+    },
+    {
+      "key": "sudarshan.usage",
+      "source": "Use it as a confirmation layer after the main Rashi chart. Repeated emphasis across Lagna, Chandra and Surya houses makes a prediction stronger; conflict between the three makes the result mixed and timing-dependent.",
+      "text": "Use it as a confirmation layer after the main Rashi chart. Repeated emphasis across Lagna, Chandra and Surya houses makes a prediction stronger; conflict between the three makes the result mixed and timing-dependent."
+    },
+    {
+      "key": "sudarshan.calculation_method",
+      "source": "The same planetary longitudes are kept. Houses are recalculated three times: from the Ascendant sign, from the Moon sign and from the Sun sign. Planet clusters, aspects and repeated house activation are then summarized.",
+      "text": "The same planetary longitudes are kept. Houses are recalculated three times: from the Ascendant sign, from the Moon sign and from the Sun sign. Planet clusters, aspects and repeated house activation are then summarized."
+    },
+    {
+      "key": "sudarshan.area.kendra",
+      "source": "Kendra Support",
+      "text": "Kendra Support"
+    },
+    {
+      "key": "sudarshan.area.trikona",
+      "source": "Trikona Fortune",
+      "text": "Trikona Fortune"
+    },
+    {
+      "key": "sudarshan.area.upachaya",
+      "source": "Upachaya Growth",
+      "text": "Upachaya Growth"
+    },
+    {
+      "key": "sudarshan.area.dusthana",
+      "source": "Dusthana Pressure",
+      "text": "Dusthana Pressure"
+    },
+    {
+      "key": "sudarshan.area.planet_condition",
+      "source": "Planet Condition",
+      "text": "Planet Condition"
+    },
+    {
+      "key": "sudarshan.prediction.kendra",
+      "source": "Core stability, relationships, home and career are reinforced when Kendra houses repeat.",
+      "text": "Core stability, relationships, home and career are reinforced when Kendra houses repeat."
+    },
+    {
+      "key": "sudarshan.prediction.trikona",
+      "source": "Dharma, intelligence, grace and long-term opportunity improve when Trikona houses repeat.",
+      "text": "Dharma, intelligence, grace and long-term opportunity improve when Trikona houses repeat."
+    },
+    {
+      "key": "sudarshan.prediction.upachaya",
+      "source": "Effort, service, profession and gains grow stronger through persistence when Upachaya houses repeat.",
+      "text": "Effort, service, profession and gains grow stronger through persistence when Upachaya houses repeat."
+    },
+    {
+      "key": "sudarshan.prediction.dusthana",
+      "source": "Health, debts, sudden changes and expenses need careful handling when Dusthana houses repeat.",
+      "text": "Health, debts, sudden changes and expenses need careful handling when Dusthana houses repeat."
+    },
+    {
+      "key": "sudarshan.prediction.planet_support",
+      "source": "The Chakra has enough benefic support to convert repeated house emphasis into constructive outcomes.",
+      "text": "The Chakra has enough benefic support to convert repeated house emphasis into constructive outcomes."
+    },
+    {
+      "key": "sudarshan.prediction.planet_pressure",
+      "source": "The Chakra needs careful timing and remedies because repeated themes may arrive with pressure before results stabilize.",
+      "text": "The Chakra needs careful timing and remedies because repeated themes may arrive with pressure before results stabilize."
+    },
+    {
+      "key": "sudarshan.factor.benefic",
+      "source": "{count} natural benefic placements considered",
+      "text": "{count} natural benefic placements considered"
+    },
+    {
+      "key": "sudarshan.factor.challenging",
+      "source": "{count} malefic, shadow or combust placements considered",
+      "text": "{count} malefic, shadow or combust placements considered"
+    },
+    {
+      "key": "sudarshan.factor.house_placements",
+      "source": "{theme}: {count} combined placements",
+      "text": "{theme}: {count} combined placements"
+    },
+    {
+      "key": "sudarshan.tone.high_pressure",
+      "source": "High Pressure",
+      "text": "High Pressure"
+    },
+    {
+      "key": "sudarshan.tone.moderate_pressure",
+      "source": "Moderate Pressure",
+      "text": "Moderate Pressure"
+    },
+    {
+      "key": "sudarshan.tone.low_pressure",
+      "source": "Low Pressure",
+      "text": "Low Pressure"
+    },
+    {
+      "key": "sudarshan.tone.strong",
+      "source": "Strong",
+      "text": "Strong"
+    },
+    {
+      "key": "sudarshan.tone.moderate",
+      "source": "Moderate",
+      "text": "Moderate"
+    },
+    {
+      "key": "sudarshan.tone.low",
+      "source": "Low",
+      "text": "Low"
+    },
+    {
+      "key": "sudarshan.tone.supportive",
+      "source": "Supportive",
+      "text": "Supportive"
+    },
+    {
+      "key": "sudarshan.tone.mixed",
+      "source": "Mixed",
+      "text": "Mixed"
+    },
+    {
+      "key": "sudarshan.confidence.high",
+      "source": "high confidence",
+      "text": "high confidence"
+    },
+    {
+      "key": "sudarshan.confidence.moderate",
+      "source": "moderate confidence",
+      "text": "moderate confidence"
+    },
+    {
+      "key": "sudarshan.prediction.no_cluster",
+      "source": "No direct planet cluster is present for {theme}; judge this area mainly through lordship and aspects.",
+      "text": "No direct planet cluster is present for {theme}; judge this area mainly through lordship and aspects."
+    },
+    {
+      "key": "sudarshan.prediction.house",
+      "source": "{theme} is activated with {confidence} because {total} combined planet placements appear across {references} reference chart(s).",
+      "text": "{theme} is activated with {confidence} because {total} combined planet placements appear across {references} reference chart(s)."
+    },
+    {
+      "key": "sudarshan.prediction.empty",
+      "source": "Sudarshan Chakra is available, but no concentrated house emphasis was found.",
+      "text": "Sudarshan Chakra is available, but no concentrated house emphasis was found."
+    },
+    {
+      "key": "sudarshan.prediction.overall",
+      "source": "{area} is the leading pattern. The {house} house ({theme}) receives the clearest repeated emphasis, so predictions connected to this area carry higher confidence.",
+      "text": "{area} is the leading pattern. The {house} house ({theme}) receives the clearest repeated emphasis, so predictions connected to this area carry higher confidence."
+    },
+    {
+      "key": "sudarshan.theme.1",
+      "source": "Self, vitality and personality",
+      "text": "Self, vitality and personality"
+    },
+    {
+      "key": "sudarshan.theme.2",
+      "source": "Wealth, family and speech",
+      "text": "Wealth, family and speech"
+    },
+    {
+      "key": "sudarshan.theme.3",
+      "source": "Courage, communication and siblings",
+      "text": "Courage, communication and siblings"
+    },
+    {
+      "key": "sudarshan.theme.4",
+      "source": "Home, mother and inner peace",
+      "text": "Home, mother and inner peace"
+    },
+    {
+      "key": "sudarshan.theme.5",
+      "source": "Education, creativity and children",
+      "text": "Education, creativity and children"
+    },
+    {
+      "key": "sudarshan.theme.6",
+      "source": "Health, debts and competition",
+      "text": "Health, debts and competition"
+    },
+    {
+      "key": "sudarshan.theme.7",
+      "source": "Marriage, partnership and agreements",
+      "text": "Marriage, partnership and agreements"
+    },
+    {
+      "key": "sudarshan.theme.8",
+      "source": "Longevity, transformation and hidden matters",
+      "text": "Longevity, transformation and hidden matters"
+    },
+    {
+      "key": "sudarshan.theme.9",
+      "source": "Fortune, dharma and guidance",
+      "text": "Fortune, dharma and guidance"
+    },
+    {
+      "key": "sudarshan.theme.10",
+      "source": "Career, karma and status",
+      "text": "Career, karma and status"
+    },
+    {
+      "key": "sudarshan.theme.11",
+      "source": "Gains, networks and fulfillment",
+      "text": "Gains, networks and fulfillment"
+    },
+    {
+      "key": "sudarshan.theme.12",
+      "source": "Expenses, sleep and spiritual release",
+      "text": "Expenses, sleep and spiritual release"
+    },
+    {
+      "key": "sudarshan.title",
+      "source": "Sudarshan Chakra",
+      "text": "Sudarshan Chakra"
+    },
+    {
+      "key": "dosha.severity.high",
+      "source": "High",
+      "text": "High"
+    },
+    {
+      "key": "dosha.severity.medium",
+      "source": "Medium",
+      "text": "Medium"
+    },
+    {
+      "key": "dosha.severity.low",
+      "source": "Low",
+      "text": "Low"
+    },
+    {
+      "key": "pdf.ui.73d4950592b5c21e",
+      "source": "HoraLife Kundali Report",
+      "text": "HoraLife Kundali Report"
+    },
+    {
+      "key": "pdf.ui.e7b940bfd9dcd09e",
+      "source": "HoraLife Mobile Friendly Kundali Report",
+      "text": "HoraLife Mobile Friendly Kundali Report"
+    },
+    {
+      "key": "pdf.ui.aa79d60e8edfe99f",
+      "source": "Personal Vedic Astrology Advisory Report",
+      "text": "Personal Vedic Astrology Advisory Report"
+    },
+    {
+      "key": "pdf.ui.58946e7eeffc16b7",
+      "source": "Confidential - print copy",
+      "text": "Confidential - print copy"
+    },
+    {
+      "key": "pdf.ui.3bca3f8d712ef233",
+      "source": "Confidential advisory report",
+      "text": "Confidential advisory report"
+    },
+    {
+      "key": "pdf.ui.7ed1ec0d108057a0",
+      "source": "Confidential - generated by HoraLife",
+      "text": "Confidential - generated by HoraLife"
+    },
+    {
+      "key": "pdf.ui.c43df3b9bb8bdc51",
+      "source": "Generated by HoraLife",
+      "text": "Generated by HoraLife"
+    },
+    {
+      "key": "pdf.ui.34e5f43f8f9205bf",
+      "source": "Precision Vedic Astrology",
+      "text": "Precision Vedic Astrology"
+    },
+    {
+      "key": "pdf.ui.5d0e8072a40384e7",
+      "source": "Prepared for",
+      "text": "Prepared for"
+    },
+    {
+      "key": "pdf.ui.1bb8ca64720e8e80",
+      "source": "Prepared by",
+      "text": "Prepared by"
+    },
+    {
+      "key": "pdf.ui.3359cd48a5ea4664",
+      "source": "Jyotishi & Vastu Consultant",
+      "text": "Jyotishi & Vastu Consultant"
+    },
+    {
+      "key": "pdf.ui.ba44dfa31900a965",
+      "source": "Explainable Vedic Astrology",
+      "text": "Explainable Vedic Astrology"
+    },
+    {
+      "key": "pdf.ui.22a03ba760c798f6",
+      "source": "Mobile friendly theme",
+      "text": "Mobile friendly theme"
+    },
+    {
+      "key": "pdf.ui.d471f7cb302df182",
+      "source": "Black & white print format",
+      "text": "Black & white print format"
+    },
+    {
+      "key": "pdf.ui.d982982e5085bc37",
+      "source": "Desktop color theme",
+      "text": "Desktop color theme"
+    },
+    {
+      "key": "pdf.ui.5f1a2542e4e4ca5e",
+      "source": "Upcoming",
+      "text": "Upcoming"
+    },
+    {
+      "key": "pdf.ui.117c132e939b9f65",
+      "source": "Coordinates",
+      "text": "Coordinates"
+    },
+    {
+      "key": "pdf.ui.f762da05f4d47af5",
+      "source": "Surname",
+      "text": "Surname"
+    },
+    {
+      "key": "pdf.ui.bcc1fbae6cef9aa2",
+      "source": "Father",
+      "text": "Father"
+    },
+    {
+      "key": "pdf.ui.86605cac7f064686",
+      "source": "Mother",
+      "text": "Mother"
+    },
+    {
+      "key": "pdf.ui.6eb104f128e74aef",
+      "source": "Gotra",
+      "text": "Gotra"
+    },
+    {
+      "key": "pdf.ui.7bc1f671c1e79070",
+      "source": "Born on",
+      "text": "Born on"
+    },
+    {
+      "key": "pdf.ui.827ec8d9f99d0521",
+      "source": "Generated",
+      "text": "Generated"
+    },
+    {
+      "key": "pdf.ui.437aea62a5bd6ad4",
+      "source": "Contents",
+      "text": "Contents"
+    },
+    {
+      "key": "pdf.ui.46b396c85919af7d",
+      "source": "At a glance",
+      "text": "At a glance"
+    },
+    {
+      "key": "pdf.ui.bb1c7be827a84f1f",
+      "source": "Your life now",
+      "text": "Your life now"
+    },
+    {
+      "key": "pdf.ui.7900f4cea9f5c0ad",
+      "source": "Life chapters",
+      "text": "Life chapters"
+    },
+    {
+      "key": "pdf.ui.a23deb1620235155",
+      "source": "Life chapters could not be prepared from this chart.",
+      "text": "Life chapters could not be prepared from this chart."
+    },
+    {
+      "key": "pdf.ui.8bc31d9b60d6adee",
+      "source": "Next window:",
+      "text": "Next window:"
+    },
+    {
+      "key": "pdf.ui.67b0d81ee3aa7b4f",
+      "source": "Yogas",
+      "text": "Yogas"
+    },
+    {
+      "key": "pdf.ui.88aab973aa66ff35",
+      "source": "Doshas",
+      "text": "Doshas"
+    },
+    {
+      "key": "pdf.ui.a908dd1c19d31db8",
+      "source": "Panchang",
+      "text": "Panchang"
+    },
+    {
+      "key": "pdf.ui.b67e9a7132629649",
+      "source": "Rashi & Nakshatra Insights",
+      "text": "Rashi & Nakshatra Insights"
+    },
+    {
+      "key": "pdf.ui.45ca48b4ebfb98ac",
+      "source": "Kundali Charts",
+      "text": "Kundali Charts"
+    },
+    {
+      "key": "pdf.ui.ba556480e5c0dfcb",
+      "source": "Planet Positions & House Highlights",
+      "text": "Planet Positions & House Highlights"
+    },
+    {
+      "key": "pdf.ui.cd5957f865a03bf7",
+      "source": "Mahadasha & Antardasha",
+      "text": "Mahadasha & Antardasha"
+    },
+    {
+      "key": "pdf.ui.496068d35ff377fb",
+      "source": "Kundali Scores",
+      "text": "Kundali Scores"
+    },
+    {
+      "key": "pdf.ui.48581bb6afb49e70",
+      "source": "12 Bhava Score",
+      "text": "12 Bhava Score"
+    },
+    {
+      "key": "pdf.ui.bhava_details",
+      "source": "Bhava Details",
+      "text": "Bhava Details"
+    },
+    {
+      "key": "pdf.ui.5bee7d4a26a795cb",
+      "source": "Transit Insight",
+      "text": "Transit Insight"
+    },
+    {
+      "key": "pdf.ui.1db4fd9b394bbb59",
+      "source": "Strength Summary",
+      "text": "Strength Summary"
+    },
+    {
+      "key": "pdf.ui.9f23d6e052094153",
+      "source": "Shadbala",
+      "text": "Shadbala"
+    },
+    {
+      "key": "pdf.ui.3a10eee1d63a221b",
+      "source": "Ashtakavarga Support",
+      "text": "Ashtakavarga Support"
+    },
+    {
+      "key": "pdf.ui.b7c65ba667935b5f",
+      "source": "Sudarshan Chakra",
+      "text": "Sudarshan Chakra"
+    },
+    {
+      "key": "pdf.ui.b99584d26477c24d",
+      "source": "Personality Profile",
+      "text": "Personality Profile"
+    },
+    {
+      "key": "pdf.ui.85b2f16e8d20e5f1",
+      "source": "Life Area Readings",
+      "text": "Life Area Readings"
+    },
+    {
+      "key": "pdf.ui.19192b0298a74b30",
+      "source": "Two-Year Outlook",
+      "text": "Two-Year Outlook"
+    },
+    {
+      "key": "pdf.ui.732863fa5c6125a2",
+      "source": "Career",
+      "text": "Career"
+    },
+    {
+      "key": "pdf.ui.51595db919140d6d",
+      "source": "Income",
+      "text": "Income"
+    },
+    {
+      "key": "pdf.ui.ed46218066a733ee",
+      "source": "Savings",
+      "text": "Savings"
+    },
+    {
+      "key": "pdf.ui.40040cb181f7f0ee",
+      "source": "Property",
+      "text": "Property"
+    },
+    {
+      "key": "pdf.ui.3ff5620b029427a0",
+      "source": "Study",
+      "text": "Study"
+    },
+    {
+      "key": "pdf.ui.826a439084631630",
+      "source": "Marriage",
+      "text": "Marriage"
+    },
+    {
+      "key": "pdf.ui.3583a358a585b13b",
+      "source": "Children",
+      "text": "Children"
+    },
+    {
+      "key": "pdf.ui.bd2d677b2ed4381b",
+      "source": "Family",
+      "text": "Family"
+    },
+    {
+      "key": "pdf.ui.33a4c26b8a711c86",
+      "source": "Vitality",
+      "text": "Vitality"
+    },
+    {
+      "key": "pdf.ui.e97ba691189f51ad",
+      "source": "Financial",
+      "text": "Financial"
+    },
+    {
+      "key": "pdf.ui.fedf039a30b8e8d3",
+      "source": "Financial and Social",
+      "text": "Financial and Social"
+    },
+    {
+      "key": "pdf.ui.c317cf98401bc7ed",
+      "source": "Career and Enterprise",
+      "text": "Career and Enterprise"
+    },
+    {
+      "key": "pdf.ui.041cfaee729a6fdb",
+      "source": "Career and Reputation",
+      "text": "Career and Reputation"
+    },
+    {
+      "key": "pdf.ui.e9de0a587cf6e894",
+      "source": "Family and Stability",
+      "text": "Family and Stability"
+    },
+    {
+      "key": "pdf.ui.c5cc565ed7627a99",
+      "source": "Learning and Character",
+      "text": "Learning and Character"
+    },
+    {
+      "key": "pdf.ui.f7a1a06f281c6664",
+      "source": "Protected Areas",
+      "text": "Protected Areas"
+    },
+    {
+      "key": "pdf.ui.62f27c57e1068310",
+      "source": "Pressure Areas",
+      "text": "Pressure Areas"
+    },
+    {
+      "key": "pdf.ui.d047794f0a549145",
+      "source": "Relationships and Support",
+      "text": "Relationships and Support"
+    },
+    {
+      "key": "pdf.ui.85752a46aa46dc5e",
+      "source": "Relationships",
+      "text": "Relationships"
+    },
+    {
+      "key": "pdf.ui.e255a33826c5ef10",
+      "source": "Domestic Life",
+      "text": "Domestic Life"
+    },
+    {
+      "key": "pdf.ui.6d27143fb1a4de9d",
+      "source": "Career & Drive",
+      "text": "Career & Drive"
+    },
+    {
+      "key": "pdf.ui.325c5e09103866bd",
+      "source": "Family & Domestic Life",
+      "text": "Family & Domestic Life"
+    },
+    {
+      "key": "pdf.ui.4914758ff958ebe6",
+      "source": "Relationship & Marriage",
+      "text": "Relationship & Marriage"
+    },
+    {
+      "key": "pdf.ui.c4ebc6d4a5832cd9",
+      "source": "High",
+      "text": "High"
+    },
+    {
+      "key": "pdf.ui.8e588cd187741f1c",
+      "source": "Medium",
+      "text": "Medium"
+    },
+    {
+      "key": "pdf.ui.f793de205ead5ac3",
+      "source": "Low",
+      "text": "Low"
+    },
+    {
+      "key": "pdf.ui.329d81722740efdd",
+      "source": "Mild",
+      "text": "Mild"
+    },
+    {
+      "key": "pdf.ui.92340695899bd2d8",
+      "source": "Active",
+      "text": "Active"
+    },
+    {
+      "key": "pdf.ui.c165800065d11429",
+      "source": "Supported",
+      "text": "Supported"
+    },
+    {
+      "key": "pdf.ui.f340b6d6edeff462",
+      "source": "Mixed",
+      "text": "Mixed"
+    },
+    {
+      "key": "pdf.ui.2ec9bd098f5ec0d8",
+      "source": "D1 Lagna Kundali",
+      "text": "D1 Lagna Kundali"
+    },
+    {
+      "key": "pdf.ui.20a6b95703c868ef",
+      "source": "Natal placements",
+      "text": "Natal placements"
+    },
+    {
+      "key": "pdf.ui.523a92a268a36257",
+      "source": "D9 Navamsa Kundali",
+      "text": "D9 Navamsa Kundali"
+    },
+    {
+      "key": "pdf.ui.e320ee7c5fb82903",
+      "source": "Navamsa divisional chart",
+      "text": "Navamsa divisional chart"
+    },
+    {
+      "key": "pdf.ui.6bae0e7aeeee2344",
+      "source": "Gochar Kundali",
+      "text": "Gochar Kundali"
+    },
+    {
+      "key": "pdf.ui.6da86290c486946f",
+      "source": "Strongest theme",
+      "text": "Strongest theme"
+    },
+    {
+      "key": "pdf.ui.f630d44ebc7af5f2",
+      "source": "Needs care",
+      "text": "Needs care"
+    },
+    {
+      "key": "pdf.ui.96935483a39d1953",
+      "source": "Current period",
+      "text": "Current period"
+    },
+    {
+      "key": "pdf.ui.298a9207a732a11d",
+      "source": "Next step",
+      "text": "Next step"
+    },
+    {
+      "key": "pdf.ui.2854534405d74d61",
+      "source": "Strongest",
+      "text": "Strongest"
+    },
+    {
+      "key": "pdf.ui.2c64c030d4952080",
+      "source": "Sensitive",
+      "text": "Sensitive"
+    },
+    {
+      "key": "pdf.ui.89a6cfe9b782f530",
+      "source": "Ascendant",
+      "text": "Ascendant"
+    },
+    {
+      "key": "pdf.ui.84bdea84a8589322",
+      "source": "Moon Sign",
+      "text": "Moon Sign"
+    },
+    {
+      "key": "pdf.ui.87b328a682711380",
+      "source": "Sun Sign",
+      "text": "Sun Sign"
+    },
+    {
+      "key": "pdf.ui.8de63a47717238f9",
+      "source": "Nakshatra",
+      "text": "Nakshatra"
+    },
+    {
+      "key": "pdf.ui.15a8bdfc234e160c",
+      "source": "Tithi",
+      "text": "Tithi"
+    },
+    {
+      "key": "pdf.ui.b49d7e8de3c7f289",
+      "source": "Yoga",
+      "text": "Yoga"
+    },
+    {
+      "key": "pdf.ui.821a9eeb0a02ee7a",
+      "source": "Dasha",
+      "text": "Dasha"
+    },
+    {
+      "key": "pdf.ui.e0f27f7c6ce96df5",
+      "source": "Planet Positions",
+      "text": "Planet Positions"
+    },
+    {
+      "key": "pdf.ui.0ada882f8aece94d",
+      "source": "House Highlights",
+      "text": "House Highlights"
+    },
+    {
+      "key": "pdf.ui.b6e3957877afbac5",
+      "source": "Planet",
+      "text": "Planet"
+    },
+    {
+      "key": "pdf.ui.0c9618e9849a62c6",
+      "source": "Sign",
+      "text": "Sign"
+    },
+    {
+      "key": "pdf.ui.2526c620c18174be",
+      "source": "House",
+      "text": "House"
+    },
+    {
+      "key": "pdf.ui.719738a85289bde8",
+      "source": "Degree",
+      "text": "Degree"
+    },
+    {
+      "key": "pdf.ui.920e413c7d411b61",
+      "source": "Status",
+      "text": "Status"
+    },
+    {
+      "key": "pdf.ui.63ee3a1b965a7bd2",
+      "source": "Strength",
+      "text": "Strength"
+    },
+    {
+      "key": "pdf.ui.4b1b8aa3608a26da",
+      "source": "Owner",
+      "text": "Owner"
+    },
+    {
+      "key": "pdf.ui.dc2ea73e1e6b5dab",
+      "source": "Occupants",
+      "text": "Occupants"
+    },
+    {
+      "key": "pdf.ui.38e5a46cbc5ad328",
+      "source": "Score",
+      "text": "Score"
+    },
+    {
+      "key": "pdf.ui.904b154d06119ff0",
+      "source": "Mahadasha",
+      "text": "Mahadasha"
+    },
+    {
+      "key": "pdf.ui.7d3e70e5eab2935e",
+      "source": "Antardasha",
+      "text": "Antardasha"
+    },
+    {
+      "key": "pdf.ui.cf9c7aa24a26aac4",
+      "source": "When",
+      "text": "When"
+    },
+    {
+      "key": "pdf.ui.2a932f90172e99ea",
+      "source": "Insights",
+      "text": "Insights"
+    },
+    {
+      "key": "pdf.ui.1c6ac69f1e5db9c3",
+      "source": "Neutral",
+      "text": "Neutral"
+    },
+    {
+      "key": "pdf.ui.d1348a56a516b7d3",
+      "source": "Challenging",
+      "text": "Challenging"
+    },
+    {
+      "key": "pdf.ui.751e74470bf4938c",
+      "source": "Supportive",
+      "text": "Supportive"
+    },
+    {
+      "key": "pdf.ui.30a04fdcb6bb10b0",
+      "source": "Strong",
+      "text": "Strong"
+    },
+    {
+      "key": "pdf.ui.8fe9ee9bb159c291",
+      "source": "R Special",
+      "text": "R Special"
+    },
+    {
+      "key": "pdf.ui.f417398f04c73a44",
+      "source": "R Challenging",
+      "text": "R Challenging"
+    },
+    {
+      "key": "pdf.ui.e4bb9f1ece9af926",
+      "source": "Start",
+      "text": "Start"
+    },
+    {
+      "key": "pdf.ui.f4db1e48476f6075",
+      "source": "End",
+      "text": "End"
+    },
+    {
+      "key": "pdf.ui.9e6544eb78fd889f",
+      "source": "Rashi",
+      "text": "Rashi"
+    },
+    {
+      "key": "pdf.ui.ba0e4afa93400b80",
+      "source": "Symbol",
+      "text": "Symbol"
+    },
+    {
+      "key": "pdf.ui.b2eb0fa2b0167b6c",
+      "source": "Ruler",
+      "text": "Ruler"
+    },
+    {
+      "key": "pdf.ui.4e5b548d6d61f000",
+      "source": "Element",
+      "text": "Element"
+    },
+    {
+      "key": "pdf.ui.f3e0689e79fd25ed",
+      "source": "Weakness",
+      "text": "Weakness"
+    },
+    {
+      "key": "pdf.ui.bc0525f024a449da",
+      "source": "Gemstone",
+      "text": "Gemstone"
+    },
+    {
+      "key": "pdf.ui.ecf783a585cbdf92",
+      "source": "Metal",
+      "text": "Metal"
+    },
+    {
+      "key": "pdf.ui.6b73191a0a4b6742",
+      "source": "Color",
+      "text": "Color"
+    },
+    {
+      "key": "pdf.ui.195f8d4edf4def0a",
+      "source": "Lucky Nos.",
+      "text": "Lucky Nos."
+    },
+    {
+      "key": "pdf.ui.653c201fef10e5eb",
+      "source": "Favourable",
+      "text": "Favourable"
+    },
+    {
+      "key": "pdf.ui.022bb5c4cb2a3439",
+      "source": "Lord",
+      "text": "Lord"
+    },
+    {
+      "key": "pdf.ui.2ba628ca608c6ed9",
+      "source": "Gana",
+      "text": "Gana"
+    },
+    {
+      "key": "pdf.ui.9c241b370f68198d",
+      "source": "Yoni",
+      "text": "Yoni"
+    },
+    {
+      "key": "pdf.ui.a99a14c9ba1c4dd0",
+      "source": "Nadi",
+      "text": "Nadi"
+    },
+    {
+      "key": "pdf.ui.a2040f87f05e5802",
+      "source": "Varna",
+      "text": "Varna"
+    },
+    {
+      "key": "pdf.ui.87711b3de1c77b0d",
+      "source": "Vashya",
+      "text": "Vashya"
+    },
+    {
+      "key": "pdf.ui.94cca1b2b2593e67",
+      "source": "Fasting",
+      "text": "Fasting"
+    },
+    {
+      "key": "pdf.ui.76f68a75f01ed76f",
+      "source": "Business",
+      "text": "Business"
+    },
+    {
+      "key": "pdf.ui.5cf9734d8a0f10f9",
+      "source": "Avoid",
+      "text": "Avoid"
+    },
+    {
+      "key": "pdf.ui.310ca503ef36f177",
+      "source": "Month",
+      "text": "Month"
+    },
+    {
+      "key": "pdf.ui.6ff81986ead18583",
+      "source": "Weekday",
+      "text": "Weekday"
+    },
+    {
+      "key": "pdf.ui.f66a026eed88308b",
+      "source": "Overall Score",
+      "text": "Overall Score"
+    },
+    {
+      "key": "pdf.ui.d4e8830a71c73edf",
+      "source": "Purpose",
+      "text": "Purpose"
+    },
+    {
+      "key": "pdf.ui.6f2ddd1d52d54eb8",
+      "source": "Prediction",
+      "text": "Prediction"
+    },
+    {
+      "key": "pdf.ui.2ec359cc122bb13a",
+      "source": "Remedy scores",
+      "text": "Remedy scores"
+    },
+    {
+      "key": "pdf.ui.024dc204d7ba77a8",
+      "source": "Area",
+      "text": "Area"
+    },
+    {
+      "key": "pdf.ui.7ea8307398effac4",
+      "source": "Remedy",
+      "text": "Remedy"
+    },
+    {
+      "key": "pdf.ui.e48c6f7e4db1396a",
+      "source": "Suitability",
+      "text": "Suitability"
+    },
+    {
+      "key": "pdf.ui.c11e3b9356edca97",
+      "source": "Cautions",
+      "text": "Cautions"
+    },
+    {
+      "key": "pdf.ui.f81ab834de5f8491",
+      "source": "Reason",
+      "text": "Reason"
+    },
+    {
+      "key": "pdf.ui.5ca38735462b7aaf",
+      "source": "Substitutes:",
+      "text": "Substitutes:"
+    },
+    {
+      "key": "pdf.ui.e0aff02cec95b14b",
+      "source": "Yantra.",
+      "text": "Yantra."
+    },
+    {
+      "key": "pdf.ui.1d4320a37a34ac4f",
+      "source": "Japa.",
+      "text": "Japa."
+    },
+    {
+      "key": "pdf.ui.e9463dccf0541a97",
+      "source": "Place",
+      "text": "Place"
+    },
+    {
+      "key": "pdf.ui.664943e5ccc36d7d",
+      "source": "Natal Ascendant",
+      "text": "Natal Ascendant"
+    },
+    {
+      "key": "pdf.ui.9d3cab2b5efed4ea",
+      "source": "Focus",
+      "text": "Focus"
+    },
+    {
+      "key": "pdf.ui.a7b4cf9f7e429771",
+      "source": "Hint",
+      "text": "Hint"
+    },
+    {
+      "key": "pdf.ui.16a9168f8c1fc71f",
+      "source": "Core personality",
+      "text": "Core personality"
+    },
+    {
+      "key": "pdf.ui.2522b7be3e82817b",
+      "source": "Emotional pattern",
+      "text": "Emotional pattern"
+    },
+    {
+      "key": "pdf.ui.4b610dc21f643b94",
+      "source": "Natural strengths",
+      "text": "Natural strengths"
+    },
+    {
+      "key": "pdf.ui.d8ba654a976db86c",
+      "source": "Areas requiring awareness",
+      "text": "Areas requiring awareness"
+    },
+    {
+      "key": "pdf.ui.9b71b5b6ec0a51da",
+      "source": "Response under pressure",
+      "text": "Response under pressure"
+    },
+    {
+      "key": "pdf.ui.6cb8d4809865c9cd",
+      "source": "Practical growth guidance",
+      "text": "Practical growth guidance"
+    },
+    {
+      "key": "pdf.ui.fc4e84255a41a3a2",
+      "source": "Timing",
+      "text": "Timing"
+    },
+    {
+      "key": "pdf.ui.d598026a9cbc6050",
+      "source": "Windows",
+      "text": "Windows"
+    },
+    {
+      "key": "pdf.ui.319ec7f11aa2f38b",
+      "source": "Birth Profile",
+      "text": "Birth Profile"
+    },
+    {
+      "key": "pdf.ui.7fe6c287160a8d1b",
+      "source": "Core Identity",
+      "text": "Core Identity"
+    },
+    {
+      "key": "pdf.ui.cfbd0ba7cb38cc5d",
+      "source": "Prepared By",
+      "text": "Prepared By"
+    },
+    {
+      "key": "pdf.ui.0aa91af2ec4c1fd7",
+      "source": "Studio",
+      "text": "Studio"
+    },
+    {
+      "key": "pdf.ui.2b5c3d26721ae9c3",
+      "source": "Contact",
+      "text": "Contact"
+    },
+    {
+      "key": "pdf.ui.715b1458abbee52e",
+      "source": "Overall",
+      "text": "Overall"
+    },
+    {
+      "key": "pdf.ui.1e42d0c86af7a9c6",
+      "source": "Stability",
+      "text": "Stability"
+    },
+    {
+      "key": "pdf.ui.66b06e996553a4e7",
+      "source": "Growth",
+      "text": "Growth"
+    },
+    {
+      "key": "pdf.ui.27cf1792f7bb4da9",
+      "source": "Challenge",
+      "text": "Challenge"
+    },
+    {
+      "key": "pdf.ui.08d0fd91c9720286",
+      "source": "Dominant Strengths",
+      "text": "Dominant Strengths"
+    },
+    {
+      "key": "pdf.ui.af9c28fd5936d05b",
+      "source": "Dominant Weaknesses",
+      "text": "Dominant Weaknesses"
+    },
+    {
+      "key": "pdf.ui.1f5d64b92820f823",
+      "source": "Meaning",
+      "text": "Meaning"
+    },
+    {
+      "key": "pdf.ui.a7c852a7886aa818",
+      "source": "Key Factors",
+      "text": "Key Factors"
+    },
+    {
+      "key": "pdf.ui.81d27ef6d5033c3e",
+      "source": "Weight",
+      "text": "Weight"
+    },
+    {
+      "key": "pdf.ui.126e55b257ac9c81",
+      "source": "Contribution",
+      "text": "Contribution"
+    },
+    {
+      "key": "pdf.ui.0a158d2922db356d",
+      "source": "Overall Breakdown",
+      "text": "Overall Breakdown"
+    },
+    {
+      "key": "pdf.ui.5c83b0084625ecdd",
+      "source": "Stability Breakdown",
+      "text": "Stability Breakdown"
+    },
+    {
+      "key": "pdf.ui.bb8165d6fe62d2d9",
+      "source": "Growth Breakdown",
+      "text": "Growth Breakdown"
+    },
+    {
+      "key": "pdf.ui.ead13a2bdf132c01",
+      "source": "Challenge Breakdown",
+      "text": "Challenge Breakdown"
+    },
+    {
+      "key": "pdf.ui.efe10c80ec8a9f38",
+      "source": "Primary",
+      "text": "Primary"
+    },
+    {
+      "key": "pdf.ui.b59b72be37f30c7a",
+      "source": "Alternative",
+      "text": "Alternative"
+    },
+    {
+      "key": "pdf.ui.4c258f417e318f88",
+      "source": "Suitability score",
+      "text": "Suitability score"
+    },
+    {
+      "key": "pdf.ui.68eacc9eec1f06da",
+      "source": "Alternative score",
+      "text": "Alternative score"
+    },
+    {
+      "key": "pdf.ui.408c31e48774cc2f",
+      "source": "Highly favourable",
+      "text": "Highly favourable"
+    },
+    {
+      "key": "pdf.ui.7bb382619b36fe1e",
+      "source": "Strong influence",
+      "text": "Strong influence"
+    },
+    {
+      "key": "pdf.ui.bb4d00bb10462d21",
+      "source": "Current transit placements",
+      "text": "Current transit placements"
+    },
+    {
+      "key": "pdf.ui.b5b0da2c69df7d70",
+      "source": "Natal house placement",
+      "text": "Natal house placement"
+    },
+    {
+      "key": "pdf.ui.d9e258d9f52ec2df",
+      "source": "Houses",
+      "text": "Houses"
+    },
+    {
+      "key": "pdf.ui.463816d07097e1a7",
+      "source": "Reading",
+      "text": "Reading"
+    },
+    {
+      "key": "pdf.ui.1709305c9fa966d1",
+      "source": "Level",
+      "text": "Level"
+    },
+    {
+      "key": "pdf.ui.c9b3c38247f744e1",
+      "source": "Total",
+      "text": "Total"
+    },
+    {
+      "key": "pdf.ui.6e7d50e84f4731ef",
+      "source": "Result",
+      "text": "Result"
+    },
+    {
+      "key": "pdf.ui.be91940b79f46910",
+      "source": "Support",
+      "text": "Support"
+    },
+    {
+      "key": "pdf.ui.f5af4e810306a5a7",
+      "source": "Life areas",
+      "text": "Life areas"
+    },
+    {
+      "key": "pdf.ui.64e2eacdf815bbfa",
+      "source": "Transit usefulness",
+      "text": "Transit usefulness"
+    },
+    {
+      "key": "pdf.ui.efb52e7172b77731",
+      "source": "Theme",
+      "text": "Theme"
+    },
+    {
+      "key": "pdf.ui.e0d1b68224bf0b31",
+      "source": "Current",
+      "text": "Current"
+    },
+    {
+      "key": "pdf.ui.223b8ac7066adc89",
+      "source": "Strength level",
+      "text": "Strength level"
+    },
+    {
+      "key": "pdf.ui.1d46c9a42dc59227",
+      "source": "Very Strong",
+      "text": "Very Strong"
+    },
+    {
+      "key": "pdf.ui.5c42afc7a23018d3",
+      "source": "Moderate",
+      "text": "Moderate"
+    },
+    {
+      "key": "pdf.ui.8d6cea2517ff74f7",
+      "source": "Weak",
+      "text": "Weak"
+    },
+    {
+      "key": "pdf.ui.40896ddf5325c527",
+      "source": "Very Weak",
+      "text": "Very Weak"
+    },
+    {
+      "key": "pdf.ui.d65102f73da997e9",
+      "source": "Pressured",
+      "text": "Pressured"
+    },
+    {
+      "key": "pdf.ui.2f73087da23b5c0f",
+      "source": "Pressured by combustion",
+      "text": "Pressured by combustion"
+    },
+    {
+      "key": "pdf.ui.51bb5ce6fc3774b4",
+      "source": "Unafflicted by combustion",
+      "text": "Unafflicted by combustion"
+    },
+    {
+      "key": "pdf.ui.7f353d9ec367d8df",
+      "source": "Combust pressure",
+      "text": "Combust pressure"
+    },
+    {
+      "key": "pdf.ui.129c678fce59acee",
+      "source": "Disclaimer",
+      "text": "Disclaimer"
+    },
+    {
+      "key": "pdf.ui.2e178e6c65f95e64",
+      "source": "Caution",
+      "text": "Caution"
+    },
+    {
+      "key": "pdf.ui.d1f23f0d13613e27",
+      "source": "Impact",
+      "text": "Impact"
+    },
+    {
+      "key": "pdf.ui.292c06f0045a45d0",
+      "source": "Category",
+      "text": "Category"
+    },
+    {
+      "key": "pdf.ui.5e9f98120dbe5682",
+      "source": "Severity",
+      "text": "Severity"
+    },
+    {
+      "key": "pdf.ui.34e4cff781760c36",
+      "source": "Strength factor",
+      "text": "Strength factor"
+    },
+    {
+      "key": "pdf.ui.383bac21e84353ed",
+      "source": "Dignity",
+      "text": "Dignity"
+    },
+    {
+      "key": "pdf.ui.dc937b59892604f5",
+      "source": "None",
+      "text": "None"
+    },
+    {
+      "key": "pdf.ui.f24811592457e672",
+      "source": "Start remedies with:",
+      "text": "Start remedies with:"
+    },
+    {
+      "key": "pdf.ui.9a2a81ec7bc6eefe",
+      "source": "Also watch:",
+      "text": "Also watch:"
+    },
+    {
+      "key": "pdf.ui.269509badc3ec94f",
+      "source": "Also supportive now:",
+      "text": "Also supportive now:"
+    },
+    {
+      "key": "pdf.ui.c1ebc7817870e5be",
+      "source": "Needs attention",
+      "text": "Needs attention"
+    },
+    {
+      "key": "pdf.ui.f2c1cddd589babb0",
+      "source": "Most influential yoga",
+      "text": "Most influential yoga"
+    },
+    {
+      "key": "pdf.ui.888bc129b7094c71",
+      "source": "The birth chart carries this dosha at high strength, so it can affect life beyond a single dasha.",
+      "text": "The birth chart carries this dosha at high strength, so it can affect life beyond a single dasha."
+    },
+    {
+      "key": "pdf.ui.0048653b0624b8a3",
+      "source": "This yoga is strong in the birth chart, so it shapes life even when the current dasha is not triggering it.",
+      "text": "This yoga is strong in the birth chart, so it shapes life even when the current dasha is not triggering it."
+    },
+    {
+      "key": "pdf.ui.55fa6a6883b6525a",
+      "source": "Traditionally formed when the Moon and Mars are in conjunction or mutually aspect each other.",
+      "text": "Traditionally formed when the Moon and Mars are in conjunction or mutually aspect each other."
+    },
+    {
+      "key": "pdf.ui.99787e67863303bb",
+      "source": "Traditionally associated with enterprise and financial initiative.",
+      "text": "Traditionally associated with enterprise and financial initiative."
+    },
+    {
+      "key": "pdf.ui.1ae4f858fa6190ff",
+      "source": "Traditional combination involving strong fortune and trinal lords.",
+      "text": "Traditional combination involving strong fortune and trinal lords."
+    },
+    {
+      "key": "pdf.ui.9ce3151f5d5caed5",
+      "source": "Traditionally associated with prosperity and good fortune.",
+      "text": "Traditionally associated with prosperity and good fortune."
+    },
+    {
+      "key": "pdf.ui.eef41794a304b2c6",
+      "source": "A benefic planet in the 10th from the Ascendant or Moon.",
+      "text": "A benefic planet in the 10th from the Ascendant or Moon."
+    },
+    {
+      "key": "pdf.ui.d183c75ee2eb6766",
+      "source": "Traditionally associated with reputation and righteous conduct.",
+      "text": "Traditionally associated with reputation and righteous conduct."
+    },
+    {
+      "key": "pdf.ui.57c2cc55903ab44d",
+      "source": "Chandra-Mangala Yoga can support earning ability, initiative, and prosperity when strong.",
+      "text": "Chandra-Mangala Yoga can support earning ability, initiative, and prosperity when strong."
+    },
+    {
+      "key": "pdf.ui.295e5d765e042227",
+      "source": "Lakshmi Yoga can support earning ability, initiative, and prosperity when strong.",
+      "text": "Lakshmi Yoga can support earning ability, initiative, and prosperity when strong."
+    },
+    {
+      "key": "pdf.ui.f0c4f74b619ce72b",
+      "source": "Shubha Kartari Yoga can protect or strengthen the affected house or planet.",
+      "text": "Shubha Kartari Yoga can protect or strengthen the affected house or planet."
+    },
+    {
+      "key": "pdf.ui.3877b4778fff2fc0",
+      "source": "Amala Yoga can support knowledge, refinement, and positive conduct.",
+      "text": "Amala Yoga can support knowledge, refinement, and positive conduct."
+    },
+    {
+      "key": "pdf.ui.137ee559690d0ff8",
+      "source": "Manglik Dosha is considered when Mars influences sensitive houses connected with marriage, domestic harmony, and longevity of partnership.",
+      "text": "Manglik Dosha is considered when Mars influences sensitive houses connected with marriage, domestic harmony, and longevity of partnership."
+    },
+    {
+      "key": "pdf.ui.ed65ab4b413bd014",
+      "source": "Shani Dosha is considered when Saturn strongly pressures sensitive houses or Moon, indicating delay, responsibility, fear, burden, discipline, and karmic correction.",
+      "text": "Shani Dosha is considered when Saturn strongly pressures sensitive houses or Moon, indicating delay, responsibility, fear, burden, discipline, and karmic correction."
+    },
+    {
+      "key": "pdf.ui.2b394bab18ec3fcf",
+      "source": "Remedies",
+      "text": "Remedies"
+    },
+    {
+      "key": "pdf.ui.2288e63f53afb94a",
+      "source": "This outlook is based on available chart timing evidence for the next two years. It is guidance, not a guarantee.",
+      "text": "This outlook is based on available chart timing evidence for the next two years. It is guidance, not a guarantee."
+    },
+    {
+      "key": "pdf.term.db18f17fe5320076",
+      "source": "Sun",
+      "text": "Sun"
+    },
+    {
+      "key": "pdf.term.5fc165254f4f817b",
+      "source": "Moon",
+      "text": "Moon"
+    },
+    {
+      "key": "pdf.term.a0a6ca091c70a952",
+      "source": "Mars",
+      "text": "Mars"
+    },
+    {
+      "key": "pdf.term.6a7367ef7970d165",
+      "source": "Mercury",
+      "text": "Mercury"
+    },
+    {
+      "key": "pdf.term.27ce2df06855179b",
+      "source": "Jupiter",
+      "text": "Jupiter"
+    },
+    {
+      "key": "pdf.term.4f1c63f9aba8ccb6",
+      "source": "Venus",
+      "text": "Venus"
+    },
+    {
+      "key": "pdf.term.e6e970bbe8ff3a4c",
+      "source": "Saturn",
+      "text": "Saturn"
+    },
+    {
+      "key": "pdf.term.d9a7629b615e1a2d",
+      "source": "Rahu",
+      "text": "Rahu"
+    },
+    {
+      "key": "pdf.term.0fdc12f623305f03",
+      "source": "Ketu",
+      "text": "Ketu"
+    },
+    {
+      "key": "pdf.term.611aa421f617bdf0",
+      "source": "Aries",
+      "text": "Aries"
+    },
+    {
+      "key": "pdf.term.9ccc525b843a15c1",
+      "source": "Taurus",
+      "text": "Taurus"
+    },
+    {
+      "key": "pdf.term.f6ece80b88d6dfbd",
+      "source": "Gemini",
+      "text": "Gemini"
+    },
+    {
+      "key": "pdf.term.f2c28b5295d9ad14",
+      "source": "Cancer",
+      "text": "Cancer"
+    },
+    {
+      "key": "pdf.term.5bc426e8d81e2f41",
+      "source": "Leo",
+      "text": "Leo"
+    },
+    {
+      "key": "pdf.term.a17905941e792176",
+      "source": "Virgo",
+      "text": "Virgo"
+    },
+    {
+      "key": "pdf.term.28fb1f3f9675e8f3",
+      "source": "Libra",
+      "text": "Libra"
+    },
+    {
+      "key": "pdf.term.1dc262fefd7b6f85",
+      "source": "Scorpio",
+      "text": "Scorpio"
+    },
+    {
+      "key": "pdf.term.96c3ee48c543220f",
+      "source": "Sagittarius",
+      "text": "Sagittarius"
+    },
+    {
+      "key": "pdf.term.d15a3290f5f106ca",
+      "source": "Capricorn",
+      "text": "Capricorn"
+    },
+    {
+      "key": "pdf.term.192d78959bbea6e8",
+      "source": "Aquarius",
+      "text": "Aquarius"
+    },
+    {
+      "key": "pdf.term.30961ce222dbd2ef",
+      "source": "Pisces",
+      "text": "Pisces"
+    },
+    {
+      "key": "pdf.term.7be8aa3d91e8a4a3",
+      "source": "Ashwini",
+      "text": "Ashwini"
+    },
+    {
+      "key": "pdf.term.58b5d8c0cb3a96b2",
+      "source": "Bharani",
+      "text": "Bharani"
+    },
+    {
+      "key": "pdf.term.02fa79b4754463cd",
+      "source": "Krittika",
+      "text": "Krittika"
+    },
+    {
+      "key": "pdf.term.e797523c820d8915",
+      "source": "Rohini",
+      "text": "Rohini"
+    },
+    {
+      "key": "pdf.term.ba3797499df332de",
+      "source": "Mrigashira",
+      "text": "Mrigashira"
+    },
+    {
+      "key": "pdf.term.7f2dfd115f9e4a4f",
+      "source": "Ardra",
+      "text": "Ardra"
+    },
+    {
+      "key": "pdf.term.994bb0865905eb36",
+      "source": "Punarvasu",
+      "text": "Punarvasu"
+    },
+    {
+      "key": "pdf.term.b7309a82c610ed24",
+      "source": "Pushya",
+      "text": "Pushya"
+    },
+    {
+      "key": "pdf.term.9ac66fe4ab1c8623",
+      "source": "Ashlesha",
+      "text": "Ashlesha"
+    },
+    {
+      "key": "pdf.term.0d0e99af8de85508",
+      "source": "Magha",
+      "text": "Magha"
+    },
+    {
+      "key": "pdf.term.3c83e35581078183",
+      "source": "Hasta",
+      "text": "Hasta"
+    },
+    {
+      "key": "pdf.term.2083e34e124b5ed0",
+      "source": "Chitra",
+      "text": "Chitra"
+    },
+    {
+      "key": "pdf.term.1974ecc3151edc86",
+      "source": "Swati",
+      "text": "Swati"
+    },
+    {
+      "key": "pdf.term.ca04671c698a6220",
+      "source": "Vishakha",
+      "text": "Vishakha"
+    },
+    {
+      "key": "pdf.term.8116ac8579e2b935",
+      "source": "Anuradha",
+      "text": "Anuradha"
+    },
+    {
+      "key": "pdf.term.3e9dfb8df5557c89",
+      "source": "Jyeshtha",
+      "text": "Jyeshtha"
+    },
+    {
+      "key": "pdf.term.59d01db36d96502f",
+      "source": "Moola",
+      "text": "Moola"
+    },
+    {
+      "key": "pdf.term.66cc65e87bfb7f7e",
+      "source": "Shravana",
+      "text": "Shravana"
+    },
+    {
+      "key": "pdf.term.742377c4f0ad7091",
+      "source": "Dhanishta",
+      "text": "Dhanishta"
+    },
+    {
+      "key": "pdf.term.416d56f2a0f3f8b2",
+      "source": "Shatabhisha",
+      "text": "Shatabhisha"
+    },
+    {
+      "key": "pdf.term.2dddc1331eb06ac6",
+      "source": "Revati",
+      "text": "Revati"
+    },
+    {
+      "key": "report.transit.focus.7a39522987eb34d6",
+      "source": "Self, vitality and direction",
+      "text": "Self, vitality and direction"
+    },
+    {
+      "key": "report.transit.focus.945a6e1528487cd4",
+      "source": "Money, family and speech",
+      "text": "Money, family and speech"
+    },
+    {
+      "key": "report.transit.focus.97107e7115bb3821",
+      "source": "Communication, courage and effort",
+      "text": "Communication, courage and effort"
+    },
+    {
+      "key": "report.transit.focus.088874d4e52ee0c6",
+      "source": "Home, peace and emotional base",
+      "text": "Home, peace and emotional base"
+    },
+    {
+      "key": "report.transit.focus.70e6166ede282602",
+      "source": "Learning, creativity and children",
+      "text": "Learning, creativity and children"
+    },
+    {
+      "key": "report.transit.focus.274ff4f6089040c7",
+      "source": "Work, health and problem solving",
+      "text": "Work, health and problem solving"
+    },
+    {
+      "key": "report.transit.focus.a88de3170384680e",
+      "source": "Partnerships and agreements",
+      "text": "Partnerships and agreements"
+    },
+    {
+      "key": "report.transit.focus.4c438db293254b39",
+      "source": "Transformation, research and shared matters",
+      "text": "Transformation, research and shared matters"
+    },
+    {
+      "key": "report.transit.focus.962ca9f87a62e65f",
+      "source": "Fortune, dharma and guidance",
+      "text": "Fortune, dharma and guidance"
+    },
+    {
+      "key": "report.transit.focus.dc629684f73a3af2",
+      "source": "Career, karma and public role",
+      "text": "Career, karma and public role"
+    },
+    {
+      "key": "report.transit.focus.30cda6d96b35a773",
+      "source": "Gains, networks and ambitions",
+      "text": "Gains, networks and ambitions"
+    },
+    {
+      "key": "report.transit.focus.2af0619aea0b09ce",
+      "source": "Rest, expenses and spiritual release",
+      "text": "Rest, expenses and spiritual release"
+    },
+    {
+      "key": "report.pdf.cover_sentence",
+      "source": "This chart is read from {ascendant} lagna with the Moon in {moonSign}. The current period is {currentPeriod}.",
+      "text": "This chart is read from {ascendant} lagna with the Moon in {moonSign}. The current period is {currentPeriod}."
+    },
+    {
+      "key": "report.pdf.next_step",
+      "source": "Use the strength in {strongestHouse}; give extra care to {sensitiveHouse}.",
+      "text": "Use the strength in {strongestHouse}; give extra care to {sensitiveHouse}."
+    },
+    {
+      "key": "report.life_chapter.timing.18",
+      "source": "Timing starts at the 18th birthday. ",
+      "text": "Timing starts at the 18th birthday. "
+    },
+    {
+      "key": "report.life_chapter.timing.later",
+      "source": "Timing includes later-year periods for this age. ",
+      "text": "Timing includes later-year periods for this age. "
+    },
+    {
+      "key": "report.life_chapter.supported.pressure",
+      "source": "{area} looks supportive overall, with a stable base and some manageable pressure.",
+      "text": "{area} looks supportive overall, with a stable base and some manageable pressure."
+    },
+    {
+      "key": "report.life_chapter.supported",
+      "source": "{area} looks supportive overall, with the core foundation holding well.",
+      "text": "{area} looks supportive overall, with the core foundation holding well."
+    },
+    {
+      "key": "report.life_chapter.challenging",
+      "source": "{area} shows more pressure than support in the core foundation right now.",
+      "text": "{area} shows more pressure than support in the core foundation right now."
+    },
+    {
+      "key": "report.life_chapter.mixed",
+      "source": "{area} shows a mixed pattern of support and pressure.",
+      "text": "{area} shows a mixed pattern of support and pressure."
+    },
+    {
+      "key": "report.life_area.supportive",
+      "source": "{area} shows supportive indicators in the current report evidence.",
+      "text": "{area} shows supportive indicators in the current report evidence."
+    },
+    {
+      "key": "report.life_area.challenging",
+      "source": "{area} shows areas requiring care in the current report evidence.",
+      "text": "{area} shows areas requiring care in the current report evidence."
+    },
+    {
+      "key": "report.life_area.mixed",
+      "source": "{area} shows a mixed pattern of support and attention in the current report evidence.",
+      "text": "{area} shows a mixed pattern of support and attention in the current report evidence."
+    },
+    {
+      "key": "report.dasha.maha.active",
+      "source": "The {maha} Mahadasha continues until {end}",
+      "text": "The {maha} Mahadasha continues until {end}"
+    },
+    {
+      "key": "report.dasha.maha.range",
+      "source": "The {maha} Mahadasha runs {start} - {end}",
+      "text": "The {maha} Mahadasha runs {start} - {end}"
+    },
+    {
+      "key": "report.dasha.antara.active",
+      "source": "with {antara} Antardasha continuing until {end}",
+      "text": "with {antara} Antardasha continuing until {end}"
+    },
+    {
+      "key": "report.dasha.antara.range",
+      "source": "with {antara} Antardasha from {start} to {end}",
+      "text": "with {antara} Antardasha from {start} to {end}"
+    },
+    {
+      "key": "report.dasha.combine",
+      "source": "{maha}, {antara}.",
+      "text": "{maha}, {antara}."
+    },
+    {
+      "key": "report.caveat.chart_not_medical",
+      "source": "This is a chart indication, not a medical result.",
+      "text": "This is a chart indication, not a medical result."
+    },
+    {
+      "key": "report.caveat.pressure_not_diagnosis",
+      "source": "This describes chart pressure, not a diagnosis.",
+      "text": "This describes chart pressure, not a diagnosis."
+    },
+    {
+      "key": "report.story.title",
+      "source": "How the chart signals connect",
+      "text": "How the chart signals connect"
+    },
+    {
+      "key": "report.story.intro",
+      "source": "Each finding is paired with the available house links, related yogas or doshas, and timing evidence.",
+      "text": "Each finding is paired with the available house links, related yogas or doshas, and timing evidence."
+    },
+    {
+      "key": "report.story.chart_connection_label",
+      "source": "Chart connection",
+      "text": "Chart connection"
+    },
+    {
+      "key": "report.story.formation_label",
+      "source": "Related yoga and dosha signals",
+      "text": "Related yoga and dosha signals"
+    },
+    {
+      "key": "report.story.timing_label",
+      "source": "Timing windows",
+      "text": "Timing windows"
+    },
+    {
+      "key": "report.story.period_label",
+      "source": "Period evidence",
+      "text": "Period evidence"
+    },
+    {
+      "key": "report.story.house_connection",
+      "source": "{source} connects to {target} through {planet}.",
+      "text": "{source} connects to {target} through {planet}."
+    },
+    {
+      "key": "report.formation_focus.title",
+      "source": "Key Yoga and Dosha Signals",
+      "text": "Key Yoga and Dosha Signals"
+    },
+    {
+      "key": "report.formation_focus.dosha_label",
+      "source": "Most influential dosha",
+      "text": "Most influential dosha"
+    },
+    {
+      "key": "report.formation_focus.yoga_label",
+      "source": "Most influential yoga",
+      "text": "Most influential yoga"
+    }
+  ],
+  "version": 1
+}

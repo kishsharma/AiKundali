@@ -188,6 +188,10 @@
 }
 
 .portal-notes button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
   min-height: 2.2rem;
   padding: 0.45rem 0.85rem;
   border-radius: var(--theme-radius-control);
@@ -196,6 +200,17 @@
   font-weight: 850;
   cursor: pointer;
   transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease, background 160ms ease;
+}
+
+.portal-notes button svg {
+  width: 1rem;
+  height: 1rem;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .portal-notes button:hover:not(:disabled) {

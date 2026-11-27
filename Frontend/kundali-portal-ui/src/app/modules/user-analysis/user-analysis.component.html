@@ -16,6 +16,53 @@
   <div class="status-banner loading" *ngIf="loading">Loading user analysis...</div>
   <div class="status-banner error" *ngIf="!loading && errorMessage">{{ errorMessage }}</div>
 
+  <section class="provider-usage-card" *ngIf="!loading && !errorMessage">
+    <header class="provider-usage-header">
+      <div>
+        <h2>AI provider rate limit</h2>
+        <p>Latest response headers for the shared provider key. Token limits are per minute, not remaining billing credits.</p>
+      </div>
+      <div class="tracked-token-total">
+        <small>Recorded tokens used across users</small>
+        <strong>{{ trackedTokenTotal | number }}</strong>
+      </div>
+    </header>
+
+    <div class="provider-usage-grid" *ngIf="providerUsage.length; else noProviderUsage">
+      <article class="provider-usage-item" *ngFor="let snapshot of providerUsage">
+        <div class="provider-usage-title">
+          <strong>{{ snapshot.provider }}</strong>
+          <span>{{ snapshot.usagePool }} key pool · {{ snapshot.model }}</span>
+        </div>
+
+        <div class="provider-token-count">
+          <strong>
+            {{ snapshot.tokensPerMinuteRemaining == null ? '—' : (snapshot.tokensPerMinuteRemaining | number) }}
+            <span>/</span>
+            {{ snapshot.tokensPerMinuteLimit == null ? '—' : (snapshot.tokensPerMinuteLimit | number) }}
+          </strong>
+          <small>tokens remaining / per-minute limit</small>
+        </div>
+
+        <div class="provider-usage-bar" aria-hidden="true">
+          <span [style.width.%]="remainingTokenShare(snapshot)"></span>
+        </div>
+
+        <p class="provider-usage-reset" *ngIf="snapshot.tokensResetAfter">
+          Token window resets in {{ snapshot.tokensResetAfter }}.
+        </p>
+        <p class="provider-usage-reset" *ngIf="snapshot.requestsPerDayRemaining != null && snapshot.requestsPerDayLimit != null">
+          {{ snapshot.requestsPerDayRemaining | number }} / {{ snapshot.requestsPerDayLimit | number }} requests remain today.
+        </p>
+        <small class="provider-usage-observed">Observed {{ snapshot.observedAtUtc | date:'medium' }}</small>
+      </article>
+    </div>
+
+    <ng-template #noProviderUsage>
+      <p class="provider-usage-empty">No provider rate-limit headers have been observed by this server yet. Use an AI feature, then refresh this page.</p>
+    </ng-template>
+  </section>
+
   <div class="plan-tiles" *ngIf="!loading && !errorMessage">
     <button
       type="button"

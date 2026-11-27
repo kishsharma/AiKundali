@@ -12,28 +12,27 @@ public class ReportHtmlHierarchyTests
 {
     private static readonly string[] PaidSectionTitles =
     [
-        "Contents",
+        "Panchang",
+        "Rashi & Nakshatra Insights",
+        "Kundali Charts",
         "At a glance",
         "Your life now",
         "Life chapters",
-        "Kundali Charts",
-        "Planet Positions & House Highlights",
+        "Personality Profile",
+        "Two-Year Outlook",
+        "Remedies",
         "Yogas",
         "Doshas",
+        "Planet Positions & House Highlights",
         "Mahadasha & Antardasha",
-        "Remedies",
-        "Panchang",
-        "Rashi & Nakshatra Insights",
         "Kundali Scores",
-        "12 Bhava Score",
         "Transit Insight",
         "Strength Summary",
         "Shadbala",
         "Ashtakavarga Support",
         "Sudarshan Chakra",
-        "Personality Profile",
-        "Life Area Readings",
-        "Two-Year Outlook"
+        "Bhava Details",
+        "12 Bhava Score"
     ];
 
     [Fact]
@@ -59,21 +58,47 @@ public class ReportHtmlHierarchyTests
             TwoYearForecast = [new ReportTwoYearForecast { LifeArea = "Career", Tone = "Mixed", Summary = "Progress benefits from planning." }]
         };
 
-        var desktop = SectionTitles(service.BuildDesktopColorHtml(profile, report, true, chapters, additions));
-        var mobile = SectionTitles(service.BuildMobileFriendlyHtml(profile, report, true, chapters, additions));
-        var print = SectionTitles(service.BuildPrintBlackWhiteHtml(profile, report, true, chapters, additions));
-        var corporate = SectionTitles(service.BuildCorporateHtml(profile, report, true, chapters, additions));
+        var desktopMarkup = service.BuildDesktopColorHtml(profile, report, true, chapters, additions);
+        var mobileMarkup = service.BuildMobileFriendlyHtml(profile, report, true, chapters, additions);
+        var printMarkup = service.BuildPrintBlackWhiteHtml(profile, report, true, chapters, additions);
+        var corporateMarkup = service.BuildCorporateHtml(profile, report, true, chapters, additions);
+        var desktop = SectionTitles(desktopMarkup);
+        var mobile = SectionTitles(mobileMarkup);
+        var print = SectionTitles(printMarkup);
+        var corporate = SectionTitles(corporateMarkup);
 
         Assert.Equal(PaidSectionTitles, desktop);
         Assert.Equal(desktop, mobile);
         Assert.Equal(desktop, print);
         Assert.Equal(desktop, corporate);
-        Assert.Contains("class=\"ganesha-icon\"", service.BuildDesktopColorHtml(profile, report, true, chapters, additions));
+        var ganeshaIndex = desktopMarkup.IndexOf("class=\"ganesha-icon\"", StringComparison.Ordinal);
+        var panchangIndex = desktopMarkup.IndexOf("section-title\">Panchang", StringComparison.Ordinal);
+        var rashiIndex = desktopMarkup.IndexOf("section-title\">Rashi &amp; Nakshatra Insights", StringComparison.Ordinal);
+        var kundaliIndex = desktopMarkup.IndexOf("section-title\">Kundali Charts", StringComparison.Ordinal);
+        Assert.True(ganeshaIndex >= 0 && ganeshaIndex < panchangIndex);
+        Assert.True(panchangIndex < rashiIndex && rashiIndex < kundaliIndex);
 
-        Assert.True(Array.IndexOf(desktop.ToArray(), "Sudarshan Chakra") < Array.IndexOf(desktop.ToArray(), "Personality Profile"));
-        Assert.True(Array.IndexOf(desktop.ToArray(), "Personality Profile") < Array.IndexOf(desktop.ToArray(), "Life Area Readings"));
-        Assert.True(Array.IndexOf(desktop.ToArray(), "Life Area Readings") < Array.IndexOf(desktop.ToArray(), "Two-Year Outlook"));
+        Assert.True(Array.IndexOf(desktop.ToArray(), "Sudarshan Chakra") < Array.IndexOf(desktop.ToArray(), "Bhava Details"));
+        Assert.True(Array.IndexOf(desktop.ToArray(), "Bhava Details") < Array.IndexOf(desktop.ToArray(), "12 Bhava Score"));
+        Assert.DoesNotContain("Gochar Kundali", desktopMarkup);
+        Assert.Contains("D1 Lagna Kundali", desktopMarkup);
+        Assert.Contains("Transit Insight", desktop);
         Assert.DoesNotContain("Evidence", service.BuildDesktopColorHtml(profile, report, true, chapters, additions));
+
+        foreach (var html in new[] { desktopMarkup, mobileMarkup, corporateMarkup, printMarkup })
+        {
+            var sudarshan = SectionMarkup(html, "section-sudarshan-chakra");
+            var bhavaDetails = SectionMarkup(html, "section-bhava-details");
+            var bhavaScores = SectionMarkup(html, "section-12-bhava-score");
+            Assert.Contains("sudarshan-overview", sudarshan);
+            Assert.DoesNotContain("sudarshan-emphasis-table", sudarshan);
+            Assert.Contains("sudarshan-emphasis-table", bhavaDetails);
+            Assert.Contains("bhava-score-row", bhavaScores);
+            Assert.Contains("break-before: page;", html);
+        }
+
+        Assert.Contains("भाव विवरण", service.BuildDesktopColorHtml(profile, report, true, chapters, additions, "hi"));
+        Assert.Contains("ಭಾವದ ವಿವರಗಳು", service.BuildDesktopColorHtml(profile, report, true, chapters, additions, "kn"));
     }
 
     [Fact]
@@ -148,11 +173,21 @@ public class ReportHtmlHierarchyTests
                 new MahadashaPeriodDto { Planet = "Jupiter", Start = new DateTime(2024, 1, 1), End = new DateTime(2040, 1, 1) }
             ],
             RashiInsight = new RashiInsightDto { Name = "Simha", EnglishName = "Leo" },
-            TransitInsight = new TransitInsightDto { Place = "Bidar", NatalAscendant = "Leo" },
+            TransitInsight = new TransitInsightDto
+            {
+                Place = "Bidar",
+                NatalAscendant = "Leo",
+                Planets = [new PlanetDto { Planet = "Mars", Sign = "Virgo", House = 2, Nakshatra = "Hasta" }]
+            },
             RemediesRecommendation = new RemediesRecommendationDto { Summary = "A steady practice supports the chart." },
             Yogas = [new YogaDto { Name = "Gaja Kesari" }],
             Doshas = [new DoshaDto { Name = "Mangal Dosha" }],
-            SudarshanChakra = new SudarshanChakraDto { Purpose = "Overview", OverallPrediction = "Balanced emphasis." },
+            SudarshanChakra = new SudarshanChakraDto
+            {
+                Purpose = "Overview",
+                OverallPrediction = "Balanced emphasis.",
+                HouseEmphasis = [new SudarshanHouseEmphasisDto { HouseNumber = 10, Theme = "Career", TotalPlanetCount = 2, Prediction = "Career receives emphasis." }]
+            },
             AdvancedStrengthTables = new AdvancedStrengthTableDto
             {
                 PlanetaryStrengths = [new PlanetaryStrengthRowDto { Planet = "Sun", TotalScore = 72, StrengthLevel = "Strong", SthanaBala = "High" }],
@@ -167,6 +202,13 @@ public class ReportHtmlHierarchyTests
         return Regex.Matches(html, "<h2 class=\"section-title\">(.*?)</h2>")
             .Select(match => System.Net.WebUtility.HtmlDecode(match.Groups[1].Value))
             .ToArray();
+    }
+
+    private static string SectionMarkup(string html, string className)
+    {
+        var match = Regex.Match(html, $"<section class=\\\"report-section {Regex.Escape(className)}\\\">.*?</section>", RegexOptions.Singleline);
+        Assert.True(match.Success, $"Expected report section '{className}' in generated HTML.");
+        return match.Value;
     }
 
     private static string FindApiRoot()

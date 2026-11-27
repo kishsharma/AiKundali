@@ -1,0 +1,3630 @@
+{
+  "entries": [
+    {
+      "source": "The birth chart carries this dosha at high strength, so it can affect life beyond a single dasha.",
+      "key": "report.yoga_dosha.888bc129b7094c71",
+      "text": "ಜನ್ಮ ಕುಂಡಲಿಯಲ್ಲಿ ಈ ದೋಷವು ಬಲವಾಗಿದೆ; ಆದ್ದರಿಂದ ಇದರ ಪ್ರಭಾವ ಒಂದೇ ದಶೆಗೆ ಸೀಮಿತವಾಗದೆ ಇರಬಹುದು."
+    },
+    {
+      "source": "This yoga is strong in the birth chart, so it shapes life even when the current dasha is not triggering it.",
+      "key": "report.yoga_dosha.0048653b0624b8a3",
+      "text": "ಜನ್ಮ ಕುಂಡಲಿಯಲ್ಲಿ ಈ ಯೋಗವು ಬಲವಾಗಿರುವುದರಿಂದ, ಪ್ರಸ್ತುತ ದಶೆ ಇದನ್ನು ಸಕ್ರಿಯಗೊಳಿಸದಿದ್ದರೂ ಇದು ಜೀವನದ ಮೇಲೆ ಪ್ರಭಾವ ಬೀರುತ್ತದೆ."
+    },
+    {
+      "source": "Traditionally formed when the Moon and Mars are in conjunction or mutually aspect each other.",
+      "key": "report.yoga_dosha.55fa6a6883b6525a",
+      "text": "ಚಂದ್ರ ಮತ್ತು ಮಂಗಳರು ಯುತಿಯಲ್ಲಿದ್ದಾಗ ಅಥವಾ ಪರಸ್ಪರ ದೃಷ್ಟಿ ಹೊಂದಿದಾಗ ಈ ಯೋಗವು ರೂಪುಗೊಳ್ಳುತ್ತದೆ ಎಂದು ಪರಂಪರೆಯಲ್ಲಿ ಹೇಳಲಾಗುತ್ತದೆ."
+    },
+    {
+      "source": "Traditionally associated with enterprise and financial initiative.",
+      "key": "report.yoga_dosha.99787e67863303bb",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಉದ್ಯಮಶೀಲತೆ ಮತ್ತು ಆರ್ಥಿಕ ಉಪಕ್ರಮದೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ."
+    },
+    {
+      "source": "Traditional combination involving strong fortune and trinal lords.",
+      "key": "report.yoga_dosha.1ae4f858fa6190ff",
+      "text": "ಈ ಸಾಂಪ್ರದಾಯಿಕ ಯೋಗವು ಬಲವಾದ ಭಾಗ್ಯ ಮತ್ತು ತ್ರಿಕೋಣ ಭಾವಗಳ ಅಧಿಪತಿಗಳಿಗೆ ಸಂಬಂಧಿಸಿದೆ."
+    },
+    {
+      "source": "Traditionally associated with prosperity and good fortune.",
+      "key": "report.yoga_dosha.9ce3151f5d5caed5",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಸಮೃದ್ಧಿ ಮತ್ತು ಸೌಭಾಗ್ಯದೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ."
+    },
+    {
+      "source": "A benefic planet in the 10th from the Ascendant or Moon.",
+      "key": "report.yoga_dosha.eef41794a304b2c6",
+      "text": "ಲಗ್ನ ಅಥವಾ ಚಂದ್ರನಿಂದ ಹತ್ತನೇ ಭಾವದಲ್ಲಿ ಶುಭಗ್ರಹದ ಸ್ಥಾನ."
+    },
+    {
+      "source": "Traditionally associated with reputation and righteous conduct.",
+      "key": "report.yoga_dosha.d183c75ee2eb6766",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಖ್ಯಾತಿ ಮತ್ತು ಸತ್ಕಾರ್ಯದೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ."
+    },
+    {
+      "source": "A house or planet hemmed between benefic planets.",
+      "key": "report.yoga_dosha.84d310eb5e9680bf",
+      "text": "ಒಂದು ಭಾವ ಅಥವಾ ಗ್ರಹವು ಶುಭಗ್ರಹಗಳ ನಡುವೆ ಇರುವುದು."
+    },
+    {
+      "source": "Traditionally strengthens the protected house or planet.",
+      "key": "report.yoga_dosha.a22d3d6737827751",
+      "text": "ಪರಂಪರೆಯ ಪ್ರಕಾರ ಇದು ರಕ್ಷಿತ ಭಾವ ಅಥವಾ ಗ್ರಹವನ್ನು ಬಲಪಡಿಸುತ್ತದೆ."
+    },
+    {
+      "source": "A house or planet hemmed between malefic planets.",
+      "key": "report.yoga_dosha.f1802255dd1d6d6a",
+      "text": "ಒಂದು ಭಾವ ಅಥವಾ ಗ್ರಹವು ಪಾಪಗ್ರಹಗಳ ನಡುವೆ ಇರುವುದು."
+    },
+    {
+      "source": "Traditionally weakens the affected house or planet.",
+      "key": "report.yoga_dosha.03bb11e1adba358e",
+      "text": "ಪರಂಪರೆಯ ಪ್ರಕಾರ ಇದು ಪ್ರಭಾವಿತ ಭಾವ ಅಥವಾ ಗ್ರಹವನ್ನು ದುರ್ಬಲಗೊಳಿಸಬಹುದು."
+    },
+    {
+      "source": "Chandra-Mangala Yoga can support earning ability, initiative, and prosperity when strong.",
+      "key": "report.yoga_dosha.57c2cc55903ab44d",
+      "text": "ಚಂದ್ರ-ಮಂಗಳ ಯೋಗವು ಬಲವಾಗಿದ್ದರೆ ಆದಾಯ ಸಾಮರ್ಥ್ಯ, ಉಪಕ್ರಮ ಮತ್ತು ಸಮೃದ್ಧಿಗೆ ಬೆಂಬಲ ನೀಡಬಹುದು."
+    },
+    {
+      "source": "Lakshmi Yoga can support earning ability, initiative, and prosperity when strong.",
+      "key": "report.yoga_dosha.295e5d765e042227",
+      "text": "ಲಕ್ಷ್ಮೀ ಯೋಗವು ಬಲವಾಗಿದ್ದರೆ ಆದಾಯ ಸಾಮರ್ಥ್ಯ, ಉಪಕ್ರಮ ಮತ್ತು ಸಮೃದ್ಧಿಗೆ ಬೆಂಬಲ ನೀಡಬಹುದು."
+    },
+    {
+      "source": "Shubha Kartari Yoga can protect or strengthen the affected house or planet.",
+      "key": "report.yoga_dosha.f0c4f74b619ce72b",
+      "text": "ಶುಭ ಕರ್ತರಿ ಯೋಗವು ಪ್ರಭಾವಿತ ಭಾವ ಅಥವಾ ಗ್ರಹವನ್ನು ರಕ್ಷಿಸಬಹುದು ಅಥವಾ ಬಲಪಡಿಸಬಹುದು."
+    },
+    {
+      "source": "Amala Yoga can support knowledge, refinement, and positive conduct.",
+      "key": "report.yoga_dosha.3877b4778fff2fc0",
+      "text": "ಅಮಲ ಯೋಗವು ಜ್ಞಾನ, ಸಂಸ್ಕಾರ ಮತ್ತು ಸಕಾರಾತ್ಮಕ ನಡವಳಿಕೆಗೆ ಬೆಂಬಲ ನೀಡಬಹುದು."
+    },
+    {
+      "source": "Manglik Dosha is considered when Mars influences sensitive houses connected with marriage, domestic harmony, and longevity of partnership.",
+      "key": "report.yoga_dosha.137ee559690d0ff8",
+      "text": "ಮದುವೆ, ಗೃಹಸಾಮರಸ್ಯ ಮತ್ತು ಸಂಬಂಧದ ಸ್ಥಿರತೆಗೆ ಸಂಬಂಧಿಸಿದ ಸೂಕ್ಷ್ಮ ಭಾವಗಳ ಮೇಲೆ ಮಂಗಳ ಪ್ರಭಾವ ಬೀರಿದಾಗ ಮಾಂಗಲಿಕ ದೋಷವನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "source": "Shani Dosha is considered when Saturn strongly pressures sensitive houses or Moon, indicating delay, responsibility, fear, burden, discipline, and karmic correction.",
+      "key": "report.yoga_dosha.ed65ab4b413bd014",
+      "text": "ಶನಿಯು ಸೂಕ್ಷ್ಮ ಭಾವಗಳು ಅಥವಾ ಚಂದ್ರನ ಮೇಲೆ ಬಲವಾದ ಒತ್ತಡ ನೀಡಿದಾಗ ಶನಿ ದೋಷವನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಇದು ವಿಳಂಬ, ಹೊಣೆಗಾರಿಕೆ, ಭಯ, ಭಾರ, ಶಿಸ್ತು ಮತ್ತು ಕರ್ಮಸಂಬಂಧಿ ತಿದ್ದುಪಡಿಯ ಸೂಚನೆ ನೀಡಬಹುದು."
+    },
+    {
+      "source": "Money decisions may improve through practical effort and timing.",
+      "key": "report.yoga_dosha.ea59fcc88f633f35",
+      "text": "ಪ್ರಾಯೋಗಿಕ ಪ್ರಯತ್ನ ಮತ್ತು ಸರಿಯಾದ ಸಮಯದಿಂದ ಆರ್ಥಿಕ ನಿರ್ಧಾರಗಳು ಉತ್ತಮವಾಗಬಹುದು."
+    },
+    {
+      "source": "Wealth results depend on the strength of involved houses and planets.",
+      "key": "report.yoga_dosha.cedd944c0cf4a207",
+      "text": "ಧನದ ಫಲಿತಾಂಶಗಳು ಸಂಬಂಧಿತ ಭಾವಗಳು ಮತ್ತು ಗ್ರಹಗಳ ಬಲವನ್ನು ಅವಲಂಬಿಸಿವೆ."
+    },
+    {
+      "source": "Business sense, initiative, or productive action may increase.",
+      "key": "report.yoga_dosha.a08963275fda1dcd",
+      "text": "ವ್ಯವಹಾರಿಕ ತಿಳುವಳಿಕೆ, ಉಪಕ್ರಮ ಅಥವಾ ಉತ್ಪಾದಕ ಕಾರ್ಯ ಹೆಚ್ಚಾಗಬಹುದು."
+    },
+    {
+      "source": "The native may benefit from using skills actively rather than waiting passively.",
+      "key": "report.yoga_dosha.6d869ef02e501ce5",
+      "text": "ನಿಷ್ಕ್ರಿಯವಾಗಿ ಕಾಯುವುದಕ್ಕಿಂತ ಕೌಶಲ್ಯಗಳನ್ನು ಸಕ್ರಿಯವಾಗಿ ಬಳಸುವುದು ಲಾಭಕರವಾಗಬಹುದು."
+    },
+    {
+      "source": "Results improve when ambition is balanced with planning.",
+      "key": "report.yoga_dosha.c1dc804afd314905",
+      "text": "ಮಹತ್ವಾಕಾಂಕ್ಷೆಯೊಂದಿಗೆ ಯೋಜನೆಯ ಸಮತೋಲನ ಇದ್ದಾಗ ಫಲಿತಾಂಶಗಳು ಉತ್ತಮವಾಗುತ್ತವೆ."
+    },
+    {
+      "source": "Family resources or support systems may become important.",
+      "key": "report.yoga_dosha.40959dc5503ea925",
+      "text": "ಕುಟುಂಬದ ಸಂಪನ್ಮೂಲಗಳು ಅಥವಾ ಬೆಂಬಲ ವ್ಯವಸ್ಥೆಗಳು ಮುಖ್ಯವಾಗಬಹುದು."
+    },
+    {
+      "source": "Financial stability improves through consistency and disciplined habits.",
+      "key": "report.yoga_dosha.e12e462531e97fe4",
+      "text": "ನಿರಂತರತೆ ಮತ್ತು ಶಿಸ್ತಿನ ಅಭ್ಯಾಸಗಳಿಂದ ಆರ್ಥಿಕ ಸ್ಥಿರತೆ ಉತ್ತಮಗೊಳ್ಳುತ್ತದೆ."
+    },
+    {
+      "source": "Prosperity is stronger when emotional decisions are managed well.",
+      "key": "report.yoga_dosha.af928d0b23444fbd",
+      "text": "ಭಾವನಾತ್ಮಕ ನಿರ್ಧಾರಗಳನ್ನು ಸಮತೋಲನದಿಂದ ಕೈಗೊಂಡಾಗ ಸಮೃದ್ಧಿಗೆ ಹೆಚ್ಚಿನ ಬೆಂಬಲ ಸಿಗುತ್ತದೆ."
+    },
+    {
+      "source": "Reputation may improve through skill, integrity, or service.",
+      "key": "report.yoga_dosha.fd8ebb6fe9bad62c",
+      "text": "ಕೌಶಲ್ಯ, ಪ್ರಾಮಾಣಿಕತೆ ಅಥವಾ ಸೇವೆಯಿಂದ ಖ್ಯಾತಿ ಹೆಚ್ಚಬಹುದು."
+    },
+    {
+      "source": "Professional support can come through clean conduct and competence.",
+      "key": "report.yoga_dosha.f511f0e2f3fa355e",
+      "text": "ಶುದ್ಧ ನಡವಳಿಕೆ ಮತ್ತು ಸಾಮರ್ಥ್ಯದಿಂದ ವೃತ್ತಿಯಲ್ಲಿ ಬೆಂಬಲ ದೊರೆಯಬಹುದು."
+    },
+    {
+      "source": "Results become stronger during supportive planetary periods.",
+      "key": "report.yoga_dosha.502c0681dab48208",
+      "text": "ಅನುಕೂಲಕರ ಗ್ರಹದಶೆಗಳ ಸಮಯದಲ್ಲಿ ಫಲಿತಾಂಶಗಳು ಹೆಚ್ಚು ಬಲವಾಗಬಹುದು."
+    },
+    {
+      "source": "Social goodwill may create practical opportunities.",
+      "key": "report.yoga_dosha.1c01d74155bdadee",
+      "text": "ಸಾಮಾಜಿಕ ಸೌಹಾರ್ದದಿಂದ ಪ್ರಾಯೋಗಿಕ ಅವಕಾಶಗಳು ದೊರೆಯಬಹುದು."
+    },
+    {
+      "source": "Stable prosperity improves through ethical action and discipline.",
+      "key": "report.yoga_dosha.f48c308590252a54",
+      "text": "ನೈತಿಕ ನಡೆ ಮತ್ತು ಶಿಸ್ತಿನಿಂದ ಸ್ಥಿರ ಸಮೃದ್ಧಿಗೆ ಬಲ ಸಿಗುತ್ತದೆ."
+    },
+    {
+      "source": "Benefits depend on the complete horoscope and dasha timing.",
+      "key": "report.yoga_dosha.ab132ce23f35374b",
+      "text": "ಲಾಭಗಳು ಸಂಪೂರ್ಣ ಕುಂಡಲಿ ಮತ್ತು ದಶೆಯ ಸಮಯವನ್ನು ಅವಲಂಬಿಸಿವೆ."
+    },
+    {
+      "source": "The native may benefit through education, values, or wise guidance.",
+      "key": "report.yoga_dosha.73fb65717f61a3a6",
+      "text": "ಶಿಕ್ಷಣ, ಮೌಲ್ಯಗಳು ಅಥವಾ ವಿವೇಕಪೂರ್ಣ ಮಾರ್ಗದರ್ಶನದಿಂದ ಲಾಭವಾಗಬಹುದು."
+    },
+    {
+      "source": "Good judgment improves when benefic planets are strong.",
+      "key": "report.yoga_dosha.6eaac09257447872",
+      "text": "ಶುಭಗ್ರಹಗಳು ಬಲವಾಗಿದ್ದಾಗ ನಿರ್ಧಾರ ಸಾಮರ್ಥ್ಯ ಉತ್ತಮಗೊಳ್ಳುತ್ತದೆ."
+    },
+    {
+      "source": "Partnerships may need patience, direct communication, and conscious anger management.",
+      "key": "report.yoga_dosha.673b479c21f730d5",
+      "text": "ಸಂಬಂಧಗಳಲ್ಲಿ ತಾಳ್ಮೆ, ನೇರ ಸಂವಹನ ಮತ್ತು ಕೋಪದ ಜಾಗೃತ ನಿಯಂತ್ರಣ ಅಗತ್ಯವಾಗಬಹುದು."
+    },
+    {
+      "source": "There can be intensity in emotional reactions during conflict.",
+      "key": "report.yoga_dosha.133962847e5c2166",
+      "text": "ವಿವಾದದ ಸಂದರ್ಭದಲ್ಲಿ ಭಾವನಾತ್ಮಕ ಪ್ರತಿಕ್ರಿಯೆಗಳು ತೀವ್ರವಾಗಬಹುದು."
+    },
+    {
+      "source": "Marriage decisions benefit from careful compatibility review and maturity.",
+      "key": "report.yoga_dosha.d0d3dd1736761af3",
+      "text": "ವಿವಾಹದ ನಿರ್ಧಾರಕ್ಕೆ ಹೊಂದಾಣಿಕೆಯ ಜಾಗರೂಕ ಪರಿಶೀಲನೆ ಮತ್ತು ಪ್ರೌಢತೆ ಸಹಾಯಕವಾಗುತ್ತದೆ."
+    },
+    {
+      "source": "Domestic peace may fluctuate when decisions are rushed or ego-driven.",
+      "key": "report.yoga_dosha.7e0d944fa2742651",
+      "text": "ಅವಸರದ ಅಥವಾ ಅಹಂಕಾರದಿಂದ ಮಾಡಿದ ನಿರ್ಧಾರಗಳಿಂದ ಮನೆಯ ಶಾಂತಿ ಏರುಪೇರಾಗಬಹುದು."
+    },
+    {
+      "source": "Family adjustment can require active listening and steady boundaries.",
+      "key": "report.yoga_dosha.130fb0e30ca9b4db",
+      "text": "ಕುಟುಂಬದ ಹೊಂದಾಣಿಕೆಗೆ ಗಮನವಿಟ್ಟು ಕೇಳುವುದು ಮತ್ತು ಸ್ಥಿರ ಮಿತಿಗಳನ್ನು ಕಾಯ್ದುಕೊಳ್ಳುವುದು ಸಹಾಯಕ."
+    },
+    {
+      "source": "A disciplined lifestyle helps reduce friction at home.",
+      "key": "report.yoga_dosha.c39abc6281a6eea6",
+      "text": "ಶಿಸ್ತಿನ ಜೀವನಶೈಲಿ ಮನೆಯ ಘರ್ಷಣೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "source": "Growth may be slow but durable when effort is consistent.",
+      "key": "report.yoga_dosha.e863cefcd5873afb",
+      "text": "ನಿರಂತರ ಪ್ರಯತ್ನದಿಂದ ಬೆಳವಣಿಗೆ ನಿಧಾನವಾದರೂ ದೀರ್ಘಕಾಲಿಕವಾಗಬಹುದು."
+    },
+    {
+      "source": "Responsibility can arrive early or feel heavier than expected.",
+      "key": "report.yoga_dosha.a84ea87d367c0cfd",
+      "text": "ಹೊಣೆಗಾರಿಕೆಗಳು ಬೇಗ ಬರಬಹುದು ಅಥವಾ ನಿರೀಕ್ಷೆಗಿಂತ ಭಾರವಾಗಿ ಅನಿಸಬಹುದು."
+    },
+    {
+      "source": "Long-term work, systems, service, and discipline support success.",
+      "key": "report.yoga_dosha.23125305aa76783a",
+      "text": "ದೀರ್ಘಕಾಲದ ಕೆಲಸ, ವ್ಯವಸ್ಥಿತ ಪ್ರಯತ್ನ, ಸೇವೆ ಮತ್ತು ಶಿಸ್ತು ಯಶಸ್ಸಿಗೆ ಬೆಂಬಲ ನೀಡುತ್ತವೆ."
+    },
+    {
+      "source": "Relationships may require patience, loyalty, and practical commitment.",
+      "key": "report.yoga_dosha.3b0f5dc98d158fdb",
+      "text": "ಸಂಬಂಧಗಳಿಗೆ ತಾಳ್ಮೆ, ನಿಷ್ಠೆ ಮತ್ತು ಪ್ರಾಯೋಗಿಕ ಬದ್ಧತೆ ಅಗತ್ಯವಾಗಬಹುದು."
+    },
+    {
+      "source": "Emotional distance can appear when fear is not expressed clearly.",
+      "key": "report.yoga_dosha.ba01725be6dfb9b0",
+      "text": "ಭಯವನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ವ್ಯಕ್ತಪಡಿಸದಿದ್ದರೆ ಭಾವನಾತ್ಮಕ ಅಂತರ ಉಂಟಾಗಬಹುದು."
+    },
+    {
+      "source": "Stable bonds improve through trust built over time.",
+      "key": "report.yoga_dosha.e5e51ca9933cb38d",
+      "text": "ಕಾಲಕ್ರಮೇಣ ಬೆಳೆದ ನಂಬಿಕೆಯಿಂದ ಸಂಬಂಧಗಳು ಬಲವಾಗುತ್ತವೆ."
+    },
+    {
+      "source": "The native may receive help at the right time.",
+      "key": "report.yoga_dosha.ea15db4b7a240e15",
+      "text": "ಸರಿಯಾದ ಸಮಯದಲ್ಲಿ ಸಹಾಯ ದೊರೆಯಬಹುದು."
+    },
+    {
+      "source": "Progress can become smoother in the matters represented by the protected house.",
+      "key": "report.yoga_dosha.4447757e5511c5aa",
+      "text": "ರಕ್ಷಿತ ಭಾವಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ವಿಷಯಗಳಲ್ಲಿ ಪ್ರಗತಿ ಸುಗಮವಾಗಬಹುದು."
+    },
+    {
+      "source": "Stable routines help preserve the benefit.",
+      "key": "report.yoga_dosha.def7b7e6d5bfe09e",
+      "text": "ನಿಯಮಿತ ದಿನಚರಿ ಈ ಪ್ರಯೋಜನವನ್ನು ಉಳಿಸಿಕೊಳ್ಳಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "source": "Supportive influences may reduce pressure around the protected area.",
+      "key": "report.yoga_dosha.1b43218f6abdf349",
+      "text": "ಶುಭ ಪ್ರಭಾವಗಳು ರಕ್ಷಿತ ಕ್ಷೇತ್ರದ ಒತ್ತಡವನ್ನು ಕಡಿಮೆ ಮಾಡಬಹುದು."
+    },
+    {
+      "source": "Results improve when the surrounding benefics are strong.",
+      "key": "report.yoga_dosha.28e4f2c8c4aa690e",
+      "text": "ಸುತ್ತಲಿನ ಶುಭಗ್ರಹಗಳು ಬಲವಾಗಿದ್ದರೆ ಫಲಿತಾಂಶಗಳು ಉತ್ತಮವಾಗುತ್ತವೆ."
+    },
+    {
+      "source": "Helpful people may support the native in key situations.",
+      "key": "report.yoga_dosha.6f095de422a4d714",
+      "text": "ಪ್ರಮುಖ ಸಂದರ್ಭಗಳಲ್ಲಿ ಸಹಾಯಕರು ಬೆಂಬಲ ನೀಡಬಹುದು."
+    },
+    {
+      "source": "The protected area may feel less isolated or pressured.",
+      "key": "report.yoga_dosha.1c0814d3cba5914b",
+      "text": "ರಕ್ಷಿತ ಕ್ಷೇತ್ರದಲ್ಲಿ ಒಂಟಿತನ ಅಥವಾ ಒತ್ತಡ ಕಡಿಮೆಯಾಗಬಹುದು."
+    },
+    {
+      "source": "Good counsel and balanced decisions improve outcomes.",
+      "key": "report.yoga_dosha.7e50b7efefb8786e",
+      "text": "ಉತ್ತಮ ಸಲಹೆ ಮತ್ತು ಸಮತೋಲನದ ನಿರ್ಧಾರಗಳು ಫಲಿತಾಂಶಗಳನ್ನು ಉತ್ತಮಗೊಳಿಸುತ್ತವೆ."
+    },
+    {
+      "source": "Progress may require extra effort and patience.",
+      "key": "report.yoga_dosha.bced20706a00b3aa",
+      "text": "ಪ್ರಗತಿಗೆ ಹೆಚ್ಚುವರಿ ಪ್ರಯತ್ನ ಮತ್ತು ತಾಳ್ಮೆ ಅಗತ್ಯವಾಗಬಹುದು."
+    },
+    {
+      "source": "External constraints can delay results in the affected area.",
+      "key": "report.yoga_dosha.93ec0761795fda65",
+      "text": "ಬಾಹ್ಯ ಅಡಚಣೆಗಳು ಪ್ರಭಾವಿತ ಕ್ಷೇತ್ರದ ಫಲಿತಾಂಶಗಳನ್ನು ವಿಳಂಬಗೊಳಿಸಬಹುದು."
+    },
+    {
+      "source": "Careful planning reduces avoidable stress.",
+      "key": "report.yoga_dosha.7f74cd4c37350d4c",
+      "text": "ಜಾಗರೂಕ ಯೋಜನೆ ತಪ್ಪಿಸಬಹುದಾದ ಒತ್ತಡವನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "source": "Cooperation may feel limited until the pressure is consciously managed.",
+      "key": "report.yoga_dosha.0eec76a4483e13cb",
+      "text": "ಒತ್ತಡವನ್ನು ಜಾಗೃತಿಯಿಂದ ನಿರ್ವಹಿಸುವವರೆಗೆ ಸಹಕಾರ ಕಡಿಮೆಯಾಗಿ ಅನಿಸಬಹುದು."
+    },
+    {
+      "source": "Communication and patience help reduce conflict.",
+      "key": "report.yoga_dosha.358d7ad2fea8d566",
+      "text": "ಸಂವಹನ ಮತ್ತು ತಾಳ್ಮೆ ಸಂಘರ್ಷವನ್ನು ಕಡಿಮೆ ಮಾಡಲು ನೆರವಾಗುತ್ತವೆ."
+    },
+    {
+      "source": "Remedial discipline can soften the challenging expression.",
+      "key": "report.yoga_dosha.01ca13d877d46312",
+      "text": "ಶಿಸ್ತಿನ ಪರಿಹಾರಗಳು ಸವಾಲಿನ ಪ್ರಭಾವವನ್ನು ಮೃದುಗೊಳಿಸಬಹುದು."
+    },
+    {
+      "source": "Surya Grahan Dosha is considered when Sun is closely associated with Rahu or Ketu, affecting confidence, authority, fatherly support, visibility, and inner clarity.",
+      "key": "report.yoga_dosha.cfb9e220cf261f56",
+      "text": "ಸೂರ್ಯನು ರಾಹು ಅಥವಾ ಕೇತುವಿನೊಂದಿಗೆ ನಿಕಟ ಸಂಬಂಧ ಹೊಂದಿದಾಗ ಸೂರ್ಯ ಗ್ರಹಣ ದೋಷವನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಇದು ಆತ್ಮವಿಶ್ವಾಸ, ಅಧಿಕಾರ, ತಂದೆಯ ಬೆಂಬಲ, ಗುರುತಿಸಿಕೊಳ್ಳುವಿಕೆ ಮತ್ತು ಆಂತರಿಕ ಸ್ಪಷ್ಟತೆಯ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಬಹುದು."
+    },
+    {
+      "source": "Pitra Dosha is considered when Sun, the 9th house, or the 9th lord is afflicted, indicating pressure connected with father, ancestors, lineage blessings, duty, and inherited karmic patterns.",
+      "key": "report.yoga_dosha.02f1de0afe3ca287",
+      "text": "ಸೂರ್ಯ, ಒಂಬತ್ತನೇ ಭಾವ ಅಥವಾ ಅದರ ಅಧಿಪತಿ ಪೀಡಿತವಾಗಿದ್ದಾಗ ಪಿತೃ ದೋಷವನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಇದು ತಂದೆ, ಪೂರ್ವಜರು, ವಂಶದ ಆಶೀರ್ವಾದ, ಕರ್ತವ್ಯ ಮತ್ತು ವಂಶಪಾರಂಪರ್ಯ ಕರ್ಮ ಮಾದರಿಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ಒತ್ತಡವನ್ನು ಸೂಚಿಸಬಹುದು."
+    },
+    {
+      "source": "Daridra Dosha is considered when wealth lords or wealth houses are under dusthana, Saturn, or node pressure, indicating instability in savings, gains, and material comfort.",
+      "key": "report.yoga_dosha.c9d6f10b98189d76",
+      "text": "ಧನಾಧಿಪತಿಗಳು ಅಥವಾ ಧನ ಭಾವಗಳು ದುಸ್ಥಾನ, ಶನಿ ಅಥವಾ ರಾಹು-ಕೇತುಗಳ ಒತ್ತಡದಲ್ಲಿದ್ದಾಗ ದರಿದ್ರ ದೋಷವನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಇದು ಉಳಿತಾಯ, ಲಾಭ ಮತ್ತು ಭೌತಿಕ ಸೌಕರ್ಯಗಳಲ್ಲಿ ಅಸ್ಥಿರತೆಯನ್ನು ಸೂಚಿಸಬಹುದು."
+    },
+    {
+      "source": "Confidence may fluctuate between strong ambition and self-doubt.",
+      "key": "report.yoga_dosha.2fa2d33105794c9f",
+      "text": "ಆತ್ಮವಿಶ್ವಾಸವು ಬಲವಾದ ಮಹತ್ವಾಕಾಂಕ್ಷೆ ಮತ್ತು ಸ್ವಯಂ-ಸಂದೇಹದ ನಡುವೆ ಏರುಪೇರಾಗಬಹುದು."
+    },
+    {
+      "source": "The native may feel unseen or misunderstood by authority figures.",
+      "key": "report.yoga_dosha.cd5b97e6acca0744",
+      "text": "ಅಧಿಕಾರದಲ್ಲಿರುವವರು ಗಮನಿಸದಿರುವಂತೆ ಅಥವಾ ತಪ್ಪಾಗಿ ಅರ್ಥೈಸಿದಂತೆ ಅನಿಸಬಹುದು."
+    },
+    {
+      "source": "Identity becomes stronger when ego, duty, and discipline are aligned.",
+      "key": "report.yoga_dosha.f62b58a27918621c",
+      "text": "ಅಹಂ, ಕರ್ತವ್ಯ ಮತ್ತು ಶಿಸ್ತು ಸಮತೋಲನದಲ್ಲಿದ್ದಾಗ ವ್ಯಕ್ತಿತ್ವದ ನೆಲೆ ಬಲವಾಗುತ್ತದೆ."
+    },
+    {
+      "source": "Recognition may come after delays or unusual turns.",
+      "key": "report.yoga_dosha.1dc88b45b275786f",
+      "text": "ಗುರುತಿಸುವಿಕೆ ವಿಳಂಬ ಅಥವಾ ಅಸಾಮಾನ್ಯ ತಿರುವುಗಳ ನಂತರ ದೊರೆಯಬಹುದು."
+    },
+    {
+      "source": "Authority conflicts can arise when decisions are ego-driven.",
+      "key": "report.yoga_dosha.e2e3a29fea58d72c",
+      "text": "ಅಹಂಕಾರದಿಂದ ಮಾಡಿದ ನಿರ್ಧಾರಗಳು ಅಧಿಕಾರ ಸಂಘರ್ಷಕ್ಕೆ ಕಾರಣವಾಗಬಹುದು."
+    },
+    {
+      "source": "Leadership improves when transparency and accountability are practiced.",
+      "key": "report.yoga_dosha.99c09d4c51702586",
+      "text": "ಪಾರದರ್ಶಕತೆ ಮತ್ತು ಹೊಣೆಗಾರಿಕೆಯನ್ನು ಪಾಲಿಸಿದಾಗ ನಾಯಕತ್ವ ಉತ್ತಮಗೊಳ್ಳುತ್ತದೆ."
+    },
+    {
+      "source": "Relationship with father, mentors, or senior figures may need healing.",
+      "key": "report.yoga_dosha.9b2a79e387edde7b",
+      "text": "ತಂದೆ, ಮಾರ್ಗದರ್ಶಕರು ಅಥವಾ ಹಿರಿಯರೊಂದಿಗಿನ ಸಂಬಂಧಗಳನ್ನು ಗುಣಪಡಿಸುವ ಅಗತ್ಯವಿರಬಹುದು."
+    },
+    {
+      "source": "Family expectations can feel heavy during Sun, Rahu, or Ketu periods.",
+      "key": "report.yoga_dosha.a5641a35e1c49b85",
+      "text": "ಸೂರ್ಯ, ರಾಹು ಅಥವಾ ಕೇತು ದಶೆಯ ಸಮಯದಲ್ಲಿ ಕುಟುಂಬದ ನಿರೀಕ್ಷೆಗಳು ಭಾರವಾಗಿ ಅನಿಸಬಹುದು."
+    },
+    {
+      "source": "Respectful communication reduces pride-based distance.",
+      "key": "report.yoga_dosha.d0a8c5bb91e43466",
+      "text": "ಗೌರವಪೂರ್ಣ ಸಂವಹನವು ಅಹಂಕಾರದಿಂದ ಉಂಟಾದ ಅಂತರವನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "source": "Blessings and opportunities may improve after discipline and service.",
+      "key": "report.yoga_dosha.232897d4c39fabaf",
+      "text": "ಶಿಸ್ತು ಮತ್ತು ಸೇವೆಯ ನಂತರ ಆಶೀರ್ವಾದ ಹಾಗೂ ಅವಕಾಶಗಳು ಹೆಚ್ಚಾಗಬಹುದು."
+    },
+    {
+      "source": "Luck can feel delayed when duties are neglected.",
+      "key": "report.yoga_dosha.eab508b9a0bc8627",
+      "text": "ಕರ್ತವ್ಯಗಳನ್ನು ನಿರ್ಲಕ್ಷಿಸಿದರೆ ಭಾಗ್ಯ ವಿಳಂಬವಾದಂತೆ ಅನಿಸಬಹುದು."
+    },
+    {
+      "source": "Respecting tradition while acting ethically supports dharma.",
+      "key": "report.yoga_dosha.eff371ab2381a6b5",
+      "text": "ಪರಂಪರೆಯನ್ನು ಗೌರವಿಸಿ ನೈತಿಕವಾಗಿ ನಡೆದುಕೊಳ್ಳುವುದು ಧರ್ಮಕ್ಕೆ ಬೆಂಬಲ ನೀಡುತ್ತದೆ."
+    },
+    {
+      "source": "Mentor support may fluctuate or arrive later in life.",
+      "key": "report.yoga_dosha.1861691bf3fab02d",
+      "text": "ಮಾರ್ಗದರ್ಶಕರ ಬೆಂಬಲ ಏರುಪೇರಾಗಬಹುದು ಅಥವಾ ಜೀವನದಲ್ಲಿ ತಡವಾಗಿ ದೊರೆಯಬಹುದು."
+    },
+    {
+      "source": "Professional stability improves when commitments are honored.",
+      "key": "report.yoga_dosha.45032648fe3d837c",
+      "text": "ಬದ್ಧತೆಗಳನ್ನು ಗೌರವಿಸಿದಾಗ ವೃತ್ತಿಜೀವನದ ಸ್ಥಿರತೆ ಹೆಚ್ಚುತ್ತದೆ."
+    },
+    {
+      "source": "Work connected with public duty, service, or guidance may activate growth.",
+      "key": "report.yoga_dosha.593556ee3038cf9a",
+      "text": "ಸಾರ್ವಜನಿಕ ಕರ್ತವ್ಯ, ಸೇವೆ ಅಥವಾ ಮಾರ್ಗದರ್ಶನಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಕೆಲಸ ಬೆಳವಣಿಗೆಗೆ ಉತ್ತೇಜನ ನೀಡಬಹುದು."
+    },
+    {
+      "source": "Ancestral remembrance and gratitude become important remedies.",
+      "key": "report.yoga_dosha.da8c2e4194ba6bfd",
+      "text": "ಪೂರ್ವಜರ ಸ್ಮರಣೆ ಮತ್ತು ಕೃತಜ್ಞತೆ ಪ್ರಮುಖ ಪರಿಹಾರಗಳಾಗುತ್ತವೆ."
+    },
+    {
+      "source": "Pitru-related rituals may help bring emotional closure.",
+      "key": "report.yoga_dosha.ec27486e3fb4b49d",
+      "text": "ಪಿತೃ ಸಂಬಂಧಿತ ವಿಧಿಗಳು ಭಾವನಾತ್ಮಕ ಸಮಾಧಾನಕ್ಕೆ ಸಹಾಯ ಮಾಡಬಹುದು."
+    },
+    {
+      "source": "Charity in the name of ancestors supports lineage healing.",
+      "key": "report.yoga_dosha.6afa6b3993f5774d",
+      "text": "ಪೂರ್ವಜರ ಹೆಸರಿನಲ್ಲಿ ದಾನ ಮಾಡುವುದು ವಂಶಪಾರಂಪರ್ಯದ ನೋವು ಗುಣವಾಗಲು ನೆರವಾಗುತ್ತದೆ."
+    },
+    {
+      "source": "Maintain disciplined budgeting and avoid speculative financial decisions.",
+      "key": "report.yoga_dosha.2eb335b6a15b68e8",
+      "text": "ಶಿಸ್ತಿನ ಬಜೆಟ್ ಪಾಲಿಸಿ ಮತ್ತು ಊಹಾಪೋಹದ ಆರ್ಥಿಕ ನಿರ್ಧಾರಗಳನ್ನು ತಪ್ಪಿಸಿ."
+    },
+    {
+      "source": "Worship Goddess Lakshmi or Lord Vishnu on Fridays or Thursdays.",
+      "key": "report.yoga_dosha.d6a5d6d85ad5017c",
+      "text": "ಶುಕ್ರವಾರ ಅಥವಾ ಗುರುವಾರದಂದು ಲಕ್ಷ್ಮೀ ದೇವಿ ಅಥವಾ ವಿಷ್ಣುವನ್ನು ಪೂಜಿಸಿ."
+    },
+    {
+      "source": "Donate food, grains, or practical support to needy people according to capacity.",
+      "key": "report.yoga_dosha.20b7d0fa54a4a982",
+      "text": "ಸಾಮರ್ಥ್ಯಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಅಗತ್ಯವಿರುವವರಿಗೆ ಆಹಾರ, ಧಾನ್ಯ ಅಥವಾ ಪ್ರಾಯೋಗಿಕ ನೆರವು ನೀಡಿ."
+    },
+    {
+      "source": "Serve father, teachers, elders, or public causes without pride.",
+      "key": "report.yoga_dosha.4b73ba9da5ed747b",
+      "text": "ಅಹಂಕಾರವಿಲ್ಲದೆ ತಂದೆ, ಶಿಕ್ಷಕರು, ಹಿರಿಯರು ಅಥವಾ ಸಾರ್ವಜನಿಕ ಹಿತದ ಕಾರ್ಯಗಳಿಗೆ ಸೇವೆ ಮಾಡಿ."
+    },
+    {
+      "source": "Regular movement and disciplined sleep support Saturn balance.",
+      "key": "report.yoga_dosha.52b62783fd169146",
+      "text": "ನಿಯಮಿತ ಚಲನೆ ಮತ್ತು ಶಿಸ್ತಿನ ನಿದ್ರೆ ಶನಿಯ ಸಮತೋಲನಕ್ಕೆ ನೆರವಾಗುತ್ತವೆ."
+    },
+    {
+      "source": "Neglected habits can become long-term burdens.",
+      "key": "report.yoga_dosha.45ac158def80f440",
+      "text": "ನಿರ್ಲಕ್ಷಿಸಿದ ಅಭ್ಯಾಸಗಳು ದೀರ್ಘಕಾಲದ ಭಾರವಾಗಬಹುದು."
+    },
+    {
+      "source": "Worship Lord Hanuman or Lord Subramanya on Tuesdays.",
+      "key": "report.yoga_dosha.be79df2f026d71c3",
+      "text": "ಮಂಗಳವಾರದಂದು ಹನುಮಂತ ಅಥವಾ ಸುಬ್ರಹ್ಮಣ್ಯನನ್ನು ಪೂಜಿಸಿ."
+    },
+    {
+      "source": "Recite Mangal mantra or Hanuman Chalisa with discipline.",
+      "key": "report.yoga_dosha.67f908d54b293807",
+      "text": "ಶಿಸ್ತಿನಿಂದ ಮಂಗಳ ಮಂತ್ರ ಅಥವಾ ಹನುಮಾನ್ ಚಾಲೀಸಾವನ್ನು ಪಠಿಸಿ."
+    },
+    {
+      "source": "Match with another Manglik chart or review cancellation factors before final judgment.",
+      "key": "report.yoga_dosha.f450137e20f2f53b",
+      "text": "ಅಂತಿಮ ನಿರ್ಧಾರಕ್ಕೂ ಮೊದಲು ಮತ್ತೊಂದು ಮಾಂಗಲಿಕ ಜಾತಕದೊಂದಿಗೆ ಹೊಂದಿಸಿ ಅಥವಾ ದೋಷಭಂಗ ಅಂಶಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+    },
+    {
+      "source": "Serve elderly people, workers, or the poor on Saturdays.",
+      "key": "report.yoga_dosha.30a8ebfba58a39e5",
+      "text": "ಶನಿವಾರದಂದು ಹಿರಿಯರು, ಕಾರ್ಮಿಕರು ಅಥವಾ ಬಡವರಿಗೆ ಸೇವೆ ಮಾಡಿ."
+    },
+    {
+      "source": "Recite Shani mantra or Hanuman Chalisa with discipline.",
+      "key": "report.yoga_dosha.7fe7a5bb14e6492d",
+      "text": "ಶಿಸ್ತಿನಿಂದ ಶನಿ ಮಂತ್ರ ಅಥವಾ ಹನುಮಾನ್ ಚಾಲೀಸಾವನ್ನು ಪಠಿಸಿ."
+    },
+    {
+      "source": "Donate black sesame, oil, blankets, or footwear according to capacity.",
+      "key": "report.yoga_dosha.3106f0bf968f6c39",
+      "text": "ಸಾಮರ್ಥ್ಯಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಕಪ್ಪು ಎಳ್ಳು, ಎಣ್ಣೆ, ಹೊದಿಕೆ ಅಥವಾ ಪಾದರಕ್ಷೆಗಳನ್ನು ದಾನ ಮಾಡಿ."
+    },
+    {
+      "key": "yoga.gajakesari.description",
+      "source": "Traditionally formed when Jupiter occupies a Kendra (1st, 4th, 7th or 10th house) from the Moon.",
+      "text": "ಚಂದ್ರನಿಂದ ಕೇಂದ್ರ ಸ್ಥಾನಗಳಲ್ಲಿ (1, 4, 7 ಅಥವಾ 10ನೇ ಭಾವ) ಗುರು ಇದ್ದಾಗ ಈ ಯೋಗವು ಪರಂಪರೆಯಂತೆ ರೂಪುಗೊಳ್ಳುತ್ತದೆ."
+    },
+    {
+      "key": "yoga.budha_aditya.description",
+      "source": "Traditionally formed by the conjunction of the Sun and Mercury.",
+      "text": "ಸೂರ್ಯ ಮತ್ತು ಬುಧರ ಯುತಿಯಿಂದ ಈ ಯೋಗವು ಪರಂಪರೆಯಂತೆ ರೂಪುಗೊಳ್ಳುತ್ತದೆ."
+    },
+    {
+      "key": "yoga.kemadruma.description",
+      "source": "Traditionally formed when no qualifying planets occupy the 2nd and 12th from the Moon, subject to cancellation rules.",
+      "text": "ಚಂದ್ರನಿಂದ 2ನೇ ಮತ್ತು 12ನೇ ಭಾವಗಳಲ್ಲಿ ಅರ್ಹ ಗ್ರಹಗಳಿಲ್ಲದಾಗ ಈ ಯೋಗವನ್ನು ಪರಂಪರೆಯಂತೆ ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ; ಭಂಗ ನಿಯಮಗಳನ್ನೂ ಪರಿಶೀಲಿಸಬೇಕು."
+    },
+    {
+      "key": "yoga.ruchaka.description",
+      "source": "Mars in own or exaltation sign in a Kendra from the Ascendant.",
+      "text": "ಲಗ್ನದಿಂದ ಕೇಂದ್ರ ಭಾವದಲ್ಲಿ ಮಂಗಳನು ಸ್ವರಾಶಿ ಅಥವಾ ಉಚ್ಚ ರಾಶಿಯಲ್ಲಿ ಇರಬೇಕು."
+    },
+    {
+      "key": "yoga.bhadra.description",
+      "source": "Mercury in own or exaltation sign in a Kendra from the Ascendant.",
+      "text": "ಲಗ್ನದಿಂದ ಕೇಂದ್ರ ಭಾವದಲ್ಲಿ ಬುಧನು ಸ್ವರಾಶಿ ಅಥವಾ ಉಚ್ಚ ರಾಶಿಯಲ್ಲಿ ಇರಬೇಕು."
+    },
+    {
+      "key": "yoga.hamsa.description",
+      "source": "Jupiter in own or exaltation sign in a Kendra from the Ascendant.",
+      "text": "ಲಗ್ನದಿಂದ ಕೇಂದ್ರ ಭಾವದಲ್ಲಿ ಗುರುವು ಸ್ವರಾಶಿ ಅಥವಾ ಉಚ್ಚ ರಾಶಿಯಲ್ಲಿ ಇರಬೇಕು."
+    },
+    {
+      "key": "yoga.malavya.description",
+      "source": "Venus in own or exaltation sign in a Kendra from the Ascendant.",
+      "text": "ಲಗ್ನದಿಂದ ಕೇಂದ್ರ ಭಾವದಲ್ಲಿ ಶುಕ್ರನು ಸ್ವರಾಶಿ ಅಥವಾ ಉಚ್ಚ ರಾಶಿಯಲ್ಲಿ ಇರಬೇಕು."
+    },
+    {
+      "key": "yoga.sasa.description",
+      "source": "Saturn in own or exaltation sign in a Kendra from the Ascendant.",
+      "text": "ಲಗ್ನದಿಂದ ಕೇಂದ್ರ ಭಾವದಲ್ಲಿ ಶನಿಯು ಸ್ವರಾಶಿ ಅಥವಾ ಉಚ್ಚ ರಾಶಿಯಲ್ಲಿ ಇರಬೇಕು."
+    },
+    {
+      "key": "yoga.viparita_raja.description",
+      "source": "Traditionally formed through specific relationships among the lords of the 6th, 8th and 12th houses.",
+      "text": "6ನೇ, 8ನೇ ಮತ್ತು 12ನೇ ಭಾವಗಳ ಅಧಿಪತಿಗಳ ನಡುವಿನ ನಿರ್ದಿಷ್ಟ ಸಂಬಂಧಗಳಿಂದ ಈ ಯೋಗವು ಪರಂಪರೆಯಂತೆ ರೂಪುಗೊಳ್ಳುತ್ತದೆ."
+    },
+    {
+      "key": "yoga.neecha_bhanga_raja.description",
+      "source": "Traditional cancellation of planetary debilitation according to classical rules.",
+      "text": "ಶಾಸ್ತ್ರೀಯ ನಿಯಮಗಳ ಪ್ರಕಾರ ಗ್ರಹದ ನೀಚಸ್ಥಾನ ಭಂಗವಾದಾಗ ಈ ಯೋಗವನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "key": "yoga.parivartana.description",
+      "source": "Exchange of signs between two planetary lords.",
+      "text": "ಇಬ್ಬರು ಗ್ರಹಾಧಿಪತಿಗಳ ನಡುವೆ ರಾಶಿಗಳ ಪರಸ್ಪರ ವಿನಿಮಯ."
+    },
+    {
+      "key": "yoga.kendra_trikona_raja.description",
+      "source": "Formed when a lord of a Kendra house associates with a lord of a Trikona house through conjunction, mutual aspect or exchange.",
+      "text": "ಕೇಂದ್ರ ಭಾವದ ಅಧಿಪತಿಯು ಯುತಿ, ಪರಸ್ಪರ ದೃಷ್ಟಿ ಅಥವಾ ರಾಶಿ ವಿನಿಮಯದ ಮೂಲಕ ತ್ರಿಕೋಣ ಭಾವದ ಅಧಿಪತಿಯೊಂದಿಗೆ ಸಂಬಂಧಿಸಿದಾಗ ಈ ಯೋಗ ಉಂಟಾಗುತ್ತದೆ."
+    },
+    {
+      "key": "yoga.saraswati.description",
+      "source": "Traditional combination involving Jupiter, Venus and Mercury under favourable conditions.",
+      "text": "ಅನುಕೂಲಕರ ಸ್ಥಿತಿಯಲ್ಲಿ ಗುರು, ಶುಕ್ರ ಮತ್ತು ಬುಧರನ್ನು ಒಳಗೊಂಡ ಸಾಂಪ್ರದಾಯಿಕ ಯೋಗ."
+    },
+    {
+      "key": "yoga.adhi.description",
+      "source": "Benefic planets occupying the 6th, 7th and/or 8th from the Moon under classical rules.",
+      "text": "ಶಾಸ್ತ್ರೀಯ ನಿಯಮಗಳ ಪ್ರಕಾರ ಚಂದ್ರನಿಂದ 6ನೇ, 7ನೇ ಮತ್ತು/ಅಥವಾ 8ನೇ ಭಾವಗಳಲ್ಲಿ ಶುಭಗ್ರಹಗಳ ಸ್ಥಾನ."
+    },
+    {
+      "key": "yoga.durdhara.description",
+      "source": "Qualifying planets on both sides of the Moon according to classical rules.",
+      "text": "ಶಾಸ್ತ್ರೀಯ ನಿಯಮಗಳ ಪ್ರಕಾರ ಚಂದ್ರನ ಎರಡೂ ಬದಿಗಳಲ್ಲಿ ಅರ್ಹ ಗ್ರಹಗಳ ಸ್ಥಾನ."
+    },
+    {
+      "key": "yoga.shakata.description",
+      "source": "Traditionally formed when Jupiter is in the 6th or 8th from the Moon.",
+      "text": "ಚಂದ್ರನಿಂದ 6ನೇ ಅಥವಾ 8ನೇ ಭಾವದಲ್ಲಿ ಗುರು ಇದ್ದಾಗ ಈ ಯೋಗವು ಪರಂಪರೆಯಂತೆ ರೂಪುಗೊಳ್ಳುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.kaal_sarpa.description",
+      "source": "Kaal Sarpa Dosha is indicated when all visible planets are enclosed within the Rahu-Ketu axis.",
+      "text": "ಎಲ್ಲಾ ಗೋಚರ ಗ್ರಹಗಳು ರಾಹು-ಕೇತು ಅಕ್ಷದೊಳಗೆ ಸುತ್ತುವರಿದಾಗ ಕಾಲಸರ್ಪ ದೋಷದ ಸೂಚನೆ ಎಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.chandra_grahan.description",
+      "source": "Chandra Grahan Dosha is considered when Moon is closely associated with Rahu or Ketu, affecting emotional clarity, peace of mind, and mental steadiness.",
+      "text": "ಚಂದ್ರನು ರಾಹು ಅಥವಾ ಕೇತುಗಳೊಂದಿಗೆ ನಿಕಟ ಸಂಬಂಧ ಹೊಂದಿದಾಗ ಚಂದ್ರಗ್ರಹಣ ದೋಷವನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಇದು ಭಾವನಾತ್ಮಕ ಸ್ಪಷ್ಟತೆ, ಮನಶ್ಶಾಂತಿ ಮತ್ತು ಮಾನಸಿಕ ಸ್ಥಿರತೆಯ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಬಹುದು."
+    },
+    {
+      "key": "dosha.guru_chandal.description",
+      "source": "Guru Chandal Dosha is considered when Jupiter is closely associated with Rahu or Ketu, affecting judgment, faith, teachers, ethics, and guidance.",
+      "text": "ಗುರುವು ರಾಹು ಅಥವಾ ಕೇತುಗಳೊಂದಿಗೆ ನಿಕಟ ಸಂಬಂಧ ಹೊಂದಿದಾಗ ಗುರು ಚಾಂಡಾಲ ದೋಷವನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಇದು ವಿವೇಚನೆ, ನಂಬಿಕೆ, ಗುರುಗಳು, ನೈತಿಕತೆ ಮತ್ತು ಮಾರ್ಗದರ್ಶನದ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಬಹುದು."
+    },
+    {
+      "key": "dosha.kemadruma.description",
+      "source": "Kemadruma Dosha is considered when Moon lacks supportive planets in adjacent houses, showing emotional isolation, inconsistent support, and difficulty feeling settled.",
+      "text": "ಚಂದ್ರನ ಪಕ್ಕದ ಭಾವಗಳಲ್ಲಿ ಬೆಂಬಲದ ಗ್ರಹಗಳಿಲ್ಲದಾಗ ಕೇಮದ್ರುಮ ದೋಷವನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಇದು ಭಾವನಾತ್ಮಕ ಒಂಟಿತನ, ಅನಿಯಮಿತ ಬೆಂಬಲ ಮತ್ತು ಮನಸ್ಸು ನೆಲೆಗೊಳ್ಳಲು ಕಷ್ಟವಾಗುವುದನ್ನು ಸೂಚಿಸಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.b154833374dae73b",
+      "source": "Adhi Yoga can support rise in status when the involved planets are strong.",
+      "text": "ಸಂಬಂಧಿತ ಗ್ರಹಗಳು ಬಲವಾಗಿದ್ದರೆ ಆದಿ ಯೋಗವು ಸ್ಥಾನಮಾನ ಮತ್ತು ಗೌರವದ ಏರಿಕೆಗೆ ಬೆಂಬಲ ನೀಡಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.4856846d1db443f8",
+      "source": "Authority or respect can increase during supportive periods.",
+      "text": "ಅನುಕೂಲಕರ ಗ್ರಹದಶೆಗಳಲ್ಲಿ ಅಧಿಕಾರ ಅಥವಾ ಗೌರವ ಹೆಚ್ಚಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.5c73bc99d467dded",
+      "source": "Balance is needed so strong planetary traits do not become excess.",
+      "text": "ಗ್ರಹಗಳ ಬಲವಾದ ಗುಣಗಳು ಅತಿಯಾಗದಂತೆ ಸಮತೋಲನ ಅಗತ್ಯ."
+    },
+    {
+      "key": "yoga.impact.d70cee76fcc01330",
+      "source": "Benefits are stronger when the related houses are unafflicted.",
+      "text": "ಸಂಬಂಧಿತ ಭಾವಗಳು ಪೀಡಿತವಾಗಿರದಿದ್ದರೆ ಲಾಭಗಳು ಹೆಚ್ಚು ಸ್ಪಷ್ಟವಾಗುತ್ತವೆ."
+    },
+    {
+      "key": "yoga.impact.d26ebc0ff9058b8d",
+      "source": "Benefits increase when emotional choices remain balanced.",
+      "text": "ಭಾವನಾತ್ಮಕ ನಿರ್ಧಾರಗಳು ಸಮತೋಲನದಲ್ಲಿದ್ದರೆ ಲಾಭ ಹೆಚ್ಚುತ್ತದೆ."
+    },
+    {
+      "key": "yoga.impact.bd3cb11030f36cdd",
+      "source": "Better opportunities can improve financial stability over time.",
+      "text": "ಉತ್ತಮ ಅವಕಾಶಗಳು ಕಾಲಕ್ರಮೇಣ ಆರ್ಥಿಕ ಸ್ಥಿರತೆಯನ್ನು ಸುಧಾರಿಸಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.9f938aee3c0fa8fe",
+      "source": "Bhadra Yoga can strengthen the planet natural qualities in the native.",
+      "text": "ಭದ್ರ ಯೋಗವು ಜಾತಕದಲ್ಲಿ ಬುಧನ ಸಹಜ ಗುಣಗಳನ್ನು ಬಲಪಡಿಸಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.73ea715770ba1fed",
+      "source": "Budha-Aditya Yoga can support rise in status when the involved planets are strong.",
+      "text": "ಸಂಬಂಧಿತ ಗ್ರಹಗಳು ಬಲವಾಗಿದ್ದರೆ ಬುಧ-ಆದಿತ್ಯ ಯೋಗವು ಸ್ಥಾನಮಾನದ ಏರಿಕೆಗೆ ಬೆಂಬಲ ನೀಡಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.397ffab7a2e09ba3",
+      "source": "Cancellations and benefic influences can reduce the challenging effects.",
+      "text": "ಭಂಗ ನಿಯಮಗಳು ಮತ್ತು ಶುಭಗ್ರಹಗಳ ಪ್ರಭಾವವು ಸವಾಲಿನ ಪರಿಣಾಮಗಳನ್ನು ಕಡಿಮೆ ಮಾಡಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.eebac952d557d228",
+      "source": "Close relationships improve with patience and emotional discipline.",
+      "text": "ತಾಳ್ಮೆ ಮತ್ತು ಭಾವನಾತ್ಮಕ ಸಂಯಮದಿಂದ ನಿಕಟ ಸಂಬಂಧಗಳು ಉತ್ತಮಗೊಳ್ಳುತ್ತವೆ."
+    },
+    {
+      "key": "yoga.impact.a04cb9e40c3bee7c",
+      "source": "Communication and emotional responsiveness can improve.",
+      "text": "ಸಂವಹನ ಮತ್ತು ಭಾವನಾತ್ಮಕ ಸ್ಪಂದನೆ ಸುಧಾರಿಸಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.2ee60e5551be9cc1",
+      "source": "Confidence, capability, and self-expression may become more visible.",
+      "text": "ಆತ್ಮವಿಶ್ವಾಸ, ಸಾಮರ್ಥ್ಯ ಮತ್ತು ಸ್ವಯಂ ಅಭಿವ್ಯಕ್ತಿ ಹೆಚ್ಚು ಗೋಚರಿಸಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.cd105057469b9955",
+      "source": "Confidence, judgment, and capacity for responsibility may strengthen.",
+      "text": "ಆತ್ಮವಿಶ್ವಾಸ, ವಿವೇಚನೆ ಮತ್ತು ಹೊಣೆಗಾರಿಕೆ ವಹಿಸುವ ಸಾಮರ್ಥ್ಯ ಬಲಗೊಳ್ಳಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.3696ba23efc80b5b",
+      "source": "Consistent effort helps convert potential into visible achievement.",
+      "text": "ನಿರಂತರ ಪ್ರಯತ್ನವು ಸಾಮರ್ಥ್ಯವನ್ನು ಗೋಚರ ಸಾಧನೆಯಾಗಿ ರೂಪಿಸಲು ನೆರವಾಗುತ್ತದೆ."
+    },
+    {
+      "key": "yoga.impact.0de8de0b50e93444",
+      "source": "Durdhara Yoga can support emotional steadiness and inner confidence.",
+      "text": "ದುರ್ಧರ ಯೋಗವು ಭಾವನಾತ್ಮಕ ಸ್ಥಿರತೆ ಮತ್ತು ಆಂತರಿಕ ಆತ್ಮವಿಶ್ವಾಸಕ್ಕೆ ಬೆಂಬಲ ನೀಡಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.d4656bfa52b58ba5",
+      "source": "Family or emotional support may feel inconsistent at times.",
+      "text": "ಕೆಲವೊಮ್ಮೆ ಕುಟುಂಬದ ಅಥವಾ ಭಾವನಾತ್ಮಕ ಬೆಂಬಲ ಸ್ಥಿರವಾಗಿಲ್ಲವೆಂದು ಅನಿಸಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.088ca86f255b5c09",
+      "source": "Family support may become a stabilizing influence.",
+      "text": "ಕುಟುಂಬದ ಬೆಂಬಲವು ಸ್ಥಿರತೆ ನೀಡುವ ಪ್ರಭಾವವಾಗಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.8886996359692eee",
+      "source": "Financial results may fluctuate before stabilizing.",
+      "text": "ಸ್ಥಿರವಾಗುವ ಮೊದಲು ಆರ್ಥಿಕ ಫಲಿತಾಂಶಗಳಲ್ಲಿ ಏರಿಳಿತವಾಗಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.f2a1b38188149340",
+      "source": "Fortune and resources may fluctuate before becoming stable.",
+      "text": "ಸ್ಥಿರತೆ ಬರುವ ಮೊದಲು ಭಾಗ್ಯ ಮತ್ತು ಸಂಪನ್ಮೂಲಗಳಲ್ಲಿ ಏರಿಳಿತವಾಗಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.23587a44af6f497f",
+      "source": "Gajakesari Yoga can support rise in status when the involved planets are strong.",
+      "text": "ಸಂಬಂಧಿತ ಗ್ರಹಗಳು ಬಲವಾಗಿದ್ದರೆ ಗಜಕೇಸರಿ ಯೋಗವು ಸ್ಥಾನಮಾನದ ಏರಿಕೆಗೆ ಬೆಂಬಲ ನೀಡಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.c69cc4778814d688",
+      "source": "Hamsa Yoga can strengthen the planet natural qualities in the native.",
+      "text": "ಹಂಸ ಯೋಗವು ಜಾತಕದಲ್ಲಿ ಗುರುವಿನ ಸಹಜ ಗುಣಗಳನ್ನು ಬಲಪಡಿಸಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.9ae03202becaeb8a",
+      "source": "Inner maturity is important for the yoga to give constructive results.",
+      "text": "ಈ ಯೋಗದಿಂದ ಸಕಾರಾತ್ಮಕ ಫಲ ಪಡೆಯಲು ಆಂತರಿಕ ಪ್ರಬುದ್ಧತೆ ಮುಖ್ಯ."
+    },
+    {
+      "key": "yoga.impact.c82a11c38ada5494",
+      "source": "Kemadruma Yoga may create emotional or material fluctuations if not cancelled.",
+      "text": "ಭಂಗವಾಗದಿದ್ದರೆ ಕೇಮದ್ರುಮ ಯೋಗವು ಭಾವನಾತ್ಮಕ ಅಥವಾ ಭೌತಿಕ ಏರಿಳಿತಗಳನ್ನು ಉಂಟುಮಾಡಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.b31bf3ae26037e25",
+      "source": "Kendra-Trikona Raja Yoga can support rise in status when the involved planets are strong.",
+      "text": "ಸಂಬಂಧಿತ ಗ್ರಹಗಳು ಬಲವಾಗಿದ್ದರೆ ಕೇಂದ್ರ-ತ್ರಿಕೋಣ ರಾಜಯೋಗವು ಸ್ಥಾನಮಾನದ ಏರಿಕೆಗೆ ಬೆಂಬಲ ನೀಡಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.20449ab1e15d66d4",
+      "source": "Leadership, authority, and public respect may improve during supportive dashas.",
+      "text": "ಅನುಕೂಲಕರ ದಶೆಗಳಲ್ಲಿ ನಾಯಕತ್ವ, ಅಧಿಕಾರ ಮತ್ತು ಸಾರ್ವಜನಿಕ ಗೌರವ ಹೆಚ್ಚಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.c146111135c752d8",
+      "source": "Malavya Yoga can strengthen the planet natural qualities in the native.",
+      "text": "ಮಾಲವ್ಯ ಯೋಗವು ಜಾತಕದಲ್ಲಿ ಶುಕ್ರನ ಸಹಜ ಗುಣಗಳನ್ನು ಬಲಪಡಿಸಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.5699c6178981bfe1",
+      "source": "Material stability may improve through steady support and planning.",
+      "text": "ನಿರಂತರ ಬೆಂಬಲ ಮತ್ತು ಯೋಜನೆಯಿಂದ ಭೌತಿಕ ಸ್ಥಿರತೆ ಸುಧಾರಿಸಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.af9de1fecdf06ddf",
+      "source": "Maturity helps convert this yoga into stable achievement.",
+      "text": "ಪ್ರಬುದ್ಧತೆಯು ಈ ಯೋಗವನ್ನು ಸ್ಥಿರ ಸಾಧನೆಯಾಗಿ ರೂಪಿಸಲು ನೆರವಾಗುತ್ತದೆ."
+    },
+    {
+      "key": "yoga.impact.bb63c87cbe8a8a9f",
+      "source": "Mental steadiness improves through routine, grounding, and mature decisions.",
+      "text": "ನಿಯಮಿತ ದಿನಚರಿ, ನೆಲೆಯಾದ ಮನೋಭಾವ ಮತ್ತು ಪ್ರಬುದ್ಧ ನಿರ್ಧಾರಗಳಿಂದ ಮಾನಸಿಕ ಸ್ಥಿರತೆ ಹೆಚ್ಚುತ್ತದೆ."
+    },
+    {
+      "key": "yoga.impact.1ab020fbf74a22b7",
+      "source": "Neechabhanga Raja Yoga can support rise in status when the involved planets are strong.",
+      "text": "ಸಂಬಂಧಿತ ಗ್ರಹಗಳು ಬಲವಾಗಿದ್ದರೆ ನೀಚಭಂಗ ರಾಜಯೋಗವು ಸ್ಥಾನಮಾನದ ಏರಿಕೆಗೆ ಬೆಂಬಲ ನೀಡಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.0c02f13762894cc1",
+      "source": "Papa Kartari Yoga may create pressure around the affected house or planet.",
+      "text": "ಪಾಪ ಕರ್ತರಿ ಯೋಗವು ಪ್ರಭಾವಿತ ಭಾವ ಅಥವಾ ಗ್ರಹದ ಮೇಲೆ ಒತ್ತಡ ಉಂಟುಮಾಡಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.1980c49be4c59a83",
+      "source": "Parivartana Yoga may give success after obstacles, reversals, or unusual circumstances.",
+      "text": "ಪರಿವರ್ತನ ಯೋಗವು ಅಡೆತಡೆಗಳು, ಹಿನ್ನಡೆಗಳು ಅಥವಾ ಅಸಾಮಾನ್ಯ ಸಂದರ್ಭಗಳ ನಂತರ ಯಶಸ್ಸು ನೀಡಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.15b694ab63becabe",
+      "source": "Peace improves when the Moon and related planets are strong.",
+      "text": "ಚಂದ್ರ ಮತ್ತು ಸಂಬಂಧಿತ ಗ್ರಹಗಳು ಬಲವಾಗಿದ್ದರೆ ಮನಶ್ಶಾಂತಿ ಉತ್ತಮಗೊಳ್ಳುತ್ತದೆ."
+    },
+    {
+      "key": "yoga.impact.d57cdaf4e426e374",
+      "source": "Professional growth improves when crisis is handled with discipline.",
+      "text": "ಶಿಸ್ತಿನಿಂದ ಸಂಕಷ್ಟವನ್ನು ನಿಭಾಯಿಸಿದಾಗ ವೃತ್ತಿಪರ ಬೆಳವಣಿಗೆ ಸುಧಾರಿಸುತ್ತದೆ."
+    },
+    {
+      "key": "yoga.impact.f6b14c30a7fe27c8",
+      "source": "Professional growth may improve through the planet skills and discipline.",
+      "text": "ಗ್ರಹಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಕೌಶಲ್ಯ ಮತ್ತು ಶಿಸ್ತಿನಿಂದ ವೃತ್ತಿಪರ ಬೆಳವಣಿಗೆ ಸುಧಾರಿಸಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.54fd6396c20036e0",
+      "source": "Recognition can come through persistence during difficult periods.",
+      "text": "ಕಷ್ಟದ ಅವಧಿಯಲ್ಲಿ ನಿರಂತರ ಪ್ರಯತ್ನದಿಂದ ಗುರುತింపు ದೊರೆಯಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.975c4fbc9bd19b58",
+      "source": "Relief improves when benefic aspects or cancellation factors are present.",
+      "text": "ಶುಭ ದೃಷ್ಟಿಗಳು ಅಥವಾ ಭಂಗ ಅಂಶಗಳಿದ್ದರೆ ಪರಿಹಾರ ದೊರೆಯಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.aceccdf940154114",
+      "source": "Results become clearer when effort, timing, and planetary dignity align.",
+      "text": "ಪ್ರಯತ್ನ, ಸಮಯ ಮತ್ತು ಗ್ರಹಬಲ ಹೊಂದಿಕೊಂಡಾಗ ಫಲಿತಾಂಶಗಳು ಹೆಚ್ಚು ಸ್ಪಷ್ಟವಾಗುತ್ತವೆ."
+    },
+    {
+      "key": "yoga.impact.9c01dc68af20b37c",
+      "source": "Results depend on the houses, planets and dignity involved.",
+      "text": "ಫಲಿತಾಂಶಗಳು ಸಂಬಂಧಿತ ಭಾವಗಳು, ಗ್ರಹಗಳು ಮತ್ತು ಅವುಗಳ ಬಲವನ್ನು ಅವಲಂಬಿಸಿವೆ."
+    },
+    {
+      "key": "yoga.impact.ae07294132da16cb",
+      "source": "Risky shortcuts should be avoided even when opportunities appear suddenly.",
+      "text": "ಹಠಾತ್ ಅವಕಾಶಗಳು ಬಂದರೂ ಅಪಾಯಕಾರಿ ಸುಲಭಮಾರ್ಗಗಳನ್ನು ತಪ್ಪಿಸಬೇಕು."
+    },
+    {
+      "key": "yoga.impact.4295bf89111335a2",
+      "source": "Ruchaka Yoga can strengthen the planet natural qualities in the native.",
+      "text": "ರುಚಕ ಯೋಗವು ಜಾತಕದಲ್ಲಿ ಮಂಗಳನ ಸಹಜ ಗುಣಗಳನ್ನು ಬಲಪಡಿಸಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.880ff87fb49a1719",
+      "source": "Saraswati Yoga can support knowledge, refinement, and positive conduct.",
+      "text": "ಸರಸ್ವತಿ ಯೋಗವು ಜ್ಞಾನ, ಸಂಸ್ಕಾರ ಮತ್ತು ಸಕಾರಾತ್ಮಕ ನಡವಳಿಕೆಗೆ ಬೆಂಬಲ ನೀಡಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.ecc2aadb129feb96",
+      "source": "Sasa Yoga can strengthen the planet natural qualities in the native.",
+      "text": "ಶಶ ಯೋಗವು ಜಾತಕದಲ್ಲಿ ಶನಿಯ ಸಹಜ ಗುಣಗಳನ್ನು ಬಲಪಡಿಸಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.f99bd916c4987631",
+      "source": "Savings and planning are important during uncertain periods.",
+      "text": "ಅನಿಶ್ಚಿತ ಅವಧಿಯಲ್ಲಿ ಉಳಿತಾಯ ಮತ್ತು ಯೋಜನೆ ಮುಖ್ಯ."
+    },
+    {
+      "key": "yoga.impact.68e61f02d97c43b7",
+      "source": "Setbacks can become turning points when handled patiently.",
+      "text": "ತಾಳ್ಮೆಯಿಂದ ನಿಭಾಯಿಸಿದರೆ ಹಿನ್ನಡೆಗಳು ಮಹತ್ವದ ತಿರುವುಗಳಾಗಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.5dfb190a330aa363",
+      "source": "Shakata Yoga may create emotional or material fluctuations if not cancelled.",
+      "text": "ಭಂಗವಾಗದಿದ್ದರೆ ಶಕಟ ಯೋಗವು ಭಾವನಾತ್ಮಕ ಅಥವಾ ಭೌತಿಕ ಏರಿಳಿತಗಳನ್ನು ಉಂಟುಮಾಡಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.87678151be046a86",
+      "source": "Social reputation may become a source of support.",
+      "text": "ಸಾಮಾಜಿಕ ಗೌರವವು ಬೆಂಬಲದ ಮೂಲವಾಗಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.2844b85611e38905",
+      "source": "Support may come from unexpected people or situations.",
+      "text": "ಅನಿರೀಕ್ಷಿತ ವ್ಯಕ್ತಿಗಳು ಅಥವಾ ಸಂದರ್ಭಗಳಿಂದ ಬೆಂಬಲ ದೊರೆಯಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.27179974650c783b",
+      "source": "Support may feel limited until the pressure is consciously managed.",
+      "text": "ಒತ್ತಡವನ್ನು ಜಾಗರೂಕತೆಯಿಂದ ನಿಭಾಯಿಸುವವರೆಗೆ ಬೆಂಬಲ ಸೀಮಿತವೆಂದು ಅನಿಸಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.8ebd5d30ed676c2d",
+      "source": "Supportive dashas can make the results more noticeable.",
+      "text": "ಅನುಕೂಲಕರ ದಶೆಗಳಲ್ಲಿ ಫಲಿತಾಂಶಗಳು ಹೆಚ್ಚು ಗೋಚರಿಸಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.1708b743d077c3a7",
+      "source": "Supportive relationships may help the native feel secure.",
+      "text": "ಬೆಂಬಲದಾಯಕ ಸಂಬಂಧಗಳು ಜಾತಕನಿಗೆ ಭದ್ರತೆಯ ಭಾವನೆ ನೀಡಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.a221b2774c2c6e07",
+      "source": "The mind may receive support from people, resources, or circumstances.",
+      "text": "ಜನರು, ಸಂಪನ್ಮೂಲಗಳು ಅಥವಾ ಸಂದರ್ಭಗಳಿಂದ ಮನಸ್ಸಿಗೆ ಬೆಂಬಲ ದೊರೆಯಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.556a1546580d7a9f",
+      "source": "The native may feel blocked or squeezed in related life matters.",
+      "text": "ಸಂಬಂಧಿತ ಜೀವನ ವಿಷಯಗಳಲ್ಲಿ ಜಾತಕನಿಗೆ ಅಡೆತಡೆ ಅಥವಾ ಒತ್ತಡ ಅನಿಸಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.3d8e587c57225be4",
+      "source": "The native may feel unsupported during sensitive periods.",
+      "text": "ಸೂಕ್ಷ್ಮ ಅವಧಿಗಳಲ್ಲಿ ಜಾತಕನಿಗೆ ಬೆಂಬಲದ ಕೊರತೆ ಅನಿಸಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.803b02f25e11a987",
+      "source": "The native may learn resilience through pressure and responsibility.",
+      "text": "ಒತ್ತಡ ಮತ್ತು ಹೊಣೆಗಾರಿಕೆಯ ಅನುಭವದಿಂದ ಜಾತಕನಲ್ಲಿ ಸ್ಥೈರ್ಯ ಬೆಳೆಯಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.0d7e2c408d7dc1bb",
+      "source": "The native may manage home and resources with better consistency.",
+      "text": "ಜಾತಕನು ಮನೆ ಮತ್ತು ಸಂಪನ್ಮೂಲಗಳನ್ನು ಹೆಚ್ಚು ಸ್ಥಿರವಾಗಿ ನಿರ್ವಹಿಸಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.899228117b8dae25",
+      "source": "The native may need to communicate needs clearly.",
+      "text": "ಜಾತಕನು ತನ್ನ ಅಗತ್ಯಗಳನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ತಿಳಿಸಬೇಕಾಗಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.39a38d7da7beabe6",
+      "source": "The native may receive support from mentors, seniors, or fortunate circumstances.",
+      "text": "ಮಾರ್ಗದರ್ಶಕರು, ಹಿರಿಯರು ಅಥವಾ ಅನುಕೂಲಕರ ಸಂದರ್ಭಗಳಿಂದ ಜಾತಕನಿಗೆ ಬೆಂಬಲ ದೊರೆಯಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.a7e3e571ee800d18",
+      "source": "The results depend on dignity, house placement, and affliction.",
+      "text": "ಫಲಿತಾಂಶಗಳು ಗ್ರಹಬಲ, ಭಾವಸ್ಥಾನ ಮತ್ತು ಪೀಡೆಯನ್ನು ಅವಲಂಬಿಸಿವೆ."
+    },
+    {
+      "key": "yoga.impact.b01ecc95c0336fbd",
+      "source": "The yoga can influence habits, preferences, and relationship style.",
+      "text": "ಈ ಯೋಗವು ಅಭ್ಯಾಸಗಳು, ಆಸಕ್ತಿಗಳು ಮತ್ತು ಸಂಬಂಧಗಳ ರೀತಿಯ ಮೇಲೆ ಪ್ರಭಾವ ಬೀರಬಹುದು."
+    },
+    {
+      "key": "yoga.impact.04d91d7c5e351893",
+      "source": "Traditionally associated with comforts, beauty and artistic ability.",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಸುಖಸೌಕರ್ಯ, ಸೌಂದರ್ಯ ಮತ್ತು ಕಲಾತ್ಮಕ ಸಾಮರ್ಥ್ಯದೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ."
+    },
+    {
+      "key": "yoga.impact.53d110dcb0bfa461",
+      "source": "Traditionally associated with courage, authority and leadership.",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಧೈರ್ಯ, ಅಧಿಕಾರ ಮತ್ತು ನಾಯಕತ್ವದೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ."
+    },
+    {
+      "key": "yoga.impact.9fa0e8658539e936",
+      "source": "Traditionally associated with discipline, endurance and authority.",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಶಿಸ್ತು, ಸಹನೆ ಮತ್ತು ಅಧಿಕಾರದೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ."
+    },
+    {
+      "key": "yoga.impact.497f0f74bcac5867",
+      "source": "Traditionally associated with emotional and material challenges. Cancellation rules must always be checked.",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಭಾವನಾತ್ಮಕ ಮತ್ತು ಭೌತಿಕ ಸವಾಲುಗಳೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ. ಭಂಗ ನಿಯಮಗಳನ್ನು ತಪ್ಪದೇ ಪರಿಶೀಲಿಸಬೇಕು."
+    },
+    {
+      "key": "yoga.impact.e4bd6d55deb2fe54",
+      "source": "Traditionally associated with fluctuations in fortune.",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಭಾಗ್ಯದ ಏರಿಳಿತಗಳೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ."
+    },
+    {
+      "key": "yoga.impact.37751465c2cac7b6",
+      "source": "Traditionally associated with intellect, communication and administrative ability. Results depend on Mercury's dignity and afflictions.",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಬುದ್ಧಿವಂತಿಕೆ, ಸಂವಹನ ಮತ್ತು ಆಡಳಿತ ಸಾಮರ್ಥ್ಯದೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ. ಫಲಿತಾಂಶಗಳು ಬುಧನ ಬಲ ಮತ್ತು ಪೀಡೆಯನ್ನು ಅವಲಂಬಿಸಿವೆ."
+    },
+    {
+      "key": "yoga.impact.20723a5a1aeb76c9",
+      "source": "Traditionally associated with intelligence, eloquence and analytical ability.",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಬುದ್ಧಿವಂತಿಕೆ, ವಾಗ್ಮಿತೆ ಮತ್ತು ವಿಶ್ಲೇಷಣಾ ಸಾಮರ್ಥ್ಯದೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ."
+    },
+    {
+      "key": "yoga.impact.27af6bd40053281c",
+      "source": "Traditionally associated with learning, knowledge and eloquence.",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಕಲಿಕೆ, ಜ್ಞಾನ ಮತ್ತು ವಾಗ್ಮಿತೆಯೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ."
+    },
+    {
+      "key": "yoga.impact.42052ef0861df419",
+      "source": "Traditionally associated with recovery from setbacks and eventual rise.",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಹಿನ್ನಡೆಗಳಿಂದ ಚೇತರಿಕೆ ಮತ್ತು ಅಂತಿಮ ಏರಿಕೆಯೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ."
+    },
+    {
+      "key": "yoga.impact.40cae3239bcccd08",
+      "source": "Traditionally associated with rise, authority, fortune and capacity for accomplishment. Strength depends on dignity, combustion, house placement and supporting or afflicting influences.",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಏರಿಕೆ, ಅಧಿಕಾರ, ಭಾಗ್ಯ ಮತ್ತು ಸಾಧನಾ ಸಾಮರ್ಥ್ಯದೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ. ಇದರ ಬಲವು ಗ್ರಹದ ಸ್ಥಿತಿ, ಅಸ್ತಂಗತತೆ, ಭಾವಸ್ಥಾನ ಮತ್ತು ಬೆಂಬಲ ಅಥವಾ ಪೀಡಕ ಪ್ರಭಾವಗಳನ್ನು ಅವಲಂಬಿಸಿದೆ."
+    },
+    {
+      "key": "yoga.impact.eaf14df95f6c4873",
+      "source": "Traditionally associated with stability and support.",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಸ್ಥಿರತೆ ಮತ್ತು ಬೆಂಬಲದೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ."
+    },
+    {
+      "key": "yoga.impact.8c8ca20670f3e134",
+      "source": "Traditionally associated with status, comfort and respect.",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಸ್ಥಾನಮಾನ, ಸುಖ ಮತ್ತು ಗೌರವದೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ."
+    },
+    {
+      "key": "yoga.impact.dbd737306fffe4dd",
+      "source": "Traditionally associated with success emerging through adversity when classical conditions are satisfied.",
+      "text": "ಶಾಸ್ತ್ರೀಯ ಷರತ್ತುಗಳು ಪೂರೈಸಿದಾಗ, ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಸಂಕಷ್ಟಗಳ ನಂತರ ದೊರೆಯುವ ಯಶಸ್ಸಿನೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ."
+    },
+    {
+      "key": "yoga.impact.ed81e7aa007949a4",
+      "source": "Traditionally associated with wisdom, reputation, learning and prosperity. Actual results depend on the complete horoscope, planetary dignity, aspects and dasha.",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಜ್ಞಾನ, ಗೌರವ, ಕಲಿಕೆ ಮತ್ತು ಸಮೃದ್ಧಿಯೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ. ನಿಜವಾದ ಫಲಿತಾಂಶಗಳು ಸಂಪೂರ್ಣ ಜಾತಕ, ಗ್ರಹಬಲ, ದೃಷ್ಟಿಗಳು ಮತ್ತು ದಶೆಯನ್ನು ಅವಲಂಬಿಸಿವೆ."
+    },
+    {
+      "key": "yoga.impact.c880c93be0381151",
+      "source": "Traditionally associated with wisdom, spirituality and respect.",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಜ್ಞಾನ, ಆಧ್ಯಾತ್ಮಿಕತೆ ಮತ್ತು ಗೌರವದೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ."
+    },
+    {
+      "key": "yoga.impact.f3d73a67c548e4a4",
+      "source": "Viparita Raja Yoga may give success after obstacles, reversals, or unusual circumstances.",
+      "text": "ವಿಪರೀತ ರಾಜಯೋಗವು ಅಡೆತಡೆಗಳು, ಹಿನ್ನಡೆಗಳು ಅಥವಾ ಅಸಾಮಾನ್ಯ ಸಂದರ್ಭಗಳ ನಂತರ ಯಶಸ್ಸು ನೀಡಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.3380c4fccdb24ea4",
+      "source": "A practical support system helps avoid impulsive choices.",
+      "text": "ಆವೇಗದ ನಿರ್ಧಾರಗಳನ್ನು ತಪ್ಪಿಸಲು ಪ್ರಾಯೋಗಿಕ ಬೆಂಬಲ ವ್ಯವಸ್ಥೆ ನೆರವಾಗುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.5db0c72f13995816",
+      "source": "Advisory, teaching, legal, financial, or spiritual roles need extra ethical clarity.",
+      "text": "ಸಲಹೆ, ಬೋಧನೆ, ಕಾನೂನು, ಹಣಕಾಸು ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪಾತ್ರಗಳಲ್ಲಿ ನೈತಿಕ ಸ್ಪಷ್ಟತೆ ವಿಶೇಷವಾಗಿ ಅಗತ್ಯ."
+    },
+    {
+      "key": "dosha.statement.e61c68718b7e6209",
+      "source": "Anger and impatience can affect sleep and physical recovery.",
+      "text": "ಕೋಪ ಮತ್ತು ಅಸಹನೆ ನಿದ್ರೆ ಹಾಗೂ ದೈಹಿಕ ಚೇತರಿಕೆಗೆ ಅಡ್ಡಿಯಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.3d73b0bb5c08e94e",
+      "source": "Beliefs may become unconventional, intense, or frequently questioned.",
+      "text": "ನಂಬಿಕೆಗಳು ಅಸಾಂಪ್ರದಾಯಿಕ ಅಥವಾ ತೀವ್ರವಾಗಬಹುದು, ಅಥವಾ ಅವುಗಳನ್ನು ಆಗಾಗ್ಗೆ ಪ್ರಶ್ನಿಸಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.9d51d4e32726ef5e",
+      "source": "Bones, joints, chronic fatigue, or stress stiffness may need care.",
+      "text": "ಮೂಳೆ, ಕೀಲು, ದೀರ್ಘಕಾಲದ ಆಯಾಸ ಅಥವಾ ಒತ್ತಡದ ಬಿಗಿತದ ಬಗ್ಗೆ ಕಾಳಜಿ ಅಗತ್ಯವಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.fe718035a29e88de",
+      "source": "Calming routines and emotional regulation support overall health.",
+      "text": "ಶಾಂತ ದಿನಚರಿ ಮತ್ತು ಭಾವನಾತ್ಮಕ ನಿಯಂತ್ರಣವು ಒಟ್ಟಾರೆ ಆರೋಗ್ಯಕ್ಕೆ ಬೆಂಬಲ ನೀಡುತ್ತವೆ."
+    },
+    {
+      "key": "dosha.statement.ebe4e7d722a13bdf",
+      "source": "Charity and gratitude help reduce scarcity thinking.",
+      "text": "ದಾನ ಮತ್ತು ಕೃತಜ್ಞತೆಯು ಕೊರತೆಯ ಮನೋಭಾವವನ್ನು ಕಡಿಮೆ ಮಾಡಲು ನೆರವಾಗುತ್ತವೆ."
+    },
+    {
+      "key": "dosha.statement.ff2940a3c0cfaabc",
+      "source": "Clear agreements reduce financial misunderstandings.",
+      "text": "ಸ್ಪಷ್ಟ ಒಪ್ಪಂದಗಳು ಹಣಕಾಸಿನ ತಪ್ಪುಗ್ರಹಿಕೆಗಳನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತವೆ."
+    },
+    {
+      "key": "dosha.statement.f6ccebb53047aa4d",
+      "source": "Clear communication reduces misunderstandings during stressful periods.",
+      "text": "ಒತ್ತಡದ ಸಮಯದಲ್ಲಿ ಸ್ಪಷ್ಟ ಸಂವಹನವು ತಪ್ಪುಗ್ರಹಿಕೆಗಳನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.ce577d9bb1506ef4",
+      "source": "Daily prayer at sunrise may stabilize the Sun principle.",
+      "text": "ಸೂರ್ಯೋದಯದ ಸಮಯದ ನಿತ್ಯ ಪ್ರಾರ್ಥನೆಯು ಸೂರ್ಯ ತತ್ತ್ವವನ್ನು ಸ್ಥಿರಗೊಳಿಸಲು ನೆರವಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.0d8a2cea2e9f9108",
+      "source": "Decision-making may feel confused when emotions and fear dominate judgment.",
+      "text": "ಭಾವನೆಗಳು ಮತ್ತು ಭಯವು ವಿವೇಚನೆಯನ್ನು ಆವರಿಸಿದಾಗ ನಿರ್ಧಾರ ಕೈಗೊಳ್ಳುವುದು ಗೊಂದಲಕರವಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.6d886ad35126a71f",
+      "source": "Differences in values or belief systems may affect close relationships.",
+      "text": "ಮೌಲ್ಯಗಳು ಅಥವಾ ನಂಬಿಕೆಗಳಲ್ಲಿನ ಭಿನ್ನತೆಗಳು ನಿಕಟ ಸಂಬಂಧಗಳ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.eeeeedd592f27e0c",
+      "source": "Discipline, humility, and restraint become important spiritual remedies.",
+      "text": "ಶಿಸ್ತು, ವಿನಯ ಮತ್ತು ಸಂಯಮವು ಪ್ರಮುಖ ಆಧ್ಯಾತ್ಮಿಕ ಪರಿಹಾರಗಳಾಗುತ್ತವೆ."
+    },
+    {
+      "key": "dosha.statement.906117224c24e50c",
+      "source": "Donate food, clothes, or essentials in the name of ancestors.",
+      "text": "ಪೂರ್ವಜರ ಹೆಸರಿನಲ್ಲಿ ಆಹಾರ, ಬಟ್ಟೆ ಅಥವಾ ಅಗತ್ಯ ವಸ್ತುಗಳನ್ನು ದಾನ ಮಾಡಿ."
+    },
+    {
+      "key": "dosha.statement.ab08a72043cc06ed",
+      "source": "Donate rice, milk, or white food according to capacity.",
+      "text": "ಸಾಮರ್ಥ್ಯಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಅಕ್ಕಿ, ಹಾಲು ಅಥವಾ ಬಿಳಿ ಆಹಾರವನ್ನು ದಾನ ಮಾಡಿ."
+    },
+    {
+      "key": "dosha.statement.23700ce62556790a",
+      "source": "Donate white items such as rice, milk, or cloth on Mondays.",
+      "text": "ಸೋಮವಾರದಂದು ಅಕ್ಕಿ, ಹಾಲು ಅಥವಾ ಬಟ್ಟೆಯಂತಹ ಬಿಳಿ ವಸ್ತುಗಳನ್ನು ದಾನ ಮಾಡಿ."
+    },
+    {
+      "key": "dosha.statement.8c5be5b528df011a",
+      "source": "Donate yellow food, books, or education support according to capacity.",
+      "text": "ಸಾಮರ್ಥ್ಯಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಹಳದಿ ಆಹಾರ, ಪುಸ್ತಕಗಳು ಅಥವಾ ಶಿಕ್ಷಣ ನೆರವನ್ನು ದಾನ ಮಾಡಿ."
+    },
+    {
+      "key": "dosha.statement.b618ad3566b64277",
+      "source": "Earnings may improve after delays, skill-building, and consistent work.",
+      "text": "ವಿಳಂಬಗಳ ನಂತರ ಕೌಶಲ್ಯಾಭಿವೃದ್ಧಿ ಮತ್ತು ನಿರಂತರ ಕೆಲಸದಿಂದ ಆದಾಯ ಸುಧಾರಿಸಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.86c6881a3cae0c67",
+      "source": "Emotional stability improves through structure and spiritual grounding.",
+      "text": "ಕ್ರಮಬದ್ಧತೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ನೆಲೆಯಿಂದ ಭಾವನಾತ್ಮಕ ಸ್ಥಿರತೆ ಉತ್ತಮಗೊಳ್ಳುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.a98c8fc4512e1275",
+      "source": "Emotional ups and downs, overthinking, or excessive worry may be more noticeable.",
+      "text": "ಭಾವನಾತ್ಮಕ ಏರಿಳಿತ, ಅತಿಯಾದ ಚಿಂತನೆ ಅಥವಾ ಕಳವಳ ಹೆಚ್ಚಾಗಿ ಕಾಣಿಸಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.ad83c57e5507e380",
+      "source": "Exercise and disciplined routines help channel excess Mars energy.",
+      "text": "ವ್ಯಾಯಾಮ ಮತ್ತು ಶಿಸ್ತಿನ ದಿನಚರಿಯು ಮಂಗಳನ ಹೆಚ್ಚುವರಿ ಶಕ್ತಿಯನ್ನು ಸರಿಯಾದ ದಿಕ್ಕಿನಲ್ಲಿ ಹರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತವೆ."
+    },
+    {
+      "key": "dosha.statement.c4d81cd3260649f6",
+      "source": "Expressing feelings clearly may require conscious effort and maturity.",
+      "text": "ಭಾವನೆಗಳನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ವ್ಯಕ್ತಪಡಿಸಲು ಉದ್ದೇಶಪೂರ್ವಕ ಪ್ರಯತ್ನ ಮತ್ತು ಪ್ರಬುದ್ಧತೆ ಅಗತ್ಯವಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.c723ec1d16ce9c62",
+      "source": "Family patterns may repeat until consciously addressed.",
+      "text": "ಕುಟುಂಬದ ಹಳೆಯ ನಡೆಗಳ ಮಾದರಿಗಳನ್ನು ಜಾಗರೂಕತೆಯಿಂದ ಎದುರಿಸದಿದ್ದರೆ ಅವು ಪುನರಾವರ್ತಿಸಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.dbb079a5cfd3f406",
+      "source": "Family responsibilities may influence savings and resources.",
+      "text": "ಕುಟುಂಬದ ಹೊಣೆಗಾರಿಕೆಗಳು ಉಳಿತಾಯ ಮತ್ತು ಸಂಪನ್ಮೂಲಗಳ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.1863f0476ea1d46d",
+      "source": "Financial decisions may be influenced by mood, anxiety, or impulse.",
+      "text": "ಮನಸ್ಥಿತಿ, ಆತಂಕ ಅಥವಾ ಆವೇಗವು ಹಣಕಾಸಿನ ನಿರ್ಧಾರಗಳ ಮೇಲೆ ಪ್ರಭಾವ ಬೀರಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.9ef46fa0e0625096",
+      "source": "Financial discipline, budgeting, and conservative planning become important.",
+      "text": "ಹಣಕಾಸಿನ ಶಿಸ್ತು, ಬಜೆಟ್ ಮತ್ತು ಎಚ್ಚರಿಕೆಯ ಯೋಜನೆ ಮುಖ್ಯವಾಗುತ್ತವೆ."
+    },
+    {
+      "key": "dosha.statement.9d24a9f2529b43db",
+      "source": "Financial judgment improves through verified information.",
+      "text": "ಪರಿಶೀಲಿತ ಮಾಹಿತಿಯಿಂದ ಹಣಕಾಸಿನ ವಿವೇಚನೆ ಸುಧಾರಿಸುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.7f70af35c08eca0d",
+      "source": "Financial patterns may show sudden gains and sudden expenses.",
+      "text": "ಹಣಕಾಸಿನಲ್ಲಿ ಹಠಾತ್ ಲಾಭ ಮತ್ತು ಖರ್ಚುಗಳು ಕಾಣಿಸಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.b617dbf84ed2e004",
+      "source": "Giving within one's means is more important than display.",
+      "text": "ತೋರಿಕೆಗಿಂತ ತಮ್ಮ ಸಾಮರ್ಥ್ಯಕ್ಕೆ ತಕ್ಕಂತೆ ನೀಡುವುದು ಮುಖ್ಯ."
+    },
+    {
+      "key": "dosha.statement.f3716ce8ad17f0db",
+      "source": "Gratitude routines reduce the feeling of lack.",
+      "text": "ಕೃತಜ್ಞತೆಯ ನಿಯಮಿತ ಅಭ್ಯಾಸವು ಕೊರತೆಯ ಭಾವನೆಯನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.379a99a4bb0a1c22",
+      "source": "Guru worship and service to teachers support correction.",
+      "text": "ಗುರುಪೂಜೆ ಮತ್ತು ಶಿಕ್ಷಕರ ಸೇವೆಯು ಸುಧಾರಣೆಗೆ ನೆರವಾಗುತ್ತವೆ."
+    },
+    {
+      "key": "dosha.statement.31d9127e11a12df2",
+      "source": "Healthy emotional communication reduces isolation.",
+      "text": "ಆರೋಗ್ಯಕರ ಭಾವನಾತ್ಮಕ ಸಂವಹನವು ಒಂಟಿತನವನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.8906d0331b9d4a78",
+      "source": "Humility and steady duty are important spiritual remedies.",
+      "text": "ವಿನಯ ಮತ್ತು ಕರ್ತವ್ಯನಿಷ್ಠೆಯು ಪ್ರಮುಖ ಆಧ್ಯಾತ್ಮಿಕ ಪರಿಹಾರಗಳಾಗಿವೆ."
+    },
+    {
+      "key": "dosha.statement.94d480f85caf3221",
+      "source": "Impulsive professional choices may create avoidable stress.",
+      "text": "ಆವೇಗದ ವೃತ್ತಿಪರ ನಿರ್ಧಾರಗಳು ತಪ್ಪಿಸಬಹುದಾದ ಒತ್ತಡವನ್ನು ಉಂಟುಮಾಡಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.c0a4f4a62ce65121",
+      "source": "Income and savings can fluctuate if emotional decisions drive spending.",
+      "text": "ಭಾವನಾತ್ಮಕ ನಿರ್ಧಾರಗಳಿಂದ ಖರ್ಚು ಮಾಡಿದರೆ ಆದಾಯ ಮತ್ತು ಉಳಿತಾಯದಲ್ಲಿ ಏರಿಳಿತವಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.8d17362c8d8e4624",
+      "source": "Inner steadiness grows through routine, community, and self-nourishment.",
+      "text": "ದಿನಚರಿ, ಸಮುದಾಯ ಮತ್ತು ಸ್ವಯಂ ಆರೈಕೆಯಿಂದ ಆಂತರಿಕ ಸ್ಥಿರತೆ ಬೆಳೆಯುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.5e98fae16815194b",
+      "source": "Lakshmi and Vishnu worship may support prosperity discipline.",
+      "text": "ಲಕ್ಷ್ಮಿ ಮತ್ತು ವಿಷ್ಣುವಿನ ಆರಾಧನೆಯು ಸಮೃದ್ಧಿಗೆ ಸಂಬಂಧಿಸಿದ ಶಿಸ್ತಿಗೆ ಬೆಂಬಲ ನೀಡಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.9b50d2722a64a615",
+      "source": "Leadership improves when energy is directed through planning.",
+      "text": "ಯೋಜನೆಯೊಂದಿಗೆ ಶಕ್ತಿಯನ್ನು ಬಳಸಿದಾಗ ನಾಯಕತ್ವ ಸುಧಾರಿಸುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.52963b10d2e522ac",
+      "source": "Life can feel extreme during Rahu and Ketu periods.",
+      "text": "ರಾಹು ಮತ್ತು ಕೇತು ದಶೆಗಳಲ್ಲಿ ಜೀವನದ ಅನುಭವಗಳು ತೀವ್ರವಾಗಿರಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.d5cb5b20396d8427",
+      "source": "Long-term planning helps reduce Rahu-Ketu volatility.",
+      "text": "ದೀರ್ಘಕಾಲದ ಯೋಜನೆಯು ರಾಹು-ಕೇತುಗಳ ಏರಿಳಿತವನ್ನು ಕಡಿಮೆ ಮಾಡಲು ನೆರವಾಗುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.0f859527a86c42e8",
+      "source": "Long-term planning is better than promises of sudden growth.",
+      "text": "ಹಠಾತ್ ಬೆಳವಣಿಗೆಯ ಭರವಸೆಗಳಿಗಿಂತ ದೀರ್ಘಕಾಲದ ಯೋಜನೆ ಉತ್ತಮ."
+    },
+    {
+      "key": "dosha.statement.0a119220df8c184c",
+      "source": "Mars can give strong ambition, courage, and ability to act under pressure.",
+      "text": "ಮಂಗಳವು ಬಲವಾದ ಮಹತ್ವಾಕಾಂಕ್ಷೆ, ಧೈರ್ಯ ಮತ್ತು ಒತ್ತಡದಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುವ ಸಾಮರ್ಥ್ಯ ನೀಡಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.bf1eac3b4f54d14f",
+      "source": "Mental steadiness improves through structure and realistic expectations.",
+      "text": "ಕ್ರಮಬದ್ಧತೆ ಮತ್ತು ವಾಸ್ತವಿಕ ನಿರೀಕ್ಷೆಗಳಿಂದ ಮಾನಸಿಕ ಸ್ಥಿರತೆ ಸುಧಾರಿಸುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.e5e51b855387d3c6",
+      "source": "Mood and confidence can fluctuate with environment.",
+      "text": "ಪರಿಸರಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಮನಸ್ಥಿತಿ ಮತ್ತು ಆತ್ಮವಿಶ್ವಾಸದಲ್ಲಿ ಏರಿಳಿತವಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.69db5e9877367cb6",
+      "source": "Mood swings, sleep disturbance, or vivid dreams can appear when the Moon is activated.",
+      "text": "ಚಂದ್ರ ಸಕ್ರಿಯವಾದಾಗ ಮನಸ್ಥಿತಿಯ ಏರಿಳಿತ, ನಿದ್ರೆಯ ತೊಂದರೆ ಅಥವಾ ಸ್ಪಷ್ಟ ಕನಸುಗಳು ಕಾಣಿಸಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.5572e9b58e0faf2a",
+      "source": "Moon remedies and meditation help stabilize the mind.",
+      "text": "ಚಂದ್ರ ಸಂಬಂಧಿತ ಪರಿಹಾರಗಳು ಮತ್ತು ಧ್ಯಾನವು ಮನಸ್ಸನ್ನು ಸ್ಥಿರಗೊಳಿಸಲು ನೆರವಾಗುತ್ತವೆ."
+    },
+    {
+      "key": "dosha.statement.8aee5c0f75f3a966",
+      "source": "Moon-strengthening practices help build emotional steadiness.",
+      "text": "ಚಂದ್ರನ ಬಲವರ್ಧಕ ಆಚರಣೆಗಳು ಭಾವನಾತ್ಮಕ ಸ್ಥಿರತೆಯನ್ನು ಬೆಳೆಸುತ್ತವೆ."
+    },
+    {
+      "key": "dosha.statement.86576920a09f44ae",
+      "source": "Offer water to the rising Sun with discipline and humility.",
+      "text": "ಶಿಸ್ತು ಮತ್ತು ವಿನಯದಿಂದ ಉದಯಿಸುವ ಸೂರ್ಯನಿಗೆ ಅರ್ಘ್ಯ ನೀಡಿ."
+    },
+    {
+      "key": "dosha.statement.de02e337a55b855e",
+      "source": "Overwork can reduce natural radiance and confidence.",
+      "text": "ಅತಿಯಾದ ಕೆಲಸವು ಸಹಜ ತೇಜಸ್ಸು ಮತ್ತು ಆತ್ಮವಿಶ್ವಾಸವನ್ನು ಕಡಿಮೆ ಮಾಡಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.2bd4eeeb12957232",
+      "source": "Patience becomes a key life lesson.",
+      "text": "ತಾಳ್ಮೆಯು ಜೀವನದ ಪ್ರಮುಖ ಪಾಠವಾಗುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.8e053b8296c3d2e3",
+      "source": "Perform ancestor remembrance, tarpan, or Pitru shanti with proper guidance.",
+      "text": "ಸೂಕ್ತ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ಪೂರ್ವಜರ ಸ್ಮರಣೆ, ತರ್ಪಣ ಅಥವಾ ಪಿತೃ ಶಾಂತಿ ಮಾಡಿ."
+    },
+    {
+      "key": "dosha.statement.517ab1efb465512f",
+      "source": "Perform Rahu-Ketu shanti or Navagraha shanti with a qualified priest.",
+      "text": "ಅರ್ಹ ಪುರೋಹಿತರ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ರಾಹು-ಕೇತು ಶಾಂತಿ ಅಥವಾ ನವಗ್ರಹ ಶಾಂತಿ ನೆರವೇರಿಸಿ."
+    },
+    {
+      "key": "dosha.statement.f138a87b7fd28831",
+      "source": "Practice moon-strengthening routines such as meditation, water offerings, and disciplined sleep.",
+      "text": "ಧ್ಯಾನ, ಜಲಾರ್ಪಣೆ ಮತ್ತು ಶಿಸ್ತಿನ ನಿದ್ರೆಯಂತಹ ಚಂದ್ರಬಲ ಹೆಚ್ಚಿಸುವ ಆಚರಣೆಗಳನ್ನು ಅನುಸರಿಸಿ."
+    },
+    {
+      "key": "dosha.statement.2a2b81f7a02cea28",
+      "source": "Progress improves through qualified mentors and disciplined study.",
+      "text": "ಅರ್ಹ ಮಾರ್ಗದರ್ಶಕರು ಮತ್ತು ಶಿಸ್ತಿನ ಅಧ್ಯಯನದಿಂದ ಪ್ರಗತಿ ಸುಧಾರಿಸುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.4ca6469b413c288d",
+      "source": "Progress may come after delays, reversals, or unusual turns.",
+      "text": "ವಿಳಂಬ, ಹಿನ್ನಡೆ ಅಥವಾ ಅಸಾಮಾನ್ಯ ತಿರುವುಗಳ ನಂತರ ಪ್ರಗತಿ ದೊರೆಯಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.8aa87a622decbc35",
+      "source": "Rahu-Ketu remedies and mantra practice may bring steadiness.",
+      "text": "ರಾಹು-ಕೇತು ಪರಿಹಾರಗಳು ಮತ್ತು ಮಂತ್ರಾಭ್ಯಾಸ ಸ್ಥಿರತೆ ತರಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.b14de156e4ff23ae",
+      "source": "Recite Aditya Hridayam or Surya mantra on Sundays.",
+      "text": "ಭಾನುವಾರದಂದು ಆದಿತ್ಯ ಹೃದಯಂ ಅಥವಾ ಸೂರ್ಯ ಮಂತ್ರವನ್ನು ಪಠಿಸಿ."
+    },
+    {
+      "key": "dosha.statement.6b0e76a562c41a09",
+      "source": "Recite Guru mantra or Vishnu Sahasranama on Thursdays.",
+      "text": "ಗುರುವಾರದಂದು ಗುರು ಮಂತ್ರ ಅಥವಾ ವಿಷ್ಣು ಸಹಸ್ರನಾಮವನ್ನು ಪಠಿಸಿ."
+    },
+    {
+      "key": "dosha.statement.da6b1a41d519cd4b",
+      "source": "Recognition can be delayed despite effort, especially during Rahu or Ketu periods.",
+      "text": "ವಿಶೇಷವಾಗಿ ರಾಹು ಅಥವಾ ಕೇತು ದಶೆಯಲ್ಲಿ ಪ್ರಯತ್ನಗಳಿದ್ದರೂ ಗುರುತింపు ತಡವಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.e77b4a4176d361fa",
+      "source": "Recognition can improve once focus and direction become stable.",
+      "text": "ಗಮನ ಮತ್ತು ದಿಕ್ಕು ಸ್ಥಿರವಾದಾಗ ಗುರುತింపు ಸುಧಾರಿಸಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.1097a247996dc4fd",
+      "source": "Regular prayer and service can soften harsh Mars expression.",
+      "text": "ನಿಯಮಿತ ಪ್ರಾರ್ಥನೆ ಮತ್ತು ಸೇವೆಯು ಮಂಗಳನ ತೀವ್ರ ಅಭಿವ್ಯಕ್ತಿಯನ್ನು ಮೃದುಗೊಳಿಸಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.ec2586f012aaad68",
+      "source": "Regular routine and sunlight discipline support steadiness.",
+      "text": "ನಿಯಮಿತ ದಿನಚರಿ ಮತ್ತು ಸೂರ್ಯಪ್ರಕಾಶದ ಶಿಸ್ತಿನ ಬಳಕೆ ಸ್ಥಿರತೆಗೆ ನೆರವಾಗುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.9cbb9c30d0fe3404",
+      "source": "Relationship with father or paternal elders can require maturity and forgiveness.",
+      "text": "ತಂದೆ ಅಥವಾ ಪಿತೃಪಕ್ಷದ ಹಿರಿಯರೊಂದಿಗಿನ ಸಂಬಂಧಕ್ಕೆ ಪ್ರಬುದ್ಧತೆ ಮತ್ತು ಕ್ಷಮೆ ಅಗತ್ಯವಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.a2ccfd8b082beb54",
+      "source": "Relationships can feel karmic, intense, or transformative.",
+      "text": "ಸಂಬಂಧಗಳು ಕರ್ಮಸಂಬಂಧಿತ, ತೀವ್ರ ಅಥವಾ ಪರಿವರ್ತನಾತ್ಮಕವಾಗಿ ಅನಿಸಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.3d3376d30b5cd369",
+      "source": "Respect and serve genuine teachers, elders, and spiritual guides.",
+      "text": "ನಿಜವಾದ ಶಿಕ್ಷಕರು, ಹಿರಿಯರು ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಮಾರ್ಗದರ್ಶಕರನ್ನು ಗೌರವಿಸಿ ಸೇವೆ ಮಾಡಿ."
+    },
+    {
+      "key": "dosha.statement.be74824875e890ae",
+      "source": "Respecting wisdom traditions without blind faith brings balance.",
+      "text": "ಕುರುಡು ನಂಬಿಕೆಯಿಲ್ಲದೆ ಜ್ಞಾನ ಪರಂಪರೆಗಳನ್ನು ಗೌರವಿಸುವುದು ಸಮತೋಲನ ತರುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.f51df2dd17fe12c7",
+      "source": "Saturday discipline can bring calm and endurance.",
+      "text": "ಶನಿವಾರದ ಶಿಸ್ತಿನ ಆಚರಣೆ ಶಾಂತಿ ಮತ್ತು ಸಹನೆಯನ್ನು ತರಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.6b9edb7417ba10df",
+      "source": "Savings habits can become inconsistent without a clear plan.",
+      "text": "ಸ್ಪಷ್ಟ ಯೋಜನೆಯಿಲ್ಲದಿದ್ದರೆ ಉಳಿತಾಯದ ಅಭ್ಯಾಸಗಳು ಅಸ್ಥಿರವಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.99f4096a1ff31079",
+      "source": "Savings may fluctuate due to pressure on income or family resources.",
+      "text": "ಆದಾಯ ಅಥವಾ ಕುಟುಂಬದ ಸಂಪನ್ಮೂಲಗಳ ಮೇಲಿನ ಒತ್ತಡದಿಂದ ಉಳಿತಾಯದಲ್ಲಿ ಏರಿಳಿತವಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.f23f951c564250c8",
+      "source": "Serve parents, elders, and needy people with sincerity.",
+      "text": "ಪೋಷಕರು, ಹಿರಿಯರು ಮತ್ತು ಅಗತ್ಯವಿರುವವರಿಗೆ ಪ್ರಾಮಾಣಿಕವಾಗಿ ಸೇವೆ ಮಾಡಿ."
+    },
+    {
+      "key": "dosha.statement.ea1adcda2780d476",
+      "source": "Service connected with food, water, or care-giving supports emotional healing.",
+      "text": "ಆಹಾರ, ನೀರು ಅಥವಾ ಆರೈಕೆಗೆ ಸಂಬಂಧಿಸಿದ ಸೇವೆಯು ಭಾವನಾತ್ಮಕ ಚೇತರಿಕೆಗೆ ನೆರವಾಗುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.00c6f50c8c0a3cb2",
+      "source": "Service to fatherly figures, teachers, or elders can be beneficial.",
+      "text": "ತಂದೆ ಸಮಾನ ವ್ಯಕ್ತಿಗಳು, ಶಿಕ್ಷಕರು ಅಥವಾ ಹಿರಿಯರ ಸೇವೆ ಪ್ರಯೋಜನಕಾರಿ."
+    },
+    {
+      "key": "dosha.statement.832f0ac6172b3c55",
+      "source": "Service to the poor, elderly, workers, and disadvantaged people reduces harshness.",
+      "text": "ಬಡವರು, ಹಿರಿಯರು, ಕಾರ್ಮಿಕರು ಮತ್ತು ಹಿಂದುಳಿದವರ ಸೇವೆಯು ಕಠಿಣತೆಯನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.555e87de40562cc1",
+      "source": "Service, charity, and disciplined routines reduce karmic pressure.",
+      "text": "ಸೇವೆ, ದಾನ ಮತ್ತು ಶಿಸ್ತಿನ ದಿನಚರಿಗಳು ಕರ್ಮದ ಒತ್ತಡವನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತವೆ."
+    },
+    {
+      "key": "dosha.statement.3ede46fb66c547e1",
+      "source": "Shortcuts or exaggerated promises should be avoided.",
+      "text": "ಸುಲಭಮಾರ್ಗಗಳು ಮತ್ತು ಅತಿರಂಜಿತ ಭರವಸೆಗಳನ್ನು ತಪ್ಪಿಸಬೇಕು."
+    },
+    {
+      "key": "dosha.statement.1497aeee37498bff",
+      "source": "Sleep disorders or psychosomatic complaints can arise under emotional pressure.",
+      "text": "ಭಾವನಾತ್ಮಕ ಒತ್ತಡದಲ್ಲಿ ನಿದ್ರೆಯ ತೊಂದರೆ ಅಥವಾ ಮನೋದೈಹಿಕ ಸಮಸ್ಯೆಗಳು ಉಂಟಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.e34d572225da18ba",
+      "source": "Speculative decisions based on hype or overconfidence can create risk.",
+      "text": "ಪ್ರಚಾರ ಅಥವಾ ಅತಿಯಾದ ಆತ್ಮವಿಶ್ವಾಸದ ಆಧಾರದ ಊಹಾತ್ಮಕ ನಿರ್ಧಾರಗಳು ಅಪಾಯ ತರಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.c38494715c8b9fcd",
+      "source": "Speculative decisions should be handled carefully.",
+      "text": "ಊಹಾತ್ಮಕ ನಿರ್ಧಾರಗಳನ್ನು ಎಚ್ಚರಿಕೆಯಿಂದ ಕೈಗೊಳ್ಳಬೇಕು."
+    },
+    {
+      "key": "dosha.statement.b45cc85e65dd69fc",
+      "source": "Speculative or unclear financial opportunities should be reviewed carefully.",
+      "text": "ಊಹಾತ್ಮಕ ಅಥವಾ ಅಸ್ಪಷ್ಟ ಹಣಕಾಸಿನ ಅವಕಾಶಗಳನ್ನು ಎಚ್ಚರಿಕೆಯಿಂದ ಪರಿಶೀಲಿಸಿ."
+    },
+    {
+      "key": "dosha.statement.03a3efb878230fd7",
+      "source": "Speech, values, and money habits may need conscious correction.",
+      "text": "ಮಾತು, ಮೌಲ್ಯಗಳು ಮತ್ತು ಹಣದ ಅಭ್ಯಾಸಗಳಲ್ಲಿ ಜಾಗರೂಕ ತಿದ್ದುಪಡಿ ಅಗತ್ಯವಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.8193a20e5464deeb",
+      "source": "Spend time near water and practice calming daily routines.",
+      "text": "ನೀರಿನ ಸಮೀಪ ಸಮಯ ಕಳೆಯಿರಿ ಮತ್ತು ಶಾಂತಿದಾಯಕ ದಿನಚರಿಯನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿ."
+    },
+    {
+      "key": "dosha.statement.6274f790af9e94fb",
+      "source": "Stability improves through simple budgeting and repeated habits.",
+      "text": "ಸರಳ ಬಜೆಟ್ ಮತ್ತು ನಿರಂತರ ಅಭ್ಯಾಸಗಳಿಂದ ಸ್ಥಿರತೆ ಸುಧಾರಿಸುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.6dfb8cbedeb34da3",
+      "source": "Stable income grows through practical planning rather than shortcuts.",
+      "text": "ಸುಲಭಮಾರ್ಗಗಳಿಗಿಂತ ಪ್ರಾಯೋಗಿಕ ಯೋಜನೆಯಿಂದ ಸ್ಥಿರ ಆದಾಯ ಬೆಳೆಯುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.792e52b1e524fe5a",
+      "source": "Strengthen disciplined service, charity, and spiritual practice during Rahu/Ketu periods.",
+      "text": "ರಾಹು/ಕೇತು ದಶೆಗಳಲ್ಲಿ ಶಿಸ್ತಿನ ಸೇವೆ, ದಾನ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಅಭ್ಯಾಸವನ್ನು ಬಲಪಡಿಸಿ."
+    },
+    {
+      "key": "dosha.statement.f5505db0c85e482d",
+      "source": "Strengthen Moon through Monday prayer, meditation, and disciplined sleep.",
+      "text": "ಸೋಮವಾರದ ಪ್ರಾರ್ಥನೆ, ಧ್ಯಾನ ಮತ್ತು ಶಿಸ್ತಿನ ನಿದ್ರೆಯಿಂದ ಚಂದ್ರನನ್ನು ಬಲಪಡಿಸಿ."
+    },
+    {
+      "key": "dosha.statement.b5845058fe4f7565",
+      "source": "Stress-related issues, headaches, or migraines may need attention.",
+      "text": "ಒತ್ತಡಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ತೊಂದರೆಗಳು, ತಲೆನೋವು ಅಥವಾ ಮೈಗ್ರೇನ್ ಬಗ್ಗೆ ಗಮನ ಅಗತ್ಯವಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.50f140b799e497e6",
+      "source": "Stress, heat, inflammation, or accident-prone tendencies may need attention.",
+      "text": "ಒತ್ತಡ, ಉಷ್ಣತೆ, ಉರಿಯೂತ ಅಥವಾ ಅಪಘಾತದ ಪ್ರವೃತ್ತಿಗಳ ಬಗ್ಗೆ ಗಮನ ಅಗತ್ಯವಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.bbbd6867262373ac",
+      "source": "Success often improves after mental maturity and stable direction develop.",
+      "text": "ಮಾನಸಿಕ ಪ್ರಬುದ್ಧತೆ ಮತ್ತು ಸ್ಥಿರ ದಿಕ್ಕು ರೂಪುಗೊಂಡ ನಂತರ ಯಶಸ್ಸು ಸಾಮಾನ್ಯವಾಗಿ ಸುಧಾರಿಸುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.d023edfaa697a06e",
+      "source": "Sudden expenses or unstable gains can appear during difficult periods.",
+      "text": "ಕಷ್ಟದ ಅವಧಿಯಲ್ಲಿ ಹಠಾತ್ ವೆಚ್ಚಗಳು ಅಥವಾ ಅಸ್ಥಿರ ಲಾಭಗಳು ಕಾಣಿಸಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.839880ba21ef4fc6",
+      "source": "Sun-related discipline supports humility and clarity.",
+      "text": "ಸೂರ್ಯ ಸಂಬಂಧಿತ ಶಿಸ್ತು ವಿನಯ ಮತ್ತು ಸ್ಪಷ್ಟತೆಗೆ ಬೆಂಬಲ ನೀಡುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.1e758882ca573944",
+      "source": "Support from family or close friends may feel inconsistent.",
+      "text": "ಕುಟುಂಬ ಅಥವಾ ಆಪ್ತ ಸ್ನೇಹಿತರ ಬೆಂಬಲ ಸ್ಥಿರವಾಗಿಲ್ಲವೆಂದು ಅನಿಸಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.10e9da42d95f4143",
+      "source": "The native may attract unusual teachers, guides, or advisors.",
+      "text": "ಜಾತಕನಿಗೆ ವಿಶಿಷ್ಟ ಶಿಕ್ಷಕರು, ಮಾರ್ಗದರ್ಶಕರು ಅಥವಾ ಸಲಹೆಗಾರರು ಎದುರಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.4eda34deb7e01d54",
+      "source": "The native may feel emotionally unsupported even when people are present.",
+      "text": "ಜನರಿದ್ದರೂ ಜಾತಕನಿಗೆ ಭಾವನಾತ್ಮಕ ಬೆಂಬಲವಿಲ್ಲವೆಂದು ಅನಿಸಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.1ebb1ab4edb3fc78",
+      "source": "The native may feel heaviness, loneliness, fear, or delayed emotional ease.",
+      "text": "ಜಾತಕನಿಗೆ ಭಾರ, ಒಂಟಿತನ, ಭಯ ಅಥವಾ ಭಾವನಾತ್ಮಕ ನೆಮ್ಮದಿ ತಡವಾಗುವ ಅನುಭವವಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.d7bbeb946466a2f4",
+      "source": "The native may feel inner pressure, restlessness, or repeated mental loops.",
+      "text": "ಜಾತಕನಿಗೆ ಆಂತರಿಕ ಒತ್ತಡ, ಚಂಚಲತೆ ಅಥವಾ ಮರುಕಳಿಸುವ ಆಲೋಚನೆಗಳು ಕಾಡಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.00a973a63b68023d",
+      "source": "The native may feel unresolved responsibility toward family or ancestors.",
+      "text": "ಜಾತಕನಿಗೆ ಕುಟುಂಬ ಅಥವಾ ಪೂರ್ವಜರ ಬಗ್ಗೆ ಬಗೆಹರಿಯದ ಹೊಣೆಗಾರಿಕೆ ಅನಿಸಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.75ffefe3aaa2e7fe",
+      "source": "The native may find it difficult to maintain mental peace during stressful periods.",
+      "text": "ಒತ್ತಡದ ಅವಧಿಯಲ್ಲಿ ಜಾತಕನಿಗೆ ಮನಶ್ಶಾಂತಿ ಕಾಪಾಡಿಕೊಳ್ಳುವುದು ಕಷ್ಟವಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.c615b28de4c4ee91",
+      "source": "The native may prefer independence but still need emotional reassurance.",
+      "text": "ಜಾತಕನು ಸ್ವಾತಂತ್ರ್ಯವನ್ನು ಇಷ್ಟಪಟ್ಟರೂ ಭಾವನಾತ್ಮಕ ಭರವಸೆಯ ಅಗತ್ಯವಿರಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.09ab822f7af20718",
+      "source": "The native may struggle to trust teachers or traditional guidance.",
+      "text": "ಜಾತಕನಿಗೆ ಶಿಕ್ಷಕರು ಅಥವಾ ಸಾಂಪ್ರದಾಯಿಕ ಮಾರ್ಗದರ್ಶನವನ್ನು ನಂಬಲು ಕಷ್ಟವಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.c19c1ae3eb107ecd",
+      "source": "The placement can create deep spiritual inquiry after confusion.",
+      "text": "ಗೊಂದಲದ ನಂತರ ಈ ಸ್ಥಾನವು ಆಳವಾದ ಆಧ್ಯಾತ್ಮಿಕ ಅನ್ವೇಷಣೆಗೆ ಪ್ರೇರೇಪಿಸಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.64acd458753a0e64",
+      "source": "The relationship with mother or maternal figures may feel emotionally fluctuating.",
+      "text": "ತಾಯಿ ಅಥವಾ ತಾಯಿ ಸಮಾನ ವ್ಯಕ್ತಿಗಳೊಂದಿಗಿನ ಸಂಬಂಧ ಭಾವನಾತ್ಮಕವಾಗಿ ಏರಿಳಿತಗೊಳ್ಳಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.2595637cea1cfdbd",
+      "source": "This dosha can push the native toward deeper self-study and detachment.",
+      "text": "ಈ ದೋಷವು ಜಾತಕನನ್ನು ಆಳವಾದ ಆತ್ಮಪರಿಶೀಲನೆ ಮತ್ತು ವೈರಾಗ್ಯದತ್ತ ಕೊಂಡೊಯ್ಯಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.a4bf07e6d17136bd",
+      "source": "This placement can increase interest in meditation, mantra, and inner healing.",
+      "text": "ಈ ಸ್ಥಾನವು ಧ್ಯಾನ, ಮಂತ್ರ ಮತ್ತು ಆಂತರಿಕ ಚೇತರಿಕೆಯಲ್ಲಿ ಆಸಕ್ತಿಯನ್ನು ಹೆಚ್ಚಿಸಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.6cf2af6d32bae241",
+      "source": "Trust and expectations may need conscious management.",
+      "text": "ನಂಬಿಕೆ ಮತ್ತು ನಿರೀಕ್ಷೆಗಳನ್ನು ಜಾಗರೂಕತೆಯಿಂದ ನಿರ್ವಹಿಸಬೇಕಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.46775e8e56eb090d",
+      "source": "Trust issues, emotional dependency, or emotional detachment may appear in close bonds.",
+      "text": "ನಿಕಟ ಸಂಬಂಧಗಳಲ್ಲಿ ನಂಬಿಕೆಯ ಸಮಸ್ಯೆ, ಭಾವನಾತ್ಮಕ ಅವಲಂಬನೆ ಅಥವಾ ದೂರವು ಕಾಣಿಸಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.3c1006c759666b4d",
+      "source": "Truthfulness and charity strengthen Jupiter's higher expression.",
+      "text": "ಸತ್ಯನಿಷ್ಠೆ ಮತ್ತು ದಾನವು ಗುರುವಿನ ಉನ್ನತ ಅಭಿವ್ಯಕ್ತಿಯನ್ನು ಬಲಪಡಿಸುತ್ತವೆ."
+    },
+    {
+      "key": "dosha.statement.830209fb09863db3",
+      "source": "Tuesday-based worship routines may support emotional balance.",
+      "text": "ಮಂಗಳವಾರದ ಆರಾಧನಾ ಕ್ರಮವು ಭಾವನಾತ್ಮಕ ಸಮತೋಲನಕ್ಕೆ ನೆರವಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.a7524c1625164aa0",
+      "source": "Unconventional fields, research, technology, or hidden domains may attract the native.",
+      "text": "ಅಸಾಂಪ್ರದಾಯಿಕ ಕ್ಷೇತ್ರಗಳು, ಸಂಶೋಧನೆ, ತಂತ್ರಜ್ಞಾನ ಅಥವಾ ಗುಪ್ತ ವಿಷಯಗಳು ಜಾತಕನನ್ನು ಆಕರ್ಷಿಸಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.900386551b2e064e",
+      "source": "Unexpected gains and losses may appear during Rahu or Ketu periods.",
+      "text": "ರಾಹು ಅಥವಾ ಕೇತು ದಶೆಗಳಲ್ಲಿ ಅನಿರೀಕ್ಷಿತ ಲಾಭ ಮತ್ತು ನಷ್ಟಗಳು ಕಾಣಿಸಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.28841a28443509eb",
+      "source": "Vitality, eyes, headaches, or heat-related stress may need attention.",
+      "text": "ಚೈತನ್ಯ, ಕಣ್ಣುಗಳು, ತಲೆನೋವು ಅಥವಾ ಉಷ್ಣತೆಗೆ ಸಂಬಂಧಿಸಿದ ಒತ್ತಡದ ಬಗ್ಗೆ ಗಮನ ಅಗತ್ಯವಾಗಬಹುದು."
+    },
+    {
+      "key": "dosha.statement.e1e6bd67f49babba",
+      "source": "Wisdom matures when curiosity is balanced with humility.",
+      "text": "ಕುತೂಹಲದೊಂದಿಗೆ ವಿನಯವನ್ನು ಸಮತೋಲನಗೊಳಿಸಿದಾಗ ಜ್ಞಾನ ಪ್ರಬುದ್ಧವಾಗುತ್ತದೆ."
+    },
+    {
+      "key": "dosha.statement.620984fc18785614",
+      "source": "Worship Lord Shiva and recite Mahamrityunjaya mantra.",
+      "text": "ಶಿವನನ್ನು ಆರಾಧಿಸಿ ಮತ್ತು ಮಹಾಮೃತ್ಯುಂಜಯ ಮಂತ್ರವನ್ನು ಪಠಿಸಿ."
+    },
+    {
+      "key": "dosha.statement.9afabc45e81d7f28",
+      "source": "Worship of Lord Shiva and disciplined Monday observances may support peace of mind.",
+      "text": "ಶಿವನ ಆರಾಧನೆ ಮತ್ತು ಸೋಮವಾರದ ಶಿಸ್ತಿನ ಆಚರಣೆಗಳು ಮನಶ್ಶಾಂತಿಗೆ ನೆರವಾಗಬಹುದು."
+    },
+    {
+      "key": "report.transit.hint",
+      "source": "{planet} is transiting your {house} house{activation}, bringing focus to {focus}{dasha}.",
+      "text": "{planet} ನಿಮ್ಮ {house}ನೇ ಭಾವದಲ್ಲಿ ಗೋಚರಿಸುತ್ತಿದೆ{activation}; ಇದರಿಂದ {focus} ಮೇಲೆ ಗಮನ ಹರಿಸುತ್ತದೆ{dasha}."
+    },
+    {
+      "key": "report.transit.activation",
+      "source": " activating natal {planets}",
+      "text": " ಮತ್ತು ಜನ್ಮಕಾಲೀನ {planets} ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುತ್ತಾ"
+    },
+    {
+      "key": "report.transit.dasha_link",
+      "source": " with an active Dasha link",
+      "text": " ಮತ್ತು ಸಕ್ರಿಯ ದಶೆಯ ಸಂಪರ್ಕದೊಂದಿಗೆ"
+    },
+    {
+      "key": "transit.focus.1",
+      "source": "Self, vitality and direction",
+      "text": "ಸ್ವಯಂ, ಆರೋಗ್ಯ ಮತ್ತು ದಿಕ್ಕು"
+    },
+    {
+      "key": "transit.focus.2",
+      "source": "Money, family and speech",
+      "text": "ಹಣ, ಕುಟುಂಬ ಮತ್ತು ಮಾತು"
+    },
+    {
+      "key": "transit.focus.3",
+      "source": "Communication, courage and effort",
+      "text": "ಸಂವಹನ, ಧೈರ್ಯ ಮತ್ತು ಪ್ರಯತ್ನ"
+    },
+    {
+      "key": "transit.focus.4",
+      "source": "Home, peace and emotional base",
+      "text": "ಮನೆ, ಶಾಂತಿ ಮತ್ತು ಭಾವನಾತ್ಮಕ ನೆಲೆ"
+    },
+    {
+      "key": "transit.focus.5",
+      "source": "Learning, creativity and children",
+      "text": "ಕಲಿಕೆ, ಸೃಜನಶೀಲತೆ ಮತ್ತು ಮಕ್ಕಳು"
+    },
+    {
+      "key": "transit.focus.6",
+      "source": "Work, health and problem solving",
+      "text": "ಕೆಲಸ, ಆರೋಗ್ಯ ಮತ್ತು ಸಮಸ್ಯೆ ಪರಿಹಾರ"
+    },
+    {
+      "key": "transit.focus.7",
+      "source": "Partnerships and agreements",
+      "text": "ಪಾಲುದಾರಿಕೆ ಮತ್ತು ಒಪ್ಪಂದಗಳು"
+    },
+    {
+      "key": "transit.focus.8",
+      "source": "Transformation, research and shared matters",
+      "text": "ಪರಿವರ್ತನೆ, ಸಂಶೋಧನೆ ಮತ್ತು ಹಂಚಿಕೊಂಡ ವಿಷಯಗಳು"
+    },
+    {
+      "key": "transit.focus.9",
+      "source": "Fortune, dharma and guidance",
+      "text": "ಭಾಗ್ಯ, ಧರ್ಮ ಮತ್ತು ಮಾರ್ಗದರ್ಶನ"
+    },
+    {
+      "key": "transit.focus.10",
+      "source": "Career, karma and public role",
+      "text": "ವೃತ್ತಿ, ಕರ್ಮ ಮತ್ತು ಸಾರ್ವಜನಿಕ ಪಾತ್ರ"
+    },
+    {
+      "key": "transit.focus.11",
+      "source": "Gains, networks and ambitions",
+      "text": "ಲಾಭ, ಸಂಪರ್ಕ ಜಾಲ ಮತ್ತು ಮಹತ್ವಾಕಾಂಕ್ಷೆಗಳು"
+    },
+    {
+      "key": "transit.focus.12",
+      "source": "Rest, expenses and spiritual release",
+      "text": "ವಿಶ್ರಾಂತಿ, ವೆಚ್ಚಗಳು ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಮುಕ್ತಿ"
+    },
+    {
+      "key": "strength.method_note",
+      "source": "Shadbala uses six-fold strength in virupas from dignity, direction, time, motion, natural force and aspects. Ashtakavarga house points remain estimated from house scores.",
+      "text": "ಷಡ್ಬಲವು ಗ್ರಹದ ಸ್ಥಾನಮಾನ, ದಿಕ್ಕು, ಕಾಲ, ಚಲನೆ, ಸಹಜ ಬಲ ಮತ್ತು ದೃಷ್ಟಿ ಎಂಬ ಆರು ಅಂಶಗಳ ಬಲವನ್ನು ವಿರೂಪಗಳಲ್ಲಿ ಅಳೆಯುತ್ತದೆ. ಅಷ್ಟಕವರ್ಗದ ಭಾವ ಅಂಕಗಳು ಭಾವ ಅಂಕಗಳಿಂದ ಅಂದಾಜಿಸಲ್ಪಟ್ಟಿವೆ."
+    },
+    {
+      "key": "strength.planet_interpretation",
+      "source": "{planet} {delivery} from house {house}{conditions}; Drik Bala is {drik}.",
+      "text": "{planet} {house}ನೇ ಭಾವದಿಂದ {delivery}{conditions}; ದೃಕ್ ಬಲ {drik} ಆಗಿದೆ."
+    },
+    {
+      "key": "strength.delivery.very_strong",
+      "source": "can deliver results strongly",
+      "text": "ಬಲವಾದ ಫಲಿತಾಂಶ ನೀಡಬಹುದು"
+    },
+    {
+      "key": "strength.delivery.supportive",
+      "source": "can deliver results with good support",
+      "text": "ಉತ್ತಮ ಬೆಂಬಲದೊಂದಿಗೆ ಫಲ ನೀಡಬಹುದು"
+    },
+    {
+      "key": "strength.delivery.mixed",
+      "source": "delivers mixed but workable results",
+      "text": "ಮಿಶ್ರವಾದರೂ ನಿರ್ವಹಿಸಬಹುದಾದ ಫಲ ನೀಡುತ್ತದೆ"
+    },
+    {
+      "key": "strength.delivery.care",
+      "source": "needs care before depending on its results",
+      "text": "ಇದರ ಫಲವನ್ನು ಅವಲಂಬಿಸುವ ಮೊದಲು ಎಚ್ಚರಿಕೆ ಅಗತ್ಯ"
+    },
+    {
+      "key": "strength.delivery.caution",
+      "source": "is sensitive and should be judged with caution",
+      "text": "ಸೂಕ್ಷ್ಮವಾಗಿದೆ; ಎಚ್ಚರಿಕೆಯಿಂದ ನಿರ್ಣಯಿಸಬೇಕು"
+    },
+    {
+      "key": "strength.conditions.combust",
+      "source": " with combustion",
+      "text": " ಅಸ್ತ ಸ್ಥಿತಿಯಲ್ಲಿ"
+    },
+    {
+      "key": "strength.conditions.retrograde",
+      "source": " with retrograde motion",
+      "text": " ವಕ್ರಗತಿಯಲ್ಲಿ"
+    },
+    {
+      "key": "strength.conditions.both",
+      "source": " with combustion and retrograde motion",
+      "text": " ಅಸ್ತ ಮತ್ತು ವಕ್ರಗತಿಯಲ್ಲಿ"
+    },
+    {
+      "key": "strength.shadbala_interpretation",
+      "source": "{planet} holds {percent}% of required Shadbala ({total}/{required} virupas) from house {house}.",
+      "text": "{planet} {house}ನೇ ಭಾವದಲ್ಲಿ ಅಗತ್ಯ ಷಡ್ಬಲದ {percent}% ({total}/{required} ವಿರೂಪ) ಹೊಂದಿದೆ."
+    },
+    {
+      "key": "strength.transit.very",
+      "source": "Very supportive for transits activating {house}.",
+      "text": "{house} ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುವ ಗೋಚರಗಳಿಗೆ ಬಹಳ ಅನುಕೂಲಕರ."
+    },
+    {
+      "key": "strength.transit.supportive",
+      "source": "Generally supportive for {house} results.",
+      "text": "{house} ಫಲಿತಾಂಶಗಳಿಗೆ ಸಾಮಾನ್ಯವಾಗಿ ಬೆಂಬಲಕಾರಿ."
+    },
+    {
+      "key": "strength.transit.mixed",
+      "source": "Usable with mixed outcomes for {house}.",
+      "text": "{house}ಗೆ ಮಿಶ್ರ ಫಲಿತಾಂಶಗಳಿದ್ದರೂ ಬಳಸಬಹುದಾದದ್ದು."
+    },
+    {
+      "key": "strength.transit.patience",
+      "source": "Requires patience when {house} is activated.",
+      "text": "{house} ಸಕ್ರಿಯವಾದಾಗ ತಾಳ್ಮೆ ಅಗತ್ಯ."
+    },
+    {
+      "key": "strength.transit.caution",
+      "source": "Sensitive for transits; avoid over-reliance on {house} timing.",
+      "text": "ಗೋಚರಗಳಿಗೆ ಸೂಕ್ಷ್ಮ; {house} ಸಮಯದ ಮೇಲೆ ಅತಿಯಾಗಿ ಅವಲಂಬಿಸಬೇಡಿ."
+    },
+    {
+      "key": "strength.status.supported",
+      "source": "Supported",
+      "text": "ಬೆಂಬಲಿತ"
+    },
+    {
+      "key": "strength.status.pressured",
+      "source": "Pressured",
+      "text": "ಒತ್ತಡದಲ್ಲಿದೆ"
+    },
+    {
+      "key": "strength.status.neutral",
+      "source": "Neutral",
+      "text": "ತಟಸ್ಥ"
+    },
+    {
+      "key": "strength.status.mixed",
+      "source": "Mixed",
+      "text": "ಮಿಶ್ರ"
+    },
+    {
+      "key": "strength.level.very_strong",
+      "source": "Very Strong",
+      "text": "ಬಹಳ ಬಲವಾದ"
+    },
+    {
+      "key": "strength.level.strong",
+      "source": "Strong",
+      "text": "ಬಲವಾದ"
+    },
+    {
+      "key": "strength.level.moderate",
+      "source": "Moderate",
+      "text": "ಮಧ್ಯಮ"
+    },
+    {
+      "key": "strength.level.weak",
+      "source": "Weak",
+      "text": "ದುರ್ಬಲ"
+    },
+    {
+      "key": "strength.level.very_weak",
+      "source": "Very Weak",
+      "text": "ತುಂಬಾ ದುರ್ಬಲ"
+    },
+    {
+      "key": "strength.kala.combust",
+      "source": "Combust pressure",
+      "text": "ಅಸ್ತದ ಒತ್ತಡ"
+    },
+    {
+      "key": "strength.kala.unafflicted",
+      "source": "Unafflicted by combustion",
+      "text": "ಅಸ್ತದಿಂದ ಪೀಡಿತವಲ್ಲ"
+    },
+    {
+      "key": "strength.cheshta.retrograde",
+      "source": "Retrograde emphasis",
+      "text": "ವಕ್ರಗತಿಯ ಪ್ರಭಾವ"
+    },
+    {
+      "key": "strength.cheshta.direct",
+      "source": "Direct motion",
+      "text": "ಮಾರ್ಗಿ ಚಲನೆ"
+    },
+    {
+      "key": "remedy.reason",
+      "source": "{gemstone} is selected because {planet} has the strongest overall remedy suitability after checking Lagna, Chandra Rashi, dasha, strength, and caution factors.",
+      "text": "ಲಗ್ನ, ಚಂದ್ರ ರಾಶಿ, ದಶೆ, ಗ್ರಹಬಲ ಮತ್ತು ಎಚ್ಚರಿಕೆಯ ಅಂಶಗಳನ್ನು ಪರಿಶೀಲಿಸಿದ ನಂತರ {planet}ಗೆ {gemstone} ಅನ್ನು ಅತ್ಯಂತ ಸೂಕ್ತ ಪರಿಹಾರವಾಗಿ ಆಯ್ಕೆ ಮಾಡಲಾಗಿದೆ."
+    },
+    {
+      "key": "remedy.summary.none",
+      "source": "No gemstone is strongly recommended from the current first-pass remedy analysis; use yantra, daan, japa, or expert review before wearing gemstones.",
+      "text": "ಪ್ರಸ್ತುತ ಪ್ರಾಥಮಿಕ ಪರಿಹಾರ ವಿಶ್ಲೇಷಣೆಯಲ್ಲಿ ಯಾವುದೇ ರತ್ನವನ್ನು ಬಲವಾಗಿ ಶಿಫಾರಸು ಮಾಡಿಲ್ಲ; ರತ್ನ ಧರಿಸುವ ಮೊದಲು ಯಂತ್ರ, ದಾನ, ಜಪ ಅಥವಾ ತಜ್ಞರ ಪರಿಶೀಲನೆ ಪಡೆಯಿರಿ."
+    },
+    {
+      "key": "remedy.summary.no_candidate",
+      "source": "No gemstone passed the suitability and safety checks with the available chart evidence.",
+      "text": "ಲಭ್ಯ ಜಾತಕದ ಆಧಾರದಲ್ಲಿ ಯಾವುದೇ ರತ್ನವು ಸೂಕ್ತತೆ ಮತ್ತು ಸುರಕ್ಷತಾ ಪರಿಶೀಲನೆಯಲ್ಲಿ ಉತ್ತೀರ್ಣವಾಗಿಲ್ಲ."
+    },
+    {
+      "key": "remedy.summary.primary",
+      "source": "Primary remedy recommendation is {gemstone} for {planet}.",
+      "text": "ಮುಖ್ಯ ಪರಿಹಾರವಾಗಿ {planet}ಗೆ {gemstone} ಅನ್ನು ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ."
+    },
+    {
+      "key": "remedy.summary.alternative",
+      "source": " Alternative consideration is {gemstone} for {planet}.",
+      "text": " ಪರ್ಯಾಯವಾಗಿ {planet}ಗೆ {gemstone} ಅನ್ನು ಪರಿಗಣಿಸಬಹುದು."
+    },
+    {
+      "key": "remedy.no_candidate_reason",
+      "source": "No candidate met the minimum recommendation score after the safety checks. Consider non-gem practices or ask a qualified astrologer to review the chart.",
+      "text": "ಸುರಕ್ಷತಾ ಪರಿಶೀಲನೆಗಳ ನಂತರ ಯಾವುದೇ ಆಯ್ಕೆಯು ಕನಿಷ್ಠ ಶಿಫಾರಸು ಅಂಕ ತಲುಪಿಲ್ಲ. ರತ್ನವಲ್ಲದ ಪರಿಹಾರಗಳನ್ನು ಪರಿಗಣಿಸಿ ಅಥವಾ ಅರ್ಹ ಜ್ಯೋತಿಷಿಯಿಂದ ಜಾತಕವನ್ನು ಪರಿಶೀಲಿಸಿ."
+    },
+    {
+      "key": "sudarshan.wheel.lagna.name",
+      "source": "Lagna Chakra",
+      "text": "ಲಗ್ನ ಚಕ್ರ"
+    },
+    {
+      "key": "sudarshan.wheel.chandra.name",
+      "source": "Chandra Chakra",
+      "text": "ಚಂದ್ರ ಚಕ್ರ"
+    },
+    {
+      "key": "sudarshan.wheel.surya.name",
+      "source": "Surya Chakra",
+      "text": "ಸೂರ್ಯ ಚಕ್ರ"
+    },
+    {
+      "key": "sudarshan.wheel.lagna.focus",
+      "source": "Body, life direction and visible events",
+      "text": "ದೇಹ, ಜೀವನದ ದಿಕ್ಕು ಮತ್ತು ಗೋಚರ ಘಟನೆಗಳು"
+    },
+    {
+      "key": "sudarshan.wheel.chandra.focus",
+      "source": "Mind, emotions, public experience and timing sensitivity",
+      "text": "ಮನಸ್ಸು, ಭಾವನೆಗಳು, ಸಾರ್ವಜನಿಕ ಅನುಭವ ಮತ್ತು ಸಮಯದ ಸೂಕ್ಷ್ಮತೆ"
+    },
+    {
+      "key": "sudarshan.wheel.surya.focus",
+      "source": "Soul purpose, authority, vitality and father/government themes",
+      "text": "ಆತ್ಮದ ಉದ್ದೇಶ, ಅಧಿಕಾರ, ಜೀವಶಕ್ತಿ ಹಾಗೂ ತಂದೆ ಮತ್ತು ಆಡಳಿತಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ವಿಷಯಗಳು"
+    },
+    {
+      "key": "sudarshan.purpose",
+      "source": "Sudarshan Chakra combines Lagna, Moon and Sun reference charts to confirm whether a life area is supported repeatedly from body, mind and soul perspectives.",
+      "text": "ಸುದರ್ಶನ ಚಕ್ರವು ಲಗ್ನ, ಚಂದ್ರ ಮತ್ತು ಸೂರ್ಯ ಆಧಾರಿತ ಕುಂಡಲಿಗಳನ್ನು ಸಂಯೋಜಿಸಿ, ಜೀವನದ ಕ್ಷೇತ್ರಕ್ಕೆ ದೇಹ, ಮನಸ್ಸು ಮತ್ತು ಆತ್ಮದ ದೃಷ್ಟಿಯಿಂದ ಮರುಮರು ಬೆಂಬಲವಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸುತ್ತದೆ."
+    },
+    {
+      "key": "sudarshan.usage",
+      "source": "Use it as a confirmation layer after the main Rashi chart. Repeated emphasis across Lagna, Chandra and Surya houses makes a prediction stronger; conflict between the three makes the result mixed and timing-dependent.",
+      "text": "ಮುಖ್ಯ ರಾಶಿ ಕುಂಡಲಿಯ ನಂತರ ಇದನ್ನು ದೃಢೀಕರಣದ ಪದರವಾಗಿ ಬಳಸಿ. ಲಗ್ನ, ಚಂದ್ರ ಮತ್ತು ಸೂರ್ಯ ಭಾವಗಳಲ್ಲಿ ಮರುಮರು ಒತ್ತು ಕಂಡರೆ ಫಲದ ಸೂಚನೆ ಬಲವಾಗುತ್ತದೆ; ಮೂರರಲ್ಲೂ ವ್ಯತ್ಯಾಸವಿದ್ದರೆ ಫಲ ಮಿಶ್ರವಾಗಿದ್ದು ಸಮಯವನ್ನು ಅವಲಂಬಿಸುತ್ತದೆ."
+    },
+    {
+      "key": "sudarshan.calculation_method",
+      "source": "The same planetary longitudes are kept. Houses are recalculated three times: from the Ascendant sign, from the Moon sign and from the Sun sign. Planet clusters, aspects and repeated house activation are then summarized.",
+      "text": "ಗ್ರಹಗಳ ರೇಖಾಂಶಗಳನ್ನು ಒಂದೇ ರೀತಿಯಲ್ಲಿ ಉಳಿಸಲಾಗುತ್ತದೆ. ಲಗ್ನ ರಾಶಿ, ಚಂದ್ರ ರಾಶಿ ಮತ್ತು ಸೂರ್ಯ ರಾಶಿಯಿಂದ ಭಾವಗಳನ್ನು ಮೂರು ಬಾರಿ ಮರುಗಣಿಸಲಾಗುತ್ತದೆ. ನಂತರ ಗ್ರಹಗಳ ಗುಂಪುಗಳು, ದೃಷ್ಟಿಗಳು ಮತ್ತು ಮರುಮರು ಸಕ್ರಿಯವಾಗುವ ಭಾವಗಳ ಸಾರ ನೀಡಲಾಗುತ್ತದೆ."
+    },
+    {
+      "key": "sudarshan.area.kendra",
+      "source": "Kendra Support",
+      "text": "ಕೇಂದ್ರ ಭಾವಗಳ ಬೆಂಬಲ"
+    },
+    {
+      "key": "sudarshan.area.trikona",
+      "source": "Trikona Fortune",
+      "text": "ತ್ರಿಕೋಣ ಭಾವಗಳ ಭಾಗ್ಯ"
+    },
+    {
+      "key": "sudarshan.area.upachaya",
+      "source": "Upachaya Growth",
+      "text": "ಉಪಚಯ ಭಾವಗಳ ಬೆಳವಣಿಗೆ"
+    },
+    {
+      "key": "sudarshan.area.dusthana",
+      "source": "Dusthana Pressure",
+      "text": "ದುಸ್ಥಾನ ಭಾವಗಳ ಒತ್ತಡ"
+    },
+    {
+      "key": "sudarshan.area.planet_condition",
+      "source": "Planet Condition",
+      "text": "ಗ್ರಹಗಳ ಸ್ಥಿತಿ"
+    },
+    {
+      "key": "sudarshan.prediction.kendra",
+      "source": "Core stability, relationships, home and career are reinforced when Kendra houses repeat.",
+      "text": "ಕೇಂದ್ರ ಭಾವಗಳಿಗೆ ಮರುಮರು ಒತ್ತು ಸಿಕ್ಕಾಗ ಮೂಲ ಸ್ಥಿರತೆ, ಸಂಬಂಧಗಳು, ಮನೆ ಮತ್ತು ವೃತ್ತಿಗೆ ಬಲ ದೊರೆಯುತ್ತದೆ."
+    },
+    {
+      "key": "sudarshan.prediction.trikona",
+      "source": "Dharma, intelligence, grace and long-term opportunity improve when Trikona houses repeat.",
+      "text": "ತ್ರಿಕೋಣ ಭಾವಗಳಿಗೆ ಮರುಮರು ಒತ್ತು ಸಿಕ್ಕಾಗ ಧರ್ಮ, ಬುದ್ಧಿವಂತಿಕೆ, ಅನುಗ್ರಹ ಮತ್ತು ದೀರ್ಘಕಾಲೀನ ಅವಕಾಶಗಳು ಉತ್ತಮಗೊಳ್ಳುತ್ತವೆ."
+    },
+    {
+      "key": "sudarshan.prediction.upachaya",
+      "source": "Effort, service, profession and gains grow stronger through persistence when Upachaya houses repeat.",
+      "text": "ಉಪಚಯ ಭಾವಗಳಿಗೆ ಮರುಮರು ಒತ್ತು ಸಿಕ್ಕಾಗ ನಿರಂತರ ಪ್ರಯತ್ನದಿಂದ ಶ್ರಮ, ಸೇವೆ, ವೃತ್ತಿ ಮತ್ತು ಲಾಭದ ಕ್ಷೇತ್ರಗಳು ಬಲಗೊಳ್ಳುತ್ತವೆ."
+    },
+    {
+      "key": "sudarshan.prediction.dusthana",
+      "source": "Health, debts, sudden changes and expenses need careful handling when Dusthana houses repeat.",
+      "text": "ದುಸ್ಥಾನ ಭಾವಗಳಿಗೆ ಮರುಮರು ಒತ್ತು ಸಿಕ್ಕಾಗ ಆರೋಗ್ಯ, ಸಾಲ, ಆಕಸ್ಮಿಕ ಬದಲಾವಣೆಗಳು ಮತ್ತು ವೆಚ್ಚಗಳನ್ನು ಎಚ್ಚರಿಕೆಯಿಂದ ನಿರ್ವಹಿಸಬೇಕು."
+    },
+    {
+      "key": "sudarshan.prediction.planet_support",
+      "source": "The Chakra has enough benefic support to convert repeated house emphasis into constructive outcomes.",
+      "text": "ಮರುಮರು ಒತ್ತು ಪಡೆದ ಭಾವಗಳನ್ನು ರಚನಾತ್ಮಕ ಫಲಿತಾಂಶಗಳಾಗಿ ಪರಿವರ್ತಿಸಲು ಚಕ್ರಕ್ಕೆ ಸಾಕಷ್ಟು ಶುಭ ಗ್ರಹಗಳ ಬೆಂಬಲವಿದೆ."
+    },
+    {
+      "key": "sudarshan.prediction.planet_pressure",
+      "source": "The Chakra needs careful timing and remedies because repeated themes may arrive with pressure before results stabilize.",
+      "text": "ಫಲಿತಾಂಶಗಳು ಸ್ಥಿರವಾಗುವ ಮೊದಲು ಮರುಮರು ಕಾಣಿಸಿಕೊಳ್ಳುವ ವಿಷಯಗಳು ಒತ್ತಡ ತರಬಹುದಾದ್ದರಿಂದ ಸಮಯ ಮತ್ತು ಪರಿಹಾರಗಳನ್ನು ಎಚ್ಚರಿಕೆಯಿಂದ ಪರಿಗಣಿಸಬೇಕು."
+    },
+    {
+      "key": "sudarshan.factor.benefic",
+      "source": "{count} natural benefic placements considered",
+      "text": "{count} ಸ್ವಾಭಾವಿಕ ಶುಭ ಗ್ರಹಗಳ ಸ್ಥಾನಗಳನ್ನು ಪರಿಗಣಿಸಲಾಗಿದೆ"
+    },
+    {
+      "key": "sudarshan.factor.challenging",
+      "source": "{count} malefic, shadow or combust placements considered",
+      "text": "{count} ಪಾಪ, ಛಾಯಾ ಅಥವಾ ಅಸ್ತಂಗತ ಗ್ರಹ ಸ್ಥಾನಗಳನ್ನು ಪರಿಗಣಿಸಲಾಗಿದೆ"
+    },
+    {
+      "key": "sudarshan.factor.house_placements",
+      "source": "{theme}: {count} combined placements",
+      "text": "{theme}: ಒಟ್ಟು {count} ಗ್ರಹ ಸ್ಥಾನಗಳು"
+    },
+    {
+      "key": "sudarshan.tone.high_pressure",
+      "source": "High Pressure",
+      "text": "ಹೆಚ್ಚಿನ ಒತ್ತಡ"
+    },
+    {
+      "key": "sudarshan.tone.moderate_pressure",
+      "source": "Moderate Pressure",
+      "text": "ಮಧ್ಯಮ ಒತ್ತಡ"
+    },
+    {
+      "key": "sudarshan.tone.low_pressure",
+      "source": "Low Pressure",
+      "text": "ಕಡಿಮೆ ಒತ್ತಡ"
+    },
+    {
+      "key": "sudarshan.tone.strong",
+      "source": "Strong",
+      "text": "ಬಲವಾದ"
+    },
+    {
+      "key": "sudarshan.tone.moderate",
+      "source": "Moderate",
+      "text": "ಮಧ್ಯಮ"
+    },
+    {
+      "key": "sudarshan.tone.low",
+      "source": "Low",
+      "text": "ಕಡಿಮೆ"
+    },
+    {
+      "key": "sudarshan.tone.supportive",
+      "source": "Supportive",
+      "text": "ಬೆಂಬಲಕಾರಿ"
+    },
+    {
+      "key": "sudarshan.tone.mixed",
+      "source": "Mixed",
+      "text": "ಮಿಶ್ರ"
+    },
+    {
+      "key": "sudarshan.confidence.high",
+      "source": "high confidence",
+      "text": "ಹೆಚ್ಚಿನ ವಿಶ್ವಾಸ"
+    },
+    {
+      "key": "sudarshan.confidence.moderate",
+      "source": "moderate confidence",
+      "text": "ಮಧ್ಯಮ ವಿಶ್ವಾಸ"
+    },
+    {
+      "key": "sudarshan.prediction.no_cluster",
+      "source": "No direct planet cluster is present for {theme}; judge this area mainly through lordship and aspects.",
+      "text": "{theme}ಗೆ ನೇರ ಗ್ರಹ ಸಮೂಹವಿಲ್ಲ; ಈ ಕ್ಷೇತ್ರವನ್ನು ಮುಖ್ಯವಾಗಿ ಅಧಿಪತ್ಯ ಮತ್ತು ದೃಷ್ಟಿಗಳ ಆಧಾರದಲ್ಲಿ ನಿರ್ಣಯಿಸಿ."
+    },
+    {
+      "key": "sudarshan.prediction.house",
+      "source": "{theme} is activated with {confidence} because {total} combined planet placements appear across {references} reference chart(s).",
+      "text": "{theme} ಸಕ್ರಿಯವಾಗಿದೆ ಮತ್ತು ಈ ಸೂಚನೆಗೆ {confidence} ಇದೆ, ಏಕೆಂದರೆ {references} ಆಧಾರ ಕುಂಡಲಿಗಳಲ್ಲಿ ಒಟ್ಟು {total} ಗ್ರಹ ಸ್ಥಾನಗಳು ಕಂಡುಬರುತ್ತವೆ."
+    },
+    {
+      "key": "sudarshan.prediction.empty",
+      "source": "Sudarshan Chakra is available, but no concentrated house emphasis was found.",
+      "text": "ಸುದರ್ಶನ ಚಕ್ರ ಲಭ್ಯವಿದೆ, ಆದರೆ ಯಾವುದೇ ಭಾವದಲ್ಲಿ ಕೇಂದ್ರೀಕೃತ ಒತ್ತು ಕಂಡುಬಂದಿಲ್ಲ."
+    },
+    {
+      "key": "sudarshan.prediction.overall",
+      "source": "{area} is the leading pattern. The {house} house ({theme}) receives the clearest repeated emphasis, so predictions connected to this area carry higher confidence.",
+      "text": "{area} ಪ್ರಮುಖ ಮಾದರಿಯಾಗಿದೆ. {theme}ಗೆ ಸಂಬಂಧಿಸಿದ {house}ನೇ ಭಾವಕ್ಕೆ ಮರುಮರು ಅತ್ಯಂತ ಸ್ಪಷ್ಟ ಒತ್ತು ಸಿಗುತ್ತದೆ; ಆದ್ದರಿಂದ ಈ ಕ್ಷೇತ್ರದ ಮುನ್ಸೂಚನೆಗಳಿಗೆ ಹೆಚ್ಚಿನ ವಿಶ್ವಾಸವಿದೆ."
+    },
+    {
+      "key": "sudarshan.theme.1",
+      "source": "Self, vitality and personality",
+      "text": "ಸ್ವಯಂ, ಜೀವಶಕ್ತಿ ಮತ್ತು ವ್ಯಕ್ತಿತ್ವ"
+    },
+    {
+      "key": "sudarshan.theme.2",
+      "source": "Wealth, family and speech",
+      "text": "ಸಂಪತ್ತು, ಕುಟುಂಬ ಮತ್ತು ಮಾತು"
+    },
+    {
+      "key": "sudarshan.theme.3",
+      "source": "Courage, communication and siblings",
+      "text": "ಧೈರ್ಯ, ಸಂವಹನ ಮತ್ತು ಸಹೋದರರು"
+    },
+    {
+      "key": "sudarshan.theme.4",
+      "source": "Home, mother and inner peace",
+      "text": "ಮನೆ, ತಾಯಿ ಮತ್ತು ಆಂತರಿಕ ಶಾಂತಿ"
+    },
+    {
+      "key": "sudarshan.theme.5",
+      "source": "Education, creativity and children",
+      "text": "ಶಿಕ್ಷಣ, ಸೃಜನಶೀಲತೆ ಮತ್ತು ಮಕ್ಕಳು"
+    },
+    {
+      "key": "sudarshan.theme.6",
+      "source": "Health, debts and competition",
+      "text": "ಆರೋಗ್ಯ, ಸಾಲ ಮತ್ತು ಸ್ಪರ್ಧೆ"
+    },
+    {
+      "key": "sudarshan.theme.7",
+      "source": "Marriage, partnership and agreements",
+      "text": "ವಿವಾಹ, ಪಾಲುದಾರಿಕೆ ಮತ್ತು ಒಪ್ಪಂದಗಳು"
+    },
+    {
+      "key": "sudarshan.theme.8",
+      "source": "Longevity, transformation and hidden matters",
+      "text": "ದೀರ್ಘಾಯುಷ್ಯ, ಪರಿವರ್ತನೆ ಮತ್ತು ಗುಪ್ತ ವಿಷಯಗಳು"
+    },
+    {
+      "key": "sudarshan.theme.9",
+      "source": "Fortune, dharma and guidance",
+      "text": "ಭಾಗ್ಯ, ಧರ್ಮ ಮತ್ತು ಮಾರ್ಗದರ್ಶನ"
+    },
+    {
+      "key": "sudarshan.theme.10",
+      "source": "Career, karma and status",
+      "text": "ವೃತ್ತಿ, ಕರ್ಮ ಮತ್ತು ಸ್ಥಾನಮಾನ"
+    },
+    {
+      "key": "sudarshan.theme.11",
+      "source": "Gains, networks and fulfillment",
+      "text": "ಲಾಭ, ಸಂಪರ್ಕ ಜಾಲ ಮತ್ತು ತೃಪ್ತಿ"
+    },
+    {
+      "key": "sudarshan.theme.12",
+      "source": "Expenses, sleep and spiritual release",
+      "text": "ವೆಚ್ಚಗಳು, ನಿದ್ರೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಬಿಡುಗಡೆ"
+    },
+    {
+      "key": "sudarshan.title",
+      "source": "Sudarshan Chakra",
+      "text": "ಸುದರ್ಶನ ಚಕ್ರ"
+    },
+    {
+      "key": "dosha.severity.high",
+      "source": "High",
+      "text": "ಹೆಚ್ಚು"
+    },
+    {
+      "key": "dosha.severity.medium",
+      "source": "Medium",
+      "text": "ಮಧ್ಯಮ"
+    },
+    {
+      "key": "dosha.severity.low",
+      "source": "Low",
+      "text": "ಕಡಿಮೆ"
+    },
+    {
+      "key": "pdf.ui.73d4950592b5c21e",
+      "source": "HoraLife Kundali Report",
+      "text": "ಹೋರಾಲೈಫ್ ಕುಂಡಲಿ ವರದಿ"
+    },
+    {
+      "key": "pdf.ui.e7b940bfd9dcd09e",
+      "source": "HoraLife Mobile Friendly Kundali Report",
+      "text": "ಹೋರಾಲೈಫ್ ಮೊಬೈಲ್ ಸ್ನೇಹಿ ಕುಂಡಲಿ ವರದಿ"
+    },
+    {
+      "key": "pdf.ui.aa79d60e8edfe99f",
+      "source": "Personal Vedic Astrology Advisory Report",
+      "text": "ವೈಯಕ್ತಿಕ ವೈದಿಕ ಜ್ಯೋತಿಷ್ಯ ಸಲಹಾ ವರದಿ"
+    },
+    {
+      "key": "pdf.ui.58946e7eeffc16b7",
+      "source": "Confidential - print copy",
+      "text": "ಗೌಪ್ಯ - ಮುದ್ರಿತ ಪ್ರತಿ"
+    },
+    {
+      "key": "pdf.ui.3bca3f8d712ef233",
+      "source": "Confidential advisory report",
+      "text": "ಗೌಪ್ಯ ಸಲಹಾ ವರದಿ"
+    },
+    {
+      "key": "pdf.ui.7ed1ec0d108057a0",
+      "source": "Confidential - generated by HoraLife",
+      "text": "ಗೌಪ್ಯ - ಹೋರಾಲೈಫ್‌ನಿಂದ ರಚಿಸಲಾಗಿದೆ"
+    },
+    {
+      "key": "pdf.ui.c43df3b9bb8bdc51",
+      "source": "Generated by HoraLife",
+      "text": "ಹೋರಾಲೈಫ್‌ನಿಂದ ರಚಿಸಲಾಗಿದೆ"
+    },
+    {
+      "key": "pdf.ui.34e5f43f8f9205bf",
+      "source": "Precision Vedic Astrology",
+      "text": "ನಿಖರ ವೈದಿಕ ಜ್ಯೋತಿಷ್ಯ"
+    },
+    {
+      "key": "pdf.ui.5d0e8072a40384e7",
+      "source": "Prepared for",
+      "text": "ಇವರಿಗಾಗಿ ಸಿದ್ಧಪಡಿಸಲಾಗಿದೆ"
+    },
+    {
+      "key": "pdf.ui.1bb8ca64720e8e80",
+      "source": "Prepared by",
+      "text": "ಸಿದ್ಧಪಡಿಸಿದವರು"
+    },
+    {
+      "key": "pdf.ui.3359cd48a5ea4664",
+      "source": "Jyotishi & Vastu Consultant",
+      "text": "ಜ್ಯೋತಿಷಿ ಮತ್ತು ವಾಸ್ತು ಸಲಹೆಗಾರ"
+    },
+    {
+      "key": "pdf.ui.ba44dfa31900a965",
+      "source": "Explainable Vedic Astrology",
+      "text": "ವಿವರಿಸಬಹುದಾದ ವೈದಿಕ ಜ್ಯೋತಿಷ್ಯ"
+    },
+    {
+      "key": "pdf.ui.22a03ba760c798f6",
+      "source": "Mobile friendly theme",
+      "text": "ಮೊಬೈಲ್ ಸ್ನೇಹಿ ವಿನ್ಯಾಸ"
+    },
+    {
+      "key": "pdf.ui.d471f7cb302df182",
+      "source": "Black & white print format",
+      "text": "ಕಪ್ಪು-ಬಿಳಿ ಮುದ್ರಣ ವಿನ್ಯಾಸ"
+    },
+    {
+      "key": "pdf.ui.d982982e5085bc37",
+      "source": "Desktop color theme",
+      "text": "ಡೆಸ್ಕ್‌ಟಾಪ್ ಬಣ್ಣದ ವಿನ್ಯಾಸ"
+    },
+    {
+      "key": "pdf.ui.5f1a2542e4e4ca5e",
+      "source": "Upcoming",
+      "text": "ಮುಂಬರುವ"
+    },
+    {
+      "key": "pdf.ui.117c132e939b9f65",
+      "source": "Coordinates",
+      "text": "ನಿರ್ದೇಶಾಂಕಗಳು"
+    },
+    {
+      "key": "pdf.ui.f762da05f4d47af5",
+      "source": "Surname",
+      "text": "ಅಡ್ಡಹೆಸರು"
+    },
+    {
+      "key": "pdf.ui.bcc1fbae6cef9aa2",
+      "source": "Father",
+      "text": "ತಂದೆ"
+    },
+    {
+      "key": "pdf.ui.86605cac7f064686",
+      "source": "Mother",
+      "text": "ತಾಯಿ"
+    },
+    {
+      "key": "pdf.ui.6eb104f128e74aef",
+      "source": "Gotra",
+      "text": "ಗೋತ್ರ"
+    },
+    {
+      "key": "pdf.ui.7bc1f671c1e79070",
+      "source": "Born on",
+      "text": "ಜನ್ಮ ದಿನಾಂಕ"
+    },
+    {
+      "key": "pdf.ui.827ec8d9f99d0521",
+      "source": "Generated",
+      "text": "ರಚಿಸಲಾಗಿದೆ"
+    },
+    {
+      "key": "pdf.ui.437aea62a5bd6ad4",
+      "source": "Contents",
+      "text": "ವಿಷಯ ಸೂಚಿ"
+    },
+    {
+      "key": "pdf.ui.46b396c85919af7d",
+      "source": "At a glance",
+      "text": "ಒಂದು ನೋಟದಲ್ಲಿ"
+    },
+    {
+      "key": "pdf.ui.bb1c7be827a84f1f",
+      "source": "Your life now",
+      "text": "ಪ್ರಸ್ತುತ ಜೀವನ"
+    },
+    {
+      "key": "pdf.ui.7900f4cea9f5c0ad",
+      "source": "Life chapters",
+      "text": "ಜೀವನದ ಅಧ್ಯಾಯಗಳು"
+    },
+    {
+      "key": "pdf.ui.a23deb1620235155",
+      "source": "Life chapters could not be prepared from this chart.",
+      "text": "ಈ ಕುಂಡಲಿಯಿಂದ ಜೀವನದ ಅಧ್ಯಾಯಗಳನ್ನು ಸಿದ್ಧಪಡಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+    },
+    {
+      "key": "pdf.ui.8bc31d9b60d6adee",
+      "source": "Next window:",
+      "text": "ಮುಂದಿನ ಅವಧಿ:"
+    },
+    {
+      "key": "pdf.ui.67b0d81ee3aa7b4f",
+      "source": "Yogas",
+      "text": "ಯೋಗಗಳು"
+    },
+    {
+      "key": "pdf.ui.88aab973aa66ff35",
+      "source": "Doshas",
+      "text": "ದೋಷಗಳು"
+    },
+    {
+      "key": "pdf.ui.a908dd1c19d31db8",
+      "source": "Panchang",
+      "text": "ಪಂಚಾಂಗ"
+    },
+    {
+      "key": "pdf.ui.b67e9a7132629649",
+      "source": "Rashi & Nakshatra Insights",
+      "text": "ರಾಶಿ ಮತ್ತು ನಕ್ಷತ್ರ ಒಳನೋಟಗಳು"
+    },
+    {
+      "key": "pdf.ui.45ca48b4ebfb98ac",
+      "source": "Kundali Charts",
+      "text": "ಕುಂಡಲಿ ಚಾರ್ಟ್‌ಗಳು"
+    },
+    {
+      "key": "pdf.ui.ba556480e5c0dfcb",
+      "source": "Planet Positions & House Highlights",
+      "text": "ಗ್ರಹಗಳ ಸ್ಥಾನ ಮತ್ತು ಭಾವ ಮುಖ್ಯಾಂಶಗಳು"
+    },
+    {
+      "key": "pdf.ui.cd5957f865a03bf7",
+      "source": "Mahadasha & Antardasha",
+      "text": "ಮಹಾದಶೆ ಮತ್ತು ಅಂತರ್ದಶೆ"
+    },
+    {
+      "key": "pdf.ui.496068d35ff377fb",
+      "source": "Kundali Scores",
+      "text": "ಕುಂಡಲಿ ಅಂಕಗಳು"
+    },
+    {
+      "key": "pdf.ui.48581bb6afb49e70",
+      "source": "12 Bhava Score",
+      "text": "12 ಭಾವಗಳ ಅಂಕಗಳು"
+    },
+    {
+      "key": "pdf.ui.bhava_details",
+      "source": "Bhava Details",
+      "text": "ಭಾವದ ವಿವರಗಳು"
+    },
+    {
+      "key": "pdf.ui.5bee7d4a26a795cb",
+      "source": "Transit Insight",
+      "text": "ಗೋಚಾರ ಒಳನೋಟ"
+    },
+    {
+      "key": "pdf.ui.1db4fd9b394bbb59",
+      "source": "Strength Summary",
+      "text": "ಬಲದ ಸಾರಾಂಶ"
+    },
+    {
+      "key": "pdf.ui.9f23d6e052094153",
+      "source": "Shadbala",
+      "text": "ಷಡ್ಬಲ"
+    },
+    {
+      "key": "pdf.ui.3a10eee1d63a221b",
+      "source": "Ashtakavarga Support",
+      "text": "ಅಷ್ಟಕವರ್ಗ ಬೆಂಬಲ"
+    },
+    {
+      "key": "pdf.ui.b7c65ba667935b5f",
+      "source": "Sudarshan Chakra",
+      "text": "ಸುದರ್ಶನ ಚಕ್ರ"
+    },
+    {
+      "key": "pdf.ui.b99584d26477c24d",
+      "source": "Personality Profile",
+      "text": "ವ್ಯಕ್ತಿತ್ವ ಪರಿಚಯ"
+    },
+    {
+      "key": "pdf.ui.85b2f16e8d20e5f1",
+      "source": "Life Area Readings",
+      "text": "ಜೀವನ ಕ್ಷೇತ್ರ ವಾಚನಗಳು"
+    },
+    {
+      "key": "pdf.ui.19192b0298a74b30",
+      "source": "Two-Year Outlook",
+      "text": "ಎರಡು ವರ್ಷದ ಮುನ್ನೋಟ"
+    },
+    {
+      "key": "pdf.ui.732863fa5c6125a2",
+      "source": "Career",
+      "text": "ವೃತ್ತಿ"
+    },
+    {
+      "key": "pdf.ui.51595db919140d6d",
+      "source": "Income",
+      "text": "ಆದಾಯ"
+    },
+    {
+      "key": "pdf.ui.ed46218066a733ee",
+      "source": "Savings",
+      "text": "ಉಳಿತಾಯ"
+    },
+    {
+      "key": "pdf.ui.40040cb181f7f0ee",
+      "source": "Property",
+      "text": "ಆಸ್ತಿ"
+    },
+    {
+      "key": "pdf.ui.3ff5620b029427a0",
+      "source": "Study",
+      "text": "ಅಧ್ಯಯನ"
+    },
+    {
+      "key": "pdf.ui.826a439084631630",
+      "source": "Marriage",
+      "text": "ವಿವಾಹ"
+    },
+    {
+      "key": "pdf.ui.3583a358a585b13b",
+      "source": "Children",
+      "text": "ಮಕ್ಕಳು"
+    },
+    {
+      "key": "pdf.ui.bd2d677b2ed4381b",
+      "source": "Family",
+      "text": "ಕುಟುಂಬ"
+    },
+    {
+      "key": "pdf.ui.33a4c26b8a711c86",
+      "source": "Vitality",
+      "text": "ಆರೋಗ್ಯ"
+    },
+    {
+      "key": "pdf.ui.e97ba691189f51ad",
+      "source": "Financial",
+      "text": "ಹಣಕಾಸಿನ"
+    },
+    {
+      "key": "pdf.ui.fedf039a30b8e8d3",
+      "source": "Financial and Social",
+      "text": "ಹಣಕಾಸು ಮತ್ತು ಸಾಮಾಜಿಕ"
+    },
+    {
+      "key": "pdf.ui.c317cf98401bc7ed",
+      "source": "Career and Enterprise",
+      "text": "ವೃತ್ತಿ ಮತ್ತು ಉದ್ಯಮ"
+    },
+    {
+      "key": "pdf.ui.041cfaee729a6fdb",
+      "source": "Career and Reputation",
+      "text": "ವೃತ್ತಿ ಮತ್ತು ಖ್ಯಾತಿ"
+    },
+    {
+      "key": "pdf.ui.e9de0a587cf6e894",
+      "source": "Family and Stability",
+      "text": "ಕುಟುಂಬ ಮತ್ತು ಸ್ಥಿರತೆ"
+    },
+    {
+      "key": "pdf.ui.c5cc565ed7627a99",
+      "source": "Learning and Character",
+      "text": "ಕಲಿಕೆ ಮತ್ತು ವ್ಯಕ್ತಿತ್ವ"
+    },
+    {
+      "key": "pdf.ui.f7a1a06f281c6664",
+      "source": "Protected Areas",
+      "text": "ರಕ್ಷಿತ ಕ್ಷೇತ್ರಗಳು"
+    },
+    {
+      "key": "pdf.ui.62f27c57e1068310",
+      "source": "Pressure Areas",
+      "text": "ಒತ್ತಡದ ಕ್ಷೇತ್ರಗಳು"
+    },
+    {
+      "key": "pdf.ui.d047794f0a549145",
+      "source": "Relationships and Support",
+      "text": "ಸಂಬಂಧಗಳು ಮತ್ತು ಬೆಂಬಲ"
+    },
+    {
+      "key": "pdf.ui.85752a46aa46dc5e",
+      "source": "Relationships",
+      "text": "ಸಂಬಂಧಗಳು"
+    },
+    {
+      "key": "pdf.ui.e255a33826c5ef10",
+      "source": "Domestic Life",
+      "text": "ಗೃಹಜೀವನ"
+    },
+    {
+      "key": "pdf.ui.6d27143fb1a4de9d",
+      "source": "Career & Drive",
+      "text": "ವೃತ್ತಿ ಮತ್ತು ಚುರುಕುತನ"
+    },
+    {
+      "key": "pdf.ui.325c5e09103866bd",
+      "source": "Family & Domestic Life",
+      "text": "ಕುಟುಂಬ ಮತ್ತು ಗೃಹಜೀವನ"
+    },
+    {
+      "key": "pdf.ui.4914758ff958ebe6",
+      "source": "Relationship & Marriage",
+      "text": "ಸಂಬಂಧ ಮತ್ತು ವಿವಾಹ"
+    },
+    {
+      "key": "pdf.ui.c4ebc6d4a5832cd9",
+      "source": "High",
+      "text": "ಹೆಚ್ಚು"
+    },
+    {
+      "key": "pdf.ui.8e588cd187741f1c",
+      "source": "Medium",
+      "text": "ಮಧ್ಯಮ"
+    },
+    {
+      "key": "pdf.ui.f793de205ead5ac3",
+      "source": "Low",
+      "text": "ಕಡಿಮೆ"
+    },
+    {
+      "key": "pdf.ui.329d81722740efdd",
+      "source": "Mild",
+      "text": "ಸೌಮ್ಯ"
+    },
+    {
+      "key": "pdf.ui.92340695899bd2d8",
+      "source": "Active",
+      "text": "ಸಕ್ರಿಯ"
+    },
+    {
+      "key": "pdf.ui.c165800065d11429",
+      "source": "Supported",
+      "text": "ಬೆಂಬಲಕಾರಿ"
+    },
+    {
+      "key": "pdf.ui.f340b6d6edeff462",
+      "source": "Mixed",
+      "text": "ಮಿಶ್ರ"
+    },
+    {
+      "key": "pdf.ui.2ec9bd098f5ec0d8",
+      "source": "D1 Lagna Kundali",
+      "text": "D1 ಲಗ್ನ ಕುಂಡಲಿ"
+    },
+    {
+      "key": "pdf.ui.20a6b95703c868ef",
+      "source": "Natal placements",
+      "text": "ಜನ್ಮ ಗ್ರಹ ಸ್ಥಾನಗಳು"
+    },
+    {
+      "key": "pdf.ui.523a92a268a36257",
+      "source": "D9 Navamsa Kundali",
+      "text": "D9 ನವಾಂಶ ಕುಂಡಲಿ"
+    },
+    {
+      "key": "pdf.ui.e320ee7c5fb82903",
+      "source": "Navamsa divisional chart",
+      "text": "ನವಾಂಶ ವಿಭಾಜಕ ಚಾರ್ಟ್"
+    },
+    {
+      "key": "pdf.ui.6bae0e7aeeee2344",
+      "source": "Gochar Kundali",
+      "text": "ಗೋಚಾರ ಕುಂಡಲಿ"
+    },
+    {
+      "key": "pdf.ui.6da86290c486946f",
+      "source": "Strongest theme",
+      "text": "ಅತ್ಯಂತ ಬಲವಾದ ವಿಷಯ"
+    },
+    {
+      "key": "pdf.ui.f630d44ebc7af5f2",
+      "source": "Needs care",
+      "text": "ಕಾಳಜಿ ಅಗತ್ಯವಿರುವುದು"
+    },
+    {
+      "key": "pdf.ui.96935483a39d1953",
+      "source": "Current period",
+      "text": "ಪ್ರಸ್ತುತ ಅವಧಿ"
+    },
+    {
+      "key": "pdf.ui.298a9207a732a11d",
+      "source": "Next step",
+      "text": "ಮುಂದಿನ ಹೆಜ್ಜೆ"
+    },
+    {
+      "key": "pdf.ui.2854534405d74d61",
+      "source": "Strongest",
+      "text": "ಅತ್ಯಂತ ಬಲವಾದದ್ದು"
+    },
+    {
+      "key": "pdf.ui.2c64c030d4952080",
+      "source": "Sensitive",
+      "text": "ಸೂಕ್ಷ್ಮವಾದದ್ದು"
+    },
+    {
+      "key": "pdf.ui.89a6cfe9b782f530",
+      "source": "Ascendant",
+      "text": "ಲಗ್ನ"
+    },
+    {
+      "key": "pdf.ui.84bdea84a8589322",
+      "source": "Moon Sign",
+      "text": "ಚಂದ್ರ ರಾಶಿ"
+    },
+    {
+      "key": "pdf.ui.87b328a682711380",
+      "source": "Sun Sign",
+      "text": "ಸೂರ್ಯ ರಾಶಿ"
+    },
+    {
+      "key": "pdf.ui.8de63a47717238f9",
+      "source": "Nakshatra",
+      "text": "ನಕ್ಷತ್ರ"
+    },
+    {
+      "key": "pdf.ui.15a8bdfc234e160c",
+      "source": "Tithi",
+      "text": "ತಿಥಿ"
+    },
+    {
+      "key": "pdf.ui.b49d7e8de3c7f289",
+      "source": "Yoga",
+      "text": "ಯೋಗ"
+    },
+    {
+      "key": "pdf.ui.821a9eeb0a02ee7a",
+      "source": "Dasha",
+      "text": "ದಶೆ"
+    },
+    {
+      "key": "pdf.ui.e0f27f7c6ce96df5",
+      "source": "Planet Positions",
+      "text": "ಗ್ರಹಗಳ ಸ್ಥಾನ"
+    },
+    {
+      "key": "pdf.ui.0ada882f8aece94d",
+      "source": "House Highlights",
+      "text": "ಭಾವ ಮುಖ್ಯಾಂಶಗಳು"
+    },
+    {
+      "key": "pdf.ui.b6e3957877afbac5",
+      "source": "Planet",
+      "text": "ಗ್ರಹ"
+    },
+    {
+      "key": "pdf.ui.0c9618e9849a62c6",
+      "source": "Sign",
+      "text": "ರಾಶಿ"
+    },
+    {
+      "key": "pdf.ui.2526c620c18174be",
+      "source": "House",
+      "text": "ಭಾವ"
+    },
+    {
+      "key": "pdf.ui.719738a85289bde8",
+      "source": "Degree",
+      "text": "ಡಿಗ್ರಿ"
+    },
+    {
+      "key": "pdf.ui.920e413c7d411b61",
+      "source": "Status",
+      "text": "ಸ್ಥಿತಿ"
+    },
+    {
+      "key": "pdf.ui.63ee3a1b965a7bd2",
+      "source": "Strength",
+      "text": "ಬಲ"
+    },
+    {
+      "key": "pdf.ui.4b1b8aa3608a26da",
+      "source": "Owner",
+      "text": "ಅಧಿಪತಿ"
+    },
+    {
+      "key": "pdf.ui.dc2ea73e1e6b5dab",
+      "source": "Occupants",
+      "text": "ಸ್ಥಿತ ಗ್ರಹಗಳು"
+    },
+    {
+      "key": "pdf.ui.38e5a46cbc5ad328",
+      "source": "Score",
+      "text": "ಅಂಕ"
+    },
+    {
+      "key": "pdf.ui.904b154d06119ff0",
+      "source": "Mahadasha",
+      "text": "ಮಹಾದಶೆ"
+    },
+    {
+      "key": "pdf.ui.7d3e70e5eab2935e",
+      "source": "Antardasha",
+      "text": "ಅಂತರ್ದಶೆ"
+    },
+    {
+      "key": "pdf.ui.cf9c7aa24a26aac4",
+      "source": "When",
+      "text": "ಯಾವಾಗ"
+    },
+    {
+      "key": "pdf.ui.2a932f90172e99ea",
+      "source": "Insights",
+      "text": "ಒಳನೋಟಗಳು"
+    },
+    {
+      "key": "pdf.ui.1c6ac69f1e5db9c3",
+      "source": "Neutral",
+      "text": "ತಟಸ್ಥ"
+    },
+    {
+      "key": "pdf.ui.d1348a56a516b7d3",
+      "source": "Challenging",
+      "text": "ಸವಾಲಿನ"
+    },
+    {
+      "key": "pdf.ui.751e74470bf4938c",
+      "source": "Supportive",
+      "text": "ಬೆಂಬಲಕಾರಿ"
+    },
+    {
+      "key": "pdf.ui.30a04fdcb6bb10b0",
+      "source": "Strong",
+      "text": "ಬಲವಾದ"
+    },
+    {
+      "key": "pdf.ui.8fe9ee9bb159c291",
+      "source": "R Special",
+      "text": "ವಕ್ರಿ ವಿಶೇಷ"
+    },
+    {
+      "key": "pdf.ui.f417398f04c73a44",
+      "source": "R Challenging",
+      "text": "ವಕ್ರಿ ಸವಾಲಿನ"
+    },
+    {
+      "key": "pdf.ui.e4bb9f1ece9af926",
+      "source": "Start",
+      "text": "ಆರಂಭ"
+    },
+    {
+      "key": "pdf.ui.f4db1e48476f6075",
+      "source": "End",
+      "text": "ಅಂತ್ಯ"
+    },
+    {
+      "key": "pdf.ui.9e6544eb78fd889f",
+      "source": "Rashi",
+      "text": "ರಾಶಿ"
+    },
+    {
+      "key": "pdf.ui.ba0e4afa93400b80",
+      "source": "Symbol",
+      "text": "ಚಿಹ್ನೆ"
+    },
+    {
+      "key": "pdf.ui.b2eb0fa2b0167b6c",
+      "source": "Ruler",
+      "text": "ಆಡಳಿತ ಗ್ರಹ"
+    },
+    {
+      "key": "pdf.ui.4e5b548d6d61f000",
+      "source": "Element",
+      "text": "ತತ್ವ"
+    },
+    {
+      "key": "pdf.ui.f3e0689e79fd25ed",
+      "source": "Weakness",
+      "text": "ದೌರ್ಬಲ್ಯ"
+    },
+    {
+      "key": "pdf.ui.bc0525f024a449da",
+      "source": "Gemstone",
+      "text": "ರತ್ನ"
+    },
+    {
+      "key": "pdf.ui.ecf783a585cbdf92",
+      "source": "Metal",
+      "text": "ಲೋಹ"
+    },
+    {
+      "key": "pdf.ui.6b73191a0a4b6742",
+      "source": "Color",
+      "text": "ಬಣ್ಣ"
+    },
+    {
+      "key": "pdf.ui.195f8d4edf4def0a",
+      "source": "Lucky Nos.",
+      "text": "ಶುಭ ಸಂಖ್ಯೆಗಳು"
+    },
+    {
+      "key": "pdf.ui.653c201fef10e5eb",
+      "source": "Favourable",
+      "text": "ಅನುಕೂಲಕರ"
+    },
+    {
+      "key": "pdf.ui.022bb5c4cb2a3439",
+      "source": "Lord",
+      "text": "ಅಧಿಪತಿ"
+    },
+    {
+      "key": "pdf.ui.2ba628ca608c6ed9",
+      "source": "Gana",
+      "text": "ಗಣ"
+    },
+    {
+      "key": "pdf.ui.9c241b370f68198d",
+      "source": "Yoni",
+      "text": "ಯೋನಿ"
+    },
+    {
+      "key": "pdf.ui.a99a14c9ba1c4dd0",
+      "source": "Nadi",
+      "text": "ನಾಡಿ"
+    },
+    {
+      "key": "pdf.ui.a2040f87f05e5802",
+      "source": "Varna",
+      "text": "ವರ್ಣ"
+    },
+    {
+      "key": "pdf.ui.87711b3de1c77b0d",
+      "source": "Vashya",
+      "text": "ವಶ್ಯ"
+    },
+    {
+      "key": "pdf.ui.94cca1b2b2593e67",
+      "source": "Fasting",
+      "text": "ಉಪವಾಸ"
+    },
+    {
+      "key": "pdf.ui.76f68a75f01ed76f",
+      "source": "Business",
+      "text": "ವ್ಯಾಪಾರ"
+    },
+    {
+      "key": "pdf.ui.5cf9734d8a0f10f9",
+      "source": "Avoid",
+      "text": "ತಪ್ಪಿಸಿ"
+    },
+    {
+      "key": "pdf.ui.310ca503ef36f177",
+      "source": "Month",
+      "text": "ತಿಂಗಳು"
+    },
+    {
+      "key": "pdf.ui.6ff81986ead18583",
+      "source": "Weekday",
+      "text": "ವಾರ"
+    },
+    {
+      "key": "pdf.ui.f66a026eed88308b",
+      "source": "Overall Score",
+      "text": "ಒಟ್ಟು ಅಂಕ"
+    },
+    {
+      "key": "pdf.ui.d4e8830a71c73edf",
+      "source": "Purpose",
+      "text": "ಉದ್ದೇಶ"
+    },
+    {
+      "key": "pdf.ui.6f2ddd1d52d54eb8",
+      "source": "Prediction",
+      "text": "ಮುನ್ಸೂಚನೆ"
+    },
+    {
+      "key": "pdf.ui.2ec359cc122bb13a",
+      "source": "Remedy scores",
+      "text": "ಪರಿಹಾರ ಅಂಕಗಳು"
+    },
+    {
+      "key": "pdf.ui.024dc204d7ba77a8",
+      "source": "Area",
+      "text": "ಕ್ಷೇತ್ರ"
+    },
+    {
+      "key": "pdf.ui.7ea8307398effac4",
+      "source": "Remedy",
+      "text": "ಪರಿಹಾರ"
+    },
+    {
+      "key": "pdf.ui.e48c6f7e4db1396a",
+      "source": "Suitability",
+      "text": "ಸೂಕ್ತತೆ"
+    },
+    {
+      "key": "pdf.ui.c11e3b9356edca97",
+      "source": "Cautions",
+      "text": "ಎಚ್ಚರಿಕೆಗಳು"
+    },
+    {
+      "key": "pdf.ui.f81ab834de5f8491",
+      "source": "Reason",
+      "text": "ಕಾರಣ"
+    },
+    {
+      "key": "pdf.ui.5ca38735462b7aaf",
+      "source": "Substitutes:",
+      "text": "ಪರ್ಯಾಯಗಳು:"
+    },
+    {
+      "key": "pdf.ui.e0aff02cec95b14b",
+      "source": "Yantra.",
+      "text": "ಯಂತ್ರ."
+    },
+    {
+      "key": "pdf.ui.1d4320a37a34ac4f",
+      "source": "Japa.",
+      "text": "ಜಪ."
+    },
+    {
+      "key": "pdf.ui.e9463dccf0541a97",
+      "source": "Place",
+      "text": "ಸ್ಥಳ"
+    },
+    {
+      "key": "pdf.ui.664943e5ccc36d7d",
+      "source": "Natal Ascendant",
+      "text": "ಜನ್ಮ ಲಗ್ನ"
+    },
+    {
+      "key": "pdf.ui.9d3cab2b5efed4ea",
+      "source": "Focus",
+      "text": "ಗಮನದ ಕ್ಷೇತ್ರ"
+    },
+    {
+      "key": "pdf.ui.a7b4cf9f7e429771",
+      "source": "Hint",
+      "text": "ಸುಳಿವು"
+    },
+    {
+      "key": "pdf.ui.16a9168f8c1fc71f",
+      "source": "Core personality",
+      "text": "ಮೂಲ ವ್ಯಕ್ತಿತ್ವ"
+    },
+    {
+      "key": "pdf.ui.2522b7be3e82817b",
+      "source": "Emotional pattern",
+      "text": "ಭಾವನಾತ್ಮಕ ಮಾದರಿ"
+    },
+    {
+      "key": "pdf.ui.4b610dc21f643b94",
+      "source": "Natural strengths",
+      "text": "ಸಹಜ ಸಾಮರ್ಥ್ಯಗಳು"
+    },
+    {
+      "key": "pdf.ui.d8ba654a976db86c",
+      "source": "Areas requiring awareness",
+      "text": "ಗಮನ ಅಗತ್ಯವಿರುವ ಕ್ಷೇತ್ರಗಳು"
+    },
+    {
+      "key": "pdf.ui.9b71b5b6ec0a51da",
+      "source": "Response under pressure",
+      "text": "ಒತ್ತಡದ ಸಂದರ್ಭದ ಪ್ರತಿಕ್ರಿಯೆ"
+    },
+    {
+      "key": "pdf.ui.6cb8d4809865c9cd",
+      "source": "Practical growth guidance",
+      "text": "ಪ್ರಾಯೋಗಿಕ ಬೆಳವಣಿಗೆ ಮಾರ್ಗದರ್ಶನ"
+    },
+    {
+      "key": "pdf.ui.fc4e84255a41a3a2",
+      "source": "Timing",
+      "text": "ಸಮಯ"
+    },
+    {
+      "key": "pdf.ui.d598026a9cbc6050",
+      "source": "Windows",
+      "text": "ಅವಧಿಗಳು"
+    },
+    {
+      "key": "pdf.ui.319ec7f11aa2f38b",
+      "source": "Birth Profile",
+      "text": "ಜನ್ಮ ವಿವರಗಳು"
+    },
+    {
+      "key": "pdf.ui.7fe6c287160a8d1b",
+      "source": "Core Identity",
+      "text": "ಮೂಲ ಗುರುತು"
+    },
+    {
+      "key": "pdf.ui.cfbd0ba7cb38cc5d",
+      "source": "Prepared By",
+      "text": "ಸಿದ್ಧಪಡಿಸಿದವರು"
+    },
+    {
+      "key": "pdf.ui.0aa91af2ec4c1fd7",
+      "source": "Studio",
+      "text": "ಸ್ಟುಡಿಯೋ"
+    },
+    {
+      "key": "pdf.ui.2b5c3d26721ae9c3",
+      "source": "Contact",
+      "text": "ಸಂಪರ್ಕ"
+    },
+    {
+      "key": "pdf.ui.715b1458abbee52e",
+      "source": "Overall",
+      "text": "ಒಟ್ಟು"
+    },
+    {
+      "key": "pdf.ui.1e42d0c86af7a9c6",
+      "source": "Stability",
+      "text": "ಸ್ಥಿರತೆ"
+    },
+    {
+      "key": "pdf.ui.66b06e996553a4e7",
+      "source": "Growth",
+      "text": "ಬೆಳವಣಿಗೆ"
+    },
+    {
+      "key": "pdf.ui.27cf1792f7bb4da9",
+      "source": "Challenge",
+      "text": "ಸವಾಲು"
+    },
+    {
+      "key": "pdf.ui.08d0fd91c9720286",
+      "source": "Dominant Strengths",
+      "text": "ಪ್ರಮುಖ ಸಾಮರ್ಥ್ಯಗಳು"
+    },
+    {
+      "key": "pdf.ui.af9c28fd5936d05b",
+      "source": "Dominant Weaknesses",
+      "text": "ಪ್ರಮುಖ ದೌರ್ಬಲ್ಯಗಳು"
+    },
+    {
+      "key": "pdf.ui.1f5d64b92820f823",
+      "source": "Meaning",
+      "text": "ಅರ್ಥ"
+    },
+    {
+      "key": "pdf.ui.a7c852a7886aa818",
+      "source": "Key Factors",
+      "text": "ಪ್ರಮುಖ ಅಂಶಗಳು"
+    },
+    {
+      "key": "pdf.ui.81d27ef6d5033c3e",
+      "source": "Weight",
+      "text": "ತೂಕ"
+    },
+    {
+      "key": "pdf.ui.126e55b257ac9c81",
+      "source": "Contribution",
+      "text": "ಕೊಡುಗೆ"
+    },
+    {
+      "key": "pdf.ui.0a158d2922db356d",
+      "source": "Overall Breakdown",
+      "text": "ಒಟ್ಟು ವಿವರ"
+    },
+    {
+      "key": "pdf.ui.5c83b0084625ecdd",
+      "source": "Stability Breakdown",
+      "text": "ಸ್ಥಿರತೆ ವಿವರ"
+    },
+    {
+      "key": "pdf.ui.bb8165d6fe62d2d9",
+      "source": "Growth Breakdown",
+      "text": "ಬೆಳವಣಿಗೆ ವಿವರ"
+    },
+    {
+      "key": "pdf.ui.ead13a2bdf132c01",
+      "source": "Challenge Breakdown",
+      "text": "ಸವಾಲಿನ ವಿವರ"
+    },
+    {
+      "key": "pdf.ui.efe10c80ec8a9f38",
+      "source": "Primary",
+      "text": "ಪ್ರಾಥಮಿಕ"
+    },
+    {
+      "key": "pdf.ui.b59b72be37f30c7a",
+      "source": "Alternative",
+      "text": "ಪರ್ಯಾಯ"
+    },
+    {
+      "key": "pdf.ui.4c258f417e318f88",
+      "source": "Suitability score",
+      "text": "ಸೂಕ್ತತೆ ಅಂಕ"
+    },
+    {
+      "key": "pdf.ui.68eacc9eec1f06da",
+      "source": "Alternative score",
+      "text": "ಪರ್ಯಾಯ ಅಂಕ"
+    },
+    {
+      "key": "pdf.ui.408c31e48774cc2f",
+      "source": "Highly favourable",
+      "text": "ಅತ್ಯಂತ ಅನುಕೂಲಕರ"
+    },
+    {
+      "key": "pdf.ui.7bb382619b36fe1e",
+      "source": "Strong influence",
+      "text": "ಬಲವಾದ ಪ್ರಭಾವ"
+    },
+    {
+      "key": "pdf.ui.bb4d00bb10462d21",
+      "source": "Current transit placements",
+      "text": "ಪ್ರಸ್ತುತ ಗೋಚಾರ ಗ್ರಹ ಸ್ಥಾನಗಳು"
+    },
+    {
+      "key": "pdf.ui.b5b0da2c69df7d70",
+      "source": "Natal house placement",
+      "text": "ಜನ್ಮ ಕುಂಡಲಿಯ ಭಾವ ಸ್ಥಾನ"
+    },
+    {
+      "key": "pdf.ui.d9e258d9f52ec2df",
+      "source": "Houses",
+      "text": "ಭಾವ"
+    },
+    {
+      "key": "pdf.ui.463816d07097e1a7",
+      "source": "Reading",
+      "text": "ವಿವರಣೆ"
+    },
+    {
+      "key": "pdf.ui.1709305c9fa966d1",
+      "source": "Level",
+      "text": "ಮಟ್ಟ"
+    },
+    {
+      "key": "pdf.ui.c9b3c38247f744e1",
+      "source": "Total",
+      "text": "ಒಟ್ಟು"
+    },
+    {
+      "key": "pdf.ui.6e7d50e84f4731ef",
+      "source": "Result",
+      "text": "ಫಲಿತಾಂಶ"
+    },
+    {
+      "key": "pdf.ui.be91940b79f46910",
+      "source": "Support",
+      "text": "ಬೆಂಬಲ"
+    },
+    {
+      "key": "pdf.ui.f5af4e810306a5a7",
+      "source": "Life areas",
+      "text": "ಜೀವನದ ಕ್ಷೇತ್ರಗಳು"
+    },
+    {
+      "key": "pdf.ui.64e2eacdf815bbfa",
+      "source": "Transit usefulness",
+      "text": "ಗೋಚಾರ ಉಪಯುಕ್ತತೆ"
+    },
+    {
+      "key": "pdf.ui.efb52e7172b77731",
+      "source": "Theme",
+      "text": "ವಿಷಯ"
+    },
+    {
+      "key": "pdf.ui.e0d1b68224bf0b31",
+      "source": "Current",
+      "text": "ಪ್ರಸ್ತುತ"
+    },
+    {
+      "key": "pdf.ui.223b8ac7066adc89",
+      "source": "Strength level",
+      "text": "ಬಲದ ಮಟ್ಟ"
+    },
+    {
+      "key": "pdf.ui.1d46c9a42dc59227",
+      "source": "Very Strong",
+      "text": "ಅತ್ಯಂತ ಬಲವಾದ"
+    },
+    {
+      "key": "pdf.ui.5c42afc7a23018d3",
+      "source": "Moderate",
+      "text": "ಮಧ್ಯಮ"
+    },
+    {
+      "key": "pdf.ui.8d6cea2517ff74f7",
+      "source": "Weak",
+      "text": "ದುರ್ಬಲ"
+    },
+    {
+      "key": "pdf.ui.40896ddf5325c527",
+      "source": "Very Weak",
+      "text": "ಅತ್ಯಂತ ದುರ್ಬಲ"
+    },
+    {
+      "key": "pdf.ui.d65102f73da997e9",
+      "source": "Pressured",
+      "text": "ಒತ್ತಡದಲ್ಲಿದೆ"
+    },
+    {
+      "key": "pdf.ui.2f73087da23b5c0f",
+      "source": "Pressured by combustion",
+      "text": "ಅಸ್ತಂಗತತೆಯಿಂದ ಒತ್ತಡ"
+    },
+    {
+      "key": "pdf.ui.51bb5ce6fc3774b4",
+      "source": "Unafflicted by combustion",
+      "text": "ಅಸ್ತಂಗತ ಪ್ರಭಾವವಿಲ್ಲ"
+    },
+    {
+      "key": "pdf.ui.7f353d9ec367d8df",
+      "source": "Combust pressure",
+      "text": "ಅಸ್ತಂಗತ ಒತ್ತಡ"
+    },
+    {
+      "key": "pdf.ui.129c678fce59acee",
+      "source": "Disclaimer",
+      "text": "ಹಕ್ಕುತ್ಯಾಗ"
+    },
+    {
+      "key": "pdf.ui.2e178e6c65f95e64",
+      "source": "Caution",
+      "text": "ಎಚ್ಚರಿಕೆ"
+    },
+    {
+      "key": "pdf.ui.d1f23f0d13613e27",
+      "source": "Impact",
+      "text": "ಪ್ರಭಾವ"
+    },
+    {
+      "key": "pdf.ui.292c06f0045a45d0",
+      "source": "Category",
+      "text": "ವರ್ಗ"
+    },
+    {
+      "key": "pdf.ui.5e9f98120dbe5682",
+      "source": "Severity",
+      "text": "ತೀವ್ರತೆ"
+    },
+    {
+      "key": "pdf.ui.34e4cff781760c36",
+      "source": "Strength factor",
+      "text": "ಬಲದ ಅಂಶ"
+    },
+    {
+      "key": "pdf.ui.383bac21e84353ed",
+      "source": "Dignity",
+      "text": "ಸ್ಥಾನ"
+    },
+    {
+      "key": "pdf.ui.dc937b59892604f5",
+      "source": "None",
+      "text": "ಯಾವುದೂ ಇಲ್ಲ"
+    },
+    {
+      "key": "pdf.ui.f24811592457e672",
+      "source": "Start remedies with:",
+      "text": "ಪರಿಹಾರಗಳನ್ನು ಹೀಗೆ ಆರಂಭಿಸಿ:"
+    },
+    {
+      "key": "pdf.ui.9a2a81ec7bc6eefe",
+      "source": "Also watch:",
+      "text": "ಇವುಗಳ ಮೇಲೂ ಗಮನವಿರಲಿ:"
+    },
+    {
+      "key": "pdf.ui.269509badc3ec94f",
+      "source": "Also supportive now:",
+      "text": "ಈಗ ಇವುಗಳೂ ಸಹಾಯಕವಾಗಿವೆ:"
+    },
+    {
+      "key": "pdf.ui.c1ebc7817870e5be",
+      "source": "Needs attention",
+      "text": "ಗಮನ ಅಗತ್ಯ"
+    },
+    {
+      "key": "pdf.ui.f2c1cddd589babb0",
+      "source": "Most influential yoga",
+      "text": "ಅತ್ಯಂತ ಪ್ರಭಾವಶಾಲಿ ಯೋಗ"
+    },
+    {
+      "key": "pdf.ui.888bc129b7094c71",
+      "source": "The birth chart carries this dosha at high strength, so it can affect life beyond a single dasha.",
+      "text": "ಜನ್ಮ ಕುಂಡಲಿಯಲ್ಲಿ ಈ ದೋಷವು ಬಲವಾಗಿದೆ; ಆದ್ದರಿಂದ ಇದರ ಪ್ರಭಾವ ಒಂದೇ ದಶೆಗೆ ಸೀಮಿತವಾಗದೆ ಇರಬಹುದು."
+    },
+    {
+      "key": "pdf.ui.0048653b0624b8a3",
+      "source": "This yoga is strong in the birth chart, so it shapes life even when the current dasha is not triggering it.",
+      "text": "ಜನ್ಮ ಕುಂಡಲಿಯಲ್ಲಿ ಈ ಯೋಗವು ಬಲವಾಗಿರುವುದರಿಂದ, ಪ್ರಸ್ತುತ ದಶೆ ಇದನ್ನು ಸಕ್ರಿಯಗೊಳಿಸದಿದ್ದರೂ ಇದು ಜೀವನದ ಮೇಲೆ ಪ್ರಭಾವ ಬೀರುತ್ತದೆ."
+    },
+    {
+      "key": "pdf.ui.55fa6a6883b6525a",
+      "source": "Traditionally formed when the Moon and Mars are in conjunction or mutually aspect each other.",
+      "text": "ಚಂದ್ರ ಮತ್ತು ಮಂಗಳರು ಯುತಿಯಲ್ಲಿದ್ದಾಗ ಅಥವಾ ಪರಸ್ಪರ ದೃಷ್ಟಿ ಹೊಂದಿದಾಗ ಈ ಯೋಗವು ರೂಪುಗೊಳ್ಳುತ್ತದೆ ಎಂದು ಪರಂಪರೆಯಲ್ಲಿ ಹೇಳಲಾಗುತ್ತದೆ."
+    },
+    {
+      "key": "pdf.ui.99787e67863303bb",
+      "source": "Traditionally associated with enterprise and financial initiative.",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಉದ್ಯಮಶೀಲತೆ ಮತ್ತು ಆರ್ಥಿಕ ಉಪಕ್ರಮದೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ."
+    },
+    {
+      "key": "pdf.ui.1ae4f858fa6190ff",
+      "source": "Traditional combination involving strong fortune and trinal lords.",
+      "text": "ಈ ಸಾಂಪ್ರದಾಯಿಕ ಯೋಗವು ಬಲವಾದ ಭಾಗ್ಯ ಮತ್ತು ತ್ರಿಕೋಣ ಭಾವಗಳ ಅಧಿಪತಿಗಳಿಗೆ ಸಂಬಂಧಿಸಿದೆ."
+    },
+    {
+      "key": "pdf.ui.9ce3151f5d5caed5",
+      "source": "Traditionally associated with prosperity and good fortune.",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಸಮೃದ್ಧಿ ಮತ್ತು ಸೌಭಾಗ್ಯದೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ."
+    },
+    {
+      "key": "pdf.ui.eef41794a304b2c6",
+      "source": "A benefic planet in the 10th from the Ascendant or Moon.",
+      "text": "ಲಗ್ನ ಅಥವಾ ಚಂದ್ರನಿಂದ ಹತ್ತನೇ ಭಾವದಲ್ಲಿ ಶುಭಗ್ರಹದ ಸ್ಥಾನ."
+    },
+    {
+      "key": "pdf.ui.d183c75ee2eb6766",
+      "source": "Traditionally associated with reputation and righteous conduct.",
+      "text": "ಪರಂಪರೆಯಲ್ಲಿ ಇದನ್ನು ಖ್ಯಾತಿ ಮತ್ತು ಸತ್ಕಾರ್ಯದೊಂದಿಗೆ ಸಂಬಂಧಿಸಲಾಗಿದೆ."
+    },
+    {
+      "key": "pdf.ui.57c2cc55903ab44d",
+      "source": "Chandra-Mangala Yoga can support earning ability, initiative, and prosperity when strong.",
+      "text": "ಚಂದ್ರ-ಮಂಗಳ ಯೋಗವು ಬಲವಾಗಿದ್ದರೆ ಆದಾಯ ಸಾಮರ್ಥ್ಯ, ಉಪಕ್ರಮ ಮತ್ತು ಸಮೃದ್ಧಿಗೆ ಬೆಂಬಲ ನೀಡಬಹುದು."
+    },
+    {
+      "key": "pdf.ui.295e5d765e042227",
+      "source": "Lakshmi Yoga can support earning ability, initiative, and prosperity when strong.",
+      "text": "ಲಕ್ಷ್ಮೀ ಯೋಗವು ಬಲವಾಗಿದ್ದರೆ ಆದಾಯ ಸಾಮರ್ಥ್ಯ, ಉಪಕ್ರಮ ಮತ್ತು ಸಮೃದ್ಧಿಗೆ ಬೆಂಬಲ ನೀಡಬಹುದು."
+    },
+    {
+      "key": "pdf.ui.f0c4f74b619ce72b",
+      "source": "Shubha Kartari Yoga can protect or strengthen the affected house or planet.",
+      "text": "ಶುಭ ಕರ್ತರಿ ಯೋಗವು ಪ್ರಭಾವಿತ ಭಾವ ಅಥವಾ ಗ್ರಹವನ್ನು ರಕ್ಷಿಸಬಹುದು ಅಥವಾ ಬಲಪಡಿಸಬಹುದು."
+    },
+    {
+      "key": "pdf.ui.3877b4778fff2fc0",
+      "source": "Amala Yoga can support knowledge, refinement, and positive conduct.",
+      "text": "ಅಮಲ ಯೋಗವು ಜ್ಞಾನ, ಸಂಸ್ಕಾರ ಮತ್ತು ಸಕಾರಾತ್ಮಕ ನಡವಳಿಕೆಗೆ ಬೆಂಬಲ ನೀಡಬಹುದು."
+    },
+    {
+      "key": "pdf.ui.137ee559690d0ff8",
+      "source": "Manglik Dosha is considered when Mars influences sensitive houses connected with marriage, domestic harmony, and longevity of partnership.",
+      "text": "ಮದುವೆ, ಗೃಹಸಾಮರಸ್ಯ ಮತ್ತು ಸಂಬಂಧದ ಸ್ಥಿರತೆಗೆ ಸಂಬಂಧಿಸಿದ ಸೂಕ್ಷ್ಮ ಭಾವಗಳ ಮೇಲೆ ಮಂಗಳ ಪ್ರಭಾವ ಬೀರಿದಾಗ ಮಾಂಗಲಿಕ ದೋಷವನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "key": "pdf.ui.ed65ab4b413bd014",
+      "source": "Shani Dosha is considered when Saturn strongly pressures sensitive houses or Moon, indicating delay, responsibility, fear, burden, discipline, and karmic correction.",
+      "text": "ಶನಿಯು ಸೂಕ್ಷ್ಮ ಭಾವಗಳು ಅಥವಾ ಚಂದ್ರನ ಮೇಲೆ ಬಲವಾದ ಒತ್ತಡ ನೀಡಿದಾಗ ಶನಿ ದೋಷವನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಇದು ವಿಳಂಬ, ಹೊಣೆಗಾರಿಕೆ, ಭಯ, ಭಾರ, ಶಿಸ್ತು ಮತ್ತು ಕರ್ಮಸಂಬಂಧಿ ತಿದ್ದುಪಡಿಯ ಸೂಚನೆ ನೀಡಬಹುದು."
+    },
+    {
+      "key": "pdf.ui.2b394bab18ec3fcf",
+      "source": "Remedies",
+      "text": "ಪರಿಹಾರಗಳು"
+    },
+    {
+      "key": "pdf.ui.2288e63f53afb94a",
+      "source": "This outlook is based on available chart timing evidence for the next two years. It is guidance, not a guarantee.",
+      "text": "ಈ ಮುನ್ನೋಟವು ಮುಂದಿನ ಎರಡು ವರ್ಷಗಳ ಲಭ್ಯ ಕುಂಡಲಿ ಕಾಲದ ಸಾಕ್ಷ್ಯವನ್ನು ಆಧರಿಸಿದೆ. ಇದು ಮಾರ್ಗದರ್ಶನ ಮಾತ್ರ, ಖಾತರಿ ಅಲ್ಲ."
+    },
+    {
+      "key": "pdf.term.db18f17fe5320076",
+      "source": "Sun",
+      "text": "ಸೂರ್ಯ"
+    },
+    {
+      "key": "pdf.term.5fc165254f4f817b",
+      "source": "Moon",
+      "text": "ಚಂದ್ರ"
+    },
+    {
+      "key": "pdf.term.a0a6ca091c70a952",
+      "source": "Mars",
+      "text": "ಮಂಗಳ"
+    },
+    {
+      "key": "pdf.term.6a7367ef7970d165",
+      "source": "Mercury",
+      "text": "ಬುಧ"
+    },
+    {
+      "key": "pdf.term.27ce2df06855179b",
+      "source": "Jupiter",
+      "text": "ಗುರು"
+    },
+    {
+      "key": "pdf.term.4f1c63f9aba8ccb6",
+      "source": "Venus",
+      "text": "ಶುಕ್ರ"
+    },
+    {
+      "key": "pdf.term.e6e970bbe8ff3a4c",
+      "source": "Saturn",
+      "text": "ಶನಿ"
+    },
+    {
+      "key": "pdf.term.d9a7629b615e1a2d",
+      "source": "Rahu",
+      "text": "ರಾಹು"
+    },
+    {
+      "key": "pdf.term.0fdc12f623305f03",
+      "source": "Ketu",
+      "text": "ಕೇತು"
+    },
+    {
+      "key": "pdf.term.611aa421f617bdf0",
+      "source": "Aries",
+      "text": "ಮೇಷ"
+    },
+    {
+      "key": "pdf.term.9ccc525b843a15c1",
+      "source": "Taurus",
+      "text": "ವೃಷಭ"
+    },
+    {
+      "key": "pdf.term.f6ece80b88d6dfbd",
+      "source": "Gemini",
+      "text": "ಮಿಥುನ"
+    },
+    {
+      "key": "pdf.term.f2c28b5295d9ad14",
+      "source": "Cancer",
+      "text": "ಕರ್ಕ"
+    },
+    {
+      "key": "pdf.term.5bc426e8d81e2f41",
+      "source": "Leo",
+      "text": "ಸಿಂಹ"
+    },
+    {
+      "key": "pdf.term.a17905941e792176",
+      "source": "Virgo",
+      "text": "ಕನ್ಯಾ"
+    },
+    {
+      "key": "pdf.term.28fb1f3f9675e8f3",
+      "source": "Libra",
+      "text": "ತುಲಾ"
+    },
+    {
+      "key": "pdf.term.1dc262fefd7b6f85",
+      "source": "Scorpio",
+      "text": "ವೃಶ್ಚಿಕ"
+    },
+    {
+      "key": "pdf.term.96c3ee48c543220f",
+      "source": "Sagittarius",
+      "text": "ಧನು"
+    },
+    {
+      "key": "pdf.term.d15a3290f5f106ca",
+      "source": "Capricorn",
+      "text": "ಮಕರ"
+    },
+    {
+      "key": "pdf.term.192d78959bbea6e8",
+      "source": "Aquarius",
+      "text": "ಕುಂಭ"
+    },
+    {
+      "key": "pdf.term.30961ce222dbd2ef",
+      "source": "Pisces",
+      "text": "ಮೀನ"
+    },
+    {
+      "key": "pdf.term.7be8aa3d91e8a4a3",
+      "source": "Ashwini",
+      "text": "ಅಶ್ವಿನಿ"
+    },
+    {
+      "key": "pdf.term.58b5d8c0cb3a96b2",
+      "source": "Bharani",
+      "text": "ಭರಣಿ"
+    },
+    {
+      "key": "pdf.term.02fa79b4754463cd",
+      "source": "Krittika",
+      "text": "ಕೃತ್ತಿಕಾ"
+    },
+    {
+      "key": "pdf.term.e797523c820d8915",
+      "source": "Rohini",
+      "text": "ರೋಹಿಣಿ"
+    },
+    {
+      "key": "pdf.term.ba3797499df332de",
+      "source": "Mrigashira",
+      "text": "ಮೃಗಶಿರ"
+    },
+    {
+      "key": "pdf.term.7f2dfd115f9e4a4f",
+      "source": "Ardra",
+      "text": "ಆರ್ದ್ರಾ"
+    },
+    {
+      "key": "pdf.term.994bb0865905eb36",
+      "source": "Punarvasu",
+      "text": "ಪುನರ್ವಸು"
+    },
+    {
+      "key": "pdf.term.b7309a82c610ed24",
+      "source": "Pushya",
+      "text": "ಪುಷ್ಯ"
+    },
+    {
+      "key": "pdf.term.9ac66fe4ab1c8623",
+      "source": "Ashlesha",
+      "text": "ಆಶ್ಲೇಷಾ"
+    },
+    {
+      "key": "pdf.term.0d0e99af8de85508",
+      "source": "Magha",
+      "text": "ಮಘಾ"
+    },
+    {
+      "key": "pdf.term.3c83e35581078183",
+      "source": "Hasta",
+      "text": "ಹಸ್ತ"
+    },
+    {
+      "key": "pdf.term.2083e34e124b5ed0",
+      "source": "Chitra",
+      "text": "ಚಿತ್ರಾ"
+    },
+    {
+      "key": "pdf.term.1974ecc3151edc86",
+      "source": "Swati",
+      "text": "ಸ್ವಾತಿ"
+    },
+    {
+      "key": "pdf.term.ca04671c698a6220",
+      "source": "Vishakha",
+      "text": "ವಿಶಾಖಾ"
+    },
+    {
+      "key": "pdf.term.8116ac8579e2b935",
+      "source": "Anuradha",
+      "text": "ಅನುರಾಧಾ"
+    },
+    {
+      "key": "pdf.term.3e9dfb8df5557c89",
+      "source": "Jyeshtha",
+      "text": "ಜ್ಯೇಷ್ಠಾ"
+    },
+    {
+      "key": "pdf.term.59d01db36d96502f",
+      "source": "Moola",
+      "text": "ಮೂಲ"
+    },
+    {
+      "key": "pdf.term.66cc65e87bfb7f7e",
+      "source": "Shravana",
+      "text": "ಶ್ರವಣ"
+    },
+    {
+      "key": "pdf.term.742377c4f0ad7091",
+      "source": "Dhanishta",
+      "text": "ಧನಿಷ್ಠಾ"
+    },
+    {
+      "key": "pdf.term.416d56f2a0f3f8b2",
+      "source": "Shatabhisha",
+      "text": "ಶತಭಿಷಾ"
+    },
+    {
+      "key": "pdf.term.2dddc1331eb06ac6",
+      "source": "Revati",
+      "text": "ರೇವತಿ"
+    },
+    {
+      "key": "report.transit.focus.7a39522987eb34d6",
+      "source": "Self, vitality and direction",
+      "text": "ಸ್ವಯಂ, ಆರೋಗ್ಯ ಮತ್ತು ದಿಕ್ಕು"
+    },
+    {
+      "key": "report.transit.focus.945a6e1528487cd4",
+      "source": "Money, family and speech",
+      "text": "ಹಣ, ಕುಟುಂಬ ಮತ್ತು ಮಾತು"
+    },
+    {
+      "key": "report.transit.focus.97107e7115bb3821",
+      "source": "Communication, courage and effort",
+      "text": "ಸಂವಹನ, ಧೈರ್ಯ ಮತ್ತು ಪ್ರಯತ್ನ"
+    },
+    {
+      "key": "report.transit.focus.088874d4e52ee0c6",
+      "source": "Home, peace and emotional base",
+      "text": "ಮನೆ, ಶಾಂತಿ ಮತ್ತು ಭಾವನಾತ್ಮಕ ನೆಲೆ"
+    },
+    {
+      "key": "report.transit.focus.70e6166ede282602",
+      "source": "Learning, creativity and children",
+      "text": "ಕಲಿಕೆ, ಸೃಜನಶೀಲತೆ ಮತ್ತು ಮಕ್ಕಳು"
+    },
+    {
+      "key": "report.transit.focus.274ff4f6089040c7",
+      "source": "Work, health and problem solving",
+      "text": "ಕೆಲಸ, ಆರೋಗ್ಯ ಮತ್ತು ಸಮಸ್ಯೆ ಪರಿಹಾರ"
+    },
+    {
+      "key": "report.transit.focus.a88de3170384680e",
+      "source": "Partnerships and agreements",
+      "text": "ಪಾಲುದಾರಿಕೆ ಮತ್ತು ಒಪ್ಪಂದಗಳು"
+    },
+    {
+      "key": "report.transit.focus.4c438db293254b39",
+      "source": "Transformation, research and shared matters",
+      "text": "ಪರಿವರ್ತನೆ, ಸಂಶೋಧನೆ ಮತ್ತು ಹಂಚಿಕೊಂಡ ವಿಷಯಗಳು"
+    },
+    {
+      "key": "report.transit.focus.962ca9f87a62e65f",
+      "source": "Fortune, dharma and guidance",
+      "text": "ಭಾಗ್ಯ, ಧರ್ಮ ಮತ್ತು ಮಾರ್ಗದರ್ಶನ"
+    },
+    {
+      "key": "report.transit.focus.dc629684f73a3af2",
+      "source": "Career, karma and public role",
+      "text": "ವೃತ್ತಿ, ಕರ್ಮ ಮತ್ತು ಸಾರ್ವಜನಿಕ ಪಾತ್ರ"
+    },
+    {
+      "key": "report.transit.focus.30cda6d96b35a773",
+      "source": "Gains, networks and ambitions",
+      "text": "ಲಾಭ, ಸಂಪರ್ಕ ಜಾಲ ಮತ್ತು ಮಹತ್ವಾಕಾಂಕ್ಷೆಗಳು"
+    },
+    {
+      "key": "report.transit.focus.2af0619aea0b09ce",
+      "source": "Rest, expenses and spiritual release",
+      "text": "ವಿಶ್ರಾಂತಿ, ವೆಚ್ಚಗಳು ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಮುಕ್ತಿ"
+    },
+    {
+      "key": "report.pdf.cover_sentence",
+      "source": "This chart is read from {ascendant} lagna with the Moon in {moonSign}. The current period is {currentPeriod}.",
+      "text": "ಈ ಕುಂಡಲಿಯನ್ನು {ascendant} ಲಗ್ನ ಮತ್ತು ಚಂದ್ರನ {moonSign} ರಾಶಿಯ ಆಧಾರದ ಮೇಲೆ ವಿಶ್ಲೇಷಿಸಲಾಗಿದೆ. ಪ್ರಸ್ತುತ ಅವಧಿ {currentPeriod}."
+    },
+    {
+      "key": "report.pdf.next_step",
+      "source": "Use the strength in {strongestHouse}; give extra care to {sensitiveHouse}.",
+      "text": "{strongestHouse}ರ ಬಲವನ್ನು ಬಳಸಿ; {sensitiveHouse}ಗೆ ಹೆಚ್ಚಿನ ಗಮನ ನೀಡಿ."
+    },
+    {
+      "key": "report.life_chapter.timing.18",
+      "source": "Timing starts at the 18th birthday. ",
+      "text": "ಕಾಲಾವಧಿ 18ನೇ ಜನ್ಮದಿನದಿಂದ ಆರಂಭವಾಗುತ್ತದೆ. "
+    },
+    {
+      "key": "report.life_chapter.timing.later",
+      "source": "Timing includes later-year periods for this age. ",
+      "text": "ಈ ವಯಸ್ಸಿಗೆ ಮುಂದಿನ ವರ್ಷಗಳ ಅವಧಿಗಳೂ ಸೇರಿವೆ. "
+    },
+    {
+      "key": "report.life_chapter.supported.pressure",
+      "source": "{area} looks supportive overall, with a stable base and some manageable pressure.",
+      "text": "{area} ಒಟ್ಟಾರೆ ಅನುಕೂಲಕರವಾಗಿದೆ; ಸ್ಥಿರ ಅಡಿಪಾಯವಿದ್ದು, ಸ್ವಲ್ಪ ಒತ್ತಡವನ್ನು ನಿಭಾಯಿಸಬಹುದು."
+    },
+    {
+      "key": "report.life_chapter.supported",
+      "source": "{area} looks supportive overall, with the core foundation holding well.",
+      "text": "{area} ಒಟ್ಟಾರೆ ಅನುಕೂಲಕರವಾಗಿದೆ ಮತ್ತು ಅದರ ಮೂಲ ಅಡಿಪಾಯ ಚೆನ್ನಾಗಿದೆ."
+    },
+    {
+      "key": "report.life_chapter.challenging",
+      "source": "{area} shows more pressure than support in the core foundation right now.",
+      "text": "ಈಗ {area}ಯಲ್ಲಿ ಬೆಂಬಲಕ್ಕಿಂತ ಒತ್ತಡ ಹೆಚ್ಚಾಗಿ ಕಾಣುತ್ತದೆ."
+    },
+    {
+      "key": "report.life_chapter.mixed",
+      "source": "{area} shows a mixed pattern of support and pressure.",
+      "text": "{area}ಯಲ್ಲಿ ಬೆಂಬಲ ಮತ್ತು ಒತ್ತಡ ಎರಡೂ ಮಿಶ್ರವಾಗಿ ಕಾಣುತ್ತವೆ."
+    },
+    {
+      "key": "report.life_area.supportive",
+      "source": "{area} shows supportive indicators in the current report evidence.",
+      "text": "ಪ್ರಸ್ತುತ ಕುಂಡಲಿ ಆಧಾರಗಳಲ್ಲಿ {area}ಗೆ ಅನುಕೂಲಕರ ಸೂಚನೆಗಳಿವೆ."
+    },
+    {
+      "key": "report.life_area.challenging",
+      "source": "{area} shows areas requiring care in the current report evidence.",
+      "text": "ಪ್ರಸ್ತುತ ಕುಂಡಲಿ ಆಧಾರಗಳಲ್ಲಿ {area}ಗೆ ಹೆಚ್ಚಿನ ಕಾಳಜಿ ಅಗತ್ಯವಿರುವ ಸೂಚನೆಗಳಿವೆ."
+    },
+    {
+      "key": "report.life_area.mixed",
+      "source": "{area} shows a mixed pattern of support and attention in the current report evidence.",
+      "text": "ಪ್ರಸ್ತುತ ಕುಂಡಲಿ ಆಧಾರಗಳಲ್ಲಿ {area}ಗೆ ಬೆಂಬಲ ಮತ್ತು ಗಮನ ಎರಡರ ಸೂಚನೆಗಳಿವೆ."
+    },
+    {
+      "key": "report.dasha.maha.active",
+      "source": "The {maha} Mahadasha continues until {end}",
+      "text": "{maha} ಮಹಾದಶೆ {end} ರವರೆಗೆ ಮುಂದುವರಿಯುತ್ತದೆ"
+    },
+    {
+      "key": "report.dasha.maha.range",
+      "source": "The {maha} Mahadasha runs {start} - {end}",
+      "text": "{maha} ಮಹಾದಶೆ {start} ರಿಂದ {end} ವರೆಗೆ ಇದೆ"
+    },
+    {
+      "key": "report.dasha.antara.active",
+      "source": "with {antara} Antardasha continuing until {end}",
+      "text": "{antara} ಅಂತರ್ದಶೆ {end} ರವರೆಗೆ ಮುಂದುವರಿಯುತ್ತದೆ"
+    },
+    {
+      "key": "report.dasha.antara.range",
+      "source": "with {antara} Antardasha from {start} to {end}",
+      "text": "{antara} ಅಂತರ್ದಶೆ {start} ರಿಂದ {end} ವರೆಗೆ ಇದೆ"
+    },
+    {
+      "key": "report.dasha.combine",
+      "source": "{maha}, {antara}.",
+      "text": "{maha}, ಮತ್ತು {antara}."
+    },
+    {
+      "key": "report.caveat.chart_not_medical",
+      "source": "This is a chart indication, not a medical result.",
+      "text": "ಇದು ಕುಂಡಲಿಯ ಸೂಚನೆ ಮಾತ್ರ, ವೈದ್ಯಕೀಯ ಫಲಿತಾಂಶವಲ್ಲ."
+    },
+    {
+      "key": "report.caveat.pressure_not_diagnosis",
+      "source": "This describes chart pressure, not a diagnosis.",
+      "text": "ಇದು ಕುಂಡಲಿಯ ಒತ್ತಡವನ್ನು ವಿವರಿಸುತ್ತದೆ, ರೋಗನಿರ್ಣಯವಲ್ಲ."
+    },
+    {
+      "key": "report.story.title",
+      "source": "How the chart signals connect",
+      "text": "ಕುಂಡಲಿಯ ಸೂಚನೆಗಳ ನಡುವಿನ ಸಂಬಂಧ"
+    },
+    {
+      "key": "report.story.intro",
+      "source": "Each finding is paired with the available house links, related yogas or doshas, and timing evidence.",
+      "text": "ಪ್ರತಿ ನಿರ್ಣಯದೊಂದಿಗೆ ಲಭ್ಯವಿರುವ ಭಾವ ಸಂಬಂಧಗಳು, ಸಂಬಂಧಿತ ಯೋಗ ಅಥವಾ ದೋಷಗಳು ಮತ್ತು ಸಮಯದ ಸೂಚನೆಗಳನ್ನು ನೀಡಲಾಗಿದೆ."
+    },
+    {
+      "key": "report.story.chart_connection_label",
+      "source": "Chart connection",
+      "text": "ಕುಂಡಲಿಯ ಸಂಬಂಧ"
+    },
+    {
+      "key": "report.story.formation_label",
+      "source": "Related yoga and dosha signals",
+      "text": "ಸಂಬಂಧಿತ ಯೋಗ ಮತ್ತು ದೋಷ ಸೂಚನೆಗಳು"
+    },
+    {
+      "key": "report.story.timing_label",
+      "source": "Timing windows",
+      "text": "ಸಮಯದ ಅವಧಿಗಳು"
+    },
+    {
+      "key": "report.story.period_label",
+      "source": "Period evidence",
+      "text": "ದಶೆಯ ಸಂಬಂಧ"
+    },
+    {
+      "key": "report.story.house_connection",
+      "source": "{source} connects to {target} through {planet}.",
+      "text": "{planet} ಮೂಲಕ {source} ಮತ್ತು {target} ನಡುವೆ ಸಂಬಂಧ ಇದೆ."
+    },
+    {
+      "key": "report.formation_focus.title",
+      "source": "Key Yoga and Dosha Signals",
+      "text": "ಮುಖ್ಯ ಯೋಗ ಮತ್ತು ದೋಷ ಸೂಚನೆಗಳು"
+    },
+    {
+      "key": "report.formation_focus.dosha_label",
+      "source": "Most influential dosha",
+      "text": "ಅತ್ಯಂತ ಪ್ರಭಾವಶಾಲಿ ದೋಷ"
+    },
+    {
+      "key": "report.formation_focus.yoga_label",
+      "source": "Most influential yoga",
+      "text": "ಅತ್ಯಂತ ಪ್ರಭಾವಶಾಲಿ ಯೋಗ"
+    }
+  ],
+  "version": 1
+}

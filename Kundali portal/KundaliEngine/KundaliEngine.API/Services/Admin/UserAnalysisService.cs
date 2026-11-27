@@ -26,11 +26,16 @@ public sealed class UserAnalysisService : IUserAnalysisService
 {
     private readonly KundaliDbContext _dbContext;
     private readonly IEntitlementService _entitlements;
+    private readonly IDhruvaProviderUsageTracker _providerUsage;
 
-    public UserAnalysisService(KundaliDbContext dbContext, IEntitlementService entitlements)
+    public UserAnalysisService(
+        KundaliDbContext dbContext,
+        IEntitlementService entitlements,
+        IDhruvaProviderUsageTracker providerUsage)
     {
         _dbContext = dbContext;
         _entitlements = entitlements;
+        _providerUsage = providerUsage;
     }
 
     public async Task RecordQuestionAsync(
@@ -156,6 +161,7 @@ public sealed class UserAnalysisService : IUserAnalysisService
 
         return new UserAnalysisResponse
         {
+            ProviderUsage = _providerUsage.GetSnapshots(),
             Plans = PlanCodes.All.Select(code => new UserAnalysisPlanTile
             {
                 Code = code,
@@ -210,6 +216,8 @@ public sealed class UserAnalysisService : IUserAnalysisService
 
 public sealed class UserAnalysisResponse
 {
+    public IReadOnlyList<DhruvaProviderUsageSnapshot> ProviderUsage { get; init; } = [];
+
     public IReadOnlyList<UserAnalysisPlanTile> Plans { get; init; } = [];
 
     public IReadOnlyList<UserAnalysisRow> Users { get; init; } = [];
