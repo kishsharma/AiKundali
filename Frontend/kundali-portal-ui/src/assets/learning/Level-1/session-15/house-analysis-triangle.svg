@@ -5,7 +5,7 @@
   <rect width="960" height="620" fill="#ffffff"/>
 
   <text x="480" y="58" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="30" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="30" font-weight="600" fill="#222222">
     House Analysis Triangle
   </text>
 
@@ -21,11 +21,11 @@
   <circle cx="480" cy="150" r="72"
           fill="#dddddd" stroke="#333333" stroke-width="4"/>
   <text x="480" y="144" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="25" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="25" font-weight="600" fill="#222222">
     House
   </text>
   <text x="480" y="176" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="18" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="18" fill="#333333">
     Sign · Planets · Aspects
   </text>
 
@@ -33,11 +33,11 @@
   <circle cx="245" cy="410" r="78"
           fill="#eeeeee" stroke="#333333" stroke-width="4"/>
   <text x="245" y="400" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="24" font-weight="600" fill="#222222">
     House Lord
   </text>
   <text x="245" y="432" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="18" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="18" fill="#333333">
     Placement · Dignity
   </text>
 
@@ -45,11 +45,11 @@
   <circle cx="715" cy="410" r="78"
           fill="#cccccc" stroke="#333333" stroke-width="4"/>
   <text x="715" y="400" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="24" font-weight="600" fill="#222222">
     Karaka
   </text>
   <text x="715" y="432" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="18" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="18" fill="#333333">
     Placement · Condition
   </text>
 
@@ -57,11 +57,11 @@
   <circle cx="480" cy="330" r="62"
           fill="#666666" stroke="#333333" stroke-width="4"/>
   <text x="480" y="320" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#ffffff">
+        font-family="Plus Jakarta Sans" font-size="21" font-weight="600" fill="#ffffff">
     Combined
   </text>
   <text x="480" y="348" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#ffffff">
+        font-family="Plus Jakarta Sans" font-size="21" font-weight="600" fill="#ffffff">
     Evidence
   </text>
 
@@ -75,7 +75,7 @@
   <rect x="185" y="535" width="590" height="55" rx="14"
         fill="#e5e5e5" stroke="#555555" stroke-width="2.5"/>
   <text x="480" y="570" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#333333">
     Read all three together before forming a life-area observation.
   </text>
 </svg>

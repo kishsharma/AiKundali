@@ -18,7 +18,7 @@
   <circle cx="480" cy="270" r="46"
           fill="#bfbfbf" stroke="#2f2f2f" stroke-width="3"/>
   <text x="480" y="278" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#222222">Earth</text>
+        font-family="Plus Jakarta Sans" font-size="21" fill="#222222">Earth</text>
 
   <!-- Sun and Moon directions -->
   <line x1="480" y1="270" x2="665" y2="270"
@@ -30,13 +30,13 @@
   <circle cx="705" cy="270" r="34"
           fill="#d9d9d9" stroke="#2f2f2f" stroke-width="3"/>
   <text x="705" y="326" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="20" fill="#222222">Sun</text>
+        font-family="Plus Jakarta Sans" font-size="20" fill="#222222">Sun</text>
 
   <!-- Moon -->
   <circle cx="701" cy="222" r="26"
           fill="#4a4a4a" stroke="#2f2f2f" stroke-width="3"/>
   <text x="701" y="182" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="20" fill="#222222">Moon</text>
+        font-family="Plus Jakarta Sans" font-size="20" fill="#222222">Moon</text>
 
   <!-- 12 degree arc -->
   <path d="M590 270 A110 110 0 0 0 587 247"
@@ -50,12 +50,12 @@
 
   <!-- Label -->
   <text x="607" y="244" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="25" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="25" font-weight="600" fill="#222222">
     12°
   </text>
 
   <text x="480" y="485" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="22" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="22" fill="#333333">
     One Tithi = 12° of Moon–Sun angular separation
   </text>
 </svg>

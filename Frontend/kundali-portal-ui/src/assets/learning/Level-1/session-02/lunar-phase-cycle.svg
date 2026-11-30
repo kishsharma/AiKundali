@@ -21,7 +21,7 @@
   <!-- Sun -->
   <circle cx="92" cy="270" r="48" fill="#d9d9d9" stroke="#2f2f2f" stroke-width="3"/>
   <text x="92" y="338" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="22" fill="#222222">Sun</text>
+        font-family="Plus Jakarta Sans" font-size="22" fill="#222222">Sun</text>
 
   <!-- Sunlight -->
   <g stroke="#8a8a8a" stroke-width="4" marker-end="url(#arrow)">
@@ -30,7 +30,7 @@
     <line x1="150" y1="330" x2="205" y2="330"/>
   </g>
   <text x="180" y="185" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="18" fill="#555555">Sunlight</text>
+        font-family="Plus Jakarta Sans" font-size="18" fill="#555555">Sunlight</text>
 
   <!-- Moon orbit -->
   <circle cx="480" cy="270" r="185"
@@ -43,7 +43,7 @@
   <path d="M490 286 C505 278, 520 286, 522 300 C509 309, 495 311, 485 302 Z"
         fill="#6f6f6f"/>
   <text x="480" y="355" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="22" fill="#222222">Earth</text>
+        font-family="Plus Jakarta Sans" font-size="22" fill="#222222">Earth</text>
 
   <!-- Moon positions -->
   <g stroke="#2f2f2f" stroke-width="2">
@@ -77,11 +77,11 @@
 
   <!-- Key labels only -->
   <text x="205" y="275" text-anchor="end"
-        font-family="Arial, sans-serif" font-size="19" fill="#222222">New Moon</text>
+        font-family="Plus Jakarta Sans" font-size="19" fill="#222222">New Moon</text>
   <text x="755" y="275"
-        font-family="Arial, sans-serif" font-size="19" fill="#222222">Full Moon</text>
+        font-family="Plus Jakarta Sans" font-size="19" fill="#222222">Full Moon</text>
   <text x="480" y="52" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="18" fill="#222222">First Quarter</text>
+        font-family="Plus Jakarta Sans" font-size="18" fill="#222222">First Quarter</text>
   <text x="480" y="505" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="18" fill="#222222">Last Quarter</text>
+        font-family="Plus Jakarta Sans" font-size="18" fill="#222222">Last Quarter</text>
 </svg>

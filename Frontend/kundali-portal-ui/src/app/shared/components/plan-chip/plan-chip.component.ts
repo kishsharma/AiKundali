@@ -45,7 +45,7 @@ import { SubscriptionModalService } from '../../../core/services/subscription-mo
       background: linear-gradient(180deg, rgba(255, 247, 230, 0.16), rgba(241, 184, 59, 0.08));
       color: inherit;
       cursor: pointer;
-      font-family: inherit;
+      font-family: "Plus Jakarta Sans";
     }
 
     .plan-chip:hover,
@@ -73,7 +73,7 @@ import { SubscriptionModalService } from '../../../core/services/subscription-mo
 
     .plan-kicker {
       color: rgba(255, 247, 230, 0.62);
-      font-family: "IBM Plex Mono", monospace;
+      font-family: "Plus Jakarta Sans";
       font-size: 8px;
       font-weight: 800;
       letter-spacing: 0.12em;
@@ -121,7 +121,7 @@ import { SubscriptionModalService } from '../../../core/services/subscription-mo
 
     .plan-chip[data-plan='Premium'] .plan-name {
       color: #5c3b08;
-      font-family: "Cormorant Garamond", Georgia, serif;
+      font-family: "Plus Jakarta Sans";
       font-size: 15px;
       font-weight: 700;
       letter-spacing: 0.03em;
@@ -153,7 +153,7 @@ import { SubscriptionModalService } from '../../../core/services/subscription-mo
 
     .plan-chip[data-plan='PremiumPlus'] .plan-name {
       color: #fff6e8;
-      font-family: "Cormorant Garamond", Georgia, serif;
+      font-family: "Plus Jakarta Sans";
       font-size: 15px;
       font-weight: 700;
       letter-spacing: 0.03em;

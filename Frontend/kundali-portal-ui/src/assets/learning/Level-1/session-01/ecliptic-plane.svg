@@ -48,19 +48,19 @@
 
   <!-- Labels -->
   <text x="450" y="340"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="24"
         fill="#111827"
         text-anchor="middle">Earth</text>
 
   <text x="720" y="205"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="25"
         fill="#111827"
         text-anchor="middle">Sun</text>
 
   <text x="450" y="125"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="28"
         fill="#111827"
         text-anchor="middle">Zodiac belt</text>
@@ -70,7 +70,7 @@
         stroke-width="2"/>
 
   <text x="450" y="535"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="28"
         fill="#111827"
         text-anchor="middle">Ecliptic</text>
@@ -80,7 +80,7 @@
         stroke-width="2"/>
 
   <text x="450" y="590"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="22"
         fill="#4b5563"
         text-anchor="middle">The Sun appears to move along the ecliptic through the zodiac</text>

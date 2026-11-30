@@ -6,11 +6,11 @@
 
   <!-- Panel titles -->
   <text x="250" y="58" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="27" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="27" font-weight="600" fill="#222222">
     Kshaya Tithi
   </text>
   <text x="710" y="58" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="27" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="27" font-weight="600" fill="#222222">
     Vriddhi Tithi
   </text>
 
@@ -34,14 +34,14 @@
         fill="#d2d2d2" stroke="#555555" stroke-width="3"/>
 
   <text x="120" y="330" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="19" fill="#222222">Sunrise 1</text>
+        font-family="Plus Jakarta Sans" font-size="19" fill="#222222">Sunrise 1</text>
   <text x="380" y="330" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="19" fill="#222222">Sunrise 2</text>
+        font-family="Plus Jakarta Sans" font-size="19" fill="#222222">Sunrise 2</text>
 
   <text x="250" y="205" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="19" fill="#333333">Tithi interval</text>
+        font-family="Plus Jakarta Sans" font-size="19" fill="#333333">Tithi interval</text>
   <text x="250" y="380" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="19" fill="#555555">
+        font-family="Plus Jakarta Sans" font-size="19" fill="#555555">
     Begins and ends between sunrises
   </text>
 
@@ -61,20 +61,20 @@
         fill="#c3c3c3" stroke="#555555" stroke-width="3"/>
 
   <text x="580" y="330" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="19" fill="#222222">Sunrise 1</text>
+        font-family="Plus Jakarta Sans" font-size="19" fill="#222222">Sunrise 1</text>
   <text x="840" y="330" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="19" fill="#222222">Sunrise 2</text>
+        font-family="Plus Jakarta Sans" font-size="19" fill="#222222">Sunrise 2</text>
 
   <text x="710" y="205" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="19" fill="#333333">Tithi interval</text>
+        font-family="Plus Jakarta Sans" font-size="19" fill="#333333">Tithi interval</text>
   <text x="710" y="380" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="19" fill="#555555">
+        font-family="Plus Jakarta Sans" font-size="19" fill="#555555">
     Present at both sunrises
   </text>
 
   <!-- Footer -->
   <text x="480" y="480" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#333333">
     Tithi continues normally; sunrise boundaries create the skipped or repeated appearance.
   </text>
 </svg>

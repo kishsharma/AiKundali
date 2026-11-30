@@ -15,14 +15,6 @@
     </div>
 
     <div class="topbar-right" *ngIf="showUserMenu" [class.menu-open]="isUserMenuOpen">
-      <button
-        type="button"
-        class="theme-toggle"
-        (click)="toggleTheme()"
-        [attr.aria-label]="themeToggleTitle"
-        [title]="themeToggleTitle">
-        {{ themeToggleIcon }}
-      </button>
       <div
         class="user-menu"
         role="button"

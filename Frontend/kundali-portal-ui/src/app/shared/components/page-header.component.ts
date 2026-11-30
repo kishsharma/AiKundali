@@ -257,7 +257,7 @@ export interface Breadcrumb {
 
   letter-spacing: 0.4px;
 
-  font-family: "Georgia", "Times New Roman", serif;
+  font-family: "Plus Jakarta Sans";
 
   font-style: italic;
 }

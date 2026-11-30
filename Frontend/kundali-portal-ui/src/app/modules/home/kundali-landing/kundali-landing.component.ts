@@ -167,7 +167,7 @@ export class KundaliLandingComponent implements AfterViewInit, OnDestroy {
       }
 
       span.style.position = 'absolute';
-      span.style.fontFamily = "'Nirmala UI', 'Mangal', 'Kokila', 'Noto Sans Devanagari', 'Noto Sans Kannada', 'Noto Sans Oriya', 'Kalinga', 'Cormorant Garamond', serif";
+      span.style.fontFamily = "'Plus Jakarta Sans'";
       span.style.color = 'var(--brass)';
       span.style.opacity = '0.05';
       span.style.whiteSpace = 'nowrap';

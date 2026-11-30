@@ -11,7 +11,7 @@
   <rect width="960" height="540" fill="#ffffff"/>
 
   <text x="480" y="62" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="30" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="30" font-weight="600" fill="#222222">
     Natural Planetary Relationships
   </text>
 
@@ -19,7 +19,7 @@
   <circle cx="480" cy="270" r="72"
           fill="#d8d8d8" stroke="#3f3f3f" stroke-width="3"/>
   <text x="480" y="278" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="28" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="28" font-weight="600" fill="#222222">
     Sun
   </text>
 
@@ -27,11 +27,11 @@
   <rect x="90" y="145" width="220" height="120" rx="16"
         fill="#e8e8e8" stroke="#4a4a4a" stroke-width="3"/>
   <text x="200" y="182" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="24" font-weight="600" fill="#222222">
     Natural friends
   </text>
   <text x="200" y="220" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#333333">
     Moon · Mars · Jupiter
   </text>
 
@@ -39,11 +39,11 @@
   <rect x="650" y="145" width="220" height="120" rx="16"
         fill="#dddddd" stroke="#4a4a4a" stroke-width="3"/>
   <text x="760" y="182" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="24" font-weight="600" fill="#222222">
     Natural neutral
   </text>
   <text x="760" y="220" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#333333">
     Mercury
   </text>
 
@@ -51,11 +51,11 @@
   <rect x="370" y="390" width="220" height="100" rx="16"
         fill="#c8c8c8" stroke="#3f3f3f" stroke-width="3"/>
   <text x="480" y="427" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="24" font-weight="600" fill="#222222">
     Natural enemies
   </text>
   <text x="480" y="463" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#333333">
     Venus · Saturn
   </text>
 
@@ -69,7 +69,7 @@
 
   <!-- Legend -->
   <text x="480" y="520" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="20" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="20" fill="#333333">
     Read each relationship from the perspective of the planet being judged.
   </text>
 </svg>

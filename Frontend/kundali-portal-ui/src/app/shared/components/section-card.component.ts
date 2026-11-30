@@ -46,7 +46,7 @@ import { CommonModule } from '@angular/common';
       }
 
       &.highlight {
-        border-color: #7E3BA8;
+        border-color: #274472;
         background: linear-gradient(135deg, rgba(126, 59, 168, 0.02), rgba(255, 30, 100, 0.02));
       }
     }
@@ -99,12 +99,12 @@ import { CommonModule } from '@angular/common';
       border-radius: var(--theme-radius-card);
       background: var(--theme-surface-soft, var(--theme-surface));
       color: var(--theme-text);
-      box-shadow: 0 18px 44px var(--theme-shadow);
+      box-shadow: 0 8px 24px var(--theme-shadow);
     }
 
     .card.interactive:hover {
       border-color: color-mix(in srgb, var(--theme-accent) 42%, transparent);
-      box-shadow: 0 20px 50px var(--theme-shadow);
+      box-shadow: 0 12px 30px var(--theme-shadow);
     }
 
     .card.highlight {

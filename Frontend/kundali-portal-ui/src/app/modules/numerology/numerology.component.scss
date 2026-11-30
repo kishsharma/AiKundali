@@ -40,7 +40,7 @@
 .hero-copy h1 {
   margin: 0;
   color: var(--theme-text);
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: "Plus Jakarta Sans";
   font-size: clamp(2rem, 4vw, 3.15rem);
   font-weight: 500;
   line-height: 1.05;
@@ -73,7 +73,7 @@
 .hero-pattern span {
   position: absolute;
   color: color-mix(in srgb, var(--theme-accent) 13%, transparent);
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: "Plus Jakarta Sans";
   font-size: 2rem;
 }
 .hero-pattern span:nth-child(1) { top: 18px; right: 24px; }
@@ -162,7 +162,7 @@ summary:focus-visible { outline: 2px solid var(--theme-accent); outline-offset: 
   min-height: 2.35rem;
   place-items: center;
   color: var(--theme-text);
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: "Plus Jakarta Sans";
 }
 .reveal-dob {
   color: var(--theme-accent);
@@ -193,7 +193,7 @@ summary:focus-visible { outline: 2px solid var(--theme-accent); outline-offset: 
   align-items: center;
   gap: 0.8rem;
   animation: reveal-resolve 240ms ease-out both;
-  font-family: inherit;
+  font-family: "Plus Jakarta Sans";
   font-size: 0.9rem;
 }
 .reveal-numbers span { color: var(--theme-text-muted); }
@@ -310,7 +310,7 @@ summary:focus-visible { outline: 2px solid var(--theme-accent); outline-offset: 
 }
 .report-brand-copy strong {
   color: var(--theme-text);
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: "Plus Jakarta Sans";
   font-size: 1.2rem;
   font-weight: 600;
   line-height: 1;
@@ -349,7 +349,7 @@ summary:focus-visible { outline: 2px solid var(--theme-accent); outline-offset: 
 .report-prepared-by h3 {
   margin: 0.1rem 0 0;
   color: var(--theme-text);
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: "Plus Jakarta Sans";
   font-size: 1rem;
   font-weight: 600;
   line-height: 1.15;
@@ -439,12 +439,12 @@ summary:focus-visible { outline: 2px solid var(--theme-accent); outline-offset: 
   border: 1px solid color-mix(in srgb, var(--card-accent) 28%, var(--theme-line));
   border-radius: 50%;
   color: var(--card-accent);
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: "Plus Jakarta Sans";
   font-size: 0.8rem;
 }
 .number-value {
   color: var(--card-accent);
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: "Plus Jakarta Sans";
   font-size: 3rem;
   font-weight: 500;
   line-height: 0.95;
@@ -493,7 +493,7 @@ summary:focus-visible { outline: 2px solid var(--theme-accent); outline-offset: 
 .combination-identity h2 {
   margin: 0;
   color: var(--theme-text);
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: "Plus Jakarta Sans";
   font-size: 2.25rem;
   font-weight: 500;
 }
@@ -518,7 +518,7 @@ summary:focus-visible { outline: 2px solid var(--theme-accent); outline-offset: 
   border-radius: 50%;
   padding: 0 9px;
   color: var(--theme-accent);
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: "Plus Jakarta Sans";
 }
 .combination-orbit::after { position: absolute; inset: 7px 18px; border: 1px solid var(--theme-line); border-radius: 50%; content: ''; }
 .combination-summary { max-width: 800px; }

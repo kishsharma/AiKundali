@@ -11,7 +11,7 @@
   <rect width="960" height="600" fill="#ffffff"/>
 
   <text x="480" y="55" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="30" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="30" font-weight="600" fill="#222222">
     Seventh Aspect of All Planets
   </text>
 
@@ -33,7 +33,7 @@
   <circle cx="480" cy="180" r="34"
           fill="#666666" stroke="#333333" stroke-width="2"/>
   <text x="480" y="188" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#ffffff">
+        font-family="Plus Jakarta Sans" font-size="21" font-weight="600" fill="#ffffff">
     Planet
   </text>
 
@@ -41,47 +41,47 @@
         stroke="#444444" stroke-width="5" marker-end="url(#arrow)"/>
 
   <text x="520" y="312" text-anchor="start"
-        font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="22" font-weight="600" fill="#333333">
     7th aspect
   </text>
 
   <text x="480" y="452" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="25" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="25" font-weight="600" fill="#222222">
     Receiving House
   </text>
 
   <rect x="48" y="175" width="145" height="110" rx="14"
         fill="#eeeeee" stroke="#555555" stroke-width="2.5"/>
   <text x="120.5" y="214" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="21" font-weight="600" fill="#222222">
     Start here
   </text>
   <text x="120.5" y="249" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="18" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="18" fill="#333333">
     Count planet's
   </text>
   <text x="120.5" y="273" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="18" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="18" fill="#333333">
     house as 1
   </text>
 
   <rect x="765" y="335" width="150" height="110" rx="14"
         fill="#dddddd" stroke="#555555" stroke-width="2.5"/>
   <text x="840" y="374" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="21" font-weight="600" fill="#222222">
     Opposite house
   </text>
   <text x="840" y="409" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="18" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="18" fill="#333333">
     receives
   </text>
   <text x="840" y="433" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="18" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="18" fill="#333333">
     the aspect
   </text>
 
   <text x="480" y="570" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#333333">
     Every planet casts a seventh aspect to the house directly opposite its position.
   </text>
 </svg>

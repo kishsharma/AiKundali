@@ -6,7 +6,7 @@
 
   <!-- Main title -->
   <text x="480" y="90" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="30" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="30" font-weight="600" fill="#222222">
     One Tithi = Two Karanas
   </text>
 
@@ -20,20 +20,20 @@
 
   <!-- Labels -->
   <text x="300" y="245" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="26" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="26" font-weight="600" fill="#222222">
     Karana 1
   </text>
   <text x="300" y="292" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="24" fill="#444444">
+        font-family="Plus Jakarta Sans" font-size="24" fill="#444444">
     6°
   </text>
 
   <text x="660" y="245" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="26" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="26" font-weight="600" fill="#222222">
     Karana 2
   </text>
   <text x="660" y="292" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="24" fill="#444444">
+        font-family="Plus Jakarta Sans" font-size="24" fill="#444444">
     6°
   </text>
 
@@ -46,15 +46,15 @@
         stroke="#3f3f3f" stroke-width="3"/>
 
   <text x="120" y="420" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#333333">0°</text>
+        font-family="Plus Jakarta Sans" font-size="21" fill="#333333">0°</text>
   <text x="480" y="420" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#333333">6°</text>
+        font-family="Plus Jakarta Sans" font-size="21" fill="#333333">6°</text>
   <text x="840" y="420" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#333333">12°</text>
+        font-family="Plus Jakarta Sans" font-size="21" fill="#333333">12°</text>
 
   <!-- Footer -->
   <text x="480" y="485" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="22" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="22" fill="#333333">
     Each Karana covers half of a Tithi.
   </text>
 </svg>

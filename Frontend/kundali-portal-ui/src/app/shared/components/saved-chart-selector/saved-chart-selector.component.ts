@@ -37,7 +37,7 @@ import { SavedKundaliDetail, SavedKundaliListItem } from '../../services/saved-c
           [disabled]="loadingDetailId === item.id"
           (mousedown)="$event.preventDefault(); selectChart(item)">
           <strong>{{ item.displayName || item.fullName }}</strong>
-          <span>{{ formatDate(item.dateOfBirth) }} · {{ item.birthPlace || 'Birth place not available' }}</span>
+          <span>{{ formatDate(item.dateOfBirth) }} ï¿½ {{ item.birthPlace || 'Birth place not available' }}</span>
           <small *ngIf="loadingDetailId === item.id">Opening...</small>
         </button>
       </div>
@@ -95,7 +95,7 @@ import { SavedKundaliDetail, SavedKundaliListItem } from '../../services/saved-c
       padding: 0 10px;
       color: var(--theme-text, #111827);
       background: transparent;
-      font: 700 12px/1.2 Inter, system-ui, sans-serif;
+      font: 700 12px/1.2 "Plus Jakarta Sans";
       outline: none;
     }
 

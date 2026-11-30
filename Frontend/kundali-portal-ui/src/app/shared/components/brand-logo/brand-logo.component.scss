@@ -44,7 +44,7 @@
   align-items: baseline;
   gap: 3px;
   color: var(--brand-logo-name-color, var(--theme-text, currentColor));
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: "Plus Jakarta Sans";
   font-size: var(--brand-logo-name-size, 24px);
   font-weight: 700;
   letter-spacing: 0.015em;
@@ -59,7 +59,7 @@
   border: var(--brand-logo-life-border, 0);
   padding: var(--brand-logo-life-padding, 0);
   color: var(--brand-logo-life-color, currentColor);
-  font-family: var(--brand-logo-life-font, inherit);
+  font-family: "Plus Jakarta Sans";
   font-size: var(--brand-logo-life-size, 1em);
   font-weight: var(--brand-logo-life-weight, inherit);
   letter-spacing: var(--brand-logo-life-spacing, inherit);
@@ -69,7 +69,7 @@
 
 .brand-logo__copy small {
   color: var(--brand-logo-descriptor-color, var(--theme-text-muted, currentColor));
-  font-family: "IBM Plex Mono", monospace;
+  font-family: "Plus Jakarta Sans";
   font-size: var(--brand-logo-descriptor-size, 9px);
   font-weight: 900;
   letter-spacing: 0.12em;

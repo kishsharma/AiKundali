@@ -24,16 +24,16 @@
         fill="#d0d0d0" stroke="#6a6a6a" stroke-width="2"/>
 
   <text x="175" y="147" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#222222">
     Monday
   </text>
   <text x="555" y="147" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#222222">
     Tuesday
   </text>
 
   <text x="100" y="88"
-        font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="22" font-weight="600" fill="#222222">
     Civil weekday
   </text>
 
@@ -44,37 +44,37 @@
         fill="#e0e0e0" stroke="#555555" stroke-width="2"/>
 
   <text x="320" y="402" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#222222">
     Monday Vara
   </text>
   <text x="700" y="402" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#222222">
     Tuesday Vara
   </text>
 
   <text x="100" y="455"
-        font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="22" font-weight="600" fill="#222222">
     Traditional Vara
   </text>
 
   <!-- Labels -->
   <text x="250" y="355" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="20" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="20" fill="#222222">
     Midnight
   </text>
   <text x="540" y="175" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="21" font-weight="600" fill="#222222">
     Local sunrise
   </text>
 
   <text x="395" y="245" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="19" fill="#555555">
+        font-family="Plus Jakarta Sans" font-size="19" fill="#555555">
     Pre-sunrise period
   </text>
 
   <!-- Footer -->
   <text x="480" y="505" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#333333">
     Before sunrise, the civil weekday may have changed while the traditional Vara has not.
   </text>
 </svg>

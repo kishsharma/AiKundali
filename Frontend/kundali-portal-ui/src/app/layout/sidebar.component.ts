@@ -583,7 +583,7 @@ export interface NavItem {
       transition: all 200ms ease;
 
       &:hover {
-        color: #7E3BA8;
+        color: #274472;
         background: #F5F0FA;
       }
     }
@@ -599,7 +599,7 @@ export interface NavItem {
       &:hover,
       &:focus-visible {
         border-color: #C9A7E2;
-        color: #7E3BA8;
+        color: #274472;
         background: #F8F1FC;
         box-shadow: 0 8px 22px rgba(126, 59, 168, 0.14);
       }
@@ -622,7 +622,7 @@ export interface NavItem {
       overflow-y: auto;
       padding: 0.35rem 0 0.75rem;
       scrollbar-width: thin;
-      scrollbar-color: color-mix(in srgb, var(--theme-accent, #7E3BA8) 42%, transparent) transparent;
+      scrollbar-color: color-mix(in srgb, var(--theme-accent, #274472) 42%, transparent) transparent;
     }
 
     .sidebar-nav::-webkit-scrollbar {
@@ -630,7 +630,7 @@ export interface NavItem {
     }
 
     .sidebar-nav::-webkit-scrollbar-thumb {
-      background: color-mix(in srgb, var(--theme-accent, #7E3BA8) 42%, transparent);
+      background: color-mix(in srgb, var(--theme-accent, #274472) 42%, transparent);
       border-radius: 999px;
     }
 
@@ -678,13 +678,13 @@ export interface NavItem {
 
         &:hover {
           background: #F0F0F0;
-          color: #7E3BA8;
+          color: #274472;
         }
 
         &.active {
           background: linear-gradient(90deg, rgba(126, 59, 168, 0.1), transparent);
-          color: #7E3BA8;
-          border-left-color: #7E3BA8;
+          color: #274472;
+          border-left-color: #274472;
         }
       }
     }
@@ -723,8 +723,8 @@ export interface NavItem {
 
     .nav-item .nav-create-btn:hover,
     .nav-item .nav-create-btn:focus-visible {
-      background: color-mix(in srgb, var(--theme-accent, #7E3BA8) 9%, transparent);
-      color: var(--theme-accent, #7E3BA8);
+      background: color-mix(in srgb, var(--theme-accent, #274472) 9%, transparent);
+      color: var(--theme-accent, #274472);
       outline: none;
     }
 
@@ -808,7 +808,7 @@ export interface NavItem {
     }
 
     .nav-dot.saved {
-      background: #7E3BA8;
+      background: #274472;
     }
 
     .nav-dot.saved.match {
@@ -843,8 +843,8 @@ export interface NavItem {
 
     .saved-toggle:hover,
     .saved-toggle:focus-visible {
-      color: var(--theme-accent, #7E3BA8);
-      background: color-mix(in srgb, var(--theme-accent, #7E3BA8) 9%, transparent);
+      color: var(--theme-accent, #274472);
+      background: color-mix(in srgb, var(--theme-accent, #274472) 9%, transparent);
       outline: none;
     }
 
@@ -855,8 +855,8 @@ export interface NavItem {
       place-items: center;
       border-radius: 999px;
       padding: 0 0.35rem;
-      color: var(--theme-accent, #7E3BA8);
-      background: color-mix(in srgb, var(--theme-accent, #7E3BA8) 12%, transparent);
+      color: var(--theme-accent, #274472);
+      background: color-mix(in srgb, var(--theme-accent, #274472) 12%, transparent);
       font-size: 0.65rem;
       font-weight: 900;
     }

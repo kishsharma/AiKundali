@@ -44,7 +44,7 @@
         stroke="#64748b"
         stroke-width="3"/>
   <text x="675" y="190"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="26"
         fill="#111827"
         text-anchor="middle">Sun</text>
@@ -58,7 +58,7 @@
         stroke="#64748b"
         stroke-width="3"/>
   <text x="245" y="165"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="26"
         fill="#111827"
         text-anchor="middle">Moon</text>
@@ -72,7 +72,7 @@
         stroke="#64748b"
         stroke-width="3"/>
   <text x="690" y="555"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="26"
         fill="#111827"
         text-anchor="middle">Planet</text>
@@ -84,19 +84,19 @@
 
   <!-- Labels -->
   <text x="450" y="430"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="28"
         fill="#111827"
         text-anchor="middle">Earth</text>
 
   <text x="450" y="270"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="22"
         fill="#4b5563"
         text-anchor="middle">Observer</text>
 
   <text x="450" y="630"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="24"
         fill="#4b5563"
         text-anchor="middle">Apparent sky directions measured from Earth</text>

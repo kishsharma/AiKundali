@@ -13,7 +13,7 @@
   <rect width="1000" height="700" fill="white"/>
 
   <text x="500" y="55"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="30"
         fill="#111827"
         text-anchor="middle">Sun's Apparent Path and the Rahu–Ketu Axis</text>
@@ -39,7 +39,7 @@
           stroke-width="4"/>
 
   <text x="500" y="359"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="25"
         fill="#111827"
         text-anchor="middle">Earth</text>
@@ -51,7 +51,7 @@
           stroke-width="4"/>
 
   <text x="785" y="225"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="24"
         fill="#111827"
         text-anchor="middle">Sun</text>
@@ -63,7 +63,7 @@
           stroke-width="4"/>
 
   <text x="305" y="205"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="24"
         fill="#111827"
         text-anchor="middle">Moon</text>
@@ -85,12 +85,12 @@
         stroke-width="2"/>
 
   <text x="825" y="362"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="25"
         fill="#111827">Rahu</text>
 
   <text x="825" y="387"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="18"
         fill="#4b5563">Ascending node</text>
 
@@ -100,26 +100,26 @@
         stroke-width="2"/>
 
   <text x="175" y="432"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="25"
         fill="#111827"
         text-anchor="end">Ketu</text>
 
   <text x="175" y="457"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="18"
         fill="#4b5563"
         text-anchor="end">Descending node</text>
 
   <!-- Labels for both paths -->
   <text x="500" y="105"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="24"
         fill="#111827"
         text-anchor="middle">Dotted ellipse: Sun's apparent path (Ecliptic)</text>
 
   <text x="500" y="575"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="24"
         fill="#4b5563"
         text-anchor="middle">Solid tilted ellipse: Moon's inclined orbit</text>
@@ -141,13 +141,13 @@
 
   <!-- Footer -->
   <text x="500" y="630"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="21"
         fill="#4b5563"
         text-anchor="middle">Rahu and Ketu are opposite crossing points, about 180° apart</text>
 
   <text x="500" y="662"
-        font-family="Arial, sans-serif"
+        font-family="Plus Jakarta Sans"
         font-size="19"
         fill="#64748b"
         text-anchor="middle">They are mathematical nodes, not physical planets</text>

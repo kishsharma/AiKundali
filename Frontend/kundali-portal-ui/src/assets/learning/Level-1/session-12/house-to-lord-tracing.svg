@@ -11,51 +11,51 @@
   <rect width="960" height="560" fill="#ffffff"/>
 
   <text x="480" y="58" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="30" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="30" font-weight="600" fill="#222222">
     House → Rashi → Lord → Placement
   </text>
 
   <rect x="55" y="180" width="185" height="125" rx="16"
         fill="#eeeeee" stroke="#3f3f3f" stroke-width="3"/>
   <text x="147.5" y="222" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="24" font-weight="600" fill="#222222">
     Selected house
   </text>
   <text x="147.5" y="263" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#333333">
     7th House
   </text>
 
   <rect x="285" y="180" width="185" height="125" rx="16"
         fill="#e2e2e2" stroke="#3f3f3f" stroke-width="3"/>
   <text x="377.5" y="222" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="24" font-weight="600" fill="#222222">
     Rashi
   </text>
   <text x="377.5" y="263" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#333333">
     Capricorn · 10
   </text>
 
   <rect x="515" y="180" width="185" height="125" rx="16"
         fill="#d6d6d6" stroke="#3f3f3f" stroke-width="3"/>
   <text x="607.5" y="222" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="24" font-weight="600" fill="#222222">
     Sign lord
   </text>
   <text x="607.5" y="263" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#333333">
     Saturn
   </text>
 
   <rect x="745" y="180" width="160" height="125" rx="16"
         fill="#c9c9c9" stroke="#333333" stroke-width="3"/>
   <text x="825" y="222" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="24" font-weight="600" fill="#222222">
     Placement
   </text>
   <text x="825" y="263" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="20" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="20" fill="#333333">
     Read Saturn
   </text>
 
@@ -69,16 +69,16 @@
   <rect x="190" y="370" width="580" height="105" rx="16"
         fill="#e5e5e5" stroke="#4a4a4a" stroke-width="3"/>
   <text x="480" y="408" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="23" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="23" font-weight="600" fill="#222222">
     Then assess the lord completely
   </text>
   <text x="480" y="444" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="20" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="20" fill="#333333">
     House · Sign · Dignity · Conjunctions · Aspects · Dasha
   </text>
 
   <text x="480" y="520" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#333333">
     Do not judge the selected house without locating and assessing its lord.
   </text>
 </svg>

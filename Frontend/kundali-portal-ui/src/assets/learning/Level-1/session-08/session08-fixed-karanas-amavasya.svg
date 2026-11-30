@@ -5,21 +5,21 @@
   <rect width="960" height="540" fill="#ffffff"/>
 
   <text x="480" y="68" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="30" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="30" font-weight="600" fill="#222222">
     Four Fixed Karanas
   </text>
 
   <!-- Tithi labels -->
   <text x="210" y="140" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="22" font-weight="600" fill="#222222">
     Krishna Chaturdashi
   </text>
   <text x="480" y="140" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="22" font-weight="600" fill="#222222">
     Amavasya
   </text>
   <text x="750" y="140" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="22" font-weight="600" fill="#222222">
     Shukla Pratipada
   </text>
 
@@ -45,46 +45,46 @@
   <rect x="180" y="210" width="150" height="80"
         fill="#dedede" stroke="#3f3f3f" stroke-width="2.5"/>
   <text x="255" y="258" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#222222">
     Shakuni
   </text>
 
   <rect x="330" y="210" width="150" height="80"
         fill="#d4d4d4" stroke="#3f3f3f" stroke-width="2.5"/>
   <text x="405" y="258" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="20" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="20" fill="#222222">
     Chatushpada
   </text>
 
   <rect x="480" y="210" width="150" height="80"
         fill="#c9c9c9" stroke="#3f3f3f" stroke-width="2.5"/>
   <text x="555" y="258" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#222222">
     Naga
   </text>
 
   <rect x="630" y="210" width="120" height="80"
         fill="#bebebe" stroke="#3f3f3f" stroke-width="2.5"/>
   <text x="690" y="258" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="19" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="19" fill="#222222">
     Kimstughna
   </text>
 
   <!-- Half labels -->
   <text x="255" y="325" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="17" fill="#555555">
+        font-family="Plus Jakarta Sans" font-size="17" fill="#555555">
     Second half
   </text>
   <text x="405" y="325" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="17" fill="#555555">
+        font-family="Plus Jakarta Sans" font-size="17" fill="#555555">
     First half
   </text>
   <text x="555" y="325" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="17" fill="#555555">
+        font-family="Plus Jakarta Sans" font-size="17" fill="#555555">
     Second half
   </text>
   <text x="690" y="325" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="17" fill="#555555">
+        font-family="Plus Jakarta Sans" font-size="17" fill="#555555">
     First half
   </text>
 
@@ -94,12 +94,12 @@
   <polygon points="855,250 840,242 840,258" fill="#3f3f3f"/>
 
   <text x="805" y="285" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="18" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="18" fill="#333333">
     Then Bava
   </text>
 
   <text x="480" y="420" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="22" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="22" fill="#333333">
     The fixed Karanas occur around the Amavasya transition.
   </text>
 </svg>

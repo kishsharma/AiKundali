@@ -99,7 +99,7 @@
   align-items: baseline;
   gap: 3px;
   margin: 0;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: "Plus Jakarta Sans";
   font-size: 30px;
   line-height: 1;
   font-weight: 700;
@@ -114,7 +114,7 @@
   display: block;
   margin-top: 0;
   color: #8e3b23;
-  font-family: "IBM Plex Mono", monospace;
+  font-family: "Plus Jakarta Sans";
   font-size: 9px;
   font-weight: 900;
   letter-spacing: 0.12em;
@@ -418,6 +418,16 @@
     padding: 1.35rem;
   }
 }
+
+:host-context(body[data-theme='light']) .auth-page .auth-switch a,
+:host-context(body[data-theme='light']) .auth-page .auth-card .text-button {
+  color: #274472;
+}
+
+:host-context(body[data-theme='light']) .auth-page .auth-switch a:hover,
+:host-context(body[data-theme='light']) .auth-page .auth-card .text-button:hover:not(:disabled) {
+  color: #A94F17;
+}
 .auth-back-link {
   display: inline-flex;
   align-items: center;
@@ -603,19 +613,19 @@
 
 
 :host-context(body[data-theme='light']) .auth-page {
-  --auth-text: #111827;
-  --auth-muted: #5f6673;
-  --auth-line: rgba(17, 24, 39, 0.12);
-  --auth-paper-muted: #f8fafc;
-  --auth-shadow: rgba(15, 23, 42, 0.08);
+  --auth-text: #16213E;
+  --auth-muted: #586477;
+  --auth-line: rgba(39, 68, 114, 0.16);
+  --auth-paper-muted: #F2ECE1;
+  --auth-shadow: rgba(22, 33, 62, 0.07);
   color: var(--auth-text);
   background:
-    radial-gradient(circle at 16% 22%, rgba(126, 59, 168, 0.08), transparent 28%),
-    linear-gradient(145deg, #f8fafc 0%, #ffffff 100%);
+    radial-gradient(circle at 16% 22%, rgba(217, 107, 39, 0.07), transparent 28%),
+    linear-gradient(145deg, #FAF7F2 0%, #F2ECE1 100%);
 }
 
 :host-context(body[data-theme='light']) .auth-page .auth-card {
-  background: #ffffff;
+  background: #FFFEFC;
   border-color: var(--auth-line);
 }
 
@@ -623,20 +633,27 @@
 :host-context(body[data-theme='light']) .auth-page .form-group input,
 :host-context(body[data-theme='light']) .auth-page .form-group select,
 :host-context(body[data-theme='light']) .auth-page .otp-box {
-  background-color: #f8fafc;
-  color: #111827;
-  border-color: rgba(17, 24, 39, 0.12);
+  background-color: #FAF7F2;
+  color: #16213E;
+  border-color: rgba(39, 68, 114, 0.16);
 }
 
 :host-context(body[data-theme='light']) .auth-page .form-group input:focus,
 :host-context(body[data-theme='light']) .auth-page .form-group select:focus,
 :host-context(body[data-theme='light']) .auth-page .otp-entry:focus-within .otp-box {
-  background-color: #ffffff;
+  background-color: #FFFEFC;
 }
 
 :host-context(body[data-theme='light']) .auth-page .auth-card .secondary-button {
-  background: #f3f6fb;
-  color: #111827;
+  background: #F2ECE1;
+  color: #16213E;
+}
+
+:host-context(body[data-theme='light']) .auth-page .auth-card > button:not(.secondary-button):not(.text-button),
+:host-context(body[data-theme='light']) .auth-page .auth-card form > button:not(.secondary-button):not(.text-button) {
+  background: #D96B27;
+  color: #16213E;
+  box-shadow: 0 6px 16px rgba(217, 107, 39, 0.16);
 }
 
 /* A calmer, touch-friendly rhythm for public authentication forms. */

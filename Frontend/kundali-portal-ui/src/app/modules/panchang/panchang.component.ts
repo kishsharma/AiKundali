@@ -667,7 +667,7 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       margin-top: 0.25rem;
       padding: 0.55rem 0.75rem;
       border-radius: 0.5rem;
-      background: var(--theme-accent, #7E3BA8);
+      background: var(--theme-accent, #274472);
       color: #fff;
       font-size: 0.76rem;
       font-weight: 600;

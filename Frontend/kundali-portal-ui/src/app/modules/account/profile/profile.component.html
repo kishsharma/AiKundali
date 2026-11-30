@@ -70,17 +70,6 @@
             <option *ngFor="let language of languages" [value]="language.code">{{ language.label }}</option>
           </select>
         </div>
-        <div class="pref">
-          <span>{{ 'profile.theme' | transloco }}</span>
-          <button
-            type="button"
-            *ngFor="let theme of themes"
-            [class.is-on]="themeMode() === theme.mode"
-            (click)="setTheme(theme.mode)"
-            [attr.aria-label]="theme.label | transloco"
-            [title]="theme.label | transloco"
-          >{{ theme.icon }}</button>
-        </div>
       </div>
     </section>
 

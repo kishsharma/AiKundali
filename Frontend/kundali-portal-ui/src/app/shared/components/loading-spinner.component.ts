@@ -47,10 +47,10 @@ import { CommonModule } from '@angular/common';
       width: 100%;
       height: 100%;
       margin: 0;
-      border: 4px solid #7E3BA8;
+      border: 4px solid #274472;
       border-radius: 50%;
       animation: spinner-ring 1.2s cubic-bezier(0.5, 0, 0.5, 1) infinite;
-      border-color: #7E3BA8 transparent transparent transparent;
+      border-color: #274472 transparent transparent transparent;
     }
 
     .spinner-ring:nth-child(1) {

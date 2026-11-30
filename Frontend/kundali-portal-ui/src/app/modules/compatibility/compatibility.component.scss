@@ -31,7 +31,7 @@
   background: var(--theme-surface, #fff);
   color: var(--theme-text, #111827);
   cursor: pointer;
-  font: 800 11px/1 "IBM Plex Mono", monospace;
+  font: 800 11px/1 "Plus Jakarta Sans";
   white-space: nowrap;
 }
 
@@ -97,7 +97,7 @@
 
 .share-email-field span {
   color: var(--theme-text-muted, #6b7280);
-  font: 800 10px/1 "IBM Plex Mono", monospace;
+  font: 800 10px/1 "Plus Jakarta Sans";
   text-transform: uppercase;
 }
 
@@ -109,7 +109,7 @@
   padding: 0 10px;
   background: var(--theme-input-bg, #fff);
   color: var(--theme-text, #111827);
-  font: 600 12px/1.2 "Inter", sans-serif;
+  font: 600 12px/1.2 "Plus Jakarta Sans";
 }
 
 .share-email-field input:focus {
@@ -130,7 +130,7 @@
   background: var(--theme-accent, #d65f00);
   color: var(--theme-bg, #fff);
   cursor: pointer;
-  font: 900 11px/1 "IBM Plex Mono", monospace;
+  font: 900 11px/1 "Plus Jakarta Sans";
 }
 
 .share-send-btn:disabled {
@@ -192,7 +192,7 @@
   align-items: baseline;
   gap: 3px;
   margin: 0;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: "Plus Jakarta Sans";
   font-size: 30px;
   line-height: 1;
   font-weight: 700;
@@ -207,7 +207,7 @@
   display: block;
   margin-top: 0;
   color: #8e3b23;
-  font-family: "IBM Plex Mono", monospace;
+  font-family: "Plus Jakarta Sans";
   font-size: 9px;
   font-weight: 900;
   letter-spacing: 0.12em;
@@ -266,7 +266,7 @@
   display: block;
   margin-bottom: 0;
   color: #e15f3d;
-  font-family: "IBM Plex Mono", monospace;
+  font-family: "Plus Jakarta Sans";
   font-size: 9px;
   font-weight: 900;
   letter-spacing: 0.18em;
@@ -276,7 +276,7 @@
 .premium-report-header .report-pandit-block h3 {
   margin: 0;
   color: #8e3b23;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: "Plus Jakarta Sans";
   font-size: 16.5px;
   line-height: 1.08;
   font-weight: 700;
@@ -287,7 +287,7 @@
   display: block;
   margin: 4px 0 0;
   color: #4b5563;
-  font-family: "IBM Plex Mono", monospace;
+  font-family: "Plus Jakarta Sans";
   font-size: 9px;
   line-height: 1.35;
 }
@@ -300,7 +300,7 @@
   gap: 6px;
   margin: 0;
   color: #1f2937;
-  font-family: "IBM Plex Mono", monospace;
+  font-family: "Plus Jakarta Sans";
   font-size: 11px;
   line-height: 1.45;
   text-align: center;
@@ -308,7 +308,7 @@
 
 .premium-report-header .compatibility-owner-statement strong {
   color: #e15f3d;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: "Plus Jakarta Sans";
   font-size: 17px;
   line-height: 0.9;
 }

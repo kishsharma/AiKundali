@@ -9,7 +9,7 @@
       <circle cx="42.353" cy="-10.95" r="2.88" fill="#C2C8D1"/>
       <circle cx="47.937" cy="2.453" r="8.64" fill="#B8924A"/>
     </g>
-    <text x="150" y="4" font-family="Georgia, 'Times New Roman', serif" font-size="46" letter-spacing="1" fill="#0E2240">HoraLife</text>
-    <text x="150" y="32" font-family="Helvetica, Arial, sans-serif" font-size="12" letter-spacing="3.7" fill="#6B6B6B">VEDIC ASTROLOGY INTELLIGENCE</text>
+    <text x="150" y="4" font-family="Plus Jakarta Sans" font-size="46" letter-spacing="1" fill="#0E2240">HoraLife</text>
+    <text x="150" y="32" font-family="Plus Jakarta Sans" font-size="12" letter-spacing="3.7" fill="#6B6B6B">VEDIC ASTROLOGY INTELLIGENCE</text>
   </g>
 </svg>

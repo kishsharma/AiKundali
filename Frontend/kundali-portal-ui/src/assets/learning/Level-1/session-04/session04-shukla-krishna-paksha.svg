@@ -30,7 +30,7 @@
   <circle cx="310" cy="270" r="38"
           fill="#3f3f3f" stroke="#2f2f2f" stroke-width="3"/>
   <text x="310" y="330" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#222222">
     Amavasya
   </text>
 
@@ -38,7 +38,7 @@
   <circle cx="650" cy="270" r="38"
           fill="#e0e0e0" stroke="#2f2f2f" stroke-width="3"/>
   <text x="650" y="330" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#222222">
     Purnima
   </text>
 
@@ -59,26 +59,26 @@
 
   <!-- Labels -->
   <text x="480" y="82" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="26" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="26" font-weight="600" fill="#222222">
     Shukla Paksha
   </text>
   <text x="480" y="468" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="26" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="26" font-weight="600" fill="#222222">
     Krishna Paksha
   </text>
 
   <!-- Minimal notes -->
   <text x="480" y="115" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="18" fill="#555555">
+        font-family="Plus Jakarta Sans" font-size="18" fill="#555555">
     Waxing Moon
   </text>
   <text x="480" y="438" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="18" fill="#555555">
+        font-family="Plus Jakarta Sans" font-size="18" fill="#555555">
     Waning Moon
   </text>
 
   <text x="480" y="515" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="20" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="20" fill="#333333">
     Each Paksha contains fifteen Tithis.
   </text>
 </svg>

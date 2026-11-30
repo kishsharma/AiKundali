@@ -710,7 +710,7 @@
 .section-heading h3 {
   margin: 4px 0;
   color: #1d2440;
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: "Plus Jakarta Sans";
   font-size: clamp(23px, 3vw, 32px);
   font-weight: 600;
   letter-spacing: -0.025em;
@@ -768,16 +768,16 @@
 .hero-copy { position: relative; z-index: 1; max-width: 650px; }
 .hero-kicker { color: #e2bd75; }
 .hero-identity { display: flex; align-items: center; gap: 16px; margin: 16px 0 12px; }
-.zodiac-emblem { display: grid; place-items: center; width: 66px; height: 66px; flex: 0 0 66px; border: 1px solid rgba(226,189,117,.72); border-radius: 50%; background: radial-gradient(circle, rgba(226,189,117,.22), rgba(226,189,117,.03) 72%); box-shadow: 0 0 26px rgba(226,189,117,.12); color: #f1d49b; font-family: Georgia, serif; font-size: 24px; }
-.hero-identity h3 { margin: 0; color: #fffaf0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(30px, 5vw, 42px); font-weight: 500; }
+.zodiac-emblem { display: grid; place-items: center; width: 66px; height: 66px; flex: 0 0 66px; border: 1px solid rgba(226,189,117,.72); border-radius: 50%; background: radial-gradient(circle, rgba(226,189,117,.22), rgba(226,189,117,.03) 72%); box-shadow: 0 0 26px rgba(226,189,117,.12); color: #f1d49b; font-family: "Plus Jakarta Sans"; font-size: 24px; }
+.hero-identity h3 { margin: 0; color: #fffaf0; font-family: "Plus Jakarta Sans"; font-size: clamp(30px, 5vw, 42px); font-weight: 500; }
 .hero-identity p { margin: 4px 0 0; color: #c0c5d2; font-size: 13px; }
 .hero-rating { display: flex; align-items: center; gap: 8px; color: #f0d59d; font-size: 12px; }
-.hero-rating strong { font-family: Georgia, serif; font-size: 24px; font-weight: 500; }
-.hero-rating small { color: #b4b9c8; font-family: inherit; font-size: 12px; }
+.hero-rating strong { font-family: "Plus Jakarta Sans"; font-size: 24px; font-weight: 500; }
+.hero-rating small { color: #b4b9c8; font-family: "Plus Jakarta Sans"; font-size: 12px; }
 .tone-dot { width: 7px; height: 7px; border-radius: 50%; background: #8fd0a9; box-shadow: 0 0 8px currentColor; }
 .tone-challenging .tone-dot { background: #e8a095; }
 .tone-mixed .tone-dot { background: #e6c879; }
-.hero-summary { max-width: 620px; margin: 14px 0 0; color: #f0eee9; font-family: Georgia, serif; font-size: clamp(16px, 2vw, 19px); line-height: 1.6; }
+.hero-summary { max-width: 620px; margin: 14px 0 0; color: #f0eee9; font-family: "Plus Jakarta Sans"; font-size: clamp(16px, 2vw, 19px); line-height: 1.6; }
 .hero-highlights { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 18px; }
 .highlight-label { flex-basis: 100%; color: #d8bd88; font-size: 9px; }
 .highlight-chip { max-width: 100%; padding: 6px 10px; border: 1px solid rgba(226,189,117,.3); border-radius: 999px; background: rgba(255,255,255,.06); color: #f3dfb8; font-size: 11px; }
@@ -805,7 +805,7 @@
 .rashi-select-copy { display: grid; gap: 3px; min-width: 0; }
 .rashi-select-copy strong { overflow: hidden; font-size: 12px; text-overflow: ellipsis; white-space: nowrap; }
 .rashi-select-copy small { color: #85879a; font-size: 10px; }
-.mini-score { color: #8d713e; font-family: Georgia,serif; font-size: 14px; }
+.mini-score { color: #8d713e; font-family: "Plus Jakarta Sans"; font-size: 14px; }
 .mini-score-track { grid-column: 2 / 4; height: 3px; overflow: hidden; border-radius: 10px; background: #eeeae0; }
 .mini-score-track i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg,#c3a15e,#ead39e); }
 

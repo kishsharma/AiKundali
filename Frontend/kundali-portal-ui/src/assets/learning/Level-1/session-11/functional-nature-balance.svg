@@ -5,7 +5,7 @@
   <rect width="960" height="540" fill="#ffffff"/>
 
   <text x="480" y="60" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="30" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="30" font-weight="600" fill="#222222">
     Functional Nature Balance
   </text>
 
@@ -17,11 +17,11 @@
   <rect x="105" y="145" width="260" height="105" rx="16"
         fill="#e8e8e8" stroke="#444444" stroke-width="3"/>
   <text x="235" y="185" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="24" font-weight="600" fill="#222222">
     Supportive lordship
   </text>
   <text x="235" y="220" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="20" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="20" fill="#333333">
     Lagna · 5th · 9th
   </text>
 
@@ -29,11 +29,11 @@
   <rect x="595" y="145" width="260" height="105" rx="16"
         fill="#d0d0d0" stroke="#444444" stroke-width="3"/>
   <text x="725" y="185" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="24" font-weight="600" fill="#222222">
     Challenging lordship
   </text>
   <text x="725" y="220" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="20" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="20" fill="#333333">
     6th · 8th · 12th
   </text>
 
@@ -59,11 +59,11 @@
   <rect x="355" y="405" width="250" height="85" rx="16"
         fill="#dddddd" stroke="#3f3f3f" stroke-width="3"/>
   <text x="480" y="440" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="25" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="25" font-weight="600" fill="#222222">
     Mixed functional nature
   </text>
   <text x="480" y="470" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="19" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="19" fill="#333333">
     Judge by topic, strength and timing
   </text>
 </svg>

@@ -60,7 +60,7 @@
 
   span {
     color: var(--theme-text-muted);
-    font-family: "IBM Plex Mono", monospace;
+    font-family: "Plus Jakarta Sans";
     font-size: 11px;
     font-weight: 500;
     letter-spacing: 0.04em;
@@ -70,7 +70,7 @@
 
 .score-row strong {
   color: color-mix(in srgb, var(--theme-info) 78%, var(--theme-text-muted));
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: "Plus Jakarta Sans";
   font-size: 26px;
   font-weight: 500;
   line-height: 0.95;
@@ -86,7 +86,7 @@
   border-radius: 50%;
   background: transparent;
   color: var(--theme-text-muted);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Plus Jakarta Sans";
   font-size: 11px;
   font-weight: 600;
   line-height: 1;
@@ -154,7 +154,7 @@
 .score-details h4 {
   margin: 0;
   color: color-mix(in srgb, var(--theme-text) 78%, var(--theme-text-muted));
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: "Plus Jakarta Sans";
   font-size: 15px;
   font-weight: 500;
   line-height: 1.15;
@@ -192,7 +192,7 @@
   left: 0;
   top: 0;
   color: var(--theme-success);
-  font-family: "IBM Plex Mono", monospace;
+  font-family: "Plus Jakarta Sans";
 }
 
 @media (max-width: 768px) {

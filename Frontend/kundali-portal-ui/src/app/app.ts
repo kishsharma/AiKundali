@@ -6,8 +6,8 @@ import { filter } from 'rxjs/operators';
 import { AuthService } from './core/auth/auth.service';
 import { DisplayPlanCode, isPlusUser as userHasPlusPlan, resolvePlanCode } from './core/auth/plan.util';
 import { BillingService } from './core/services/billing.service';
-import { PreferredLanguage } from './core/auth/auth.models';
 import { ThemeService } from './core/services/theme.service';
+import { PreferredLanguage } from './core/auth/auth.models';
 import { BrandLogoComponent } from './shared/components/brand-logo/brand-logo.component';
 import { PlanChipComponent } from './shared/components/plan-chip/plan-chip.component';
 import { NotificationService } from './shared/services/notification.service';
@@ -123,10 +123,6 @@ get showPublicPreferenceControls(): boolean {
   return this.showAppTopbar && !this.isAuthPage;
 }
 
-get showThemeSelector(): boolean {
-  return this.showPublicPreferenceControls;
-}
-
 get showAppMenuToggle(): boolean {
   return this.showAppTopbar && !this.isAuthPage && this.authService.isLoggedIn();
 }
@@ -169,22 +165,6 @@ toggleUserMenu(): void {
 handleUserMenuSpace(event: Event): void {
   event.preventDefault();
   this.toggleUserMenu();
-}
-
-get themeToggleIcon(): string {
-  return this.themeService.mode() === 'dark' ? '\u2600' : '\u263E';
-}
-
-get themeToggleLabel(): string {
-  return this.themeService.mode() === 'dark' ? 'Dark' : 'Light';
-}
-
-get themeToggleTitle(): string {
-  return this.themeService.mode() === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
-}
-
-toggleTheme(): void {
-  this.themeService.setTheme(this.themeService.mode() === 'dark' ? 'light' : 'dark');
 }
 
 closeUserMenu(): void {

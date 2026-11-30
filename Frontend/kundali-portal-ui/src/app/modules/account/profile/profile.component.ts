@@ -4,7 +4,6 @@ import { FormsModule } from '@angular/forms';
 import { forkJoin } from 'rxjs';
 import { AuthService } from '../../../core/auth/auth.service';
 import { PracticeGroup, PreferredLanguage, UserProfileResponse } from '../../../core/auth/auth.models';
-import { ThemeMode, ThemeService } from '../../../core/services/theme.service';
 import { NotificationService } from '../../../shared/services/notification.service';
 import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 
@@ -20,16 +19,11 @@ export class ProfileComponent implements OnInit {
   private readonly notifications = inject(NotificationService);
   private readonly changeDetector = inject(ChangeDetectorRef);
   private readonly translocoService = inject(TranslocoService);
-  private readonly themeService = inject(ThemeService);
 
   readonly languages: ReadonlyArray<{ code: PreferredLanguage; label: string }> = [
     { code: 'en', label: 'English' },
     { code: 'hi', label: 'हिन्दी' },
     { code: 'kn', label: 'ಕನ್ನಡ' },
-  ];
-  readonly themes: ReadonlyArray<{ mode: ThemeMode; label: string; icon: string }> = [
-    { mode: 'dark', label: 'profile.themeDark', icon: '\u263E' },
-    { mode: 'light', label: 'profile.themeLight', icon: '\u2600' },
   ];
 
   account: UserProfileResponse | null = null;
@@ -173,14 +167,6 @@ export class ProfileComponent implements OnInit {
         this.changeDetector.markForCheck();
       },
     });
-  }
-
-  themeMode(): ThemeMode {
-    return this.themeService.mode();
-  }
-
-  setTheme(mode: ThemeMode): void {
-    this.themeService.setTheme(mode);
   }
 
   isSelected(key: string): boolean {

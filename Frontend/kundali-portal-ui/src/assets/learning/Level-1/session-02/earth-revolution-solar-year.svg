@@ -21,7 +21,7 @@
   <!-- Sun -->
   <circle cx="480" cy="270" r="58" fill="#f6c945" stroke="#d9a81f" stroke-width="3"/>
   <text x="480" y="350" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="24" fill="#222">Sun</text>
+        font-family="Plus Jakarta Sans" font-size="24" fill="#222">Sun</text>
 
   <!-- Earth positions -->
   <g>
@@ -29,7 +29,7 @@
     <circle cx="480" cy="95" r="34" fill="#d9ecff" stroke="#2f6fb2" stroke-width="3"/>
     <path d="M462 87 C472 77, 488 78, 495 90 C486 97, 477 103, 465 99 Z" fill="#8bbf6a"/>
     <line x1="467" y1="55" x2="493" y2="135" stroke="#444" stroke-width="3"/>
-    <text x="480" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#333">Earth</text>
+    <text x="480" y="45" text-anchor="middle" font-family="Plus Jakarta Sans" font-size="18" fill="#333">Earth</text>
 
     <!-- Right -->
     <circle cx="790" cy="270" r="34" fill="#d9ecff" stroke="#2f6fb2" stroke-width="3"/>
@@ -48,12 +48,12 @@
   </g>
 
   <!-- Axis tilt guide -->
-  <text x="690" y="92" font-family="Arial, sans-serif" font-size="21" fill="#333">Axis remains tilted</text>
+  <text x="690" y="92" font-family="Plus Jakarta Sans" font-size="21" fill="#333">Axis remains tilted</text>
   <line x1="680" y1="102" x2="612" y2="130" stroke="#666" stroke-width="2"/>
 
   <!-- Labels -->
   <text x="480" y="515" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="22" fill="#222">
+        font-family="Plus Jakarta Sans" font-size="22" fill="#222">
     One complete revolution around the Sun forms one solar year.
   </text>
 </svg>

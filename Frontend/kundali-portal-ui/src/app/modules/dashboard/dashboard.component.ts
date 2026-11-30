@@ -539,7 +539,7 @@ interface QuickAction {
       color: #5c3b08;
       background: linear-gradient(180deg, #fff8dc 0%, #f6d56a 46%, #e2b23c 100%);
       box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 6px 14px rgba(184, 134, 42, 0.28);
-      font-family: "Cormorant Garamond", Georgia, serif;
+      font-family: "Plus Jakarta Sans";
       font-size: 1.4rem;
       font-weight: 700;
       letter-spacing: 0.03em;
@@ -560,7 +560,7 @@ interface QuickAction {
       color: #fff6e8;
       background: linear-gradient(180deg, #c45532 0%, #8e3b23 55%, #5c2616 100%);
       box-shadow: inset 0 1px 0 rgba(255, 220, 180, 0.45), 0 6px 14px rgba(142, 59, 35, 0.28);
-      font-family: "Cormorant Garamond", Georgia, serif;
+      font-family: "Plus Jakarta Sans";
       font-size: 1.4rem;
       font-weight: 700;
       letter-spacing: 0.03em;

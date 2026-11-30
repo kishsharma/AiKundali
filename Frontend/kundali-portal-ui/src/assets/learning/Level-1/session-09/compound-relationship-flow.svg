@@ -11,7 +11,7 @@
   <rect width="960" height="540" fill="#ffffff"/>
 
   <text x="480" y="64" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="30" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="30" font-weight="600" fill="#222222">
     Compound Planetary Relationship
   </text>
 
@@ -19,22 +19,22 @@
   <rect x="85" y="155" width="250" height="110" rx="16"
         fill="#e3e3e3" stroke="#3f3f3f" stroke-width="3"/>
   <text x="210" y="198" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="24" font-weight="600" fill="#222222">
     Natural relationship
   </text>
   <text x="210" y="235" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="19" fill="#444444">
+        font-family="Plus Jakarta Sans" font-size="19" fill="#444444">
     Fixed reference
   </text>
 
   <rect x="85" y="325" width="250" height="110" rx="16"
         fill="#d5d5d5" stroke="#3f3f3f" stroke-width="3"/>
   <text x="210" y="368" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="24" font-weight="600" fill="#222222">
     Temporary relationship
   </text>
   <text x="210" y="405" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="19" fill="#444444">
+        font-family="Plus Jakarta Sans" font-size="19" fill="#444444">
     Chart-specific
   </text>
 
@@ -42,29 +42,29 @@
   <circle cx="480" cy="295" r="70"
           fill="#eeeeee" stroke="#555555" stroke-width="3"/>
   <text x="480" y="286" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="23" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="23" font-weight="600" fill="#222222">
     Combine
   </text>
   <text x="480" y="320" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="30" fill="#222222">+</text>
+        font-family="Plus Jakarta Sans" font-size="30" fill="#222222">+</text>
 
   <!-- Output -->
   <rect x="635" y="205" width="245" height="180" rx="18"
         fill="#c8c8c8" stroke="#333333" stroke-width="3"/>
   <text x="757.5" y="248" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="25" font-weight="600" fill="#222222">
+        font-family="Plus Jakarta Sans" font-size="25" font-weight="600" fill="#222222">
     Panchadha Maitri
   </text>
   <text x="757.5" y="287" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="20" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="20" fill="#333333">
     Great friend
   </text>
   <text x="757.5" y="316" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="20" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="20" fill="#333333">
     Friend · Neutral
   </text>
   <text x="757.5" y="345" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="20" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="20" fill="#333333">
     Enemy · Great enemy
   </text>
 
@@ -78,7 +78,7 @@
 
   <!-- Example footer -->
   <text x="480" y="490" text-anchor="middle"
-        font-family="Arial, sans-serif" font-size="21" fill="#333333">
+        font-family="Plus Jakarta Sans" font-size="21" fill="#333333">
     Example: Natural friend + temporary enemy = Neutral
   </text>
 </svg>

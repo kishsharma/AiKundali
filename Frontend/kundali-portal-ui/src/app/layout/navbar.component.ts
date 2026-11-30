@@ -109,11 +109,11 @@ import { RouterModule } from '@angular/router';
       border: none;
       cursor: pointer;
       padding: 0.5rem;
-      color: #7E3BA8;
+      color: #274472;
       transition: color 300ms ease;
 
       &:hover {
-        color: #FF1E64;
+        color: #D96B27;
       }
 
       .hamburger {
@@ -154,7 +154,7 @@ import { RouterModule } from '@angular/router';
     .brand-name {
       font-weight: 600;
       font-size: 1.125rem;
-      background: linear-gradient(135deg, #7E3BA8, #FF1E64);
+      background: linear-gradient(135deg, #274472, #D96B27);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
@@ -179,12 +179,12 @@ import { RouterModule } from '@angular/router';
         white-space: nowrap;
 
         &:hover {
-          color: #7E3BA8;
+          color: #274472;
         }
 
         &.active {
-          color: #7E3BA8;
-          border-bottom-color: #7E3BA8;
+          color: #274472;
+          border-bottom-color: #274472;
         }
       }
     }
@@ -210,7 +210,7 @@ import { RouterModule } from '@angular/router';
 
       &:hover {
         background: #F0F0F0;
-        color: #7E3BA8;
+        color: #274472;
       }
     }
 
@@ -220,7 +220,7 @@ import { RouterModule } from '@angular/router';
     }
 
     .user-avatar {
-      background: linear-gradient(135deg, #7E3BA8, #FF1E64);
+      background: linear-gradient(135deg, #274472, #D96B27);
       color: white;
       width: 36px;
       height: 36px;
