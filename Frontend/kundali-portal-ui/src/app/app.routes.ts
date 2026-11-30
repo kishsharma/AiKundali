@@ -31,6 +31,11 @@ export const routes: Routes = [
     data: { title: 'KundaliScore' },
   },
   {
+    path: 'free-kundali',
+    component: KundaliComponent,
+    data: { title: 'Your Free Kundali', guestReport: true },
+  },
+  {
   path: 'login',
   loadComponent: () =>
     import('./modules/auth/login/login.component')

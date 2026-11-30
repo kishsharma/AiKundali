@@ -45,72 +45,40 @@
     </svg>
   </div>
   <div class="wrap hero-grid">
-    <div>
-      <span class="eyebrow">Explainable Vedic Astrology</span>
-      <h1>Your kundali,<br>scored like it <em>deserves</em> to be.</h1>
-      <p class="lede">Every planet's strength, every combustion, every yoga and dosha — traced back to the classical rule that produced it, not hidden behind a generic star rating.</p>
-      <div class="hero-ctas">
-        <a routerLink="/register" class="btn-primary"><span class="desktop-cta-label">Generate My Kundali</span><span class="mobile-cta-label">Create Free Account</span></a>
-        <a href="#public-tools" class="btn-secondary hero-secondary-cta">Explore Free Tools</a>
-        <a href="#preview" class="btn-ghost hero-sample-cta">See a sample report</a>
-        <a routerLink="/login" class="hero-login-link">Already have an account? Login</a>
-      </div>
-      <div class="hero-note"><span class="dot"></span> Built on Bṛhat Parāśara Horā Śāstra, Jaimini Sūtras &amp; Phaladeepika</div>
+    <div class="hero-content">
+      <h1><span class="hero-title-line">Discover what your kundli</span><span class="hero-title-line hero-title-accent">says about you.</span></h1>
+
+      <form class="birth-details-form" [formGroup]="birthDetailsForm" aria-label="Birth details for your free kundli" (ngSubmit)="generateFreeKundali()">
+        <div class="birth-date-time">
+          <label class="birth-field">
+            <span>Date of birth</span>
+            <input type="date" formControlName="birthDate" autocomplete="bday" required>
+          </label>
+          <label class="birth-field">
+            <span>Time of birth</span>
+            <input type="time" formControlName="birthTime" required>
+          </label>
+        </div>
+        <div class="birth-place-control">
+          <label class="birth-field birth-place-field">
+            <span>Place of birth</span>
+            <input type="text" formControlName="birthPlace" placeholder="City, country" autocomplete="off" aria-autocomplete="list" [attr.aria-expanded]="birthPlaceResults.length > 0" aria-controls="birth-place-suggestions" required>
+          </label>
+          <div class="birth-place-suggestions" id="birth-place-suggestions" role="listbox" *ngIf="birthPlaceResults.length">
+            <button type="button" role="option" class="birth-place-suggestion" *ngFor="let place of birthPlaceResults" (click)="selectBirthPlace(place)">
+              <span>{{ place.name }}</span><small>{{ place.displayName }}</small>
+            </button>
+          </div>
+        </div>
+        <p class="birth-form-error" role="alert" *ngIf="birthPlaceError">{{ birthPlaceError }}</p>
+        <button type="submit" class="btn-primary birth-submit" [disabled]="generatingFreeKundali">
+          <span class="birth-submit-sparkle" aria-hidden="true">✦</span><span class="birth-submit-label">{{ generatingFreeKundali ? 'Opening your kundli…' : 'Generate my free kundli' }}</span><span class="birth-submit-sparkle" aria-hidden="true">✦</span>
+        </button>
+      </form>
+
+      <a routerLink="/login" class="hero-login-link">Already have an account? Login</a>
     </div>
 
-    <div class="chart-stage">
-      <div class="chart-frame">
-        <svg viewBox="0 0 400 400" width="100%">
-          <!-- outer square -->
-          <rect x="6" y="6" width="388" height="388" fill="none" stroke="#274472" stroke-width="1.4" opacity="0.55"/>
-          <!-- diagonals -->
-          <line x1="6" y1="6" x2="394" y2="394" stroke="#274472" stroke-width="1" opacity="0.3"/>
-          <line x1="394" y1="6" x2="6" y2="394" stroke="#274472" stroke-width="1" opacity="0.3"/>
-          <!-- diamond -->
-          <polygon points="200,6 394,200 200,394 6,200" fill="none" stroke="#274472" stroke-width="1.2" opacity="0.5"/>
-
-          <!-- house numbers -->
-          <g font-family="Plus Jakarta Sans" font-size="11" fill="#586477" opacity="0.88">
-            <text x="200" y="72" text-anchor="middle">1</text>
-            <text x="118" y="54" text-anchor="middle">2</text>
-            <text x="52" y="118" text-anchor="middle">3</text>
-            <text x="148" y="184" text-anchor="middle">4</text>
-            <text x="52" y="282" text-anchor="middle">5</text>
-            <text x="118" y="346" text-anchor="middle">6</text>
-            <text x="200" y="292" text-anchor="middle">7</text>
-            <text x="282" y="346" text-anchor="middle">8</text>
-            <text x="348" y="282" text-anchor="middle">9</text>
-            <text x="252" y="184" text-anchor="middle">10</text>
-            <text x="348" y="118" text-anchor="middle">11</text>
-            <text x="282" y="54" text-anchor="middle">12</text>
-          </g>
-
-          <!-- planet glyphs -->
-          <g font-family="Plus Jakarta Sans" font-size="17" fill="#16213E">
-            <text x="200" y="118" text-anchor="middle">As</text>
-            <text x="84" y="132" text-anchor="middle">Su · Me</text>
-            <text x="200" y="336" text-anchor="middle">Ve · Mo</text>
-            <text x="294" y="208" text-anchor="middle">Sa</text>
-            <text x="106" y="208" text-anchor="middle">Ra</text>
-            <text x="294" y="92" text-anchor="middle">Ke</text>
-          </g>
-
-          <!-- highlighted houses -->
-          <text x="86" y="306" text-anchor="middle" font-family="Plus Jakarta Sans" font-size="18" fill="#A53B32">Ma</text>
-          <text x="314" y="262" text-anchor="middle" font-family="Plus Jakarta Sans" font-size="18" fill="#D96B27">Ju</text>
-
-        </svg>
-
-        <div class="chip negative chip-a">
-          <span class="label">House 6 · Mars</span>
-          <span class="val">Combust · −14</span>
-        </div>
-        <div class="chip chip-b">
-          <span class="label">House 9 · Jupiter</span>
-          <span class="val">Exalted · +22</span>
-        </div>
-      </div>
-    </div>
   </div>
 </section>
 
