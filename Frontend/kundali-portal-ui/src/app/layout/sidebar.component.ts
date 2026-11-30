@@ -13,7 +13,6 @@ import { NotificationService } from '../shared/services/notification.service';
 import { Subscription } from 'rxjs';
 import { finalize } from 'rxjs/operators';
 import { APP_VERSION } from '../config/app-version';
-import { PlanChipComponent } from '../shared/components/plan-chip/plan-chip.component';
 import { isPaidUser } from '../core/auth/plan.util';
 import { SubscriptionModalService } from '../core/services/subscription-modal.service';
 import { ConfirmDialogService } from '../shared/components/confirm-dialog/confirm-dialog.service';
@@ -29,21 +28,10 @@ export interface NavItem {
 @Component({
   selector: 'app-sidebar',
   standalone: true,
-  imports: [CommonModule, RouterModule, AstrologyIconComponent, TranslocoPipe, PlanChipComponent],
+  imports: [CommonModule, RouterModule, AstrologyIconComponent, TranslocoPipe],
   template: `
-    <aside class="sidebar" [class.open]="isOpen" [class.compact]="compact && !mobileView">
+    <aside class="sidebar" [class.open]="isOpen">
       <div class="sidebar-header">
-        <button class="collapse-btn" type="button" (click)="toggleCompact()" [attr.aria-label]="compact ? ('sidebar.expandMenu' | transloco) : ('sidebar.collapseMenu' | transloco)" [title]="compact ? ('sidebar.expandMenu' | transloco) : ('sidebar.collapseMenu' | transloco)">
-          <svg *ngIf="!compact" class="collapse-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M11 17l-5-5 5-5"></path>
-            <path d="M18 17l-5-5 5-5"></path>
-          </svg>
-          <svg *ngIf="compact" class="collapse-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M13 17l5-5-5-5"></path>
-            <path d="M6 17l5-5-5-5"></path>
-          </svg>
-        </button>
-
         <button class="close-btn" (click)="onClose.emit()" *ngIf="mobileView" [attr.aria-label]="'common.close' | transloco" [title]="'common.close' | transloco">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <line x1="18" y1="6" x2="6" y2="18"></line>
@@ -93,7 +81,7 @@ export interface NavItem {
                 </a>
                 <a class="nav-create-btn" routerLink="/app/kundali" aria-label="Create Kundali" title="Create Kundali" (click)="onClose.emit()">+</a>
               </div>
-              <ul class="nav-sublist" *ngIf="!compact || mobileView">
+              <ul class="nav-sublist">
                 <li class="saved-group">
                   <button
                     type="button"
@@ -188,7 +176,7 @@ export interface NavItem {
                 </a>
                 <a class="nav-create-btn" routerLink="/app/compatibility" aria-label="New Match" title="New Match" (click)="onClose.emit()">+</a>
               </div>
-              <ul class="nav-sublist" *ngIf="!compact || mobileView">
+              <ul class="nav-sublist">
                 <li class="saved-group">
                   <button
                     type="button"
@@ -494,10 +482,6 @@ export interface NavItem {
             </div>
             <span class="mobile-account-chevron" [class.open]="mobileAccountMenuOpen"></span>
           </button>
-          <div class="mobile-account-plan">
-            <app-plan-chip variant="sidebar"></app-plan-chip>
-          </div>
-
           <div class="mobile-account-panel-body" [class.open]="mobileAccountMenuOpen">
             <div class="mobile-account-actions">
               <button class="logout-btn logout-btn--menu" type="button" (click)="logout()">
@@ -515,7 +499,6 @@ export interface NavItem {
         </div>
       </div>
       <div class="sidebar-footer" *ngIf="!mobileView">
-        <app-plan-chip [variant]="compact ? 'compact' : 'sidebar'"></app-plan-chip>
         <button class="logout-btn" type="button" (click)="logout()">
           <span class="nav-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
@@ -621,8 +604,7 @@ export interface NavItem {
       overflow-x: hidden;
       overflow-y: auto;
       padding: 0.35rem 0 0.75rem;
-      scrollbar-width: thin;
-      scrollbar-color: color-mix(in srgb, var(--theme-accent, #274472) 42%, transparent) transparent;
+      scrollbar-width: initial;
     }
 
     .sidebar-nav::-webkit-scrollbar {
@@ -1396,13 +1378,10 @@ export interface NavItem {
 
     .sidebar {
       border-right-color: var(--theme-line);
-      background: var(--theme-surface);
+      border-right: 0;
+      background: transparent;
       color: var(--theme-text);
-      box-shadow: 14px 0 36px var(--theme-shadow);
-    }
-
-    .sidebar:not(.compact) {
-      box-shadow: 18px 0 44px color-mix(in srgb, var(--theme-shadow) 78%, transparent);
+      box-shadow: none;
     }
 
     .collapse-btn,
@@ -1522,9 +1501,7 @@ export class SidebarComponent implements OnInit, OnDestroy {
     }
   }
 
-  @Input() compact: boolean = false;
   @Output() onClose = new EventEmitter<void>();
-  @Output() onToggleCompact = new EventEmitter<void>();
   readonly appVersion = APP_VERSION;
   readonly languages: ReadonlyArray<{ code: PreferredLanguage; label: string }> = [
     { code: 'en', label: 'English' },
@@ -1864,10 +1841,6 @@ export class SidebarComponent implements OnInit, OnDestroy {
         this.cdr.markForCheck();
       }
     });
-  }
-
-  toggleCompact(): void {
-    this.onToggleCompact.emit();
   }
 
   async logout(): Promise<void> {

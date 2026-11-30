@@ -90,15 +90,16 @@ export interface Breadcrumb {
   `,
   styles: [`
     .page-header {
-      background: linear-gradient(135deg, rgba(126, 59, 168, 0.05), rgba(255, 30, 100, 0.03));
-      border-bottom: 1px solid #E0E0E0;
-      padding: 1.5rem 2rem;
-      margin-bottom: 2rem;
+      background: transparent;
+      border: 0;
+      box-shadow: none;
+      padding: 0;
+      margin: 0 0 0.75rem;
     }
 
     .page-header.compact {
-      padding: 0.65rem 1.25rem;
-      margin-bottom: 1rem;
+      padding: 0;
+      margin-bottom: 0.65rem;
     }
 
     .page-header.compact .header-content {
@@ -117,7 +118,7 @@ export interface Breadcrumb {
     .header-content {
       display: flex;
       flex-direction: column;
-      gap: 1rem;
+      gap: 0.4rem;
     }
 
     .header-top {
@@ -180,14 +181,15 @@ export interface Breadcrumb {
 
     .page-title {
       margin: 0;
-      font-size: 1rem;
+      font-size: clamp(1.25rem, 1.8vw, 1.55rem);
+      line-height: 1.2;
       font-weight: 600;
-      color: #212121;
+      color: var(--theme-text);
     }
 
     .page-subtitle {
-      margin: 0.5rem 0 0 0;
-      font-size: 0.875rem;
+      margin: 0.25rem 0 0;
+      font-size: 0.8rem;
       color: #757575;
       font-weight: 500;
     }
@@ -291,9 +293,9 @@ export interface Breadcrumb {
 }
     /* Runtime theme alignment */
     .page-header {
-      border: 1px solid var(--theme-line);
-      background: var(--theme-surface);
-      box-shadow: 0 16px 34px var(--theme-shadow);
+      border: 0;
+      background: transparent;
+      box-shadow: none;
     }
 
     .breadcrumb-link {
@@ -327,8 +329,8 @@ export interface Breadcrumb {
     }
     @media (max-width: 768px) {
       .page-header {
-        padding: 1rem;
-        margin-bottom: 1.5rem;
+        padding: 0;
+        margin-bottom: 0.65rem;
       }
 
       .header-main {
@@ -337,7 +339,7 @@ export interface Breadcrumb {
       }
 
       .page-title {
-        font-size: 1.5rem;
+        font-size: 1.3rem;
       }
     }
   `],

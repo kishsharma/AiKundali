@@ -28,11 +28,8 @@ import { CommonModule } from '@angular/common';
       width: 100%;
       max-width: none;
       min-width: 0;
-      background: #FFFFFF;
-      padding: 0.3rem;
-      // border-radius: 1rem;
-      // box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-      padding: 0.3rem;
+      background: transparent;
+      padding: 0;
       transition: all 300ms ease-in-out;
       // border: 1px solid transparent;
 
@@ -40,8 +37,7 @@ import { CommonModule } from '@angular/common';
         cursor: pointer;
 
         &:hover {
-          box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
-          transform: translateY(-2px);
+          background: color-mix(in srgb, var(--theme-accent) 3%, transparent);
         }
       }
 
@@ -56,7 +52,7 @@ import { CommonModule } from '@angular/common';
       justify-content: space-between;
       align-items: center;
       margin-bottom: 0.85rem;
-      padding-bottom: 0.75rem;
+      padding: 0.75rem;
       border-bottom: 1px solid #E0E0E0;
     }
 
@@ -74,7 +70,7 @@ import { CommonModule } from '@angular/common';
 
     .card-footer {
       margin-top: 0.85rem;
-      padding-top: 0.75rem;
+      padding: 0.75rem;
       border-top: 1px solid #E0E0E0;
     }
 
@@ -95,21 +91,22 @@ import { CommonModule } from '@angular/common';
     }
 
     .card {
-      border: 1px solid var(--theme-line);
-      border-radius: var(--theme-radius-card);
-      background: var(--theme-surface-soft, var(--theme-surface));
+      border: 0;
+      border-radius: 0;
+      background: transparent;
       color: var(--theme-text);
-      box-shadow: 0 8px 24px var(--theme-shadow);
+      box-shadow: none;
     }
 
     .card.interactive:hover {
-      border-color: color-mix(in srgb, var(--theme-accent) 42%, transparent);
-      box-shadow: 0 12px 30px var(--theme-shadow);
+      border-color: transparent;
     }
 
     .card.highlight {
-      border-color: var(--theme-accent);
+      border: 1px solid color-mix(in srgb, var(--theme-accent) 28%, var(--theme-line));
+      border-radius: var(--theme-radius-card);
       background: color-mix(in srgb, var(--theme-accent) 8%, var(--theme-surface));
+      padding: 1rem;
     }
 
     .card-header,

@@ -174,6 +174,19 @@
   <button
     type="button"
     role="menuitem"
+    class="usage-menu-item"
+    (click)="openUsageDetails()"
+  >
+    <svg class="menu-icon" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M4 19V5M4 19h16"></path>
+      <path d="m7 15 4-4 3 2 5-6"></path>
+    </svg>
+    <span>Usage details</span>
+  </button>
+
+  <button
+    type="button"
+    role="menuitem"
     (click)="openPlans()"
   >
     <svg
@@ -246,6 +259,51 @@
       
     </div>
   </header>
+
+  <div class="usage-dialog-backdrop" *ngIf="isUsagePopupOpen" (click)="closeUsageDetails()">
+    <section class="usage-dialog" role="dialog" aria-modal="true" aria-labelledby="usage-dialog-title" (click)="$event.stopPropagation()">
+      <header class="usage-dialog__header">
+        <div>
+          <span class="usage-dialog__eyebrow">Account</span>
+          <h2 id="usage-dialog-title">Usage details</h2>
+        </div>
+        <button type="button" class="usage-dialog__close" aria-label="Close usage details" (click)="closeUsageDetails()">×</button>
+      </header>
+
+      <p class="usage-dialog__loading" *ngIf="usageLoading">Loading your plan usage…</p>
+      <div class="usage-dialog__grid" *ngIf="!usageLoading">
+        <article class="usage-detail">
+          <div><span>Kundali saves</span><strong>{{ usageStats ? (usageStats.kundaliSavesLeft ?? 0) + ' left' : 'Unavailable' }}</strong></div>
+          <div class="usage-bar"><span [style.width.%]="usagePercent(usageStats?.savedKundalis, usageStats?.kundaliSaveLimit)"></span></div>
+          <small *ngIf="usageStats">{{ usageStats.savedKundalis }} used of {{ usageStats.kundaliSaveLimit ?? '—' }}</small>
+        </article>
+        <article class="usage-detail">
+          <div><span>Compatibility saves</span><strong>{{ usageStats ? (usageStats.matchSavesLeft ?? 0) + ' left' : 'Unavailable' }}</strong></div>
+          <div class="usage-bar"><span [style.width.%]="usagePercent(usageStats?.savedMatches, usageStats?.matchSaveLimit)"></span></div>
+          <small *ngIf="usageStats">{{ usageStats.savedMatches }} used of {{ usageStats.matchSaveLimit ?? '—' }}</small>
+        </article>
+        <article class="usage-detail">
+          <div><span>PDF reports</span><strong>{{ !usageStats ? 'Unavailable' : (usageStats.pdfDailyLimit == null ? (usageStats.pdfGenerated ?? 0) + ' generated' : (usageStats.pdfLeftToday ?? 0) + ' left today') }}</strong></div>
+          <div class="usage-bar"><span [style.width.%]="usagePercent(usageStats?.pdfUsedToday, usageStats?.pdfDailyLimit)"></span></div>
+          <small *ngIf="usageStats">{{ usageStats.pdfDailyLimit == null ? 'No daily limit' : (usageStats.pdfUsedToday ?? 0) + ' used today of ' + usageStats.pdfDailyLimit }}</small>
+        </article>
+        <article class="usage-detail">
+          <div><span>Life questions</span><strong>{{ !usageAllowance ? 'Unavailable' : (usageAllowance.lifeQuestionDailyLimit == null ? 'Unlimited' : (usageAllowance.lifeQuestionsRemaining ?? 0) + ' left') }}</strong></div>
+          <div class="usage-bar"><span [style.width.%]="usagePercent((usageAllowance?.lifeQuestionDailyLimit ?? 0) - (usageAllowance?.lifeQuestionsRemaining ?? 0), usageAllowance?.lifeQuestionDailyLimit)"></span></div>
+          <small *ngIf="usageAllowance">{{ usageAllowance.lifeQuestionDailyLimit == null ? 'No daily limit' : (usageAllowance.lifeQuestionDailyLimit - (usageAllowance.lifeQuestionsRemaining ?? 0)) + ' used of ' + usageAllowance.lifeQuestionDailyLimit + ' today' }}</small>
+        </article>
+        <article class="usage-detail usage-detail--status"><span>Email delivery</span><strong>{{ usageStats?.emailIncluded ? 'Included' : 'Not included' }}</strong><small>{{ usageStats?.emailsSent ?? 0 }} sent</small></article>
+        <article class="usage-detail usage-detail--status"><span>Dhruva AI</span><strong>{{ usageAllowance?.dhruvaAiEnabled ? 'Included' : 'Not included' }}</strong></article>
+        <article class="usage-detail usage-detail--status"><span>Full reports</span><strong>{{ planCode === 'Free' ? 'Not included' : 'Included' }}</strong></article>
+        <article class="usage-detail usage-detail--status"><span>Dasha details</span><strong>{{ planCode === 'Free' ? 'Limited' : 'Complete' }}</strong></article>
+        <article class="usage-detail usage-detail--status"><span>Compatibility details</span><strong>{{ planCode === 'Free' ? 'Score only' : 'Full details' }}</strong></article>
+        <article class="usage-detail usage-detail--status"><span>White-label tools</span><strong>{{ isPlusUser ? 'Included' : 'Not included' }}</strong></article>
+        <article class="usage-detail usage-detail--status"><span>Panchang</span><strong>Included</strong></article>
+        <article class="usage-detail usage-detail--status"><span>Muhurtha</span><strong>Included</strong></article>
+        <article class="usage-detail usage-detail--status"><span>Jyotish learning</span><strong>Included</strong></article>
+      </div>
+    </section>
+  </div>
 
   <main class="page-content" [class.public-page-content]="isPublicLanding">
     <router-outlet></router-outlet>

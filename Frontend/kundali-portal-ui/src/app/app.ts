@@ -15,6 +15,10 @@ import { NotificationToastComponent } from './shared/components/notification-toa
 import { SubscriptionModalComponent } from './shared/components/subscription-modal/subscription-modal.component';
 import { ConfirmDialogComponent } from './shared/components/confirm-dialog/confirm-dialog.component';
 import { SubscriptionModalService } from './core/services/subscription-modal.service';
+import { DashboardApiService, DashboardCollectionStats } from './core/services/dashboard-api.service';
+import { DhruvaAllowance, DhruvaNarrationService } from './core/services/dhruva-narration.service';
+import { catchError } from 'rxjs/operators';
+import { of } from 'rxjs';
 
 @Component({
   selector: 'app-root',
@@ -39,6 +43,12 @@ export class App {
   isPublicLanding = true;
   isAuthPage = false;
  isUserMenuOpen = false;
+  isUsagePopupOpen = false;
+  usageLoading = false;
+  usageLoaded = false;
+  usageStats: DashboardCollectionStats | null = null;
+  usageAllowance: DhruvaAllowance | null = null;
+  private usageRequestsPending = 0;
  pageTitle = 'Kundali Portal';
   constructor(
     private translocoService: TranslocoService,
@@ -48,6 +58,8 @@ export class App {
     private notifications: NotificationService,
     private subscriptionModal: SubscriptionModalService,
     private billingService: BillingService,
+    private dashboardApi: DashboardApiService,
+    private dhruvaNarration: DhruvaNarrationService,
     private cdr: ChangeDetectorRef
   ) {
     this.activeLanguage = this.translocoService.getActiveLang();
@@ -176,9 +188,48 @@ openPlans(): void {
   this.subscriptionModal.open();
 }
 
+openUsageDetails(): void {
+  this.closeUserMenu();
+  this.isUsagePopupOpen = true;
+  if (this.usageLoaded || this.usageLoading) {
+    return;
+  }
+
+  this.usageLoading = true;
+  this.usageRequestsPending = 0;
+  this.dashboardApi.getSummary().pipe(catchError(() => of(null))).subscribe((summary) => {
+    this.usageStats = summary?.collectionStats ?? null;
+    this.finishUsageLoad();
+  });
+  this.dhruvaNarration.getAllowance().pipe(catchError(() => of(null))).subscribe((allowance) => {
+    this.usageAllowance = allowance;
+    this.finishUsageLoad();
+  });
+}
+
+closeUsageDetails(): void {
+  this.isUsagePopupOpen = false;
+}
+
+usagePercent(used: number | null | undefined, limit: number | null | undefined): number {
+  const cap = Number(limit) || 0;
+  return cap > 0 ? Math.max(0, Math.min(100, Math.round((Number(used) || 0) / cap * 100))) : 0;
+}
+
+private finishUsageLoad(): void {
+  this.usageRequestsPending += 1;
+  if (this.usageRequestsPending >= 2) {
+    this.usageLoading = false;
+    this.usageLoaded = true;
+    this.usageRequestsPending = 0;
+    this.cdr.markForCheck();
+  }
+}
+
 @HostListener('document:keydown.escape')
 closeUserMenuOnEscape(): void {
   this.closeUserMenu();
+  this.closeUsageDetails();
 }
 
 toggleAppMenu(): void {

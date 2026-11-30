@@ -23,10 +23,8 @@ import { FeedbackBadgeComponent } from '../shared/components/feedback-badge/feed
         <!-- Sidebar -->
         <app-sidebar
           [isOpen]="toggleSidebar()"
-          [compact]="compactSidebar()"
           [mobileView]="isMobileView()"
           (onClose)="toggleSidebar.set(false)"
-          (onToggleCompact)="toggleCompactSidebar()"
         ></app-sidebar>
 
         <!-- Content Area -->
@@ -66,8 +64,8 @@ import { FeedbackBadgeComponent } from '../shared/components/feedback-badge/feed
       overflow-y: auto;
       overflow-x: hidden;
       padding: 0;
-      margin-left: 80px;
-      transition: opacity 300ms ease;
+      margin-left: 240px;
+      transition: margin-left 220ms ease, opacity 300ms ease;
     }
 
     .content-wrapper {
@@ -85,7 +83,7 @@ import { FeedbackBadgeComponent } from '../shared/components/feedback-badge/feed
 
     @media (max-width: 768px) {
       .content {
-        margin-left: 0;
+      margin-left: 0;
         width: 100%;
 
         &.sidebar-open {
@@ -212,7 +210,7 @@ import { FeedbackBadgeComponent } from '../shared/components/feedback-badge/feed
       }
 
       .content {
-        margin-left: 0 !important;
+      margin-left: 0 !important;
       }
 
       .content-wrapper {
@@ -225,7 +223,6 @@ import { FeedbackBadgeComponent } from '../shared/components/feedback-badge/feed
 export class LayoutComponent {
   private readonly router = inject(Router);
   toggleSidebar = signal(false);
-  compactSidebar = signal(false);
   isMobileView = signal(window.innerWidth < 768);
   userInitials = 'US';
   readonly wideContent = toSignal(
@@ -254,15 +251,6 @@ export class LayoutComponent {
         this.toggleSidebar.set(false);
       }
     });
-  }
-
-  toggleCompactSidebar(): void {
-    if (this.isMobileView()) {
-      this.compactSidebar.set(false);
-      return;
-    }
-
-    this.compactSidebar.set(!this.compactSidebar());
   }
 
   private isWideContentUrl(url: string): boolean {
