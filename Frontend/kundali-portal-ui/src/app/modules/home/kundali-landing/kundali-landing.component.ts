@@ -1,9 +1,17 @@
+import { CommonModule } from '@angular/common';
+import { HttpErrorResponse } from '@angular/common/http';
 import { AfterViewInit, Component, ElementRef, HostListener, OnDestroy, inject } from '@angular/core';
+import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { RouterLink } from '@angular/router';
+import { debounceTime, distinctUntilChanged, of, Subscription, switchMap, tap } from 'rxjs';
+import { AuthService } from '../../../core/auth/auth.service';
+import { GenerateKundaliRequest } from '../../../core/services/kundali-api.service';
 import { BrandLogoComponent } from '../../../shared/components/brand-logo/brand-logo.component';
 import { SiteFooterComponent } from '../../../shared/components/site-footer/site-footer.component';
 import { SubscriptionModalService } from '../../../core/services/subscription-modal.service';
+import { LocationSearchResult, LocationService } from '../../../core/services/location.service';
 import { environment } from '../../../config/environment/environment';
+import { KundaliService } from '../../kundali/kundali.service';
 
 interface StoreShowcaseItem {
   slug: string;
@@ -12,10 +20,36 @@ interface StoreShowcaseItem {
   image: string;
 }
 
+type FreeKundaliScoreKey = 'overall' | 'stability' | 'growth' | 'challenge';
+
+interface FreeKundaliTransitActivation {
+  planet?: string;
+  natalHouse?: number;
+  focusArea?: string;
+  interpretationHint?: string;
+}
+
+interface FreeKundaliReport {
+  summary?: {
+    name?: string;
+    ascendant?: string;
+    sunSign?: string;
+    currentMahadasha?: string;
+  };
+  scores?: Partial<Record<FreeKundaliScoreKey, number>>;
+  currentDasha?: {
+    mahadasha?: string;
+    antardasha?: string;
+  };
+  transitInsight?: {
+    activations?: FreeKundaliTransitActivation[];
+  };
+}
+
 @Component({
   selector: 'app-kundali-landing',
   standalone: true,
-  imports: [RouterLink, BrandLogoComponent, SiteFooterComponent],
+  imports: [CommonModule, ReactiveFormsModule, RouterLink, BrandLogoComponent, SiteFooterComponent],
   templateUrl: './kundali-landing.component.html',
   styleUrl: './kundali-landing.component.scss',
 })
@@ -54,11 +88,128 @@ export class KundaliLandingComponent implements AfterViewInit, OnDestroy {
   private readonly saturnGlyph = '<svg style="display:block;width:1em;height:1em;overflow:visible" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><ellipse cx="32" cy="36" rx="29" ry="8.5" fill="none" stroke="currentColor" stroke-width="2.2" transform="rotate(-12 32 36)"/><circle cx="32" cy="28" r="13" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>';
 
   isNavScrolled = false;
+  birthPlaceResults: LocationSearchResult[] = [];
+  birthPlaceError = '';
+  generatingFreeKundali = false;
+  reportError = '';
+  report: FreeKundaliReport | null = null;
+
+  private readonly fb = inject(FormBuilder);
+  private readonly authService = inject(AuthService);
+  private readonly locationService = inject(LocationService);
+  private readonly kundaliService = inject(KundaliService);
+  private selectedBirthPlace: LocationSearchResult | null = null;
+  private birthPlaceSearchSubscription?: Subscription;
+
+  readonly birthDetailsForm = this.fb.group({
+    birthDate: ['', Validators.required],
+    birthTime: ['', Validators.required],
+    birthPlace: ['', Validators.required],
+  });
 
   private astrologerScrollTimer?: ReturnType<typeof window.setInterval>;
   private readonly subscriptionModal = inject(SubscriptionModalService);
 
   constructor(private readonly elementRef: ElementRef<HTMLElement>) {}
+
+  private setupBirthPlaceSearch(): void {
+    this.birthPlaceSearchSubscription = this.birthDetailsForm.controls.birthPlace.valueChanges
+      .pipe(
+        debounceTime(500),
+        distinctUntilChanged(),
+        tap(() => {
+          this.selectedBirthPlace = null;
+        }),
+        switchMap((value) => value && value.trim().length >= 3
+          ? this.locationService.searchLocation(value)
+          : of([])),
+      )
+      .subscribe((results) => {
+        this.birthPlaceResults = results;
+      });
+  }
+
+  selectBirthPlace(place: LocationSearchResult): void {
+    this.selectedBirthPlace = place;
+    this.birthPlaceError = '';
+    this.birthPlaceResults = [];
+    this.birthDetailsForm.patchValue(
+      { birthPlace: place.displayName },
+      { emitEvent: false },
+    );
+  }
+
+  generateFreeKundali(): void {
+    this.birthPlaceError = '';
+    this.reportError = '';
+    if (this.birthDetailsForm.invalid || !this.selectedBirthPlace) {
+      this.birthPlaceError = this.selectedBirthPlace
+        ? 'Please enter your date, time and place of birth.'
+        : 'Choose a place from the birth-place suggestions.';
+      this.birthDetailsForm.markAllAsTouched();
+      return;
+    }
+
+    const birthDetails = this.birthDetailsForm.getRawValue();
+    const place = this.selectedBirthPlace;
+    const payload: GenerateKundaliRequest = {
+      name: 'Guest',
+      gender: '',
+      birthDateTime: `${birthDetails.birthDate}T${birthDetails.birthTime}:00`,
+      birthPlace: place.displayName,
+      birthplace: place.displayName,
+      latitude: place.latitude,
+      longitude: place.longitude,
+      timeZoneOffset: 5.30,
+    };
+
+    this.generatingFreeKundali = true;
+    this.report = null;
+    this.authService.loginWithLocalTestCredentials()
+      .pipe(
+        switchMap(user => this.kundaliService.generateKundali({
+          ...payload,
+          name: user.fullName || payload.name,
+        })),
+      )
+      .subscribe({
+      next: (response: FreeKundaliReport) => {
+        this.report = response;
+        this.generatingFreeKundali = false;
+        window.setTimeout(() => {
+          document.getElementById('free-kundali-results')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      },
+      error: (error: unknown) => {
+        this.generatingFreeKundali = false;
+        this.reportError = error instanceof HttpErrorResponse
+          ? error.error?.message ?? 'Unable to generate your Kundali. Please check the API connection and try again.'
+          : 'Unable to generate your Kundali. Please try again.';
+      },
+    });
+  }
+
+  get scoreCards(): Array<{ key: FreeKundaliScoreKey; label: string; value: number }> {
+    const scores = this.report?.scores;
+    if (!scores) {
+      return [];
+    }
+
+    return [
+      { key: 'overall', label: 'Overall', value: scores.overall ?? 0 },
+      { key: 'stability', label: 'Stability', value: scores.stability ?? 0 },
+      { key: 'growth', label: 'Growth', value: scores.growth ?? 0 },
+      { key: 'challenge', label: 'Challenge', value: scores.challenge ?? 0 },
+    ];
+  }
+
+  get currentLifeHighlights(): FreeKundaliTransitActivation[] {
+    return this.report?.transitInsight?.activations?.slice(0, 3) ?? [];
+  }
+
+  scorePercent(value: number): number {
+    return Math.max(0, Math.min(100, value));
+  }
 
   openPlans(): void {
     this.subscriptionModal.open();
@@ -69,7 +220,8 @@ export class KundaliLandingComponent implements AfterViewInit, OnDestroy {
   }
 
   ngAfterViewInit(): void {
-    this.updateNavScrolledState();
+    window.setTimeout(() => this.updateNavScrolledState());
+    this.setupBirthPlaceSearch();
     this.scatter('deva-hero', 10);
     this.scatter('deva-tools', 6);
     this.scatter('deva-process', 6);
@@ -89,6 +241,7 @@ export class KundaliLandingComponent implements AfterViewInit, OnDestroy {
     if (this.astrologerScrollTimer) {
       window.clearInterval(this.astrologerScrollTimer);
     }
+    this.birthPlaceSearchSubscription?.unsubscribe();
   }
 
   @HostListener('window:scroll')

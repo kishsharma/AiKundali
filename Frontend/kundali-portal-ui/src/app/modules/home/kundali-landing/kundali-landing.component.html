@@ -72,13 +72,128 @@
         </div>
         <p class="birth-form-error" role="alert" *ngIf="birthPlaceError">{{ birthPlaceError }}</p>
         <button type="submit" class="btn-primary birth-submit" [disabled]="generatingFreeKundali">
-          <span class="birth-submit-sparkle" aria-hidden="true">✦</span><span class="birth-submit-label">{{ generatingFreeKundali ? 'Opening your kundli…' : 'Generate my free kundli' }}</span><span class="birth-submit-sparkle" aria-hidden="true">✦</span>
+          <span class="birth-submit-sparkle" aria-hidden="true">✦</span><span class="birth-submit-label">{{ generatingFreeKundali ? 'Generating your report…' : 'Generate my free kundli' }}</span><span class="birth-submit-sparkle" aria-hidden="true">✦</span>
         </button>
       </form>
 
       <a routerLink="/login" class="hero-login-link">Already have an account? Login</a>
     </div>
 
+  </div>
+</section>
+
+<section
+  id="free-kundali-results"
+  class="free-kundali-results"
+  *ngIf="generatingFreeKundali || report || reportError"
+  aria-live="polite">
+  <div class="wrap">
+    <div class="free-report-loading" *ngIf="generatingFreeKundali" role="status">
+      <span class="free-report-spinner" aria-hidden="true"></span>
+      <span>Preparing your personal reading…</span>
+    </div>
+
+    <div class="free-report-error" *ngIf="reportError" role="alert">{{ reportError }}</div>
+
+    <ng-container *ngIf="report as result">
+      <header class="free-report-heading">
+        <span class="free-report-eyebrow">Your personal reading</span>
+        <h2>Your Kundali, thoughtfully distilled.</h2>
+        <p>A concise view of your birth chart, core strengths and current planetary outlook.</p>
+      </header>
+
+      <div class="free-report-layout">
+        <section class="free-report-card free-summary-card" aria-labelledby="free-summary-title">
+          <div class="free-card-heading">
+            <span class="free-card-index">01</span>
+            <div>
+              <span class="free-card-kicker">Birth chart essentials</span>
+              <h3 id="free-summary-title">Kundali Summary</h3>
+            </div>
+          </div>
+          <div class="free-summary-grid">
+            <div class="free-summary-item">
+              <span>Name</span>
+              <strong>{{ result.summary?.name || 'Your chart' }}</strong>
+            </div>
+            <div class="free-summary-item">
+              <span>Date of birth</span>
+              <strong>{{ birthDetailsForm.controls.birthDate.value | date:'d MMM y' }}</strong>
+            </div>
+            <div class="free-summary-item">
+              <span>Time of birth</span>
+              <strong>{{ birthDetailsForm.controls.birthTime.value }}</strong>
+            </div>
+            <div class="free-summary-item">
+              <span>Place of birth</span>
+              <strong>{{ birthDetailsForm.controls.birthPlace.value }}</strong>
+            </div>
+            <div class="free-summary-item free-summary-emphasis" *ngIf="result.summary?.ascendant">
+              <span>Ascendant</span>
+              <strong>{{ result.summary?.ascendant }}</strong>
+            </div>
+            <div class="free-summary-item" *ngIf="result.summary?.sunSign">
+              <span>Sun sign</span>
+              <strong>{{ result.summary?.sunSign }}</strong>
+            </div>
+            <div class="free-summary-item" *ngIf="result.summary?.currentMahadasha">
+              <span>Current Mahadasha</span>
+              <strong>{{ result.summary?.currentMahadasha }}</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="free-report-card free-scores-card" aria-labelledby="free-scores-title">
+          <div class="free-card-heading">
+            <span class="free-card-index">02</span>
+            <div>
+              <span class="free-card-kicker">Your chart at a glance</span>
+              <h3 id="free-scores-title">Kundali Scores</h3>
+            </div>
+          </div>
+          <div class="free-score-grid">
+            <article class="free-score-item" *ngFor="let score of scoreCards">
+              <div class="free-score-topline">
+                <span>{{ score.label }}</span>
+                <strong>{{ score.value }}<small>/100</small></strong>
+              </div>
+              <div class="free-score-track" aria-hidden="true">
+                <span [style.width.%]="scorePercent(score.value)"></span>
+              </div>
+            </article>
+          </div>
+          <p class="free-score-note">A reflective snapshot of the strengths and growth themes in your chart.</p>
+        </section>
+
+        <section class="free-report-card free-outlook-card" aria-labelledby="free-outlook-title">
+          <div class="free-card-heading">
+            <span class="free-card-index">03</span>
+            <div>
+              <span class="free-card-kicker">The energy around you now</span>
+              <h3 id="free-outlook-title">Your Current Life Outlook</h3>
+            </div>
+          </div>
+          <div class="free-dasha-strip" *ngIf="result.currentDasha?.mahadasha || result.currentDasha?.antardasha">
+            <span>Current planetary period</span>
+            <strong>{{ result.currentDasha?.mahadasha || result.summary?.currentMahadasha }}</strong>
+            <span *ngIf="result.currentDasha?.antardasha">/ {{ result.currentDasha?.antardasha }}</span>
+          </div>
+          <div class="free-outlook-list" *ngIf="currentLifeHighlights.length; else noOutlookDetails">
+            <article class="free-outlook-item" *ngFor="let highlight of currentLifeHighlights; let index = index">
+              <span class="free-outlook-planet">{{ highlight.planet }}</span>
+              <div>
+                <strong>{{ highlight.focusArea || ('House ' + highlight.natalHouse) }}</strong>
+                <p>{{ highlight.interpretationHint || 'A current transit is activating this area of your chart.' }}</p>
+              </div>
+              <span class="free-outlook-number">0{{ index + 1 }}</span>
+            </article>
+          </div>
+          <ng-template #noOutlookDetails>
+            <p class="free-outlook-empty">Current transit details are not available for this chart.</p>
+          </ng-template>
+        </section>
+      </div>
+    </ng-container>
   </div>
 </section>
 

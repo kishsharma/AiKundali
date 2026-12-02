@@ -18,7 +18,11 @@ export const authInterceptor: HttpInterceptorFn = (req, next) => {
 
   return next(authRequest).pipe(
     catchError((error: unknown) => {
-      if (error instanceof HttpErrorResponse && shouldHandleSessionExpiry(error, req.url)) {
+      if (
+        error instanceof HttpErrorResponse
+        && shouldHandleSessionExpiry(error, req.url)
+        && !isLandingKundaliGeneration(req.url, router.url)
+      ) {
         authService.clearSession();
         router.navigate(['/login'], {
           queryParams: {
@@ -39,4 +43,8 @@ function shouldHandleSessionExpiry(error: HttpErrorResponse, requestUrl: string)
   }
 
   return !/\/auth\/(login|register|otp\/start-login|otp\/verify-login|otp\/start-registration|otp\/verify-registration|otp\/complete-registration)$/i.test(requestUrl);
+}
+
+function isLandingKundaliGeneration(requestUrl: string, routerUrl: string): boolean {
+  return routerUrl === '/' && /\/Kundali\/generate$/i.test(requestUrl);
 }

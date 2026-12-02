@@ -1,6 +1,6 @@
 ﻿import { Injectable, inject } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
-import { Observable, tap } from 'rxjs';
+import { Observable, switchMap, tap } from 'rxjs';
 import { apiEndpoints } from '../../config/api-endpoints';
 import { environment } from '../../config/environment/environment';
 import { LatestKundaliStorageService } from '../services/latest-kundali-storage.service';
@@ -45,6 +45,16 @@ export class AuthService {
         tap(response => this.saveSession(response))
       );
 
+  }
+
+  loginWithLocalTestCredentials(): Observable<AuthResponse> {
+    return this.http.get<{ username: string; password: string }>('/dev-test-auth.json')
+      .pipe(
+        switchMap(credentials => this.login({
+          email: credentials.username,
+          password: credentials.password
+        }))
+      );
   }
 
   loginWithGoogle(idToken: string): Observable<AuthResponse> {

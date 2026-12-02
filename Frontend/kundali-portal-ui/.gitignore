@@ -35,6 +35,7 @@ yarn-error.log
 .env
 .env.local
 .env.*.local
+/public/dev-test-auth.json
 /connect.lock
 /coverage
 /libpeerconnection.log
