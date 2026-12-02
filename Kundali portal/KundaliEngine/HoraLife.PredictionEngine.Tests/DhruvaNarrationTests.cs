@@ -230,7 +230,9 @@ public class DhruvaNarrationTests
                     Temperature = 0.4,
                     TimeoutSeconds = 180,
                 }),
-                new TestHostEnvironment());
+                new TestHostEnvironment(),
+                Microsoft.Extensions.Logging.Abstractions.NullLogger<DhruvaNarrationService>.Instance,
+                new DhruvaProviderUsageTracker());
 
             using var document = JsonDocument.Parse(SampleChart);
             var response = await service.NarrateAsync(new DhruvaNarrateRequestDto
@@ -290,7 +292,9 @@ public class DhruvaNarrationTests
                     Temperature = 0.4,
                     TimeoutSeconds = 180,
                 }),
-                new TestHostEnvironment());
+                new TestHostEnvironment(),
+                Microsoft.Extensions.Logging.Abstractions.NullLogger<DhruvaNarrationService>.Instance,
+                new DhruvaProviderUsageTracker());
 
             using var document = JsonDocument.Parse(SampleChart);
             await service.NarrateAsync(new DhruvaNarrateRequestDto
@@ -353,7 +357,9 @@ public class DhruvaNarrationTests
                     TimeoutSeconds = 180,
                     ReasoningEffort = "low",
                 }),
-                new TestHostEnvironment());
+                new TestHostEnvironment(),
+                Microsoft.Extensions.Logging.Abstractions.NullLogger<DhruvaNarrationService>.Instance,
+                new DhruvaProviderUsageTracker());
 
             using var document = JsonDocument.Parse(SampleChart);
             await service.NarrateAsync(new DhruvaNarrateRequestDto
@@ -398,7 +404,9 @@ public class DhruvaNarrationTests
                     Temperature = 0.4,
                     TimeoutSeconds = 180,
                 }),
-                new TestHostEnvironment());
+                new TestHostEnvironment(),
+                Microsoft.Extensions.Logging.Abstractions.NullLogger<DhruvaNarrationService>.Instance,
+                new DhruvaProviderUsageTracker());
 
             using var document = JsonDocument.Parse(SampleChart);
             await service.NarrateAsync(new DhruvaNarrateRequestDto
@@ -440,7 +448,9 @@ public class DhruvaNarrationTests
                     Temperature = 0.4,
                     TimeoutSeconds = 180,
                 }),
-                new TestHostEnvironment());
+                new TestHostEnvironment(),
+                Microsoft.Extensions.Logging.Abstractions.NullLogger<DhruvaNarrationService>.Instance,
+                new DhruvaProviderUsageTracker());
 
             using var document = JsonDocument.Parse(SampleChart);
             var response = await service.NarrateAsync(new DhruvaNarrateRequestDto
