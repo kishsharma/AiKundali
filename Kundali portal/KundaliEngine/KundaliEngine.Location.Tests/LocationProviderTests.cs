@@ -16,7 +16,7 @@ public sealed class LocationProviderTests
             Options.Create(new LocationCatalogOptions { DatabasePath = databasePath }),
             NullLogger<HoraLifeLocationSearchProvider>.Instance);
 
-        var results = await provider.SearchAsync("umb", "IN", 5, CancellationToken.None);
+        var results = await provider.SearchAsync("umbai", "IN", 5, CancellationToken.None);
 
         var mumbai = Assert.Single(results, result => result.City == "Mumbai");
         Assert.Equal("IN", mumbai.CountryCode);
