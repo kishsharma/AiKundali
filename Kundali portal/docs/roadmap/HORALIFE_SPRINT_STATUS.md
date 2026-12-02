@@ -3,7 +3,7 @@
 > **Canonical roadmap source of truth**  
 > Repository: `kishsharma/AiKundali`  
 > Branch reviewed: `GoogleSingleSignIn`
-> Last verified: **2026-11-01**
+> Last verified: **2026-11-29**
 > Verified source commit: `8c207064f45113072c8331e9ced1a63b42dec1e6`
 > Working-tree note: 98 tracked paths and 45 untracked paths are changed, plus local build/output artifacts. Findings distinguish checked-in evidence from current worktree implementation; worktree changes are not release-ready until reviewed, committed, and verified.
 > Product owner: **Kishore Sharma**  
@@ -191,6 +191,7 @@ V1 is ready only when included scope is frozen, critical flows pass in a product
 | Phone/SMS OTP | **DONE — known gaps** | Phone channel and 2Factor sender integration exist in code. | Verify actual SMS delivery, DLT/template/provider configuration, and prevent voice-route misconfiguration. |
 | Audit logs | **DONE** | Authentication, data change, export, and communication actions are logged. | Define retention and admin filtering policy. |
 | User login control | **DONE** | Admin route and backend support exist. | Production permission review. |
+| Location provider and offline India catalog | **PARTIAL — implementation added in the current worktree.** Admins can switch HoraLife Offline/Nominatim globally; the API uses a packaged read-only SQLite catalog with Nominatim fallback and OSM attribution. Catalog builder targets 8,698 rows and excludes the 667 `underreview` rows. | Run provider/API acceptance in the deployed configuration, verify the supplied CSV redistribution license before production, and validate the catalog against trusted India geography data. |
 | White-label settings | **PARTIAL** | UI route exists. | Verify persistence, branding scope, tenant isolation, and production use case. |
 | Dashboard | **DONE — known gaps** | Authenticated dashboard and summary service exist. | Continue UX refinement as modules mature. |
 | Themes | **DONE** | Light and dark modes with persisted selection exist. | Remove stale references to the retired `hora` theme from documentation. |

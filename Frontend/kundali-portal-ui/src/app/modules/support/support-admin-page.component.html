@@ -1,0 +1,49 @@
+<app-page-header [title]="'support.adminTitle' | transloco" [subtitle]="'support.adminSubtitle' | transloco"></app-page-header>
+
+<main class="support-admin-page">
+  <p class="admin-error" role="alert" *ngIf="errorMessage">{{ errorMessage | transloco }}</p>
+  <section class="admin-workspace">
+    <div class="queue-panel">
+      <header class="queue-heading"><div><h2>{{ 'support.queueTitle' | transloco }}</h2><p>{{ 'support.queueDescription' | transloco }}</p></div><span>{{ rows.length }}</span></header>
+      <div class="queue-filters">
+        <label><span>{{ 'support.filterStatus' | transloco }}</span><select [(ngModel)]="statusFilter" (ngModelChange)="load()"><option value="">{{ 'support.allStatuses' | transloco }}</option><option *ngFor="let status of statuses" [value]="status">{{ statusKey(status) | transloco }}</option></select></label>
+        <label><span>{{ 'support.categoryLabel' | transloco }}</span><select [(ngModel)]="categoryFilter" (ngModelChange)="load()"><option value="">{{ 'support.allCategories' | transloco }}</option><option *ngFor="let category of categories" [value]="category">{{ categoryKey(category) | transloco }}</option></select></label>
+      </div>
+      <div class="queue-list" *ngIf="!loading && rows.length; else queueState">
+        <button type="button" class="queue-row" *ngFor="let row of rows" [class.active]="selected?.id === row.id" (click)="open(row)">
+          <span class="queue-row__title"><strong>{{ row.subject }}</strong><small>{{ row.ticketNumber }} · {{ categoryKey(row.category) | transloco }}</small></span>
+          <span class="queue-row__status"><span class="priority" [attr.data-priority]="row.priority">{{ 'support.priority.' + row.priority | transloco }}</span><span class="status-pill" [attr.data-status]="row.status">{{ statusKey(row.status) | transloco }}</span><time>{{ formatTimestamp(row.createdAtUtc) }}</time></span>
+          <span class="queue-row__user"><strong>{{ row.fullName }}</strong><small>{{ row.email || row.phoneNumber || ('support.noContact' | transloco) }}</small></span>
+        </button>
+      </div>
+      <ng-template #queueState><p class="empty-state" *ngIf="loading">{{ 'support.loading' | transloco }}</p><p class="empty-state" *ngIf="!loading && !rows.length">{{ 'support.emptyQueue' | transloco }}</p></ng-template>
+    </div>
+
+    <section class="ticket-panel">
+      <p class="empty-state" *ngIf="!selected && !detailLoading">{{ 'support.selectTicket' | transloco }}</p>
+      <p class="empty-state" *ngIf="detailLoading">{{ 'support.loadingTicket' | transloco }}</p>
+      <ng-container *ngIf="selected as ticket">
+        <header class="ticket-heading">
+          <div><small>{{ ticket.ticketNumber }}</small><h2>{{ ticket.subject }}</h2></div>
+          <span class="status-pill" [attr.data-status]="ticket.status">{{ statusKey(ticket.status) | transloco }}</span>
+        </header>
+        <div class="user-details">
+          <span class="user-avatar" aria-hidden="true">{{ ticket.user.fullName.charAt(0) || '?' }}</span>
+          <div><strong>{{ ticket.user.fullName }}</strong><span>{{ ticket.user.email || ('support.noEmail' | transloco) }}<ng-container *ngIf="ticket.user.phoneNumber"> · {{ ticket.user.phoneNumber }}</ng-container></span></div>
+          <div class="ticket-tags"><span>{{ categoryKey(ticket.category) | transloco }}</span><span class="priority" [attr.data-priority]="ticket.priority">{{ 'support.priority.' + ticket.priority | transloco }}</span></div>
+        </div>
+        <dl class="ticket-timestamps"><div><dt>{{ 'support.submittedAt' | transloco }}</dt><dd>{{ formatTimestamp(ticket.createdAtUtc) }}</dd></div><div *ngIf="ticket.openedAtUtc"><dt>{{ 'support.openedAt' | transloco }}</dt><dd>{{ formatTimestamp(ticket.openedAtUtc) }}</dd></div><div *ngIf="ticket.respondedAtUtc"><dt>{{ 'support.respondedAt' | transloco }}</dt><dd>{{ formatTimestamp(ticket.respondedAtUtc) }}</dd></div><div *ngIf="ticket.closedAtUtc"><dt>{{ 'support.closedAt' | transloco }}</dt><dd>{{ formatTimestamp(ticket.closedAtUtc) }}</dd></div></dl>
+        <article class="message-card message-card--user"><strong>{{ 'support.userIssue' | transloco }}</strong><p>{{ ticket.description }}</p></article>
+        <article class="message-card" *ngFor="let message of ticket.messages" [class.message-card--admin]="message.senderRole === 'admin'">
+          <header><strong>{{ message.senderRole === 'admin' ? ('support.supportTeam' | transloco) : message.senderDisplayName }}</strong><time>{{ formatTimestamp(message.createdAtUtc) }}</time></header><p>{{ message.body }}</p>
+        </article>
+        <div class="reply-box" *ngIf="ticket.status !== 'closed'; else closedMessage">
+          <label for="supportReply">{{ 'support.replyLabel' | transloco }}</label>
+          <textarea id="supportReply" [(ngModel)]="replyText" rows="4" maxlength="5000" [placeholder]="'support.replyPlaceholder' | transloco"></textarea>
+          <div class="reply-actions"><button type="button" class="close-button" [disabled]="saving" (click)="closeTicket()">{{ 'support.closeTicket' | transloco }}</button><button type="button" class="reply-button" [disabled]="saving || !replyText.trim()" (click)="sendReply()">{{ (saving ? 'support.saving' : 'support.sendReply') | transloco }}</button></div>
+        </div>
+        <ng-template #closedMessage><p class="closed-note">{{ 'support.closedNote' | transloco }}</p></ng-template>
+      </ng-container>
+    </section>
+  </section>
+</main>

@@ -13,27 +13,27 @@
 .company-kicker {
   margin: 0 0 6px;
   color: var(--theme-accent);
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 h1 {
   margin: 0 0 16px;
-  font-size: 32px;
-  line-height: 1.15;
+  font-size: var(--type-size-3xl);
+  line-height: var(--type-line-heading);
 }
 
 h2 {
   margin: 22px 0 8px;
-  font-size: 18px;
+  font-size: var(--type-size-lg);
 }
 
 p {
   margin: 0 0 12px;
   color: var(--theme-text);
-  line-height: 1.6;
+  line-height: var(--type-line-body);
 }
 
 .company-identity {
@@ -58,8 +58,8 @@ dl div {
 
 dt {
   color: var(--theme-text-muted);
-  font-size: 13px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 dd {
@@ -68,7 +68,7 @@ dd {
 
 @media (max-width: 640px) {
   h1 {
-    font-size: 26px;
+    font-size: var(--type-size-2xl);
   }
 
   dl div {

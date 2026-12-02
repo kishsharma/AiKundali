@@ -26,6 +26,7 @@ import { isPaidUser } from '../../core/auth/plan.util';
 import { SubscriptionModalService } from '../../core/services/subscription-modal.service';
 import { DhruvaNarrationService } from '../../core/services/dhruva-narration.service';
 import { UserActivityTrackingService } from '../../core/services/user-activity-tracking.service';
+import { ConfirmDialogService } from '../../shared/components/confirm-dialog/confirm-dialog.service';
 
 interface PersonSummary {
   role: 'Boy' | 'Girl';
@@ -79,9 +80,13 @@ export class CompatibilityComponent {
   private readonly subscriptionModal = inject(SubscriptionModalService);
   private readonly dhruvaNarration = inject(DhruvaNarrationService);
   private readonly userActivityTracking = inject(UserActivityTrackingService);
+  private readonly confirmDialog = inject(ConfirmDialogService);
   private readonly brandingSettingsService = inject(AstrologerBrandingSettingsService);
   private readonly pdfStyleSnapshots = new Map<HTMLElement, string | null>();
+  private readonly houseSummaryAiCache = new Map<string, string>();
+  private houseSummaryAiLoadingKey: string | null = null;
   private brandingSettings: AstrologerBrandingSetting | null = null;
+  ageConfirmationPending = false;
 
   get reportBrandLogoSrc(): string {
     return this.themeService.mode() === 'dark'
@@ -156,6 +161,21 @@ export class CompatibilityComponent {
   openHouseEvidenceNumber: number | null = null;
   isHouseSummaryAiLoading = false;
   houseSummaryAiText = '';
+
+  get houseSummaryAiNatureParagraphs(): string[] {
+    return this.houseSummaryAiParagraphs.slice(0, 2);
+  }
+
+  get houseSummaryAiCompatibilityParagraphs(): string[] {
+    return this.houseSummaryAiParagraphs.slice(2);
+  }
+
+  private get houseSummaryAiParagraphs(): string[] {
+    return this.houseSummaryAiText
+      .split(/\n\s*\n/)
+      .map(paragraph => paragraph.trim())
+      .filter(Boolean);
+  }
   houseSummaryAiError = '';
   //result: any | null = null;
   readonly form = this.fb.group({
@@ -418,7 +438,18 @@ export class CompatibilityComponent {
       return;
     }
 
+    const narrationCacheKey = this.getHouseSummaryAiCacheKey();
+    const cachedNarration = this.houseSummaryAiCache.get(narrationCacheKey);
+    if (cachedNarration) {
+      this.houseSummaryAiText = cachedNarration;
+      this.houseSummaryAiError = '';
+      this.cdr.markForCheck();
+      return;
+    }
+    if (this.houseSummaryAiText) return;
+
     this.isHouseSummaryAiLoading = true;
+    this.houseSummaryAiLoadingKey = narrationCacheKey;
     this.houseSummaryAiError = '';
     const trimEvidence = (value: string | null | undefined, limit = 160): string =>
       (value ?? '').trim().slice(0, limit);
@@ -456,15 +487,18 @@ export class CompatibilityComponent {
     }));
     const ashtakoota = this.result.ashtakoota;
     const doshaAnalysis = this.result.doshaAnalysis;
+    const personAName = this.result.personAName?.trim() || this.boy.name || 'Boy';
+    const personBName = this.result.personBName?.trim() || this.girl.name || 'Girl';
     this.dhruvaNarration.narrate({
       mode: 'compatibility',
       tone: 'friendly',
       locale: this.transloco.getActiveLang(),
-      question: 'Write a warm, balanced compatibility consultation using the supplied Ashtakoota (Guna) scores, dosha findings, and relationship-house evidence. Explain the total Guna score in context, point out the strongest and lowest-scoring kootas when useful, and explain only detected doshas using their supplied evidence. If the Nadi exception is marked applied, do not describe Nadi dosha as active. Refer to actual house themes, named partners, and concern levels. End with two practical suggestions for respectful conversation or shared planning. Use five concise sentences. Treat scores as context, never as a verdict; do not predict marriage, fertility, or child outcomes, and do not claim facts absent from the evidence.',
+      question: `Write a warm, balanced compatibility consultation for ${personAName} and ${personBName}, using the server-resolved individual nature profiles, Ashtakoota (Guna) scores, dosha findings, relationship-house evidence, and overall compatibility percentage. Organize it into three short paragraphs separated by a blank line: first describe ${personAName}'s likely temperament, then ${personBName}'s, then how their styles may interact alongside the compatibility evidence. Always refer to the people by their names; never call them "Person A" or "Person B" in the narration. The chart data uses personA fields for ${personAName} and personB fields for ${personBName}. Ground each person's outward approach in their Lagna and its lord, emotional context in their Moon sign, and individual nuance in their Janma Nakshatra. Use only the supplied profile descriptions and placements; omit unavailable details. Frame these as traditional Jyotisha tendencies, not fixed character or certainty; do not infer traits from gender, names, or place, and do not make psychological diagnoses or moral judgments. Explain the total Guna score in context and mention the strongest or lowest kootas when useful. Explain only detected doshas using supplied evidence; if the Nadi exception is marked applied, do not describe Nadi dosha as active. Refer to actual house themes, named partners, and concern levels, and include two practical suggestions for respectful conversation or shared planning. Make the final sentence a clear, conditional conclusion based on overallCompatibilityScorePercent: above 50, say they may consider moving forward only if both people freely accept each other and both families are comfortable; at 50 or below, advise discussing specific concerns together rather than treating the score as an automatic rejection. In that final sentence, remind them that the percentage is only one perspective and the decision belongs to the two people. Do not append a general disclaimer; the interface presents guidance separately. Use at most eight concise sentences, omit claims when supporting chart evidence is unavailable, and do not predict marriage, fertility, or child outcomes or claim facts absent from the evidence.`,
       chart: {
         personAName: this.result.personAName,
         personBName: this.result.personBName,
         overallCompatibilityScore: this.result.overallCompatibilityScore,
+        overallCompatibilityScorePercent: this.result.overallCompatibilityScore,
         ashtakoota: {
           totalScore: ashtakoota.totalScore,
           maxScore: ashtakoota.maxScore,
@@ -505,16 +539,54 @@ export class CompatibilityComponent {
           })),
         },
         relationshipHouseAnalysis,
+        individualTemperamentEvidence: {
+          personA: this.buildTemperamentEvidence(this.result.personAName, this.result.personAchart, this.result.personANature),
+          personB: this.buildTemperamentEvidence(this.result.personBName, this.result.personBchart, this.result.personBNature),
+        },
       },
     }).subscribe({
       next: response => {
-        this.houseSummaryAiText = response.narration || '';
+        if (narrationCacheKey !== this.getHouseSummaryAiCacheKey()) {
+          if (this.houseSummaryAiLoadingKey === narrationCacheKey) {
+            this.isHouseSummaryAiLoading = false;
+            this.houseSummaryAiLoadingKey = null;
+            this.cdr.markForCheck();
+          }
+          return;
+        }
+        this.houseSummaryAiText = (response.narration || '')
+          .replace(/(?:\r?\n\s*)?For educational and spiritual guidance only\.\s*Not medical, legal, or financial advice\.\s*Outcomes are not guaranteed\.?/gi, '')
+          .trim()
+          .replace(/\bPerson\s+A\b/gi, personAName)
+          .replace(/\bPerson\s+B\b/gi, personBName);
         this.isHouseSummaryAiLoading = false;
-        if (!this.houseSummaryAiText) this.houseSummaryAiError = this.t('compatibility.houseSummaryAiUnavailable');
+        this.houseSummaryAiLoadingKey = null;
+        if (this.houseSummaryAiText) {
+          this.houseSummaryAiCache.set(narrationCacheKey, this.houseSummaryAiText);
+          if (this.savedCompatibilityId) {
+            this.persistHouseSummaryAiForSavedReport(this.savedCompatibilityId, narrationCacheKey, this.houseSummaryAiText);
+          }
+          while (this.houseSummaryAiCache.size > 10) {
+            const oldestKey = this.houseSummaryAiCache.keys().next().value;
+            if (oldestKey === undefined) break;
+            this.houseSummaryAiCache.delete(oldestKey);
+          }
+        } else {
+          this.houseSummaryAiError = this.t('compatibility.houseSummaryAiUnavailable');
+        }
         this.cdr.markForCheck();
       },
       error: error => {
+        if (narrationCacheKey !== this.getHouseSummaryAiCacheKey()) {
+          if (this.houseSummaryAiLoadingKey === narrationCacheKey) {
+            this.isHouseSummaryAiLoading = false;
+            this.houseSummaryAiLoadingKey = null;
+            this.cdr.markForCheck();
+          }
+          return;
+        }
         this.isHouseSummaryAiLoading = false;
+        this.houseSummaryAiLoadingKey = null;
         const serverMessage = typeof error?.error?.message === 'string' ? error.error.message : '';
         if (error?.status === 403) {
           this.houseSummaryAiError = serverMessage || this.t('compatibility.houseSummaryAiAccess');
@@ -602,11 +674,35 @@ export class CompatibilityComponent {
     ];
   }
 
-  analyzeCompatibility(): void {
+  async analyzeCompatibility(): Promise<void> {
+    if (this.loading || this.ageConfirmationPending) {
+      return;
+    }
+
     if (this.form.invalid) {
       this.form.markAllAsTouched();
       this.cdr.detectChanges();
       return;
+    }
+
+    const peopleBelowMinimum = this.peopleBelowMinimum;
+    if (peopleBelowMinimum.length > 0) {
+      const people = peopleBelowMinimum
+        .map(person => this.t('compatibility.ageConfirmationPerson', person))
+        .join('; ');
+      this.ageConfirmationPending = true;
+      this.cdr.detectChanges();
+      const confirmed = await this.confirmDialog.confirm({
+        title: this.t('compatibility.ageConfirmationTitle'),
+        message: this.t('compatibility.ageConfirmationMessage', { people }),
+        confirmLabel: this.t('compatibility.ageConfirmationProceed'),
+        cancelLabel: this.t('compatibility.ageConfirmationReview'),
+      });
+      this.ageConfirmationPending = false;
+      if (!confirmed) {
+        this.cdr.detectChanges();
+        return;
+      }
     }
 
     this.loading = true;
@@ -663,6 +759,10 @@ export class CompatibilityComponent {
     }).subscribe({
       next: (saved) => {
         this.savedCompatibilityId = saved?.id ?? this.savedCompatibilityId;
+        if (this.savedCompatibilityId && this.houseSummaryAiText) {
+          const narrationCacheKey = this.getHouseSummaryAiCacheKey();
+          this.persistHouseSummaryAiForSavedReport(this.savedCompatibilityId, narrationCacheKey, this.houseSummaryAiText);
+        }
         if (this.savedCompatibilityId) {
           this.userActivityTracking.markReportSaved('CompatibilityMatch');
         }
@@ -1167,8 +1267,8 @@ export class CompatibilityComponent {
       body.compatibility-pdf-mode .report-shell small,
       body.compatibility-pdf-mode .report-shell summary,
       body.compatibility-pdf-mode .report-shell span {
-        font-family: 'Nirmala UI', 'Noto Sans Devanagari', 'Noto Sans Kannada', 'Mangal', 'Tunga', 'Segoe UI', Arial, sans-serif !important;
-        letter-spacing: normal !important;
+        font-family: var(--font-app) !important;
+        letter-spacing: 0 !important;
       }
 
       body.compatibility-pdf-mode .report-shell p,
@@ -1182,7 +1282,7 @@ export class CompatibilityComponent {
       body.compatibility-pdf-mode .report-shell h2,
       body.compatibility-pdf-mode .report-shell h3,
       body.compatibility-pdf-mode .report-shell h4 {
-        line-height: 1.4 !important;
+        line-height: var(--type-line-body) !important;
       }
 
       body.compatibility-pdf-mode .report-shell button,
@@ -1210,7 +1310,7 @@ export class CompatibilityComponent {
       body.compatibility-pdf-mode .pdf-house-rationale-item p,
       body.compatibility-pdf-mode .pdf-house-rationale-caution {
         color: #3d342f !important;
-        font-size: 10.5px !important;
+        font-size: var(--type-size-sm) !important;
         line-height: 1.65 !important;
         white-space: normal !important;
         overflow-wrap: anywhere !important;
@@ -1228,8 +1328,8 @@ export class CompatibilityComponent {
       body.compatibility-pdf-mode .pdf-house-rationale-item h3 {
         margin: 0 0 3px !important;
         color: #49372c !important;
-        font-size: 11px !important;
-        line-height: 1.45 !important;
+        font-size: var(--type-size-sm) !important;
+        line-height: var(--type-line-body) !important;
       }
 
       body.compatibility-pdf-mode .pdf-detailed-remedies .detailed-dosha-remedy,
@@ -1249,14 +1349,14 @@ export class CompatibilityComponent {
 
       body.compatibility-pdf-mode .house-rationale-list li {
         margin: 0 0 8px !important;
-        font-size: 10.5px !important;
+        font-size: var(--type-size-sm) !important;
       }
 
       body.compatibility-pdf-mode .house-analysis-intro,
       body.compatibility-pdf-mode .house-tradition-note > p,
       body.compatibility-pdf-mode .house-tradition-note small {
         margin: 0 0 10px !important;
-        font-size: 10.5px !important;
+        font-size: var(--type-size-sm) !important;
       }
 
       body.compatibility-pdf-mode .relationship-house-grid,
@@ -1489,7 +1589,7 @@ export class CompatibilityComponent {
       });
 
       svg.querySelectorAll<SVGTextElement>('text').forEach((label) => {
-        label.style.setProperty('font-family', "'Nirmala UI', 'Noto Sans Devanagari', 'Noto Sans Kannada', 'Mangal', 'Tunga', 'Segoe UI', Arial, sans-serif", 'important');
+        label.style.setProperty('font-family', 'var(--font-app)', 'important');
         if (label.classList.contains('house-label')) {
           label.style.setProperty('fill', '#176b43', 'important');
           label.style.setProperty('stroke', '#ffffff', 'important');
@@ -1673,9 +1773,18 @@ export class CompatibilityComponent {
 
   private applyCompatibilityResult(result: CompatibilityResponse | null): void {
     this.result = result;
-    this.houseSummaryAiText = '';
+    const narrationCacheKey = result?.relationshipHouseAnalysis?.length ? this.getHouseSummaryAiCacheKey() : '';
+    const savedNarration = narrationCacheKey && this.savedCompatibilityId
+      ? this.readHouseSummaryAiForSavedReport(this.savedCompatibilityId, narrationCacheKey)
+      : null;
+    const memoryNarration = narrationCacheKey ? this.houseSummaryAiCache.get(narrationCacheKey) : undefined;
+    this.houseSummaryAiText = savedNarration ?? memoryNarration ?? '';
+    if (!savedNarration && this.savedCompatibilityId && narrationCacheKey && memoryNarration) {
+      this.persistHouseSummaryAiForSavedReport(this.savedCompatibilityId, narrationCacheKey, memoryNarration);
+    }
     this.houseSummaryAiError = '';
     this.isHouseSummaryAiLoading = false;
+    this.houseSummaryAiLoadingKey = null;
     this.selectedCompatibilityAspect = null;
     this.isCompatibilityScoreModalOpen = false;
     this.selectedDosha = null;
@@ -1692,6 +1801,84 @@ export class CompatibilityComponent {
     this.personBchart = result?.personBchart || null;
   }
 
+  private getHouseSummaryAiCacheKey(): string {
+    const value = this.form.getRawValue();
+    return JSON.stringify({
+      locale: this.transloco.getActiveLang(),
+      people: [
+        [value.boyName, value.boyBirthDate, value.boyBirthTime, value.boyBirthPlace, value.boyLatitude, value.boyLongitude],
+        [value.girlName, value.girlBirthDate, value.girlBirthTime, value.girlBirthPlace, value.girlLatitude, value.girlLongitude],
+      ],
+      score: this.result?.overallCompatibilityScore,
+      ashtakoota: this.result?.ashtakoota,
+      doshas: this.result?.doshaAnalysis,
+      relationshipHouseAnalysis: this.result?.relationshipHouseAnalysis,
+      personANature: this.result?.personANature,
+      personBNature: this.result?.personBNature,
+      compatibilityNaturePromptVersion: 'compatibility-nature-v2',
+      individualTemperamentEvidence: [
+        this.buildTemperamentEvidence(this.result?.personAName, this.result?.personAchart, this.result?.personANature),
+        this.buildTemperamentEvidence(this.result?.personBName, this.result?.personBchart, this.result?.personBNature),
+      ],
+    });
+  }
+
+  private getHouseSummaryAiStorageKey(compatibilityId: string): string {
+    const userId = this.authService.getCurrentUser()?.userId || 'anonymous';
+    return `horalife:compatibility-ai:v1:${encodeURIComponent(userId)}:${encodeURIComponent(compatibilityId)}`;
+  }
+
+  private getHouseSummaryAiFingerprint(cacheKey: string): string {
+    let hash = 14695981039346656037n;
+    for (let index = 0; index < cacheKey.length; index++) {
+      hash ^= BigInt(cacheKey.charCodeAt(index));
+      hash = BigInt.asUintN(64, hash * 1099511628211n);
+    }
+    return hash.toString(16).padStart(16, '0');
+  }
+
+  private readHouseSummaryAiForSavedReport(compatibilityId: string, cacheKey: string): string | null {
+    try {
+      const storageKey = this.getHouseSummaryAiStorageKey(compatibilityId);
+      const stored = localStorage.getItem(storageKey);
+      if (!stored) return null;
+
+      const entry = JSON.parse(stored) as { fingerprint?: string; narration?: string };
+      if (entry.fingerprint !== this.getHouseSummaryAiFingerprint(cacheKey) || !entry.narration?.trim()) {
+        localStorage.removeItem(storageKey);
+        return null;
+      }
+
+      this.houseSummaryAiCache.set(cacheKey, entry.narration);
+      return entry.narration;
+    } catch {
+      return null;
+    }
+  }
+
+  private persistHouseSummaryAiForSavedReport(compatibilityId: string, cacheKey: string, narration: string): void {
+    try {
+      localStorage.setItem(this.getHouseSummaryAiStorageKey(compatibilityId), JSON.stringify({
+        fingerprint: this.getHouseSummaryAiFingerprint(cacheKey),
+        narration,
+        savedAt: new Date().toISOString(),
+      }));
+    } catch {
+      // Browser storage can be disabled or full; the in-memory cache remains available.
+    }
+  }
+
+  private buildTemperamentEvidence(name: string | null | undefined, chart: BirthChart | null | undefined, profile?: CompatibilityResponse['personANature']) {
+    return {
+      name: name || null,
+      ascendant: chart ? this.getAscendant(chart) : null,
+      moonSign: chart ? this.getMoonSign(chart) : null,
+      birthStar: chart?.panchang?.nakshatra || null,
+      birthStarPada: chart?.panchang?.pada || null,
+      lagnaLord: profile?.lagnaLord || null,
+    };
+  }
+
   private toDateInput(value: string | null | undefined): string {
     return String(value ?? '').slice(0, 10);
   }
@@ -1706,6 +1893,7 @@ export class CompatibilityComponent {
 
   private buildCompatibilityRequest(): CompatibilityRequest {
     return {
+      language: this.transloco.getActiveLang(),
       personA: this.toPersonRequest('boy'),
       personB: this.toPersonRequest('girl'),
     };
@@ -1849,6 +2037,31 @@ export class CompatibilityComponent {
     let age = today.getFullYear() - year;
     if (today.getMonth() < month - 1 || (today.getMonth() === month - 1 && today.getDate() < day)) age--;
     return age;
+  }
+
+  get boyAge(): number | null {
+    return this.getAge(this.form.value.boyBirthDate);
+  }
+
+  get girlAge(): number | null {
+    return this.getAge(this.form.value.girlBirthDate);
+  }
+
+  get peopleBelowMinimum(): Array<{ name: string; age: number; minimumAge: number }> {
+    const people: Array<{ name: string; age: number; minimumAge: number }> = [];
+    const boyAge = this.boyAge;
+    const girlAge = this.girlAge;
+    const boyName = String(this.form.value.boyName ?? '').trim();
+    const girlName = String(this.form.value.girlName ?? '').trim();
+
+    if (boyAge !== null && boyAge < 21) {
+      people.push({ name: boyName || this.t('compatibility.boy'), age: boyAge, minimumAge: 21 });
+    }
+    if (girlAge !== null && girlAge < 18) {
+      people.push({ name: girlName || this.t('compatibility.girl'), age: girlAge, minimumAge: 18 });
+    }
+
+    return people;
   }
 
   private formatSign(value: number | string | null | undefined): string {

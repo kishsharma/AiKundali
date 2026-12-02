@@ -1,0 +1,73 @@
+<app-page-header class="location-provider-heading" [title]="'locationProvider.title' | transloco"></app-page-header>
+
+<main class="location-provider-page">
+  <section class="provider-card" *ngIf="!loading; else loadingTemplate">
+    <header class="provider-card__header">
+      <p class="eyebrow">{{ 'locationProvider.eyebrow' | transloco }}</p>
+      <h2>{{ 'locationProvider.heading' | transloco }}</h2>
+      <p>{{ 'locationProvider.description' | transloco }}</p>
+    </header>
+
+    <p class="error-message" role="alert" *ngIf="errorMessage">{{ errorMessage }}</p>
+
+    <form (ngSubmit)="save()">
+      <fieldset class="provider-options" [disabled]="saving">
+        <legend>{{ 'locationProvider.primaryProvider' | transloco }}</legend>
+
+        <label class="provider-option" [class.selected]="selectedProviderId === 'HoraLife'">
+          <input type="radio" name="provider" value="HoraLife" [(ngModel)]="selectedProviderId" />
+          <span class="provider-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M19 10.2c0 5-7 11-7 11s-7-6-7-11a7 7 0 1 1 14 0Z" />
+              <circle cx="12" cy="10" r="2.2" />
+            </svg>
+          </span>
+          <span class="provider-option__body">
+            <strong>{{ 'locationProvider.horaLifeName' | transloco }}</strong>
+            <span>{{ 'locationProvider.horaLifeDescription' | transloco }}</span>
+          </span>
+          <span class="provider-badge">{{ 'locationProvider.offlineBadge' | transloco }}</span>
+        </label>
+
+        <label class="provider-option" [class.selected]="selectedProviderId === 'Nominatim'">
+          <input type="radio" name="provider" value="Nominatim" [(ngModel)]="selectedProviderId" />
+          <span class="provider-icon provider-icon--external" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M3.5 12h17M12 3c2.1 2.4 3.2 5.4 3.2 9s-1.1 6.6-3.2 9c-2.1-2.4-3.2-5.4-3.2-9S9.9 5.4 12 3Z" />
+            </svg>
+          </span>
+          <span class="provider-option__body">
+            <strong>{{ 'locationProvider.nominatimName' | transloco }}</strong>
+            <span>{{ 'locationProvider.nominatimDescription' | transloco }}</span>
+          </span>
+          <span class="provider-badge provider-badge--external">{{ 'locationProvider.thirdPartyBadge' | transloco }}</span>
+        </label>
+      </fieldset>
+
+      <aside class="fallback-note">
+        <strong>{{ 'locationProvider.fallbackTitle' | transloco }}:</strong>
+        {{ 'locationProvider.fallbackDescription' | transloco }}
+      </aside>
+
+      <p class="attribution-note">
+        {{ 'locationProvider.attributionPrefix' | transloco }}
+        <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a>.
+      </p>
+
+      <p class="updated-at" *ngIf="settings?.updatedAtUtc">
+        {{ 'locationProvider.updatedAt' | transloco }} {{ settings?.updatedAtUtc | date:'medium' }}
+      </p>
+
+      <footer class="provider-card__footer">
+        <button type="submit" [disabled]="saving || !hasChanges">
+          {{ (saving ? 'locationProvider.saving' : 'locationProvider.save') | transloco }}
+        </button>
+      </footer>
+    </form>
+  </section>
+
+  <ng-template #loadingTemplate>
+    <section class="provider-card loading-state" role="status">{{ 'locationProvider.loading' | transloco }}</section>
+  </ng-template>
+</main>

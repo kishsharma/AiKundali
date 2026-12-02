@@ -1,6 +1,8 @@
 using System.Globalization;
 using System.Text.Json;
 using System.Text.Json.Nodes;
+using KundaliEngine.API.Services.Compatibility;
+using KundaliEngine.Domain.Models;
 
 namespace KundaliEngine.API.Services.Dhruva;
 
@@ -19,14 +21,19 @@ public static class DhruvaChartFactBuilder
         new("health", ["health", "vitality"], [1], ["Sun", "Moon"]),
     ];
 
-    public static string Build(JsonElement chart, string mode, string? question, DateOnly? referenceDate = null)
+    public static string Build(
+        JsonElement chart,
+        string mode,
+        string? question,
+        DateOnly? referenceDate = null,
+        CompatibilityNatureProfileBuilder? natureProfileBuilder = null,
+        string? locale = null)
     {
         var facts = new JsonObject();
         var normalizedMode = (mode ?? "qa").Trim().ToLowerInvariant();
         var asOfDate = referenceDate ?? DateOnly.FromDateTime(DateTime.UtcNow);
-        // Compatibility consultations only need the couple, Guna, dosha and
-        // relationship-house evidence. Birth metadata and natal summary fields
-        // are unrelated here and can make the provider request unnecessarily large.
+        // Compatibility consultations use chart-derived nature evidence,
+        // Guna, dosha and relationship-house evidence. Birth metadata is omitted.
         if (normalizedMode != "compatibility")
         {
             var native = ReadNative(chart);
@@ -71,6 +78,7 @@ public static class DhruvaChartFactBuilder
             && (Find(chart, "relationshipHouseAnalysis") is not null
                 || Find(chart, "ashtakoota") is not null
                 || Find(chart, "doshaAnalysis") is not null
+                || Find(chart, "individualTemperamentEvidence") is not null
                 || !string.IsNullOrWhiteSpace(ReadText(chart, "relationshipEvidenceSummary"))))
         {
             var partners = new JsonObject();
@@ -85,6 +93,10 @@ public static class DhruvaChartFactBuilder
             SetNode(facts, "ashtakoota", ReadAshtakoota(chart));
             SetNode(facts, "doshaAnalysis", ReadCompatibilityDoshaAnalysis(chart));
             Set(facts, "relationshipHouseAnalysis", ReadRelationshipHouseAnalysis(chart));
+            if (natureProfileBuilder is not null)
+            {
+                SetNode(facts, "individualTemperamentEvidence", ReadIndividualTemperamentEvidence(chart, natureProfileBuilder, locale));
+            }
             if (Find(chart, "relationshipHouseAnalysis") is null)
             {
                 // Keep older clients working when they only provide a text
@@ -119,6 +131,67 @@ public static class DhruvaChartFactBuilder
             AttachDashaInfluence(chart, facts, question);
         }
         return facts.ToJsonString(new JsonSerializerOptions { WriteIndented = false });
+    }
+
+    private static JsonObject? ReadIndividualTemperamentEvidence(
+        JsonElement chart,
+        CompatibilityNatureProfileBuilder natureProfileBuilder,
+        string? locale)
+    {
+        var source = Find(chart, "individualTemperamentEvidence");
+        if (source is null)
+        {
+            return null;
+        }
+
+        var evidence = new JsonObject();
+        AddPerson("personA", "personAName");
+        AddPerson("personB", "personBName");
+        return evidence.Count == 0 ? null : evidence;
+
+        void AddPerson(string evidenceKey, string nameKey)
+        {
+            var anchors = Find(source, evidenceKey);
+            if (anchors is null)
+            {
+                return;
+            }
+
+            var profile = natureProfileBuilder.Build(
+                ReadText(anchors, "name") ?? ReadText(chart, nameKey),
+                ReadText(anchors, "ascendant", "lagnaSign"),
+                ReadText(anchors, "moonSign"),
+                ReadText(anchors, "birthStar", "janmaNakshatra"),
+                ReadInt(anchors, "birthStarPada", "pada") ?? 0,
+                locale);
+            var lagnaLord = Find(anchors, "lagnaLord");
+            if (lagnaLord is not null)
+            {
+                profile.LagnaLord = new CompatibilityLagnaLordEvidence
+                {
+                    Planet = ReadText(lagnaLord, "planet") ?? string.Empty,
+                    Sign = ReadText(lagnaLord, "sign") ?? string.Empty,
+                    House = ReadInt(lagnaLord, "house") ?? 0,
+                    Strength = ReadLimitedText(lagnaLord, 100, "strength") ?? string.Empty
+                };
+            }
+
+            if (string.IsNullOrWhiteSpace(profile.LagnaSign)
+                && string.IsNullOrWhiteSpace(profile.MoonSign)
+                && string.IsNullOrWhiteSpace(profile.JanmaNakshatra))
+            {
+                return;
+            }
+
+            var node = JsonSerializer.SerializeToNode(profile, new JsonSerializerOptions
+            {
+                PropertyNamingPolicy = JsonNamingPolicy.CamelCase
+            });
+            if (node is not null)
+            {
+                evidence[evidenceKey] = node;
+            }
+        }
     }
 
     public static bool IsMinorMarriageTimingQuestion(JsonElement chart, string? question, DateOnly referenceDate)

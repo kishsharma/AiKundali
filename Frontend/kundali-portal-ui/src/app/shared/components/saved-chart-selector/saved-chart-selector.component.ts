@@ -37,7 +37,7 @@ import { SavedKundaliDetail, SavedKundaliListItem } from '../../services/saved-c
           [disabled]="loadingDetailId === item.id"
           (mousedown)="$event.preventDefault(); selectChart(item)">
           <strong>{{ item.displayName || item.fullName }}</strong>
-          <span>{{ formatDate(item.dateOfBirth) }} · {{ item.birthPlace || 'Birth place not available' }}</span>
+          <span>{{ formatDate(item.dateOfBirth) }} ï¿½ {{ item.birthPlace || 'Birth place not available' }}</span>
           <small *ngIf="loadingDetailId === item.id">Opening...</small>
         </button>
       </div>
@@ -58,10 +58,10 @@ import { SavedKundaliDetail, SavedKundaliListItem } from '../../services/saved-c
 
     .selector-label {
       color: var(--theme-text-muted, #6b7280);
-      font-size: 10px;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-medium);
+      letter-spacing: 0;
+      text-transform: none;
     }
 
     .selector-label.visually-hidden {
@@ -95,7 +95,7 @@ import { SavedKundaliDetail, SavedKundaliListItem } from '../../services/saved-c
       padding: 0 10px;
       color: var(--theme-text, #111827);
       background: transparent;
-      font: 700 12px/1.2 Inter, system-ui, sans-serif;
+      font: var(--type-weight-normal) var(--type-size-base)/var(--type-line-body) var(--font-app);
       outline: none;
     }
 
@@ -156,8 +156,8 @@ import { SavedKundaliDetail, SavedKundaliListItem } from '../../services/saved-c
 
     .selector-option strong {
       overflow: hidden;
-      font-size: 12px;
-      line-height: 1.2;
+      font-size: var(--type-size-sm);
+      line-height: var(--type-line-body);
       text-overflow: ellipsis;
       white-space: nowrap;
     }
@@ -166,13 +166,13 @@ import { SavedKundaliDetail, SavedKundaliListItem } from '../../services/saved-c
     .selector-option small,
     .selector-status {
       color: var(--theme-text-muted, #6b7280);
-      font-size: 10.5px;
-      line-height: 1.25;
+      font-size: var(--type-size-sm);
+      line-height: var(--type-line-body);
     }
 
     .selector-status {
       padding: 8px;
-      font-weight: 700;
+      font-weight: var(--type-weight-semibold);
     }
   `]
 })
@@ -185,6 +185,7 @@ export class SavedChartSelectorComponent implements OnInit, OnDestroy {
   @Input() hideLabel = false;
   @Input() placeholder = 'Search saved Kundali';
   @Input() selectedId: string | null = null;
+  @Input() gender: 'Male' | 'Female' | null = null;
   @Output() chartSelected = new EventEmitter<SavedKundaliDetail>();
 
   readonly inputId = `saved-chart-${Math.random().toString(36).slice(2)}`;
@@ -205,16 +206,20 @@ export class SavedChartSelectorComponent implements OnInit, OnDestroy {
 
   get filteredItems(): SavedKundaliListItem[] {
     const term = this.query.trim().toLowerCase();
-    if (!term) {
-      return this.items;
-    }
+    const expectedGender = this.normalizeGender(this.gender);
+    return this.items.filter((item) => {
+      const itemGender = this.normalizeGender(item.gender);
+      if (expectedGender && itemGender && itemGender !== expectedGender) {
+        return false;
+      }
 
-    return this.items.filter((item) => [
-      item.displayName,
-      item.fullName,
-      item.birthPlace,
-      item.dateOfBirth,
-    ].some((value) => String(value ?? '').toLowerCase().includes(term)));
+      return !term || [
+        item.displayName,
+        item.fullName,
+        item.birthPlace,
+        item.dateOfBirth,
+      ].some((value) => String(value ?? '').toLowerCase().includes(term));
+    });
   }
 
   @HostListener('document:click', ['$event'])
@@ -262,6 +267,12 @@ export class SavedChartSelectorComponent implements OnInit, OnDestroy {
     return String(value ?? '').slice(0, 10) || 'Date not available';
   }
 
+  private normalizeGender(value: string | null | undefined): 'Male' | 'Female' | null {
+    const normalized = String(value ?? '').trim().toLowerCase();
+    if (['male', 'm', 'man', 'boy'].includes(normalized)) return 'Male';
+    if (['female', 'f', 'woman', 'girl'].includes(normalized)) return 'Female';
+    return null;
+  }
   private loadCharts(): void {
     this.loading = true;
     this.kundaliService.getSavedKundalis().subscribe({

@@ -89,8 +89,11 @@ namespace KundaliEngine.Astrology.Services.Compatibility
             var girlSign = (int)girlMoon.Sign;
             var boyNakMeta = _nakshatraMetadataService.GetNakshatra(boyMoon.Nakshatra.ToString());
             var girlNakMeta = _nakshatraMetadataService.GetNakshatra(girlMoon.Nakshatra.ToString());
-            var boyVarna = MetaValue(boyNakMeta?.Varna, Varna(boySign));
-            var girlVarna = MetaValue(girlNakMeta?.Varna, Varna(girlSign));
+            // Varna Koota is calculated from the Moon sign (Rashi), not the
+            // Nakshatra. Nakshatras can span multiple signs, so their metadata
+            // cannot supply a reliable Varna Koota value.
+            var boyVarna = Varna(boySign);
+            var girlVarna = Varna(girlSign);
             var boyYoni = MetaValue(boyNakMeta?.Yoni, Yoni(boyNak));
             var girlYoni = MetaValue(girlNakMeta?.Yoni, Yoni(girlNak));
             var boyGana = MetaValue(boyNakMeta?.Gana, Gana(boyNak));
@@ -106,7 +109,7 @@ namespace KundaliEngine.Astrology.Services.Compatibility
             var scores = new List<KutaScore>
             {
                 Score("Varna", VarnaScore(boyVarna, girlVarna), 1, Detail(boyVarna, girlVarna)),
-                Score("Vasya", boySign == girlSign ? 2 : 1, 2, Detail(boyMoon.Sign.ToString(), girlMoon.Sign.ToString())),
+                Score("Vasya", VasyaScore(boyMoon, girlMoon), 2, Detail(VasyaGroup(boyMoon.Sign).ToString(), VasyaGroup(girlMoon.Sign).ToString())),
                 Score("Tara", TaraScore(boyNak, girlNak), 3, Detail(boyMoon.Nakshatra.ToString(), girlMoon.Nakshatra.ToString())),
                 Score("Yoni", _yoniCompatibilityService.GetScore(boyYoni, girlYoni), 4, Detail(boyYoni, girlYoni)),
                 Score("Graha Maitri", GrahaMaitriScore(Lord(boySign), Lord(girlSign)), 5, Detail(Lord(boySign), Lord(girlSign))),
@@ -181,17 +184,75 @@ namespace KundaliEngine.Astrology.Services.Compatibility
             return "Neutral";
         }
 
-        private static double GanaScore(string ga, string gb)
+        // Score direction follows the supplied Panchanga table: bride in rows,
+        // groom in columns.
+        private static double GanaScore(string boyGana, string girlGana) => (boyGana, girlGana) switch
         {
-            if (ga == gb) return 6;
-            if ((ga == "Deva" && gb == "Manushya") || (ga == "Manushya" && gb == "Deva")) return 6;
-            if ((ga == "Deva" && gb == "Rakshasa") || (ga == "Rakshasa" && gb == "Deva")) return 1;
-            return 0;
+            ("Deva", "Deva") => 6,
+            ("Deva", "Manushya") => 6,
+            ("Deva", "Rakshasa") => 1,
+            ("Manushya", "Deva") => 5,
+            ("Manushya", "Manushya") => 6,
+            ("Manushya", "Rakshasa") => 0,
+            ("Rakshasa", "Deva") => 1,
+            ("Rakshasa", "Manushya") => 0,
+            ("Rakshasa", "Rakshasa") => 6,
+            _ => 0
+        };
+
+        private enum VasyaType { Chatushpada, Manava, Jalachara, Vanachara, Keeta }
+
+        // Whole-sign Vashya groups follow the supplied Panchanga reference.
+        private static VasyaType VasyaGroup(ZodiacSign sign) => sign switch
+        {
+            ZodiacSign.Aries or ZodiacSign.Taurus => VasyaType.Chatushpada,
+            ZodiacSign.Gemini or ZodiacSign.Virgo or ZodiacSign.Libra or ZodiacSign.Sagittarius or ZodiacSign.Aquarius => VasyaType.Manava,
+            ZodiacSign.Cancer or ZodiacSign.Capricorn or ZodiacSign.Pisces => VasyaType.Jalachara,
+            ZodiacSign.Leo => VasyaType.Vanachara,
+            _ => VasyaType.Keeta
+        };
+
+        // Bride is the row and groom is the column in the supplied Vashya table.
+        private static double VasyaScore(PlanetPosition boyMoon, PlanetPosition girlMoon)
+        {
+            var boy = VasyaGroup(boyMoon.Sign);
+            var girl = VasyaGroup(girlMoon.Sign);
+            return (girl, boy) switch
+            {
+                (VasyaType.Chatushpada, VasyaType.Chatushpada) => 2,
+                (VasyaType.Chatushpada, VasyaType.Manava) => 0.5,
+                (VasyaType.Chatushpada, VasyaType.Jalachara) => 1,
+                (VasyaType.Chatushpada, VasyaType.Vanachara) => 0,
+                (VasyaType.Chatushpada, VasyaType.Keeta) => 2,
+                (VasyaType.Manava, VasyaType.Chatushpada) => 0.5,
+                (VasyaType.Manava, VasyaType.Manava) => 2,
+                (VasyaType.Manava, VasyaType.Jalachara or VasyaType.Vanachara or VasyaType.Keeta) => 0,
+                (VasyaType.Jalachara, VasyaType.Chatushpada) => 1,
+                (VasyaType.Jalachara, VasyaType.Manava) => 0,
+                (VasyaType.Jalachara, VasyaType.Jalachara or VasyaType.Vanachara or VasyaType.Keeta) => 2,
+                (VasyaType.Vanachara, VasyaType.Chatushpada or VasyaType.Manava or VasyaType.Keeta) => 0,
+                (VasyaType.Vanachara, VasyaType.Jalachara or VasyaType.Vanachara) => 2,
+                (VasyaType.Keeta, VasyaType.Chatushpada) => 2,
+                (VasyaType.Keeta, VasyaType.Manava) => 0,
+                (VasyaType.Keeta, VasyaType.Jalachara) => 2,
+                (VasyaType.Keeta, VasyaType.Vanachara) => 0,
+                (VasyaType.Keeta, VasyaType.Keeta) => 2,
+                _ => 0
+            };
         }
 
         private static string Gana(int n) => new[] { "Deva", "Manushya", "Rakshasa", "Manushya", "Deva", "Manushya", "Deva", "Deva", "Rakshasa", "Rakshasa", "Manushya", "Manushya", "Deva", "Rakshasa", "Deva", "Rakshasa", "Deva", "Rakshasa", "Rakshasa", "Manushya", "Manushya", "Deva", "Rakshasa", "Rakshasa", "Manushya", "Manushya", "Deva" }[n];
         private static double BhakootScore(int a, int b) { var diff = Math.Abs(a - b); var pair = Math.Min(diff, 12 - diff); return pair is 1 or 4 or 5 ? 0 : 7; }
-        private static string Nadi(int n) => (n % 3) switch { 0 => "Adi", 1 => "Madhya", _ => "Antya" };
+        private static readonly string[] NadiByNakshatraIndex =
+        {
+            "Adi", "Madhya", "Antya", "Antya", "Madhya", "Adi", "Adi", "Madhya", "Antya",
+            "Antya", "Madhya", "Adi", "Adi", "Madhya", "Antya", "Antya", "Madhya", "Adi",
+            "Adi", "Madhya", "Antya", "Antya", "Madhya", "Adi", "Adi", "Madhya", "Antya"
+        };
+
+        private static string Nadi(int n) => n >= 0 && n < NadiByNakshatraIndex.Length
+            ? NadiByNakshatraIndex[n]
+            : string.Empty;
 
         private CompatibilityDimension CalculateEmotionalHarmony(CompatibilityProfile personA, CompatibilityProfile personB)
         {

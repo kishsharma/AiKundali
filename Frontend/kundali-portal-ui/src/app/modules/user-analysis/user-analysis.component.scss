@@ -19,8 +19,8 @@
 .empty {
   margin: 0;
   color: var(--theme-text-muted);
-  font-size: 0.9rem;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .status-banner {
@@ -63,8 +63,8 @@
 .provider-usage-observed {
   margin: 0;
   color: var(--theme-text-muted);
-  font-size: 0.84rem;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .tracked-token-total {
@@ -80,12 +80,12 @@
 .tracked-token-total small,
 .provider-token-count small {
   color: var(--theme-text-muted);
-  font-size: 0.78rem;
+  font-size: var(--type-size-xs);
 }
 
 .tracked-token-total strong {
-  font-size: 1.35rem;
-  line-height: 1.1;
+  font-size: var(--type-size-xl);
+  line-height: var(--type-line-body);
 }
 
 .provider-usage-grid {
@@ -109,7 +109,7 @@
 
 .provider-usage-title span {
   color: var(--theme-text-muted);
-  font-size: 0.78rem;
+  font-size: var(--type-size-sm);
   overflow-wrap: anywhere;
 }
 
@@ -119,14 +119,14 @@
 }
 
 .provider-token-count strong {
-  font-size: 1.45rem;
+  font-size: var(--type-size-2xl);
   font-variant-numeric: tabular-nums;
-  line-height: 1.1;
+  line-height: var(--type-line-body);
 }
 
 .provider-token-count strong span {
   color: var(--theme-text-muted);
-  font-size: 1rem;
+  font-size: var(--type-size-base);
 }
 
 .provider-usage-bar {
@@ -145,7 +145,7 @@
 }
 
 .provider-usage-observed {
-  font-size: 0.74rem;
+  font-size: var(--type-size-sm);
 }
 
 .provider-usage-empty {
@@ -174,16 +174,16 @@
 }
 
 .plan-tile span {
-  font-size: 0.78rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .plan-tile strong {
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 2.4rem;
-  line-height: 1;
+  font-family: var(--font-app);
+  font-size: var(--type-size-4xl);
+  line-height: var(--type-line-body);
 }
 
 .plan-tile small {
@@ -234,8 +234,8 @@
   background: transparent;
   color: inherit;
   font: inherit;
-  font-size: 0.78rem;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
   cursor: pointer;
 }
 
@@ -255,15 +255,15 @@ td {
   border-bottom: 1px solid var(--theme-line-soft);
   text-align: left;
   vertical-align: top;
-  font-size: 0.86rem;
+  font-size: var(--type-size-sm);
 }
 
 th {
   color: var(--theme-text-muted);
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 td strong,

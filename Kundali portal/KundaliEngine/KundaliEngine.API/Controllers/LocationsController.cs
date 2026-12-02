@@ -59,7 +59,9 @@ public sealed class LocationsController : ControllerBase
         return Ok(new LocationSearchResponse
         {
             Success = true,
-            Data = results
+            Data = results,
+            Attribution = results.FirstOrDefault(result => !string.IsNullOrWhiteSpace(result.Attribution))?.Attribution,
+            AttributionUrl = results.FirstOrDefault(result => !string.IsNullOrWhiteSpace(result.AttributionUrl))?.AttributionUrl
         });
     }
 
@@ -68,5 +70,7 @@ public sealed class LocationsController : ControllerBase
         public bool Success { get; init; }
         public IReadOnlyList<LocationSearchResult> Data { get; init; } = [];
         public string? Message { get; init; }
+        public string? Attribution { get; init; }
+        public string? AttributionUrl { get; init; }
     }
 }

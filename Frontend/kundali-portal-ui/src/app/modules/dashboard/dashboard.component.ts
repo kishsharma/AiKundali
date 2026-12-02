@@ -101,26 +101,26 @@ interface QuickAction {
       gap: 0.4rem;
       margin-bottom: 0.55rem;
       color: var(--theme-accent);
-      font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      letter-spacing: 0;
+      text-transform: none;
     }
 
     .hero-title {
       margin: 0;
       color: var(--theme-text);
-      font-size: 1.65rem;
-      line-height: 1.15;
-      font-weight: 700;
+      font-size: var(--type-size-2xl);
+      line-height: var(--type-line-heading);
+      font-weight: var(--type-weight-semibold);
       letter-spacing: 0;
     }
 
     .hero-subtitle {
       margin: 0.55rem 0 0;
       color: var(--theme-text-muted);
-      font-size: 0.95rem;
-      line-height: 1.5;
+      font-size: var(--type-size-base);
+      line-height: var(--type-line-body);
     }
 
     .hero-meta {
@@ -129,7 +129,7 @@ interface QuickAction {
       gap: 0.55rem;
       margin: 1rem 0 0;
       color: var(--theme-text-muted);
-      font-size: 0.82rem;
+      font-size: var(--type-size-sm);
     }
 
     .meta-chip {
@@ -181,14 +181,14 @@ interface QuickAction {
       gap: 0.4rem;
       align-items: baseline;
       color: var(--theme-text);
-      font-size: 0.92rem;
-      line-height: 1.3;
+      font-size: var(--type-size-sm);
+      line-height: var(--type-line-body);
     }
 
     .timing-list em,
     .timing-list b {
       font-style: normal;
-      font-weight: 700;
+      font-weight: var(--type-weight-semibold);
     }
 
     .panchang-item {
@@ -213,17 +213,17 @@ interface QuickAction {
     .mini-label {
       display: block;
       margin-bottom: 0.35rem;
-      font-size: 0.7rem;
-      font-weight: 800;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-medium);
+      letter-spacing: 0;
+      text-transform: none;
     }
 
     .panchang-item strong {
       display: block;
       color: var(--theme-text);
-      font-size: 0.95rem;
-      line-height: 1.25;
+      font-size: var(--type-size-base);
+      line-height: var(--type-line-body);
       overflow-wrap: anywhere;
     }
 
@@ -242,17 +242,17 @@ interface QuickAction {
     .section-heading h2 {
       margin: 0;
       color: var(--theme-text);
-      font-size: 0.95rem;
-      font-weight: 800;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
+      font-size: var(--type-size-base);
+      font-weight: var(--type-weight-semibold);
+      letter-spacing: 0;
+      text-transform: none;
     }
 
     .section-link,
     .text-link {
       color: var(--theme-accent);
-      font-size: 0.82rem;
-      font-weight: 800;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
       text-decoration: none;
       white-space: nowrap;
     }
@@ -323,15 +323,15 @@ interface QuickAction {
 
     .action-label {
       color: var(--theme-text);
-      font-size: 0.9rem;
-      font-weight: 800;
-      line-height: 1.15;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-medium);
+      line-height: var(--type-line-body);
     }
 
     .action-caption {
       color: var(--theme-text-muted);
-      font-size: 0.76rem;
-      line-height: 1.25;
+      font-size: var(--type-size-sm);
+      line-height: var(--type-line-body);
     }
 
     .journey-grid {
@@ -360,8 +360,8 @@ interface QuickAction {
     .insight-card h3 {
       margin: 0;
       color: var(--theme-text);
-      font-size: 0.98rem;
-      line-height: 1.25;
+      font-size: var(--type-size-base);
+      line-height: var(--type-line-body);
     }
 
     .card-note,
@@ -369,15 +369,15 @@ interface QuickAction {
     .dasha-date,
     .empty-copy {
       margin: 0;
-      font-size: 0.82rem;
-      line-height: 1.45;
+      font-size: var(--type-size-sm);
+      line-height: var(--type-line-body);
     }
 
     .recent-name {
       margin: 0;
       color: var(--theme-text);
-      font-size: 1.05rem;
-      font-weight: 800;
+      font-size: var(--type-size-base);
+      font-weight: var(--type-weight-semibold);
       overflow-wrap: anywhere;
     }
 
@@ -388,8 +388,8 @@ interface QuickAction {
       border-radius: 999px;
       color: var(--theme-success);
       background: color-mix(in srgb, var(--theme-success) 10%, transparent);
-      font-size: 0.72rem;
-      font-weight: 800;
+      font-size: var(--type-size-xs);
+      font-weight: var(--type-weight-semibold);
     }
 
     .status-pill.pending {
@@ -429,10 +429,10 @@ interface QuickAction {
 
     .usage-banner__copy > span {
       color: var(--theme-text-muted);
-      font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      letter-spacing: 0;
+      text-transform: none;
       white-space: nowrap;
     }
 
@@ -446,8 +446,8 @@ interface QuickAction {
       border-radius: 999px;
       color: #263f87;
       background: rgba(38, 63, 135, 0.08);
-      font-size: 1.15rem;
-      line-height: 1.2;
+      font-size: var(--type-size-lg);
+      line-height: var(--type-line-body);
     }
 
     .usage-plan-name::before {
@@ -465,10 +465,10 @@ interface QuickAction {
       color: #5c3b08;
       background: linear-gradient(180deg, #fff8dc 0%, #f6d56a 46%, #e2b23c 100%);
       box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 6px 14px rgba(184, 134, 42, 0.28);
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: 1.4rem;
-      font-weight: 700;
-      letter-spacing: 0.03em;
+      font-family: var(--font-app);
+      font-size: var(--type-size-2xl);
+      font-weight: var(--type-weight-semibold);
+      letter-spacing: 0;
     }
 
     .usage-plan-name[data-plan='Premium']::before {
@@ -486,10 +486,10 @@ interface QuickAction {
       color: #fff6e8;
       background: linear-gradient(180deg, #c45532 0%, #8e3b23 55%, #5c2616 100%);
       box-shadow: inset 0 1px 0 rgba(255, 220, 180, 0.45), 0 6px 14px rgba(142, 59, 35, 0.28);
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: 1.4rem;
-      font-weight: 700;
-      letter-spacing: 0.03em;
+      font-family: var(--font-app);
+      font-size: var(--type-size-2xl);
+      font-weight: var(--type-weight-semibold);
+      letter-spacing: 0;
     }
 
     .usage-plan-name[data-plan='PremiumPlus']::before {
@@ -511,10 +511,10 @@ interface QuickAction {
       color: #e15f3d;
       background: #fff;
       font: inherit;
-      font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      letter-spacing: 0;
+      text-transform: none;
       cursor: pointer;
     }
 
@@ -528,8 +528,8 @@ interface QuickAction {
       margin: 0;
       min-width: 0;
       color: var(--theme-text-muted);
-      font-size: 0.84rem;
-      line-height: 1.45;
+      font-size: var(--type-size-sm);
+      line-height: var(--type-line-body);
     }
 
     .usage-meters {
@@ -563,13 +563,13 @@ interface QuickAction {
 
     .usage-meter__top span {
       color: var(--theme-text-muted);
-      font-size: 0.78rem;
-      font-weight: 700;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
     }
 
     .usage-meter__top strong {
       color: var(--theme-text);
-      font-size: 0.95rem;
+      font-size: var(--type-size-base);
     }
 
     .usage-bar {
@@ -601,8 +601,8 @@ interface QuickAction {
 
     .usage-meter small {
       color: var(--theme-text-muted);
-      font-size: 0.75rem;
-      line-height: 1.35;
+      font-size: var(--type-size-sm);
+      line-height: var(--type-line-body);
     }
 
     .collection-grid {
@@ -626,17 +626,17 @@ interface QuickAction {
 
     .collection-number {
       color: var(--theme-text);
-      font-size: 1.75rem;
-      font-weight: 800;
-      line-height: 1;
+      font-size: var(--type-size-3xl);
+      font-weight: var(--type-weight-semibold);
+      line-height: var(--type-line-body);
     }
 
     .collection-label,
     .collection-note {
       color: var(--theme-text-muted);
-      font-size: 0.78rem;
-      font-weight: 700;
-      line-height: 1.35;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-medium);
+      line-height: var(--type-line-body);
     }
 
     .today-grid {
@@ -672,10 +672,10 @@ interface QuickAction {
 
     .insight-eyebrow {
       color: var(--tone-color, var(--theme-accent));
-      font-size: 0.7rem;
-      font-weight: 900;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      letter-spacing: 0;
+      text-transform: none;
     }
 
     .insight-card p {
@@ -683,8 +683,8 @@ interface QuickAction {
       z-index: 1;
       margin: 0;
       color: var(--theme-text-muted);
-      font-size: 0.84rem;
-      line-height: 1.45;
+      font-size: var(--type-size-sm);
+      line-height: var(--type-line-body);
     }
 
     .progress-layout {
@@ -716,14 +716,14 @@ interface QuickAction {
     .progress-value {
       position: relative;
       color: var(--theme-text);
-      font-size: 1.2rem;
-      font-weight: 900;
+      font-size: var(--type-size-xl);
+      font-weight: var(--type-weight-semibold);
     }
 
     .progress-copy {
       margin: 0.35rem 0 0;
-      font-size: 0.86rem;
-      line-height: 1.45;
+      font-size: var(--type-size-sm);
+      line-height: var(--type-line-body);
     }
 
     .muhurtha-list {
@@ -744,28 +744,28 @@ interface QuickAction {
       min-width: 3.6rem;
       place-items: center;
       color: var(--theme-accent);
-      font-weight: 900;
-      line-height: 1.1;
+      font-weight: var(--type-weight-semibold);
+      line-height: var(--type-line-body);
     }
 
     .date-badge span {
       color: var(--theme-text-muted);
-      font-size: 0.65rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
+      font-size: var(--type-size-xs);
+      letter-spacing: 0;
+      text-transform: none;
     }
 
     .muhurtha-title {
       margin: 0;
       color: var(--theme-text);
-      font-size: 0.9rem;
-      font-weight: 800;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
     }
 
     .muhurtha-time {
       margin: 0.15rem 0 0;
       color: var(--theme-text-muted);
-      font-size: 0.78rem;
+      font-size: var(--type-size-sm);
     }
 
     .quality-pill {
@@ -773,8 +773,8 @@ interface QuickAction {
       border: 1px solid color-mix(in srgb, var(--theme-success) 38%, transparent);
       border-radius: 999px;
       color: var(--theme-success);
-      font-size: 0.72rem;
-      font-weight: 800;
+      font-size: var(--type-size-xs);
+      font-weight: var(--type-weight-semibold);
       white-space: nowrap;
     }
 
@@ -790,7 +790,7 @@ interface QuickAction {
 
     .loading-line {
       color: var(--theme-text-muted);
-      font-size: 0.82rem;
+      font-size: var(--type-size-sm);
     }
 
     @media (max-width: 1180px) {
@@ -834,7 +834,7 @@ interface QuickAction {
       }
 
       .hero-title {
-        font-size: 1.35rem;
+        font-size: var(--type-size-xl);
       }
 
       .panchang-strip,

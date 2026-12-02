@@ -111,7 +111,7 @@ export interface Breadcrumb {
 
     .page-header.compact .breadcrumb-link,
     .page-header.compact .breadcrumb-text {
-      font-size: 0.75rem;
+      font-size: var(--type-size-sm);
     }
 
     .header-content {
@@ -148,7 +148,7 @@ export interface Breadcrumb {
     .breadcrumb-link {
       color: #0097A7;
       text-decoration: none;
-      font-size: 0.875rem;
+      font-size: var(--type-size-sm);
       transition: color 300ms ease;
 
       &:hover {
@@ -159,11 +159,11 @@ export interface Breadcrumb {
 
     .breadcrumb-text {
       color: #757575;
-      font-size: 0.875rem;
+      font-size: var(--type-size-sm);
 
       &.active {
         color: #212121;
-        font-weight: 500;
+        font-weight: var(--type-weight-medium);
       }
     }
 
@@ -180,16 +180,16 @@ export interface Breadcrumb {
 
     .page-title {
       margin: 0;
-      font-size: 1rem;
-      font-weight: 600;
+      font-size: var(--type-size-h1);
+      font-weight: var(--type-weight-semibold);
       color: #212121;
     }
 
     .page-subtitle {
       margin: 0.5rem 0 0 0;
-      font-size: 0.875rem;
+      font-size: var(--type-size-sm);
       color: #757575;
-      font-weight: 500;
+      font-weight: var(--type-weight-medium);
     }
 
     .header-actions {
@@ -199,15 +199,15 @@ export interface Breadcrumb {
     }
 
     .header-description {
-      font-size: 0.875rem;
+      font-size: var(--type-size-sm);
       color: #424242;
-      line-height: 1.5;
+      line-height: var(--type-line-body);
       max-width: 600px;
     }
     .header-statement {
-      font-size: 0.875rem;
+      font-size: var(--type-size-sm);
       color: #424242;
-      line-height: 1.5;
+      line-height: var(--type-line-body);
 
     }
 .legacy-statement {
@@ -247,17 +247,17 @@ export interface Breadcrumb {
 
   padding: 0 1rem;
 
-  font-size: 18px;
+  font-size: var(--type-size-lg);
 
   line-height: 1.9;
 
-  font-weight: 400;
+  font-weight: var(--type-weight-normal);
 
   color: #5b4630;
 
-  letter-spacing: 0.4px;
+  letter-spacing: 0;
 
-  font-family: "Georgia", "Times New Roman", serif;
+  font-family: var(--font-app);
 
   font-style: italic;
 }
@@ -268,7 +268,7 @@ export interface Breadcrumb {
 
   color: #b57d18;
 
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
 
   font-style: normal;
 }
@@ -279,7 +279,7 @@ export interface Breadcrumb {
 
   .legacy-statement p {
 
-    font-size: 15px;
+    font-size: var(--type-size-sm);
 
     line-height: 1.8;
   }
@@ -334,10 +334,6 @@ export interface Breadcrumb {
       .header-main {
         flex-direction: column;
         align-items: stretch;
-      }
-
-      .page-title {
-        font-size: 1.5rem;
       }
     }
   `],

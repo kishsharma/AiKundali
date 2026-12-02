@@ -20,7 +20,7 @@
     radial-gradient(circle at 10% 4%, rgba(201, 162, 75, 0.08), transparent 24%),
     radial-gradient(circle at 92% 18%, rgba(184, 65, 47, 0.08), transparent 24%),
     var(--ink);
-  font-family: "Work Sans", "Segoe UI", sans-serif;
+  font-family: var(--font-app);
 }
 
 .page-actions-bar {
@@ -52,8 +52,8 @@
 }
 
 :host ::ng-deep .page-actions-bar app-page-header .page-title {
-  font-size: 18px;
-  line-height: 1.1;
+  font-size: var(--type-size-lg);
+  line-height: var(--type-line-heading);
 }.report-actions {
   display: inline-flex;
   align-items: center;
@@ -71,9 +71,9 @@
   padding: 0 11px;
   color: var(--theme-text);
   background: color-mix(in srgb, var(--theme-surface) 86%, var(--theme-bg));
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 11px;
-  font-weight: 800;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
   letter-spacing: 0;
   cursor: pointer;
   transition: background 160ms ease, border-color 160ms ease, color 160ms ease, transform 160ms ease;
@@ -91,8 +91,8 @@
   max-width: 240px;
   padding: 8px 10px 0;
   color: var(--theme-text-soft, inherit);
-  font-size: 11px;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .report-action-btn svg {
@@ -166,9 +166,9 @@
 
 .share-email-field span {
   color: var(--theme-text-muted);
-  font-size: 10px;
-  font-weight: 800;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  text-transform: none;
 }
 
 .share-email-field :is(input,select) {
@@ -179,7 +179,7 @@
   color: var(--theme-text);
   background: var(--theme-input-bg);
   font: inherit;
-  font-size: 13px;
+  font-size: var(--type-size-sm);
   outline: none;
 }
 
@@ -202,8 +202,8 @@
   padding: 0 14px;
   color: var(--theme-bg);
   background: var(--theme-accent);
-  font-size: 12px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
   cursor: pointer;
 }
 
@@ -216,8 +216,8 @@
   grid-column: 1 / -1;
   min-height: 14px;
   color: var(--theme-success);
-  font-size: 11px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .share-email-feedback.error {
@@ -295,15 +295,15 @@
 }
 
 .pdf-mode-option span {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 11px;
-  font-weight: 800;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .pdf-mode-option small {
   color: var(--theme-text-muted);
-  font-size: 11px;
-  line-height: 1.3;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .save-action {
@@ -344,10 +344,10 @@
   align-items: center;
   gap: 10px;
   color: var(--brass);
-  font-family: "Cinzel", Georgia, serif;
-  font-size: 12px;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .eyebrow::before {
@@ -364,34 +364,34 @@
   gap: 9px;
   margin: 14px 0 12px;
   color: var(--parchment);
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 42px;
-  font-weight: 600;
-  line-height: 1.06;
+  font-family: var(--font-app);
+  font-size: var(--type-size-4xl);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .brand-hora {
   color: var(--brass);
   font-size: 1.08em;
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
 }
 
 .brand-score {
   border: 1px solid var(--line);
   padding: 4px 8px;
   color: var(--parchment-dim);
-  font-family: "Cinzel", Georgia, serif;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .kundali-hero p {
   max-width: 680px;
   margin: 0;
   color: var(--parchment-dim);
-  font-size: 15px;
+  font-size: var(--type-size-sm);
   line-height: 1.7;
 }
 
@@ -427,11 +427,11 @@
   padding: 0 18px;
   color: var(--ink);
   background: var(--brass);
-  font-family: "Cinzel", Georgia, serif;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  letter-spacing: 0;
+  text-transform: none;
   cursor: pointer;
   box-shadow: 0 12px 28px rgba(201, 162, 75, 0.14);
   transition: transform 180ms ease, box-shadow 180ms ease, opacity 180ms ease;
@@ -486,11 +486,11 @@
 }
 
 .pdf-btn-text {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 8px;
-  font-weight: 900;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   letter-spacing: 0;
-  line-height: 1;
+  line-height: var(--type-line-body);
 }
 
 .pdf-btn-icon::before,
@@ -550,8 +550,8 @@
 .summary-score-section h3 {
   margin: 0 0 0.45rem;
   color: var(--theme-text);
-  font-size: 1rem;
-  font-weight: 650;
+  font-size: var(--type-size-base);
+  font-weight: var(--type-weight-semibold);
 }
 
 .full-row,
@@ -599,7 +599,7 @@
   padding: 4px 0;
   color: var(--theme-text-muted);
   background: transparent;
-  font: 800 11px/1 "IBM Plex Mono", monospace;
+  font: var(--type-weight-semibold) var(--type-size-sm)/var(--type-line-body) var(--font-app);
   cursor: pointer;
   white-space: nowrap;
   opacity: 0.84;
@@ -693,10 +693,10 @@
 :host ::ng-deep .card-header h3 {
   margin: 0;
   color: var(--parchment);
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 21px;
-  font-weight: 600;
-  line-height: 1.18;
+  font-family: var(--font-app);
+  font-size: var(--type-size-xl);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-heading);
 }
 
 :host ::ng-deep #scoreSection .card-title,
@@ -704,7 +704,7 @@
 :host ::ng-deep #scoreSection .card-header h3,
 :host ::ng-deep #predictionSection .card-header h3 {
   color: color-mix(in srgb, var(--theme-text) 70%, var(--theme-text-muted));
-  font-weight: 500;
+  font-weight: var(--type-weight-semibold);
 }
 
 
@@ -728,9 +728,9 @@
   max-width: 760px;
   margin: 0;
   color: var(--theme-text-muted);
-  font-size: 13px;
-  font-weight: 400;
-  line-height: 1.5;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-normal);
+  line-height: var(--type-line-body);
 }
 
 .prediction-period {
@@ -743,9 +743,9 @@
   padding: 0 8px;
   color: var(--brass);
   background: color-mix(in srgb, var(--brass-soft) 28%, transparent);
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 9px;
-  font-weight: 900;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   letter-spacing: 0;
   white-space: nowrap;
 }
@@ -762,10 +762,10 @@
   color: color-mix(in srgb, #6d28d9 72%, var(--theme-text-muted));
   background: color-mix(in srgb, #7c3aed 8%, transparent);
   box-shadow: none;
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 9px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
+  font-family: var(--font-app);
+  font-size: var(--type-size-xs);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
   white-space: nowrap;
 }
 
@@ -863,16 +863,16 @@
 .prediction-life-area,
 .prediction-locked-card strong {
   color: color-mix(in srgb, var(--theme-text) 82%, var(--theme-text-muted));
-  font-size: 13px;
-  font-weight: 600;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .prediction-tone-label {
   color: var(--theme-text-muted);
-  font-size: 12px;
-  font-weight: 500;
-  line-height: 1.25;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  line-height: var(--type-line-body);
 }
 
 .prediction-outlook-card.tone-supportive { border-top-color: var(--theme-success); }
@@ -919,15 +919,15 @@
 .prediction-teaser-copy p {
   margin: 0;
   color: var(--parchment-dim);
-  font-size: 12px;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .prediction-teaser-copy strong {
   color: color-mix(in srgb, #f3d28b 70%, var(--parchment));
-  font-size: 12px;
-  font-weight: 800;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .prediction-unlock-button {
@@ -942,9 +942,9 @@
   color: white;
   background: #6d28d9;
   box-shadow: 0 5px 12px color-mix(in srgb, #7c3aed 16%, transparent);
-  font-family: "Work Sans", "Segoe UI", sans-serif;
-  font-size: 12px;
-  font-weight: 800;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
   letter-spacing: 0;
   white-space: nowrap;
   cursor: pointer;
@@ -1014,9 +1014,9 @@
 .prediction-card-hint {
   grid-column: 1 / -1;
   color: var(--parchment-dim);
-  font-size: 10px;
-  font-weight: 700;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 
@@ -1066,9 +1066,9 @@
 
 .prediction-area-title {
   color: var(--parchment);
-  font-size: 13px;
-  font-weight: 850;
-  line-height: 1.15;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-heading);
 }
 
 .prediction-area-summary-actions {
@@ -1080,8 +1080,8 @@
 .prediction-area-summary-actions em {
   color: var(--parchment-dim);
   font-style: normal;
-  font-size: 10px;
-  font-weight: 750;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   white-space: nowrap;
 }
 
@@ -1111,9 +1111,9 @@
   border-radius: var(--theme-radius-control);
   padding: 4px 7px;
   color: var(--parchment-dim);
-  font-size: 10px;
-  font-weight: 900;
-  line-height: 1;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   white-space: nowrap;
 }
 
@@ -1167,17 +1167,17 @@
 .prediction-story-about {
   margin: 0 0 2px;
   color: var(--parchment-dim);
-  font-size: 12px;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .prediction-story-copy h3 {
   margin: 0;
   color: color-mix(in srgb, var(--theme-text) 78%, var(--theme-text-muted));
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 22px;
-  font-weight: 500;
-  line-height: 1.25;
+  font-family: var(--font-app);
+  font-size: var(--type-size-xl);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .prediction-story-status {
@@ -1187,9 +1187,9 @@
   border: 1px solid var(--line-soft);
   border-radius: 999px;
   color: var(--theme-text-muted);
-  font-size: 12px;
-  font-weight: 500;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  line-height: var(--type-line-body);
 }
 
 .prediction-story-status.tone-supportive {
@@ -1221,9 +1221,9 @@
   border-radius: 0 8px 8px 0;
   background: color-mix(in srgb, #f3d28b 10%, var(--theme-surface));
   color: var(--theme-text-muted);
-  font-size: 13px;
-  font-weight: 400;
-  line-height: 1.5;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-normal);
+  line-height: var(--type-line-body);
 }
 
 .prediction-scope.chart {
@@ -1234,9 +1234,9 @@
 .prediction-story-meaning {
   margin: 0;
   color: color-mix(in srgb, var(--theme-text) 72%, var(--theme-text-muted));
-  font-size: 14px;
-  font-weight: 400;
-  line-height: 1.55;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-normal);
+  line-height: var(--type-line-body);
 }
 
 .prediction-fit {
@@ -1258,21 +1258,21 @@
 .prediction-fit-head h4 {
   margin: 0;
   color: color-mix(in srgb, var(--theme-text) 80%, var(--theme-text-muted));
-  font-size: 13px;
-  font-weight: 600;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .prediction-fit-head span {
   color: var(--parchment-dim);
-  font-size: 11px;
+  font-size: var(--type-size-sm);
 }
 
 .prediction-fit-direction {
   margin: 0;
   color: var(--theme-text-muted);
-  font-size: 13px;
-  font-weight: 400;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-normal);
+  line-height: var(--type-line-body);
 }
 
 .prediction-fit-chips {
@@ -1290,9 +1290,9 @@
   border-radius: 999px;
   background: color-mix(in srgb, var(--theme-bg) 35%, transparent);
   color: var(--theme-text-muted);
-  font-size: 12px;
-  font-weight: 400;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-normal);
+  line-height: var(--type-line-body);
 }
 
 .prediction-points {
@@ -1321,8 +1321,8 @@
 .prediction-point-card h4 {
   margin: 0 0 4px;
   color: color-mix(in srgb, var(--theme-text) 80%, var(--theme-text-muted));
-  font-size: 13px;
-  font-weight: 600;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .prediction-point-card ul {
@@ -1334,16 +1334,16 @@
 
 .prediction-point-card li {
   color: var(--theme-text-muted);
-  font-size: 13px;
-  font-weight: 400;
-  line-height: 1.4;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-normal);
+  line-height: var(--type-line-body);
 }
 
 .prediction-time-story h4 {
   margin: 0 0 6px;
   color: color-mix(in srgb, var(--theme-text) 80%, var(--theme-text-muted));
-  font-size: 13px;
-  font-weight: 600;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .prediction-time-flow {
@@ -1368,31 +1368,31 @@
 
 .prediction-time-chapter {
   color: var(--theme-text-muted);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .prediction-time-flow strong {
   color: color-mix(in srgb, var(--theme-text) 82%, var(--theme-text-muted));
-  font-size: 14px;
-  font-weight: 500;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
 }
 
 .prediction-time-flow small {
   margin: 0;
   color: var(--parchment-dim);
-  font-size: 11px;
-  line-height: 1.3;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .prediction-chart-note {
   margin: 0;
   color: var(--theme-text-muted);
-  font-size: 12px;
-  font-weight: 400;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-normal);
+  line-height: var(--type-line-body);
 }
 
 .prediction-briefing {
@@ -1407,15 +1407,15 @@
 .prediction-briefing p {
   margin: 0;
   color: var(--parchment);
-  font-size: 12px;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .prediction-dasha-copy {
   margin: 6px 0 0;
   color: var(--parchment-dim);
-  font-size: 11px;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .prediction-context-grid {
@@ -1447,9 +1447,9 @@
 .prediction-why h5 {
   margin: 0 0 6px;
   color: var(--parchment);
-  font-size: 11px;
-  font-weight: 850;
-  line-height: 1.15;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .prediction-detail-group ul {
@@ -1464,8 +1464,8 @@
 .prediction-why p {
   margin: 0;
   color: var(--parchment-dim);
-  font-size: 11px;
-  line-height: 1.3;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .prediction-dasha-list,
@@ -1523,16 +1523,16 @@
 .prediction-dasha-row strong,
 .prediction-connection-row strong {
   color: var(--parchment);
-  font-size: 11px;
-  font-weight: 850;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .prediction-dasha-row span,
 .prediction-dasha-row small,
 .prediction-connection-row span {
   color: var(--parchment-dim);
-  font-size: 10.5px;
-  line-height: 1.25;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .prediction-connection-row.why {
@@ -1550,13 +1550,13 @@
   border-radius: var(--theme-radius-control);
   padding: 2px 5px;
   color: color-mix(in srgb, #c4b5fd 74%, var(--parchment));
-  font-size: 9.5px;
-  font-weight: 750;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .prediction-effective-line {
   color: color-mix(in srgb, #c4b5fd 72%, var(--parchment));
-  font-weight: 800;
+  font-weight: var(--type-weight-semibold);
 }
 
 .prediction-why {
@@ -1579,16 +1579,16 @@
 .prediction-why-head h4 {
   margin: 0;
   color: var(--parchment);
-  font-size: 11px;
-  font-weight: 900;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .prediction-why-intro {
   margin: 0;
   color: var(--parchment-dim);
-  font-size: 10.5px;
-  line-height: 1.3;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .prediction-why-grid {
@@ -1636,11 +1636,11 @@
 .client-record-picker label {
   margin: 0;
   color: var(--brass);
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: 0.04em;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  line-height: var(--type-line-body);
+  letter-spacing: 0;
 }
 
 .client-record-picker .optional-label {
@@ -1657,7 +1657,7 @@
   padding: 0 11px;
   color: var(--parchment);
   background: var(--theme-input-bg);
-  font-size: 14px;
+  font-size: var(--type-size-base);
   outline: none;
 }
 
@@ -1713,19 +1713,19 @@
 .form-group label {
   margin: 0;
   color: var(--brass);
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 12.5px;
-  font-weight: 700;
-  line-height: 1.1;
-  letter-spacing: 0.04em;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  line-height: var(--type-line-body);
+  letter-spacing: 0;
 }
 
 .optional-label {
   margin-left: 4px;
   color: var(--parchment-dim);
-  font-size: 10px;
-  font-weight: 500;
-  letter-spacing: 0.02em;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  letter-spacing: 0;
   text-transform: lowercase;
 }
 
@@ -1738,7 +1738,7 @@
   padding: 0 11px;
   color: var(--parchment);
   background: var(--theme-input-bg);
-  font-size: 14px;
+  font-size: var(--type-size-base);
   outline: none;
   transition: border-color 180ms ease, box-shadow 180ms ease;
 }
@@ -1797,7 +1797,7 @@
   border-radius: 0;
   color: var(--parchment-dim);
   background: transparent;
-  font-size: 12px;
+  font-size: var(--type-size-sm);
   text-align: left;
   cursor: pointer;
 }
@@ -1825,7 +1825,7 @@
   border-radius: var(--theme-radius-control);
   color: var(--parchment-dim);
   background: var(--theme-input-bg);
-  font-weight: 700;
+  font-weight: var(--type-weight-medium);
   cursor: pointer;
 }
 
@@ -1834,8 +1834,8 @@
   place-items: center;
   width: 30px;
   height: 30px;
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 11px;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
 }
 
 .division-tabs button.active,
@@ -1885,10 +1885,10 @@
 .chart-layout-button {
   min-height: 32px;
   padding: 0 10px;
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.02em;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  letter-spacing: 0;
   white-space: nowrap;
 }
 
@@ -1934,9 +1934,9 @@
   padding: 0 8px;
   color: var(--parchment);
   background: var(--theme-input-bg);
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 11px;
-  font-weight: 600;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .divisional-chart .division-chart-selector {
@@ -1964,11 +1964,11 @@
 
 .chart-style-label {
   color: var(--brass);
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  letter-spacing: 0;
+  text-transform: none;
 }
 .chart-tabs {
   display: flex;
@@ -1987,9 +1987,9 @@
   min-height: 32px;
   padding: 0 12px;
   border-color: transparent;
-  font-size: 11px;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  letter-spacing: 0;
+  text-transform: none;
   white-space: nowrap;
 }
 
@@ -2006,12 +2006,12 @@
   padding: 0 6px;
   color: var(--theme-text-muted);
   background: color-mix(in srgb, var(--theme-input-bg) 86%, transparent);
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 9px;
-  font-weight: 800;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
   letter-spacing: 0;
-  line-height: 1;
-  text-transform: uppercase;
+  line-height: var(--type-line-body);
+  text-transform: none;
   cursor: pointer;
   white-space: nowrap;
   transition: border-color 160ms ease, color 160ms ease, background 160ms ease;
@@ -2042,7 +2042,7 @@
 }
 
 .pinned-chart-reference{position:fixed;left:248px;top:118px;z-index:730;width:286px;border:1px solid color-mix(in srgb,var(--brass) 42%,var(--line));border-radius:var(--theme-radius-card);background:color-mix(in srgb,var(--theme-surface) 94%,transparent)}
-.pinned-chart-header{display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line-soft);padding:8px 10px;color:var(--brass);font-size:11px;font-weight:800}
+.pinned-chart-header{display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line-soft);padding:8px 10px;color:var(--brass);font-size:var(--type-size-sm);font-weight:var(--type-weight-semibold)}
 .pinned-chart-surface{display:grid;place-items:center;min-height:230px;padding:8px}
 .pinned-chart-surface app-north-indian-chart,.pinned-chart-surface app-south-indian-chart,.pinned-chart-surface app-western-chart{width:min(100%,230px)}
 .current-dasha-panel {
@@ -2060,11 +2060,11 @@
 .current-dasha-panel-header {
   margin-bottom: 8px;
   color: var(--brass);
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .dasha-sidebox {
@@ -2088,11 +2088,11 @@
   gap: 8px;
   margin-bottom: 8px;
   color: var(--brass);
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .dasha-sidebox-close {
@@ -2322,18 +2322,18 @@
   display: block;
   margin-top: 3px;
   color: var(--parchment-dim);
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 10px;
-  font-weight: 700;
-  line-height: 1;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .gochar-placeholder,
 .house-placeholder {
   margin: 12px;
   color: var(--parchment-dim);
-  font-size: 12px;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .chandra-rashi-watermark {
@@ -2356,7 +2356,7 @@
   width: 580px;
   height: 580px;
   color: rgba(201, 162, 75, 0.34);
-  font-family: "Segoe UI Emoji", "Noto Color Emoji", "Apple Color Emoji", "Cormorant Garamond", Georgia, serif;
+  font-family: "Segoe UI Emoji", "Noto Color Emoji", "Apple Color Emoji", var(--font-app);
   font-size: 420px;
   font-weight: 800;
   line-height: 1;
@@ -2490,13 +2490,13 @@
   padding: 3px 6px;
   color: var(--brass);
   background: color-mix(in srgb, var(--theme-bg) 72%, transparent);
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 10px;
-  font-weight: 800;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   letter-spacing: 0;
-  line-height: 1;
+  line-height: var(--type-line-heading);
   text-align: left;
-  text-transform: uppercase;
+  text-transform: none;
   white-space: nowrap;
 }
 
@@ -2564,19 +2564,19 @@
 
 .story-kicker {
   color: var(--brass);
-  font-family: "Cinzel", Georgia, serif;
-  font-size: 11px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .story-header strong {
   overflow: hidden;
   color: var(--parchment);
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 21px;
-  font-weight: 600;
-  line-height: 1;
+  font-family: var(--font-app);
+  font-size: var(--type-size-xl);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -2590,8 +2590,8 @@
   min-height: 18px;
   margin: 0;
   color: var(--parchment-dim);
-  font-size: 13px;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .story-line.active {
@@ -2600,17 +2600,17 @@
 
 :host ::ng-deep .story-inline-focus {
   display: inline;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--font-app);
   font-size: 1.32em;
-  font-weight: 700;
-  line-height: 0;
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   text-shadow: 0 0 14px rgba(201, 162, 75, 0.28);
 }
 
 :host ::ng-deep .story-inline-focus.person {
   color: #fff2bd;
   font-size: 1.46em;
-  font-weight: 800;
+  font-weight: var(--type-weight-semibold);
   text-shadow:
     0 0 12px rgba(255, 242, 189, 0.5),
     0 0 26px rgba(201, 162, 75, 0.36);
@@ -2708,10 +2708,10 @@
 
 .story-footer small {
   color: var(--brass-soft);
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 9px;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 
@@ -2743,7 +2743,7 @@
   border-radius: var(--theme-radius-control);
   color: var(--brass);
   background: color-mix(in srgb, var(--theme-surface) 92%, var(--theme-bg));
-  font: 900 11px/1 "IBM Plex Mono", monospace;
+  font: var(--type-weight-semibold) var(--type-size-sm)/var(--type-line-body) var(--font-app);
   cursor: pointer;
 }
 
@@ -2833,16 +2833,16 @@
   border-bottom: 1px solid var(--line-soft);
   color: var(--parchment-dim);
   text-align: left;
-  font-size: 12px;
+  font-size: var(--type-size-sm);
 }
 
 .planet-table th {
   color: var(--brass);
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 11.5px;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .planet-cell {
@@ -2869,20 +2869,20 @@
   border: 1px solid var(--line-soft);
   border-radius: 50%;
   color: var(--brass);
-  font-size: 11px;
-  line-height: 1;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
   vertical-align: middle;
 }
 
 .house-support-primary span {
   color: var(--parchment);
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
   vertical-align: middle;
 }
 
 .house-support-score {
   color: var(--brass);
-  font-weight: 800;
+  font-weight: var(--type-weight-semibold);
   white-space: nowrap;
 }
 
@@ -2898,8 +2898,8 @@
   padding: 0;
   border: 0;
   background: transparent;
-  font-weight: 700;
-  line-height: 1.15;
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   white-space: nowrap;
 }
 
@@ -2926,7 +2926,7 @@
   border-radius: 50%;
   color: var(--brass);
   background: var(--ink);
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--font-app);
   font-size: 18px;
   font-weight: 700;
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--brass) 10%, transparent);
@@ -2955,7 +2955,7 @@
 
 .planet-name {
   color: var(--parchment);
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
 }
 
 .badge,
@@ -2976,8 +2976,8 @@
   padding: 4px 8px;
   color: var(--theme-info);
   background: color-mix(in srgb, var(--theme-info) 8%, transparent);
-  font-size: 11px;
-  font-weight: 700;
+  font-size: var(--type-size-xs);
+  font-weight: var(--type-weight-semibold);
 }
 
 .strength-pill.neutral,
@@ -3035,7 +3035,7 @@
 
 .aspect-pill {
   max-width: 170px;
-  line-height: 1.2;
+  line-height: var(--type-line-body);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -3111,9 +3111,9 @@ app-astrology-icon.combination-icon {
   flex-wrap: wrap;
   gap: 3px 10px;
   color: color-mix(in srgb, var(--parchment) 76%, transparent);
-  font-size: 11.5px;
-  font-weight: 400;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-normal);
+  line-height: var(--type-line-body);
 }
 .yoga-dosha-inline-meta .natal-inline-value {
   min-height: 0;
@@ -3122,7 +3122,7 @@ app-astrology-icon.combination-icon {
   padding: 0;
   background: transparent;
   font-size: inherit;
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
   line-height: inherit;
 }
 
@@ -3131,18 +3131,18 @@ app-astrology-icon.combination-icon {
 .item-actions .yoga-strength,
 .item-actions .dosha-severity {
   padding: 3px 7px;
-  font-size: 10px;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-heading);
 }
 
 .yoga-header h4,
 .dosha-title h4 {
   margin: 0;
   color: var(--parchment);
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 18px;
-  font-weight: 700;
-  line-height: 1.2;
+  font-family: var(--font-app);
+  font-size: var(--type-size-lg);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-heading);
 }
 
 .yoga-description,
@@ -3150,8 +3150,8 @@ app-astrology-icon.combination-icon {
 .impact-summary {
   margin: 0;
   color: var(--parchment-dim);
-  font-size: 13px;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .info-toggle {
@@ -3163,9 +3163,9 @@ app-astrology-icon.combination-icon {
   border-radius: 50%;
   color: var(--brass);
   background: transparent;
-  font-size: 13px;
-  font-weight: 900;
-  line-height: 1;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   cursor: pointer;
 }
 
@@ -3213,8 +3213,8 @@ app-astrology-icon.combination-icon {
 }
 
 .dosha-attention-line strong {
-  font-size: 0.95rem;
-  line-height: 1.2;
+  font-size: var(--type-size-base);
+  line-height: var(--type-line-body);
 }
 
 .dosha-attention-kicker,
@@ -3224,9 +3224,9 @@ app-astrology-icon.combination-icon {
   border-radius: 999px;
   background: var(--theme-warning);
   color: #1c1408;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.02em;
+  font-size: var(--type-size-xs);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
 }
 
 .dosha-attention p,
@@ -3248,9 +3248,9 @@ app-astrology-icon.combination-icon {
   border-radius: 999px;
   background: color-mix(in srgb, var(--theme-warning) 28%, var(--theme-surface, #fff));
   color: var(--theme-text, #1c1408);
-  font-size: 11px;
+  font-size: var(--type-size-sm);
   font-style: normal;
-  line-height: 1.4;
+  line-height: var(--type-line-body);
 }
 
 .dosha-attention-open {
@@ -3260,9 +3260,9 @@ app-astrology-icon.combination-icon {
   border-radius: 8px;
   background: #263f87;
   color: #fff7e6;
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   white-space: nowrap;
   cursor: pointer;
 }
@@ -3273,8 +3273,8 @@ app-astrology-icon.combination-icon {
   flex-wrap: wrap;
   gap: 6px 14px;
   align-items: baseline;
-  font-size: 13px;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .dosha-attention-meta {
@@ -3283,7 +3283,7 @@ app-astrology-icon.combination-icon {
 
 .dosha-attention-quiet {
   margin: 0 0 8px;
-  font-size: 13px;
+  font-size: var(--type-size-sm);
   opacity: 0.82;
 }
 
@@ -3361,23 +3361,23 @@ app-astrology-icon.combination-icon {
   gap: 5px 14px;
   margin: 0;
   color: var(--theme-text-muted);
-  font-size: 11.5px;
-  font-weight: 400;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-normal);
+  line-height: var(--type-line-body);
 }
 
 .activation-story-status {
   color: var(--activation-accent);
-  font-size: 9.5px;
-  font-weight: 750;
-  line-height: 1.3;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
+  text-transform: none;
 }
 
 .activation-story-period {
   color: var(--theme-text);
-  font-size: 12.5px;
-  font-weight: 650;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   white-space: nowrap;
 }
 
@@ -3386,7 +3386,7 @@ app-astrology-icon.combination-icon {
   align-items: baseline;
   gap: 5px;
   color: var(--theme-text-muted);
-  font-weight: 500;
+  font-weight: var(--type-weight-medium);
 }
 
 .activation-story-context::before {
@@ -3400,8 +3400,8 @@ app-astrology-icon.combination-icon {
 
 .activation-story-context small {
   color: color-mix(in srgb, var(--theme-text-muted) 78%, transparent);
-  font-size: 10px;
-  font-weight: 400;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-normal);
 }
 
 @media (max-width: 640px) {
@@ -3425,9 +3425,9 @@ app-astrology-icon.combination-icon {
   padding: 2px 8px;
   color: color-mix(in srgb, var(--parchment) 68%, #4c1d95 12%);
   background: color-mix(in srgb, #7c3aed 5%, var(--theme-surface));
-  font-size: 10.5px;
-  font-weight: 650;
-  line-height: 1.25;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   white-space: normal;
 }
 
@@ -3438,19 +3438,19 @@ app-astrology-icon.combination-icon {
 
 .activation-group-kicker {
   color: var(--activation-accent);
-  font-size: 10px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   letter-spacing: 0;
-  text-transform: uppercase;
+  text-transform: none;
 }
 
 .activation-period-header h3 {
   margin: 3px 0 0;
   color: var(--parchment);
   font-family: inherit;
-  font-size: 14px;
-  font-weight: 700;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .activation-group-meta {
@@ -3458,9 +3458,9 @@ app-astrology-icon.combination-icon {
   gap: 6px;
   max-width: none;
   color: var(--parchment-dim);
-  font-size: 11px;
-  font-weight: 650;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   text-align: left;
 }
 
@@ -3507,8 +3507,8 @@ app-astrology-icon.combination-icon {
   padding: 3px 7px;
   color: var(--activation-accent);
   background: color-mix(in srgb, var(--activation-accent) 10%, transparent);
-  font-size: 10px;
-  font-weight: 800;
+  font-size: var(--type-size-xs);
+  font-weight: var(--type-weight-semibold);
 }
 
 .activation-level-chip.strong {
@@ -3540,8 +3540,8 @@ app-astrology-icon.combination-icon {
   gap: 6px 10px;
   margin-top: 2px;
   color: var(--parchment-dim);
-  font-size: 12px;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .activation-inline--yoga {
@@ -3578,7 +3578,7 @@ app-astrology-icon.combination-icon {
 }
 
 .activation-level-text {
-  font-weight: 800;
+  font-weight: var(--type-weight-semibold);
 }
 
 .activation-inline.is-current .activation-status {
@@ -3614,13 +3614,13 @@ app-astrology-icon.combination-icon {
 
 .impact-panel-header {
   color: var(--parchment);
-  font-size: 12px;
+  font-size: var(--type-size-sm);
 }
 
 .impact-panel-header span {
   color: var(--brass);
-  font-size: 11px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .impact-grid {
@@ -3663,13 +3663,13 @@ app-astrology-icon.combination-icon {
 
 .impact-area h5 {
   color: var(--parchment);
-  font-size: 12px;
+  font-size: var(--type-size-sm);
 }
 
 .impact-area p {
   color: var(--parchment-dim);
-  font-size: 11px;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .astrologer-branding-card,
@@ -3702,8 +3702,8 @@ app-astrology-icon.combination-icon {
   place-items: center;
   color: var(--ink);
   background: var(--brass);
-  font-size: 24px;
-  font-weight: 900;
+  font-size: var(--type-size-2xl);
+  font-weight: var(--type-weight-semibold);
 }
 
 .branding-details {
@@ -3714,10 +3714,10 @@ app-astrology-icon.combination-icon {
 
 .branding-kicker {
   color: var(--brass);
-  font-size: 9px;
-  font-weight: 900;
-  letter-spacing: 0.35px;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .branding-details h2,
@@ -3725,8 +3725,8 @@ app-astrology-icon.combination-icon {
 .astrologer-name {
   margin: 0;
   color: var(--brass);
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-weight: 700;
+  font-family: var(--font-app);
+  font-weight: var(--type-weight-semibold);
 }
 
 .branding-details p,
@@ -3744,8 +3744,8 @@ app-astrology-icon.combination-icon {
   display: flex;
   flex-wrap: wrap;
   gap: 4px 10px;
-  font-size: 11px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .report-header {
@@ -3873,30 +3873,30 @@ app-astrology-icon.combination-icon {
   align-items: baseline;
   flex-wrap: wrap;
   gap: 8px;
-  line-height: 1;
+  line-height: var(--type-line-body);
 }
 
 .brand-name span {
   color: var(--brass);
-  font-size: 26px;
-  line-height: 1;
+  font-size: var(--type-size-2xl);
+  line-height: var(--type-line-body);
 }
 
 .brand-name small {
   border: 1px solid var(--line);
   padding: 3px 7px;
   color: var(--parchment-dim);
-  font-family: "Cinzel", Georgia, serif;
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .brand-tagline {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 10px;
-  letter-spacing: 0.04em;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  letter-spacing: 0;
 }
 
 .astrologer-section {
@@ -3977,17 +3977,17 @@ app-astrology-icon.combination-icon {
   place-items: center;
   color: var(--ink);
   background: var(--brass);
-  font-family: "Cinzel", Georgia, serif;
-  font-weight: 700;
+  font-family: var(--font-app);
+  font-weight: var(--type-weight-semibold);
 }
 
 .astrologer-kicker {
   color: var(--brass);
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 11.5px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .astrologer-section {
@@ -4015,16 +4015,16 @@ app-astrology-icon.combination-icon {
 }
 
 .astrologer-name {
-  font-size: 16.5px;
-  line-height: 1.08;
+  font-size: var(--type-size-base);
+  line-height: var(--type-line-body);
   color: color-mix(in srgb, var(--brass) 72%, var(--theme-text));
 }
 
 .astrologer-title,
 .astrologer-contact {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 9.2px;
-  line-height: 1.35;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-heading);
   color: color-mix(in srgb, var(--parchment-dim) 84%, var(--theme-text-muted));
 }
 
@@ -4046,8 +4046,8 @@ app-astrology-icon.combination-icon {
   justify-content: center;
   flex-wrap: wrap;
   gap: 4px 6px;
-  font-size: 11px;
-  line-height: 1.25;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .family-detail-value {
@@ -4057,10 +4057,10 @@ app-astrology-icon.combination-icon {
 
 .intro-name {
   color: var(--brass);
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 17px;
-  font-weight: 700;
-  line-height: 1.05;
+  font-family: var(--font-app);
+  font-size: var(--type-size-base);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   text-transform: capitalize;
 }
 
@@ -4079,9 +4079,9 @@ app-astrology-icon.combination-icon {
   padding: 1px 6px;
   color: var(--parchment);
   background: color-mix(in srgb, var(--theme-input-bg) 62%, transparent);
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 11px;
-  font-weight: 500;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
 }
 
 .pdf-loader {
@@ -4152,8 +4152,8 @@ app-astrology-icon.combination-icon {
 
 .pdf-loader-text span {
   color: var(--parchment-dim);
-  font-size: 12px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .kundali-prep-loader {
@@ -4193,7 +4193,7 @@ app-astrology-icon.combination-icon {
   display: grid;
   justify-items: center;
   text-align: center;
-  font-family: "Inter", "Segoe UI", sans-serif;
+  font-family: var(--font-app);
 }
 
 .hora-score-reveal {
@@ -4207,9 +4207,9 @@ app-astrology-icon.combination-icon {
 .hora-score-reveal p {
   margin: 0;
   color: var(--theme-text);
-  font-size: 16px;
-  font-weight: 500;
-  letter-spacing: 0.01em;
+  font-size: var(--type-size-base);
+  font-weight: var(--type-weight-medium);
+  letter-spacing: 0;
   opacity: 0;
   animation: horaCopyIn 0.42s ease forwards;
 }
@@ -4238,18 +4238,18 @@ app-astrology-icon.combination-icon {
 
 .hora-score-reveal strong {
   color: var(--theme-accent);
-  font-size: 22px;
-  font-weight: 600;
-  line-height: 1;
+  font-size: var(--type-size-xl);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .hora-score-reveal span {
   margin-top: 4px;
   color: var(--theme-text-muted);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .hora-mark {
@@ -4331,10 +4331,10 @@ app-astrology-icon.combination-icon {
 .hora-word {
   margin: 18px 0 0;
   color: var(--theme-text);
-  font-size: 15px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .hora-word span {
@@ -4344,10 +4344,10 @@ app-astrology-icon.combination-icon {
 .kundali-prep-stage h2 {
   margin: 8px 0 0;
   color: var(--theme-text);
-  font-size: 22px;
-  font-weight: 500;
+  font-size: var(--type-size-xl);
+  font-weight: var(--type-weight-semibold);
   letter-spacing: 0;
-  line-height: 1.2;
+  line-height: var(--type-line-body);
 }
 
 .prep-steps {
@@ -4364,9 +4364,9 @@ app-astrology-icon.combination-icon {
   display: grid;
   place-items: center;
   color: var(--theme-text-muted);
-  font-size: 13px;
-  font-weight: 500;
-  letter-spacing: 0.01em;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  letter-spacing: 0;
   opacity: 0;
   transform: translateY(8px);
   animation: prepStatementCycle 8.25s ease-in-out infinite;
@@ -4658,11 +4658,11 @@ app-astrology-icon.combination-icon {
 .chart-style-label {
   display: inline-flex !important;
   color: var(--brass) !important;
-  font-family: "IBM Plex Mono", monospace !important;
-  font-size: 12px !important;
-  font-weight: 900 !important;
-  letter-spacing: 0.08em !important;
-  text-transform: uppercase !important;
+  font-family: var(--font-app) !important;
+  font-size: var(--type-size-sm) !important;
+  font-weight: var(--type-weight-medium) !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
   white-space: nowrap !important;
 }
 
@@ -4692,10 +4692,10 @@ app-astrology-icon.combination-icon {
   border: 1px solid var(--line) !important;
   color: var(--parchment) !important;
   background: color-mix(in srgb, var(--theme-surface) 82%, transparent) !important;
-  font-size: 12px !important;
-  font-weight: 900 !important;
-  letter-spacing: 0.03em !important;
-  text-transform: uppercase !important;
+  font-size: var(--type-size-sm) !important;
+  font-weight: var(--type-weight-medium) !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
   white-space: nowrap !important;
 }
 
@@ -4751,11 +4751,11 @@ app-astrology-icon.combination-icon {
 .chart-style-label {
   display: inline-flex !important;
   color: var(--brass) !important;
-  font-family: "IBM Plex Mono", monospace !important;
-  font-size: 10px !important;
-  font-weight: 800 !important;
-  letter-spacing: 0.06em !important;
-  text-transform: uppercase !important;
+  font-family: var(--font-app) !important;
+  font-size: var(--type-size-sm) !important;
+  font-weight: var(--type-weight-medium) !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
   white-space: nowrap !important;
 }
 
@@ -4783,10 +4783,10 @@ app-astrology-icon.combination-icon {
   border: 1px solid transparent !important;
   color: var(--parchment-dim) !important;
   background: var(--theme-input-bg) !important;
-  font-size: 10.5px !important;
-  font-weight: 800 !important;
-  letter-spacing: 0.02em !important;
-  text-transform: uppercase !important;
+  font-size: var(--type-size-sm) !important;
+  font-weight: var(--type-weight-medium) !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
   white-space: nowrap !important;
 }
 
@@ -4820,10 +4820,10 @@ app-astrology-icon.combination-icon {
   padding: 5px 9px;
   color: var(--theme-success);
   background: color-mix(in srgb, var(--theme-success) 10%, var(--theme-input-bg));
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.04em;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
 }
 
 :host-context(body[data-theme='dark']) .report-quick-links {
@@ -4927,18 +4927,18 @@ app-astrology-icon.combination-icon {
 
 .horaverse-doorway-copy span {
   color: var(--brass);
-  font-family: "Cinzel", Georgia, serif;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .horaverse-doorway-copy p {
   margin: 0;
   color: var(--parchment-dim);
-  font-size: 14px;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .horaverse-enter-btn {
@@ -4947,11 +4947,11 @@ app-astrology-icon.combination-icon {
   padding: 12px 18px;
   color: var(--ink);
   background: linear-gradient(135deg, var(--brass), color-mix(in srgb, var(--theme-success) 68%, var(--brass)));
-  font-family: "Cinzel", Georgia, serif;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  letter-spacing: 0;
+  text-transform: none;
   cursor: pointer;
   box-shadow: 0 0 24px color-mix(in srgb, var(--brass) 18%, transparent);
 }
@@ -4964,8 +4964,8 @@ app-astrology-icon.combination-icon {
 .horaverse-error {
   grid-column: 2 / -1;
   color: color-mix(in srgb, var(--theme-danger) 72%, white);
-  font-size: 12px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 @media(max-width:720px) {
@@ -5005,26 +5005,26 @@ app-astrology-icon.combination-icon {
 
 .sudarshan-score-block span {
   color: var(--brass);
-  font-family: "Cinzel", Georgia, serif;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .sudarshan-score-block strong {
   color: var(--parchment);
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 30px;
-  font-weight: 800;
-  line-height: 1;
+  font-family: var(--font-app);
+  font-size: var(--type-size-3xl);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .sudarshan-overall-prediction {
   margin: 0;
   color: var(--parchment-dim);
-  font-size: 14px;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .sudarshan-analysis-grid {
@@ -5058,21 +5058,21 @@ app-astrology-icon.combination-icon {
 .sudarshan-house-emphasis h4 {
   margin: 0;
   color: var(--parchment);
-  font-size: 12px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .sudarshan-analysis-card strong {
   color: var(--brass);
-  font-size: 17px;
+  font-size: var(--type-size-base);
 }
 
 .sudarshan-analysis-card p,
 .sudarshan-house-emphasis span {
   margin: 0;
   color: var(--parchment-dim);
-  font-size: 11px;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .tone-pill {
@@ -5084,9 +5084,9 @@ app-astrology-icon.combination-icon {
   padding: 0 6px;
   color: var(--theme-text-muted);
   background: var(--theme-surface-soft);
-  font-size: 9px;
-  font-weight: 800;
-  text-transform: uppercase;
+  font-size: var(--type-size-xs);
+  font-weight: var(--type-weight-semibold);
+  text-transform: none;
 }
 
 .tone-pill.positive,
@@ -5126,7 +5126,7 @@ app-astrology-icon.combination-icon {
 
 .sudarshan-house-emphasis strong {
   color: var(--brass);
-  font-size: 11px;
+  font-size: var(--type-size-sm);
 }
 
 @media (max-width: 760px) {
@@ -5143,7 +5143,7 @@ app-astrology-icon.combination-icon {
 #advancedStrengthSection .muted-table-text {
     display: inline;
     margin-left: 3px;
-    font-size: 9px;
+    font-size: var(--type-size-sm);
     white-space: nowrap;
   }
 
@@ -5162,8 +5162,8 @@ app-astrology-icon.combination-icon {
   #advancedStrengthSection .planet-name,
   #advancedStrengthSection .strength-pill,
   #advancedStrengthSection .strength-text {
-    font-size: 9.5px;
-    line-height: 1.1;
+    font-size: var(--type-size-sm);
+    line-height: var(--type-line-body);
     white-space: nowrap;
   }
 
@@ -5192,15 +5192,15 @@ app-astrology-icon.combination-icon {
   }
 
   .branding-kicker {
-    font-size: 7.5px;
-    line-height: 1;
-    letter-spacing: 0.2px;
+    font-size: var(--type-size-sm);
+    line-height: var(--type-line-body);
+    letter-spacing: 0;
   }
 
   .branding-details h2 {
     overflow: hidden;
-    font-size: 16px;
-    line-height: 1.05;
+    font-size: var(--type-size-base);
+    line-height: var(--type-line-body);
     text-overflow: ellipsis;
     white-space: nowrap;
   }
@@ -5208,8 +5208,8 @@ app-astrology-icon.combination-icon {
   .branding-details p,
   .branding-contact {
     overflow: hidden;
-    font-size: 9px;
-    line-height: 1.15;
+    font-size: var(--type-size-sm);
+    line-height: var(--type-line-body);
     text-overflow: ellipsis;
     white-space: nowrap;
   }
@@ -5232,8 +5232,8 @@ app-astrology-icon.combination-icon {
 
   :host ::ng-deep .kundaliscore-grid app-section-card .card-title,
   :host ::ng-deep .kundaliscore-grid app-section-card .card-header h3 {
-    font-size: 16px;
-    line-height: 1.05;
+    font-size: var(--type-size-base);
+    line-height: var(--type-line-heading);
   }
 
   :host ::ng-deep .kundaliscore-grid .score-wrapper {
@@ -5261,12 +5261,12 @@ app-astrology-icon.combination-icon {
   }
 
   :host ::ng-deep .kundaliscore-grid .score-label-group span {
-    font-size: 9px;
-    line-height: 1.15;
+    font-size: var(--type-size-sm);
+    line-height: var(--type-line-body);
   }
 
   :host ::ng-deep .kundaliscore-grid .score-row strong {
-    font-size: 20px;
+    font-size: var(--type-size-xl);
   }
 
   :host ::ng-deep .kundaliscore-grid .info-icon-btn {
@@ -5281,14 +5281,14 @@ app-astrology-icon.combination-icon {
   }
 
   :host ::ng-deep .kundaliscore-grid .score-details h4 {
-    font-size: 15px;
+    font-size: var(--type-size-sm);
   }
 
   :host ::ng-deep .kundaliscore-grid .score-details li {
     margin-bottom: 0.25rem;
     padding-left: 11px;
-    font-size: 10.5px;
-    line-height: 1.32;
+    font-size: var(--type-size-sm);
+    line-height: var(--type-line-body);
   }
 
   :host ::ng-deep .kundaliscore-grid .house-grid {
@@ -5307,24 +5307,24 @@ app-astrology-icon.combination-icon {
   :host ::ng-deep .kundaliscore-grid .house-number {
     width: 22px;
     height: 22px;
-    font-size: 11px;
-    line-height: 22px;
+    font-size: var(--type-size-sm);
+    line-height: var(--type-line-body);
   }
 
   :host ::ng-deep .kundaliscore-grid .score {
-    font-size: 15px;
+    font-size: var(--type-size-sm);
   }
 
   :host ::ng-deep .kundaliscore-grid .house-name {
-    font-size: 11px;
-    line-height: 1.2;
+    font-size: var(--type-size-sm);
+    line-height: var(--type-line-body);
   }
 
   :host ::ng-deep .kundaliscore-grid .status {
     margin-top: 0.25rem;
     padding: 3px 6px;
-    font-size: 8.5px;
-    line-height: 1.1;
+    font-size: var(--type-size-sm);
+    line-height: var(--type-line-body);
   }
 
   :host ::ng-deep #kundali-report app-section-card .card-header {
@@ -5339,8 +5339,8 @@ app-astrology-icon.combination-icon {
     max-width: 100%;
     overflow: hidden;
     color: var(--parchment);
-    font-size: clamp(13px, 3.7vw, 16px);
-    line-height: 1.05;
+    font-size: clamp(var(--type-size-sm), 3.7vw, var(--type-size-base));
+    line-height: var(--type-line-heading);
     text-overflow: ellipsis;
     white-space: nowrap;
   }
@@ -5360,8 +5360,8 @@ app-astrology-icon.combination-icon {
   .dosha-title h4 {
     max-width: 100%;
     overflow: hidden;
-    font-size: 14px;
-    line-height: 1.15;
+    font-size: var(--type-size-sm);
+    line-height: var(--type-line-heading);
     text-overflow: ellipsis;
     white-space: nowrap;
   }
@@ -5369,8 +5369,8 @@ app-astrology-icon.combination-icon {
   .meta-chip,
   .yoga-strength,
   .dosha-severity {
-    font-size: 9px;
-    line-height: 1.1;
+    font-size: var(--type-size-xs);
+    line-height: var(--type-line-body);
   }
 
   :host ::ng-deep app-mahadasha-antardasha,
@@ -5390,8 +5390,8 @@ app-astrology-icon.combination-icon {
   }
 
   :host ::ng-deep app-mahadasha-antardasha .current-dasha-summary p {
-    font-size: 10.5px;
-    line-height: 1.35;
+    font-size: var(--type-size-sm);
+    line-height: var(--type-line-body);
   }
 
   :host ::ng-deep app-mahadasha-antardasha .mahadasha-card {
@@ -5405,14 +5405,14 @@ app-astrology-icon.combination-icon {
   }
 
   :host ::ng-deep app-mahadasha-antardasha .planet-name {
-    font-size: 12px;
-    line-height: 1.15;
+    font-size: var(--type-size-sm);
+    line-height: var(--type-line-body);
   }
 
   :host ::ng-deep app-mahadasha-antardasha .period-summary,
   :host ::ng-deep app-mahadasha-antardasha .date-range,
   :host ::ng-deep app-mahadasha-antardasha .duration-chip {
-    font-size: 10px;
+    font-size: var(--type-size-sm);
   }
 
   :host ::ng-deep app-mahadasha-antardasha .antardasha-table {
@@ -5426,7 +5426,7 @@ app-astrology-icon.combination-icon {
   :host ::ng-deep app-mahadasha-antardasha .antardasha-table th,
   :host ::ng-deep app-mahadasha-antardasha .antardasha-table td {
     padding: 6px 7px;
-    font-size: 10px;
+    font-size: var(--type-size-sm);
   }
 
   :host ::ng-deep app-sudarshan-chakra-chart,
@@ -5455,15 +5455,15 @@ app-astrology-icon.combination-icon {
 
   :host ::ng-deep app-sudarshan-chakra-chart .sudarshan-text-panel h4 {
     margin-bottom: 5px;
-    font-size: 10px;
-    line-height: 1.15;
+    font-size: var(--type-size-sm);
+    line-height: var(--type-line-body);
   }
 
   :host ::ng-deep app-sudarshan-chakra-chart .sudarshan-text-panel p,
   :host ::ng-deep app-sudarshan-chakra-chart .sudarshan-text-panel li,
   :host ::ng-deep app-sudarshan-chakra-chart .layer-row strong {
-    font-size: 10px;
-    line-height: 1.35;
+    font-size: var(--type-size-sm);
+    line-height: var(--type-line-body);
   }
 
   :host ::ng-deep app-sudarshan-chakra-chart .chakra-zone {
@@ -5489,7 +5489,7 @@ app-astrology-icon.combination-icon {
   :host ::ng-deep app-sudarshan-chakra-chart .legend-item {
     min-height: 18px;
     padding: 0 7px;
-    font-size: 9px;
+    font-size: var(--type-size-sm);
   }
 
   .sudarshan-score-block,
@@ -5509,14 +5509,14 @@ app-astrology-icon.combination-icon {
   }
 
   .form-group label {
-    font-size: 11px;
+    font-size: var(--type-size-sm);
   }
 
   .form-group input,
   .form-group select {
     height: 36px;
     padding-inline: 8px;
-    font-size: 12px;
+    font-size: var(--type-size-base);
   }
 
   .full-width,
@@ -5598,7 +5598,7 @@ app-astrology-icon.combination-icon {
     min-width: 0;
     gap: 5px;
     padding: 0 9px;
-    font-size: 10px;
+    font-size: var(--type-size-sm);
     white-space: nowrap;
   }
 
@@ -5675,11 +5675,11 @@ app-astrology-icon.combination-icon {
   border-radius: var(--theme-radius-control);
   color: var(--parchment);
   background: transparent;
-  font-family: "Work Sans", "Segoe UI", sans-serif;
-  font-size: 12px;
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: 0.02em;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
+  letter-spacing: 0;
   white-space: nowrap;
   cursor: pointer;
 }
@@ -5754,7 +5754,7 @@ app-astrology-icon.combination-icon {
 }
 
 :host ::ng-deep #planetPositions .card-content {
-  line-height: 1.25;
+  line-height: var(--type-line-body);
 }
 
 #planetPositions .advanced-strength-tabs {
@@ -5766,7 +5766,7 @@ app-astrology-icon.combination-icon {
 #planetPositions .advanced-strength-tab {
   min-height: 26px;
   padding: 0 10px;
-  font-size: 11px;
+  font-size: var(--type-size-sm);
 }
 
 #planetPositions .planet-table {
@@ -5776,13 +5776,13 @@ app-astrology-icon.combination-icon {
 #planetPositions .planet-table th,
 #planetPositions .planet-table td {
   padding: 3px 6px;
-  font-size: 11px;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 #planetPositions .planet-table th {
-  font-size: 10px;
-  letter-spacing: 0.03em;
+  font-size: var(--type-size-sm);
+  letter-spacing: 0;
 }
 
 #planetPositions .planet-cell {
@@ -5798,13 +5798,13 @@ app-astrology-icon.combination-icon {
 }
 
 #planetPositions .planet-name {
-  font-size: 11px;
+  font-size: var(--type-size-sm);
 }
 
 #planetPositions .badge {
   padding: 1px 5px;
-  font-size: 10px;
-  line-height: 1.15;
+  font-size: var(--type-size-xs);
+  line-height: var(--type-line-body);
 }
 
 #planetPositions .strength-pill,
@@ -5816,9 +5816,9 @@ app-astrology-icon.combination-icon {
   background: transparent;
   box-shadow: none;
   padding: 0;
-  font-size: 11px;
-  font-weight: 700;
-  line-height: 1.25;
+  font-size: var(--type-size-xs);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 #planetPositions .aspect-pill {
@@ -5857,7 +5857,7 @@ app-astrology-icon.combination-icon {
 }
 
 .shadbala-percent {
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
 }
 
 .prediction-bottom-cta {
@@ -5877,9 +5877,9 @@ app-astrology-icon.combination-icon {
 .prediction-bottom-cta p {
   margin: 0;
   color: var(--parchment);
-  font-size: 13px;
-  font-weight: 700;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .prediction-bottom-cue {
@@ -5892,8 +5892,8 @@ app-astrology-icon.combination-icon {
   border-radius: var(--theme-radius-control);
   color: #f3d28b;
   background: color-mix(in srgb, #4c1d95 74%, var(--theme-bg));
-  font-size: 11px;
-  line-height: 1;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
   box-shadow: 0 0 12px color-mix(in srgb, #f3d28b 12%, transparent);
 }
 
@@ -6002,10 +6002,10 @@ app-astrology-icon.combination-icon {
   gap: 6px;
   color: color-mix(in srgb, var(--theme-text) 92%, #7c3aed 8%);
   font-family: inherit;
-  font-size: 11px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   letter-spacing: 0;
-  line-height: 1.35;
+  line-height: var(--type-line-body);
   text-transform: none;
 }
 
@@ -6018,8 +6018,8 @@ app-astrology-icon.combination-icon {
   padding-top: 4px;
   border-top: 1px solid color-mix(in srgb, #7c3aed 18%, var(--line-soft));
   color: var(--parchment-dim);
-  font-size: 11px;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .activation-dasha-side {
@@ -6032,7 +6032,7 @@ app-astrology-icon.combination-icon {
 }
 
 .activation-planet {
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
   white-space: nowrap;
 }
 
@@ -6040,7 +6040,7 @@ app-astrology-icon.combination-icon {
   margin-left: 3px;
   color: var(--theme-text-muted);
   font-style: normal;
-  font-weight: 500;
+  font-weight: var(--type-weight-medium);
 }
 
 .premium-activation-row .activation-period {
@@ -6052,13 +6052,13 @@ app-astrology-icon.combination-icon {
   white-space: nowrap;
   padding: 1px 6px;
   border-radius: 999px;
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
 }
 
 .premium-activation-row .activation-level.is-quiet {
   padding: 0;
   color: var(--theme-text-muted);
-  font-weight: 500;
+  font-weight: var(--type-weight-medium);
 }
 
 .premium-activation-row.is-strong {
@@ -6088,8 +6088,8 @@ app-astrology-icon.combination-icon {
 
 .premium-activation-row strong {
   color: #d9b86c;
-  font-size: 11px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .premium-activation-row.is-current strong {
@@ -6100,18 +6100,18 @@ app-astrology-icon.combination-icon {
 .premium-activation-row small {
   min-width: 0;
   color: var(--theme-text);
-  font-size: 11px;
-  font-weight: 500;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  line-height: var(--type-line-body);
 }
 
 .premium-activation-card p,
 .premium-activation-locked span {
   margin: 6px 0 0;
   color: var(--theme-text-muted);
-  font-size: 11.5px;
-  font-weight: 400;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-normal);
+  line-height: var(--type-line-body);
 }
 
 
@@ -6128,8 +6128,8 @@ app-astrology-icon.combination-icon {
   background: color-mix(in srgb, #7c3aed 6%, white 94%);
   color: #4c1d95;
   box-shadow: none;
-  font-size: 9.5px;
-  line-height: 1.1;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
   vertical-align: middle;
 }
 
@@ -6141,7 +6141,7 @@ app-astrology-icon.combination-icon {
 .premium-activation-mini-lock strong {
   color: #4c1d95;
   font-size: inherit;
-  font-weight: 800;
+  font-weight: var(--type-weight-semibold);
   letter-spacing: 0;
   white-space: nowrap;
 }
@@ -6180,8 +6180,8 @@ app-astrology-icon.combination-icon {
 .premium-activation-section-cta strong {
   grid-area: title;
   color: #4c1d95;
-  font-size: 11.5px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .premium-activation-section-cta strong .prediction-badge-icon {
@@ -6203,7 +6203,7 @@ app-astrology-icon.combination-icon {
 .prediction-unlock-button.compact {
   min-height: 30px;
   padding: 0 10px;
-  font-size: 10.5px;
+  font-size: var(--type-size-sm);
 }
 
 @media (max-width: 900px) {
@@ -6273,13 +6273,13 @@ app-astrology-icon.combination-icon {
 
 .duplicate-save-card h2 {
   margin: 0;
-  font-size: 20px;
+  font-size: var(--type-size-xl);
 }
 
 .duplicate-save-card p {
   margin: 0;
   color: var(--parchment-dim);
-  line-height: 1.5;
+  line-height: var(--type-line-body);
 }
 
 .duplicate-save-actions {

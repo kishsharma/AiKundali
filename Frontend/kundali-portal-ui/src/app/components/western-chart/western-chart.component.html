@@ -1,5 +1,6 @@
 <div class="western-chart-wrapper">
   <svg
+    #aspectChart
     viewBox="-20 -20 540 540"
     width="100%"
     preserveAspectRatio="xMidYMid meet"
@@ -16,7 +17,7 @@
         [attr.d]="segment.path"
         class="wheel-segment"
         [class.active]="hoveredHouse === getHouseForSign(segment.sign)"
-        [class.selected]="selectedHouse === getHouseForSign(segment.sign)"
+        [class.selected]="((!enablePlanetAspects || showHouseAspects) && selectedHouse === getHouseForSign(segment.sign))"
         (mouseenter)="hoverHouse(getHouseForSign(segment.sign))"
         (mouseleave)="leaveHouse()"
         (click)="selectHouse(getHouseForSign(segment.sign))"
@@ -35,6 +36,7 @@
         [attr.x]="segment.houseX"
         [attr.y]="segment.houseY"
         class="house-label"
+        [attr.data-aspect-house]="getHouseForSign(segment.sign)"
         text-anchor="middle"
       >
         H{{ getHouseForSign(segment.sign) }}
@@ -51,7 +53,15 @@
           *ngFor="let planet of getPlanets(segment.sign); let planetIndex = index"
           [attr.x]="segment.planetX"
           [attr.dy]="planetIndex === 0 ? 0 : (showDegrees ? 16 : 13)"
-          [ngClass]="getPlanetToneClass(planet)">
+          [ngClass]="getPlanetToneClass(planet)"
+          [attr.data-aspect-planet]="getPlanetName(planet)"
+          [attr.role]="enablePlanetAspects ? 'button' : null"
+          [attr.tabindex]="enablePlanetAspects ? 0 : null"
+          [attr.aria-label]="enablePlanetAspects ? getPlanetName(planet) : null"
+          [attr.aria-pressed]="enablePlanetAspects ? aspectPlanet?.name === getPlanetName(planet) : null"
+          (click)="selectAspectPlanet($event, planet)"
+          (keydown.enter)="selectAspectPlanet($event, planet)"
+          (keydown.space)="selectAspectPlanet($event, planet)">
           <title>{{ getPlanetTooltip(planet) }}</title>
           {{ getPlanetShortName(planet) }}<tspan
             *ngIf="showDegrees && getPlanetDegreeLabel(planet)"
@@ -90,6 +100,8 @@
     <text x="250" y="238" text-anchor="middle" class="center-title">{{ (placeByDegree ? 'chart.gocharWheel' : 'chartTypes.western') | transloco }}</text>
     <text x="250" y="262" text-anchor="middle" class="center-subtitle">{{ (placeByDegree ? 'chart.gocharDegreeWheel' : 'chart.rashiWheel') | transloco }}</text>
   </svg>
+  <app-house-aspect-overlay *ngIf="enablePlanetAspects || (showHouseAspects && selectedHouseData)" [chart]="aspectChart"
+    [house]="showHouseAspects ? selectedHouseData : null" [planet]="aspectPlanet"></app-house-aspect-overlay>
 </div>
 
 <!-- <div class="info-panel">

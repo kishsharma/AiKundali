@@ -162,11 +162,11 @@
             <span *ngFor="let trait of numerology.mulankDetails?.traits" class="trait-chip">{{ trait }}</span>
           </div>
           <div class="number-factors" *ngIf="numerology.mulankDetails as details">
-            <div *ngIf="details.strengths?.length">
+            <div *ngIf="details.strengths.length">
               <span>Strengths</span>
               <ul><li *ngFor="let item of details.strengths">{{ item }}</li></ul>
             </div>
-            <div *ngIf="details.challenges?.length">
+            <div *ngIf="details.challenges.length">
               <span>Challenges</span>
               <ul><li *ngFor="let item of details.challenges">{{ item }}</li></ul>
             </div>
@@ -187,11 +187,11 @@
             <span *ngFor="let trait of numerology.bhagyankDetails?.traits" class="trait-chip">{{ trait }}</span>
           </div>
           <div class="number-factors" *ngIf="numerology.bhagyankDetails as details">
-            <div *ngIf="details.strengths?.length">
+            <div *ngIf="details.strengths.length">
               <span>Strengths</span>
               <ul><li *ngFor="let item of details.strengths">{{ item }}</li></ul>
             </div>
-            <div *ngIf="details.challenges?.length">
+            <div *ngIf="details.challenges.length">
               <span>Challenges</span>
               <ul><li *ngFor="let item of details.challenges">{{ item }}</li></ul>
             </div>
@@ -412,7 +412,7 @@
           <span>Birth number <em [attr.data-match]="mobile.mulankMatch">{{ mobile.mulankMatch }}</em></span>
           <span>Life path <em [attr.data-match]="mobile.bhagyankMatch">{{ mobile.bhagyankMatch }}</em></span>
         </div>
-        <div class="check-suggestions" *ngIf="mobile.suggestions?.length">
+        <div class="check-suggestions" *ngIf="mobile.suggestions.length">
           <span>Correction ideas</span>
           <ul>
             <li *ngFor="let tip of mobile.suggestions">{{ tip }}</li>
@@ -434,7 +434,7 @@
           <span>Birth number <em [attr.data-match]="business.mulankMatch">{{ business.mulankMatch }}</em></span>
           <span>Life path <em [attr.data-match]="business.bhagyankMatch">{{ business.bhagyankMatch }}</em></span>
         </div>
-        <div class="check-suggestions" *ngIf="business.suggestions?.length">
+        <div class="check-suggestions" *ngIf="business.suggestions.length">
           <span>Correction ideas</span>
           <ul>
             <li *ngFor="let tip of business.suggestions">{{ tip }}</li>

@@ -80,9 +80,24 @@ namespace KundaliEngine.KnowledgeBase.Services
 
         public sealed class NakshatraMeta
         {
+            public string Name { get; set; } = string.Empty;
             public List<NakshatraPadaMeta> Padas { get; set; } = new();
             public string Lord { get; set; } = string.Empty;
             public string Symbol { get; set; } = string.Empty;
+            public string Nature { get; set; } = string.Empty;
+            public string EmotionalNature { get; set; } = string.Empty;
+            public string CommunicationStyle { get; set; } = string.Empty;
+            public string DecisionMaking { get; set; } = string.Empty;
+            [JsonConverter(typeof(FlexibleStringListConverter))]
+            public List<string> Relationships { get; set; } = new();
+            [JsonConverter(typeof(FlexibleStringListConverter))]
+            public List<string> PositiveTraits { get; set; } = new();
+            [JsonConverter(typeof(FlexibleStringListConverter))]
+            public List<string> NegativeTraits { get; set; } = new();
+            [JsonConverter(typeof(FlexibleStringListConverter))]
+            public List<string> Strengths { get; set; } = new();
+            [JsonConverter(typeof(FlexibleStringListConverter))]
+            public List<string> Weaknesses { get; set; } = new();
             public string Gana { get; set; } = string.Empty;
             public string Yoni { get; set; } = string.Empty;
             public string Nadi { get; set; } = string.Empty;

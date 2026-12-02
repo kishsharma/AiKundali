@@ -49,8 +49,8 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
     .month-title {
       margin: 0;
       color: var(--theme-text);
-      font-size: 0.92rem;
-      font-weight: 550;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
     }
 
     .calendar-actions,
@@ -74,13 +74,13 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       border-radius: 0.38rem;
       background: transparent;
       color: var(--theme-text-muted);
-      font-size: 0.62rem;
-      font-weight: 500;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-medium);
       cursor: pointer;
     }
 
     .calendar-btn {
-      font-size: 0.68rem;
+      font-size: var(--type-size-sm);
     }
 
     .mode-btn.active {
@@ -95,7 +95,7 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       border-radius: 0.5rem;
       background: var(--theme-surface);
       color: var(--theme-text);
-      font-weight: 600;
+      font-weight: var(--type-weight-medium);
       cursor: pointer;
     }
 
@@ -121,14 +121,14 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       background: var(--theme-surface);
       color: var(--theme-text);
       font: inherit;
-      font-size: 0.66rem;
-      font-weight: 400;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-normal);
     }
 
     .location-current {
       color: var(--theme-text-muted);
-      font-size: 0.62rem;
-      font-weight: 500;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-medium);
       white-space: nowrap;
     }
 
@@ -155,8 +155,8 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       color: var(--theme-text);
       text-align: left;
       font: inherit;
-      font-size: 0.66rem;
-      font-weight: 400;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-normal);
       cursor: pointer;
     }
 
@@ -165,8 +165,8 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
     }
     .calendar-status {
       color: var(--theme-text-muted);
-      font-size: 0.68rem;
-      line-height: 1.2;
+      font-size: var(--type-size-sm);
+      line-height: var(--type-line-body);
     }
 
     .calendar-status.error {
@@ -192,8 +192,8 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       background: var(--theme-surface);
       color: var(--theme-text);
       font: inherit;
-      font-size: 0.76rem;
-      font-weight: 600;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
       cursor: pointer;
     }
 
@@ -222,8 +222,8 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
 
     .eclipse-header strong {
       color: var(--theme-text);
-      font-size: 0.74rem;
-      font-weight: 600;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
     }
 
     .eclipse-header small,
@@ -231,9 +231,9 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
     .eclipse-empty,
     .eclipse-meta {
       color: var(--theme-text-muted);
-      font-size: 0.6rem;
-      font-weight: 400;
-      line-height: 1.25;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-normal);
+      line-height: var(--type-line-body);
     }
 
     .eclipse-status.error {
@@ -264,15 +264,15 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
 
     .eclipse-name {
       color: var(--theme-text);
-      font-size: 0.66rem;
-      font-weight: 600;
-      line-height: 1.2;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      line-height: var(--type-line-body);
     }
 
     .eclipse-date {
       color: var(--theme-text-muted);
-      font-size: 0.58rem;
-      font-weight: 400;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-normal);
     }
 
 
@@ -298,8 +298,8 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       padding: 0.26rem 0.24rem;
       text-align: center;
       color: var(--theme-text);
-      font-size: 0.62rem;
-      font-weight: 550;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
     }
 
     .calendar-grid {
@@ -327,7 +327,7 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       color: var(--theme-text);
       text-align: left;
       font: inherit;
-      font-weight: 400;
+      font-weight: var(--type-weight-normal);
       cursor: pointer;
     }
 
@@ -361,9 +361,9 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       height: 1.35rem;
       border-radius: 999px;
       color: var(--theme-text);
-      font-size: 0.62rem;
-      font-weight: 550;
-      line-height: 1;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      line-height: var(--type-line-body);
     }
 
     .today .date-number {
@@ -373,9 +373,9 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
 
     .day-name {
       color: color-mix(in srgb, var(--theme-text-muted) 78%, transparent);
-      font-size: 0.54rem;
-      font-weight: 400;
-      line-height: 1;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-normal);
+      line-height: var(--type-line-body);
     }
 
     .special-tithi-strip {
@@ -394,7 +394,7 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       width: 0.92rem;
       height: 0.92rem;
       color: var(--theme-text);
-      line-height: 1;
+      line-height: var(--type-line-body);
       white-space: nowrap;
     }
     .special-tithi-badge.amavasya .special-tithi-icon {
@@ -434,7 +434,7 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       gap: 0.18rem;
       min-width: 0;
       color: var(--theme-text);
-      font-weight: 400;
+      font-weight: var(--type-weight-normal);
     }
 
     .panchang-line {
@@ -444,37 +444,37 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       gap: 0.24rem;
       min-width: 0;
       min-height: 0.86rem;
-      font-size: 0.55rem;
-      line-height: 1.25;
+      font-size: var(--type-size-sm);
+      line-height: var(--type-line-body);
     }
 
     .panchang-label {
       color: color-mix(in srgb, var(--theme-accent) 70%, var(--theme-text-muted));
-      font-size: 0.52rem;
-      font-weight: 500;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-medium);
       letter-spacing: 0;
     }
 
     .panchang-value {
       overflow: hidden;
       color: color-mix(in srgb, var(--theme-text) 92%, var(--theme-text-muted));
-      font-weight: 400;
-      line-height: 1.22;
+      font-weight: var(--type-weight-normal);
+      line-height: var(--type-line-body);
       text-overflow: ellipsis;
       white-space: nowrap;
     }
 
     .panchang-line:first-child .panchang-value {
       color: var(--theme-text);
-      font-weight: 600;
+      font-weight: var(--type-weight-semibold);
     }
 
     .empty-panchang {
       margin-top: 0.2rem;
       color: color-mix(in srgb, var(--theme-text-muted) 76%, transparent);
-      font-size: 0.54rem;
-      font-weight: 400;
-      line-height: 1.2;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-normal);
+      line-height: var(--type-line-body);
     }
 
     .detail-panel {
@@ -493,15 +493,15 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
 
     .detail-date strong {
       color: var(--theme-text);
-      font-size: 0.95rem;
-      font-weight: 600;
-      line-height: 1.25;
+      font-size: var(--type-size-base);
+      font-weight: var(--type-weight-semibold);
+      line-height: var(--type-line-body);
     }
 
     .detail-date span {
       color: var(--theme-text-muted);
-      font-size: 0.68rem;
-      font-weight: 400;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-normal);
     }
 
     .detail-grid {
@@ -532,16 +532,16 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       min-height: 1.35rem;
       margin-bottom: 0.08rem;
       color: var(--theme-text-muted);
-      font-size: 0.52rem;
-      font-weight: 500;
-      text-transform: uppercase;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-medium);
+      text-transform: none;
     }
 
     .detail-value {
       color: var(--theme-text);
-      font-size: 0.7rem;
-      font-weight: 500;
-      line-height: 1.18;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-medium);
+      line-height: var(--type-line-body);
     }
 
     .calendar-era {
@@ -550,8 +550,8 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       gap: 0.24rem;
       min-width: 0;
       color: var(--theme-text);
-      font-size: 0.62rem;
-      font-weight: 500;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-medium);
     }
 
     .calendar-era-top {
@@ -572,9 +572,9 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
 
     .calendar-era small {
       color: var(--theme-text-muted);
-      font-size: 0.5rem;
-      font-weight: 500;
-      text-transform: uppercase;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-medium);
+      text-transform: none;
     }
 
     .era-month {
@@ -590,9 +590,9 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       display: block;
       margin-top: 0;
       color: var(--theme-text-muted);
-      font-size: 0.5rem;
-      font-weight: 400;
-      line-height: 1.15;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-normal);
+      line-height: var(--type-line-body);
       text-align: right;
       white-space: nowrap;
     }
@@ -612,7 +612,7 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       border-radius: 0.45rem;
       background: var(--theme-surface);
       color: var(--theme-text);
-      line-height: 1;
+      line-height: var(--type-line-body);
       min-width: 0;
       white-space: nowrap;
     }
@@ -626,8 +626,8 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
     .pada-card small {
       overflow: hidden;
       color: var(--theme-text-muted);
-      font-size: 0.52rem;
-      font-weight: 400;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-normal);
       text-overflow: ellipsis;
       white-space: nowrap;
     }
@@ -635,8 +635,8 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
     .pada-card strong {
       flex: 0 0 auto;
       color: var(--theme-text);
-      font-size: 0.66rem;
-      font-weight: 500;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-medium);
       white-space: nowrap;
     }
 
@@ -654,7 +654,7 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       border-radius: 0.55rem;
       background: var(--theme-surface);
       color: var(--theme-text);
-      font-weight: 500;
+      font-weight: var(--type-weight-medium);
     }
 
     .muted {
@@ -669,8 +669,8 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       border-radius: 0.5rem;
       background: var(--theme-accent, #7E3BA8);
       color: #fff;
-      font-size: 0.76rem;
-      font-weight: 600;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
       text-decoration: none;
     }
 
@@ -688,15 +688,15 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       justify-content: space-between;
       gap: 0.45rem;
       color: var(--theme-text);
-      font-size: 0.8rem;
-      font-weight: 600;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
     }
 
     .gochar-header small,
     .gochar-status {
       color: var(--theme-text-muted);
-      font-size: 0.64rem;
-      font-weight: 400;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-normal);
     }
 
     .gochar-chart {
@@ -734,8 +734,8 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       border-radius: 0.45rem;
       background: var(--theme-surface);
       color: var(--theme-text);
-      font-size: 0.62rem;
-      line-height: 1.12;
+      font-size: var(--type-size-sm);
+      line-height: var(--type-line-body);
       min-width: 0;
     }
 
@@ -749,13 +749,13 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       border-radius: 0.45rem;
       background: var(--theme-surface);
       color: var(--theme-text);
-      font-size: 0.66rem;
-      line-height: 1.2;
+      font-size: var(--type-size-sm);
+      line-height: var(--type-line-body);
     }
 
     .gochar-planet-row strong,
     .transition-row strong {
-      font-weight: 600;
+      font-weight: var(--type-weight-semibold);
     }
 
     .gochar-planet-head {
@@ -769,13 +769,13 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
     .gochar-planet-sign,
     .gochar-planet-degree {
       color: var(--theme-text-muted);
-      font-size: 0.58rem;
-      font-weight: 400;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-normal);
     }
 
     .gochar-planet-degree {
       color: var(--theme-text);
-      font-weight: 500;
+      font-weight: var(--type-weight-medium);
     }
 
     .gochar-planet-row span,
@@ -788,8 +788,8 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
 
     .retrograde-chip {
       color: var(--theme-accent);
-      font-size: 0.6rem;
-      font-weight: 600;
+      font-size: var(--type-size-xs);
+      font-weight: var(--type-weight-semibold);
     }
 
     /* Keep Panchang details readable; the previous compact sizes fell below
@@ -800,12 +800,12 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
     .location-current,
     .location-result,
     .calendar-status {
-      font-size: 0.82rem;
+      font-size: var(--type-size-sm);
     }
 
     .month-title,
     .detail-date strong {
-      font-size: 1.08rem;
+      font-size: var(--type-size-lg);
     }
 
     .detail-date span,
@@ -830,13 +830,13 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
     .gochar-planet-sign,
     .gochar-planet-degree,
     .transition-row {
-      font-size: 0.78rem;
+      font-size: var(--type-size-sm);
     }
 
     .detail-value,
     .eclipse-name,
     .eclipse-header strong {
-      font-size: 0.92rem;
+      font-size: var(--type-size-sm);
     }
 
     .eclipse-header small,
@@ -844,13 +844,13 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
     .eclipse-empty,
     .eclipse-meta,
     .eclipse-date {
-      font-size: 0.76rem;
+      font-size: var(--type-size-sm);
     }
 
     .panchang-line {
       grid-template-columns: 1.25rem minmax(0, 1fr);
       min-height: 1.1rem;
-      line-height: 1.35;
+      line-height: var(--type-line-body);
     }
 
     .detail-item {
@@ -871,8 +871,8 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
       padding: 0.26rem 0.24rem;
       text-align: center;
       color: var(--theme-text);
-      font-size: 0.62rem;
-      font-weight: 550;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
     }
 
       .date-cell {
@@ -887,7 +887,7 @@ import { NorthIndianChartComponent } from '../../components/north-indian-chart/n
 
       .panchang-line {
         grid-template-columns: 1fr;
-        font-size: 0.76rem;
+        font-size: var(--type-size-sm);
       }
 
       .detail-row,

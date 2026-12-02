@@ -22,7 +22,20 @@ namespace KundaliEngine.KnowledgeBase.Services
                 return _meta.NeutralScore;
             }
 
-            if (boyYoni.Equals(girlYoni, StringComparison.OrdinalIgnoreCase))
+            var boy = NormalizeYoni(boyYoni);
+            var girl = NormalizeYoni(girlYoni);
+            var boyIndex = _meta.YoniOrder.FindIndex(value => value.Equals(boy, StringComparison.OrdinalIgnoreCase));
+            var girlIndex = _meta.YoniOrder.FindIndex(value => value.Equals(girl, StringComparison.OrdinalIgnoreCase));
+            // The configured matrix uses the bride as rows and the groom as
+            // columns, preserving the directional table convention.
+            if (boyIndex >= 0 && girlIndex >= 0 &&
+                _meta.Scores.Count == _meta.YoniOrder.Count &&
+                _meta.Scores[girlIndex].Count == _meta.YoniOrder.Count)
+            {
+                return _meta.Scores[girlIndex][boyIndex];
+            }
+
+            if (boy.Equals(girl, StringComparison.OrdinalIgnoreCase))
             {
                 return _meta.SameScore;
             }
@@ -39,6 +52,10 @@ namespace KundaliEngine.KnowledgeBase.Services
 
             return IsPairIn(_meta.EnemyPairs, boyYoni, girlYoni) ? _meta.EnemyScore : _meta.NeutralScore;
         }
+
+        private static string NormalizeYoni(string value) => value.Trim().Equals("Goat", StringComparison.OrdinalIgnoreCase)
+            ? "Sheep"
+            : value.Trim();
 
         private static bool IsPairIn(List<List<string>> pairs, string first, string second)
         {
@@ -57,6 +74,8 @@ namespace KundaliEngine.KnowledgeBase.Services
             public double NeutralScore { get; set; } = 2;
             public double UnfriendlyScore { get; set; } = 1;
             public double EnemyScore { get; set; } = 0;
+            public List<string> YoniOrder { get; set; } = new();
+            public List<List<double>> Scores { get; set; } = new();
             public List<List<string>> FriendlyPairs { get; set; } = new();
             public List<List<string>> UnfriendlyPairs { get; set; } = new();
             public List<List<string>> EnemyPairs { get; set; } = new();

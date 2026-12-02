@@ -662,6 +662,7 @@ namespace KundaliEngine.API.Controllers
                     Id = k.Id,
                     ClientId = k.ClientId,
                     FullName = k.FullName,
+                    Gender = k.Gender,
                     DateOfBirth = k.DateOfBirth,
                     TimeOfBirth = k.TimeOfBirth,
                     BirthPlace = k.BirthPlace,

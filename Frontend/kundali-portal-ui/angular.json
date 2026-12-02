@@ -36,6 +36,18 @@
               }
             ],
             "styles": [
+              "@fontsource/noto-sans/latin-400.css",
+              "@fontsource/noto-sans/latin-500.css",
+              "@fontsource/noto-sans/latin-600.css",
+              "@fontsource/noto-sans-devanagari/devanagari-400.css",
+              "@fontsource/noto-sans-devanagari/devanagari-500.css",
+              "@fontsource/noto-sans-devanagari/devanagari-600.css",
+              "@fontsource/noto-sans-kannada/kannada-400.css",
+              "@fontsource/noto-sans-kannada/kannada-500.css",
+              "@fontsource/noto-sans-kannada/kannada-600.css",
+              "@fontsource/cormorant-garamond/latin-700.css",
+              "@fontsource/cinzel/latin-600.css",
+              "@fontsource/ibm-plex-mono/latin-500.css",
               "src/styles.scss"
             ]
           },

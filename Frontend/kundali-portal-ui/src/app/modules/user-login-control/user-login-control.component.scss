@@ -28,10 +28,10 @@
 
 .search-field span {
   color: var(--theme-text-muted, #5d6689);
-  font-size: 11px;
-  font-weight: 900;
-  letter-spacing: 0.35px;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .search-field input {
@@ -58,7 +58,7 @@
   padding: 0 16px;
   color: var(--theme-text, #394452);
   background: var(--theme-surface, #ffffff);
-  font-weight: 900;
+  font-weight: var(--type-weight-medium);
   cursor: pointer;
 }
 
@@ -80,8 +80,8 @@
   padding: 0 14px;
   color: var(--theme-success, #087f3d);
   background: var(--theme-surface, #ffffff);
-  font-size: 13px;
-  font-weight: 900;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   white-space: nowrap;
   cursor: pointer;
 }
@@ -101,7 +101,7 @@
 .live-cell small,
 .live-note {
   color: var(--theme-text-muted, #5d6689);
-  font-size: 11px;
+  font-size: var(--type-size-sm);
 }
 
 .live-note {
@@ -129,10 +129,10 @@
   background: var(--theme-surface-2, #fbfcff);
   border: 1px solid var(--theme-line, #edf0f8);
   border-radius: 10px 10px 0 0;
-  font-size: 11px;
-  font-weight: 900;
-  letter-spacing: 0.35px;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .table-row {
@@ -184,10 +184,10 @@
 
 .field-label > span {
   color: var(--theme-text-muted, #5d6689);
-  font-size: 11px;
-  font-weight: 900;
-  letter-spacing: 0.3px;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .login-field .switch {
@@ -203,8 +203,8 @@
   border-radius: var(--theme-radius-card, 10px);
   color: var(--theme-bg, #ffffff);
   background: linear-gradient(135deg, var(--theme-accent, #7e3ba8), var(--theme-warning, #ff8a00));
-  font-size: 14px;
-  font-weight: 900;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .user-cell strong,
@@ -216,13 +216,13 @@
 
 .user-cell strong {
   color: var(--theme-text, #10143d);
-  font-size: 14px;
+  font-size: var(--type-size-sm);
 }
 
 .muted,
 .user-card p {
   color: var(--theme-text-muted, #5d6689);
-  font-size: 13px;
+  font-size: var(--type-size-sm);
 }
 
 .status-pill {
@@ -234,8 +234,8 @@
   padding: 0 10px;
   color: var(--theme-success, #087f3d);
   background: color-mix(in srgb, var(--theme-success, #087f3d) 12%, var(--theme-surface, #ffffff));
-  font-size: 11px;
-  font-weight: 900;
+  font-size: var(--type-size-xs);
+  font-weight: var(--type-weight-semibold);
 }
 
 .status-pill.inactive {
@@ -248,8 +248,8 @@
   align-items: center;
   gap: 9px;
   color: var(--theme-text, #202640);
-  font-size: 12px;
-  font-weight: 900;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   cursor: pointer;
 }
 
@@ -313,7 +313,7 @@
   color: var(--theme-text, #10143d);
   background: var(--theme-surface-2, #fbfcff);
   font: inherit;
-  font-weight: 800;
+  font-weight: var(--type-weight-normal);
   outline: none;
 }
 
@@ -329,8 +329,8 @@
   padding: 0 10px;
   color: var(--theme-accent, #7e3ba8);
   background: color-mix(in srgb, var(--theme-accent, #7e3ba8) 8%, var(--theme-surface, #ffffff));
-  font-size: 11px;
-  font-weight: 900;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
   cursor: pointer;
 }
 
@@ -358,8 +358,8 @@
 }
 
 .user-card h2 {
-  font-size: 15px;
-  font-weight: 900;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .card-main > div {
@@ -379,8 +379,8 @@
 .status-banner {
   border-radius: var(--theme-radius-card, 10px);
   padding: 11px 14px;
-  font-size: 13px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .empty-state {
@@ -443,21 +443,21 @@
   }
 
   .search-field span {
-    font-size: 10px;
+    font-size: var(--type-size-sm);
   }
 
   .search-field input {
     min-height: 38px;
     border-radius: 8px;
     padding: 9px 10px;
-    font-size: 13px;
+    font-size: var(--type-size-base);
   }
 
   .secondary-btn {
     min-height: 38px;
     border-radius: 8px;
     padding: 0 12px;
-    font-size: 12px;
+    font-size: var(--type-size-sm);
     white-space: nowrap;
   }
 
@@ -483,14 +483,14 @@
   }
 
   .user-card h2 {
-    font-size: 14px;
-    line-height: 1.2;
+    font-size: var(--type-size-sm);
+    line-height: var(--type-line-body);
   }
 
   .user-card p {
     margin: 0;
-    font-size: 12px;
-    line-height: 1.25;
+    font-size: var(--type-size-sm);
+    line-height: var(--type-line-body);
   }
 
   .card-contact-row {
@@ -522,12 +522,12 @@
   .status-pill {
     min-height: 22px;
     padding: 0 8px;
-    font-size: 10px;
+    font-size: var(--type-size-xs);
   }
 
   .switch {
     gap: 7px;
-    font-size: 11px;
+    font-size: var(--type-size-sm);
   }
 
   .slider {
@@ -573,8 +573,8 @@
   color: var(--theme-text, #10143d);
   background: var(--theme-surface-2, #fbfcff);
   font: inherit;
-  font-size: 12px;
-  font-weight: 800;
+  font-size: var(--type-size-base);
+  font-weight: var(--type-weight-normal);
 }
 
 .premium-check {
@@ -582,8 +582,8 @@
   align-items: center;
   gap: 6px;
   color: var(--theme-text, #202640);
-  font-size: 12px;
-  font-weight: 900;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   white-space: nowrap;
 }
 
@@ -602,8 +602,8 @@
   color: var(--theme-text, #10143d);
   background: var(--theme-surface-2, #fbfcff);
   font: inherit;
-  font-size: 12px;
-  font-weight: 800;
+  font-size: var(--type-size-base);
+  font-weight: var(--type-weight-normal);
   outline: none;
 }
 

@@ -64,14 +64,14 @@
 }
 
 .language-option .name {
-  font-size: 0.98rem;
-  font-weight: 600;
+  font-size: var(--type-size-base);
+  font-weight: var(--type-weight-semibold);
 }
 
 .language-option .code {
   color: var(--auth-muted);
-  font-size: 0.72rem;
-  font-weight: 600;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .language-option.active .code {
@@ -81,7 +81,7 @@
 .language-card .continue-button {
   min-height: 48px;
   border-radius: 6px;
-  font-weight: 700;
+  font-weight: var(--type-weight-medium);
 }
 
 @media screen and (max-width: 650px) {

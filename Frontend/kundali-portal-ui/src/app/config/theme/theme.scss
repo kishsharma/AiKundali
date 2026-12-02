@@ -38,8 +38,15 @@ $color-info: #2196F3;
 // ===========================
 // TYPOGRAPHY VARIABLES
 // ===========================
-$font-family-base: 'Inter', 'Segoe UI', sans-serif;
-$font-family-heading: 'Inter', 'Segoe UI', sans-serif;
+$font-family-base: 'Noto Sans', 'Noto Sans Devanagari', 'Noto Sans Kannada', sans-serif;
+$font-family-heading: $font-family-base;
+
+// Exposed as a CSS variable so plain CSS, component styles, overlays
+// and third-party widgets can reuse the same stack: var(--font-app)
+:root {
+  --font-app: #{$font-family-base};
+  --ion-font-family: var(--font-app);
+}
 
 $font-size-xs: 0.75rem; // 12px
 $font-size-sm: 0.875rem; // 14px
@@ -55,6 +62,39 @@ $font-weight-normal: 400;
 $font-weight-medium: 500;
 $font-weight-semibold: 600;
 $font-weight-bold: 700;
+
+$font-size-nav-caption: 0.8125rem;
+$line-height-body: 1.6;
+$line-height-heading: 1.5;
+
+// Component templates, inline styles and overlays share the Sass scale.
+:root {
+  --type-size-xs: max(#{$font-size-xs}, 12px);
+  --type-size-sm: max(#{$font-size-sm}, 14px);
+  --type-size-base: #{$font-size-base};
+  --type-size-lg: #{$font-size-lg};
+  --type-size-xl: #{$font-size-xl};
+  --type-size-2xl: #{$font-size-2xl};
+  --type-size-3xl: #{$font-size-3xl};
+  --type-size-4xl: #{$font-size-4xl};
+  --type-size-nav-caption: max(#{$font-size-nav-caption}, 13px);
+  --type-size-field: max(#{$font-size-base}, 16px);
+  --type-size-h1: clamp(#{$font-size-2xl}, 1.2rem + 1.5vw, #{$font-size-4xl});
+  --type-size-h2: clamp(#{$font-size-xl}, 1rem + 1vw, #{$font-size-3xl});
+  --type-size-h3: clamp(#{$font-size-lg}, 0.95rem + 0.65vw, #{$font-size-2xl});
+  --type-weight-normal: #{$font-weight-normal};
+  --type-weight-medium: #{$font-weight-medium};
+  --type-weight-semibold: #{$font-weight-semibold};
+  --type-line-body: #{$line-height-body};
+  --type-line-heading: #{$line-height-heading};
+}
+
+:root:lang(hi) {
+  --type-size-sm: max(#{$font-size-sm * 1.0625}, 15px);
+  --type-size-base: #{$font-size-base * 1.0625};
+  --type-size-nav-caption: max(#{$font-size-nav-caption * 1.0625}, 14px);
+  --type-size-field: max(var(--type-size-base), 16px);
+}
 
 // ===========================
 // SPACING VARIABLES

@@ -8,7 +8,7 @@ const THEME_STORAGE_KEY = 'kundali-theme';
   providedIn: 'root',
 })
 export class ThemeService {
-  readonly mode = signal<ThemeMode>('dark');
+  readonly mode = signal<ThemeMode>('light');
 
   constructor() {
     this.setTheme(this.readStoredTheme(), false);
@@ -38,9 +38,9 @@ export class ThemeService {
   private readStoredTheme(): ThemeMode {
     try {
       const storedTheme = localStorage.getItem(THEME_STORAGE_KEY);
-      return this.isThemeMode(storedTheme) ? storedTheme : 'dark';
+      return this.isThemeMode(storedTheme) ? storedTheme : 'light';
     } catch {
-      return 'dark';
+      return 'light';
     }
   }
 

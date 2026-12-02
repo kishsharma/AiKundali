@@ -10,6 +10,8 @@ public class SavedKundaliListItemDto
 
     public string FullName { get; set; } = string.Empty;
 
+    public string? Gender { get; set; }
+
     public DateOnly DateOfBirth { get; set; }
 
     public TimeOnly TimeOfBirth { get; set; }

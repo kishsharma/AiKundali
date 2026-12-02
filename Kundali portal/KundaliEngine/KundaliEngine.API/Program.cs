@@ -12,6 +12,7 @@ using KundaliEngine.API.Services.Audit;
 using KundaliEngine.API.Services.Auth;
 using KundaliEngine.API.Services.Billing;
 using KundaliEngine.API.Services.CurrentLifeFocus;
+using KundaliEngine.API.Services.Compatibility;
 using KundaliEngine.API.Services.Horoscope;
 using KundaliEngine.API.Services.Dashboard;
 using KundaliEngine.API.Services.Email;
@@ -91,8 +92,9 @@ builder.Services.AddSingleton<DashaService>();
 builder.Services.AddSingleton<PanchangService>();
 builder.Services.AddSingleton<IPanchangEclipseService, PanchangEclipseService>();
 builder.Services.Configure<LocationProviderOptions>(builder.Configuration.GetSection("LocationProvider"));
+builder.Services.Configure<LocationCatalogOptions>(builder.Configuration.GetSection("LocationCatalog"));
 builder.Services.AddMemoryCache();
-builder.Services.AddHttpClient<ILocationSearchProvider, NominatimLocationSearchProvider>((serviceProvider, client) =>
+builder.Services.AddHttpClient<NominatimLocationSearchProvider>((serviceProvider, client) =>
 {
     var options = serviceProvider.GetRequiredService<Microsoft.Extensions.Options.IOptions<LocationProviderOptions>>().Value;
     client.BaseAddress = new Uri(options.BaseUrl.TrimEnd('/') + "/");
@@ -100,6 +102,9 @@ builder.Services.AddHttpClient<ILocationSearchProvider, NominatimLocationSearchP
     client.DefaultRequestHeaders.UserAgent.ParseAdd(options.UserAgent);
     client.DefaultRequestHeaders.Accept.ParseAdd("application/json");
 });
+builder.Services.AddScoped<ILocationSearchProvider>(serviceProvider => serviceProvider.GetRequiredService<NominatimLocationSearchProvider>());
+builder.Services.AddScoped<ILocationSearchProvider, HoraLifeLocationSearchProvider>();
+builder.Services.AddScoped<ILocationProviderSettingsService, LocationProviderSettingsService>();
 builder.Services.AddScoped<ILocationSearchService, LocationSearchService>();
 builder.Services.AddSingleton<AspectService>();
 builder.Services.AddSingleton<PlanetStrengthService>();
@@ -173,6 +178,7 @@ builder.Services.AddSingleton(_ =>
     var rashiMetadataPath = Path.Combine(AppContext.BaseDirectory, "Data", "Rashi");
     return new RashiMetadataService(rashiMetadataPath);
 });
+builder.Services.AddSingleton<CompatibilityNatureProfileBuilder>();
 builder.Services.AddSingleton(_ =>
 {
     var yoniCompatibilityPath = Path.Combine(AppContext.BaseDirectory, "Data", "Compatibility", "YoniCompatibility.json");
@@ -524,8 +530,70 @@ await EnsureProductFeedbackTableAsync(app);
 await EnsureBillingPlanDhruvaColumnsAsync(app);
 await EnsurePractitionerCrmSchemaAsync(app);
 await EnsureAuthRefreshSessionsTableAsync(app);
+await EnsureLocationProviderSettingsTableAsync(app);
+await EnsureSupportRequestsTableAsync(app);
 
 app.Run();
+
+static async Task EnsureLocationProviderSettingsTableAsync(WebApplication app)
+{
+    using var scope = app.Services.CreateScope();
+    var db = scope.ServiceProvider.GetRequiredService<KundaliDbContext>();
+    await db.Database.ExecuteSqlRawAsync("""
+        CREATE TABLE IF NOT EXISTS public."LocationProviderSettings" (
+            "Id" smallint NOT NULL PRIMARY KEY,
+            "PrimaryProviderId" character varying(40) NOT NULL CHECK ("PrimaryProviderId" IN ('HoraLife', 'Nominatim')),
+            "UpdatedAtUtc" timestamp with time zone NOT NULL
+        );
+        INSERT INTO public."LocationProviderSettings" ("Id", "PrimaryProviderId", "UpdatedAtUtc")
+        VALUES (1, 'HoraLife', NOW())
+        ON CONFLICT ("Id") DO NOTHING;
+        """);
+}
+
+static async Task EnsureSupportRequestsTableAsync(WebApplication app)
+{
+    using var scope = app.Services.CreateScope();
+    var db = scope.ServiceProvider.GetRequiredService<KundaliDbContext>();
+    await db.Database.ExecuteSqlRawAsync("""
+        CREATE TABLE IF NOT EXISTS public."SupportRequests" (
+            "Id" uuid NOT NULL,
+            "TicketNumber" character varying(48) NOT NULL,
+            "UserId" uuid NOT NULL,
+            "RequestType" character varying(24) NOT NULL DEFAULT 'support_ticket' CHECK ("RequestType" = 'support_ticket'),
+            "Category" character varying(40) NOT NULL,
+            "Priority" character varying(12) NOT NULL DEFAULT 'high' CHECK ("Priority" IN ('low', 'normal', 'high')),
+            "Subject" character varying(160) NOT NULL,
+            "Description" text NOT NULL,
+            "Status" character varying(20) NOT NULL DEFAULT 'unattended' CHECK ("Status" IN ('unattended', 'opened', 'responded', 'closed')),
+            "CreatedAtUtc" timestamp with time zone NOT NULL,
+            "UpdatedAtUtc" timestamp with time zone NOT NULL,
+            "OpenedAtUtc" timestamp with time zone NULL,
+            "RespondedAtUtc" timestamp with time zone NULL,
+            "ClosedAtUtc" timestamp with time zone NULL,
+            CONSTRAINT "PK_SupportRequests" PRIMARY KEY ("Id"),
+            CONSTRAINT "FK_SupportRequests_Users_UserId" FOREIGN KEY ("UserId") REFERENCES public."Users" ("Id") ON DELETE CASCADE
+        );
+        CREATE UNIQUE INDEX IF NOT EXISTS "IX_SupportRequests_TicketNumber" ON public."SupportRequests" ("TicketNumber");
+        CREATE INDEX IF NOT EXISTS "IX_SupportRequests_UserId_CreatedAtUtc" ON public."SupportRequests" ("UserId", "CreatedAtUtc");
+        CREATE INDEX IF NOT EXISTS "IX_SupportRequests_Status_Priority_CreatedAtUtc" ON public."SupportRequests" ("Status", "Priority", "CreatedAtUtc");
+
+        CREATE TABLE IF NOT EXISTS public."SupportRequestMessages" (
+            "Id" uuid NOT NULL,
+            "SupportRequestId" uuid NOT NULL,
+            "SenderUserId" uuid NULL,
+            "SenderRole" character varying(16) NOT NULL,
+            "SenderDisplayName" character varying(160) NOT NULL,
+            "Body" text NOT NULL,
+            "CreatedAtUtc" timestamp with time zone NOT NULL,
+            CONSTRAINT "PK_SupportRequestMessages" PRIMARY KEY ("Id"),
+            CONSTRAINT "FK_SupportRequestMessages_SupportRequests_SupportRequestId" FOREIGN KEY ("SupportRequestId") REFERENCES public."SupportRequests" ("Id") ON DELETE CASCADE,
+            CONSTRAINT "FK_SupportRequestMessages_Users_SenderUserId" FOREIGN KEY ("SenderUserId") REFERENCES public."Users" ("Id") ON DELETE SET NULL
+        );
+        CREATE INDEX IF NOT EXISTS "IX_SupportRequestMessages_SupportRequestId_CreatedAtUtc"
+            ON public."SupportRequestMessages" ("SupportRequestId", "CreatedAtUtc");
+        """);
+}
 
 static async Task EnsureAuthRefreshSessionsTableAsync(WebApplication app)
 {

@@ -60,9 +60,9 @@
   align-items: center;
   gap: 12px;
   color: var(--accent);
-  font-size: clamp(11px, 1vw, 13px);
-  font-weight: 800;
-  letter-spacing: 0.28em;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
 }
 
 .kicker::before {
@@ -76,9 +76,9 @@
 h1 {
   margin: 24px 0 22px;
   color: #fff8e6;
-  font-size: clamp(34px, 5.8vw, 86px);
-  font-weight: 400;
-  line-height: 0.98;
+  font-size: clamp(var(--type-size-2xl), 1.2rem + 1.5vw, var(--type-size-4xl));
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-heading);
   letter-spacing: 0;
   text-shadow: 0 0 32px rgba(247, 191, 99, 0.18);
 }
@@ -92,8 +92,8 @@ h1 {
 .scene-lines p {
   margin: 0;
   color: rgba(248, 243, 231, 0.82);
-  font-size: clamp(16px, 1.45vw, 21px);
-  line-height: 1.58;
+  font-size: clamp(var(--type-size-base), 1.45vw, var(--type-size-xl));
+  line-height: var(--type-line-body);
 }
 
 .scene-lines p:first-child {
@@ -116,9 +116,9 @@ h1 {
   border: 0;
   color: rgba(248, 243, 231, 0.68);
   background: transparent;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.18em;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
   cursor: pointer;
 }
 
@@ -141,11 +141,11 @@ h1 {
   inset: 50% auto auto 50%;
   z-index: -1;
   color: rgba(247, 191, 99, 0.24);
-  font-family: 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', 'Noto Sans Symbols 2', sans-serif;
-  font-size: clamp(96px, 16vw, 190px);
-  font-weight: 400;
+  font-family: 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', 'Noto Sans Symbols 2', var(--font-app);
+  font-size: clamp(var(--type-size-2xl), 1.2rem + 1.5vw, var(--type-size-4xl));
+  font-weight: var(--type-weight-normal);
   letter-spacing: 0;
-  line-height: 1;
+  line-height: var(--type-line-body);
   white-space: nowrap;
   transform: translate(-50%, -54%);
   animation: ascendantWatermarkFade 5.8s ease-in-out infinite;
@@ -198,9 +198,9 @@ h1 {
 
 .birth-pulse strong {
   color: #f7bf63;
-  font-size: clamp(46px, 8vw, 84px);
-  font-weight: 300;
-  line-height: 1;
+  font-size: clamp(var(--type-size-2xl), 1.2rem + 1.5vw, var(--type-size-4xl));
+  font-weight: var(--type-weight-normal);
+  line-height: var(--type-line-body);
 }
 
 .solar-ring,
@@ -298,8 +298,8 @@ h1 {
 .planet-label,
 .focus-label {
   fill: rgba(248, 243, 231, 0.74);
-  font-size: 13px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
   text-anchor: middle;
   letter-spacing: 0;
 }
@@ -310,9 +310,9 @@ h1 {
 }
 .zodiac-arc-label {
   fill: rgba(248, 243, 231, 0.54);
-  font-size: 10.5px;
-  font-weight: 700;
-  letter-spacing: 0.9px;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  letter-spacing: 0;
   pointer-events: none;
 }
 
@@ -355,10 +355,10 @@ h1 {
 
 .planet-degree {
   fill: rgba(248, 243, 231, 0.72);
-  font-size: 9px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   text-anchor: middle;
-  letter-spacing: 0.4px;
+  letter-spacing: 0;
   pointer-events: none;
 }
 
@@ -378,7 +378,7 @@ h1 {
 
 .house-label.focused-label {
   fill: #62e9ff;
-  font-size: 16px;
+  font-size: var(--type-size-base);
 }
 
 .aspect-ray {
@@ -421,25 +421,25 @@ h1 {
 .living-hud .hud-kicker {
   display: block;
   color: var(--accent, #f7bf63);
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .living-hud strong {
   display: block;
   margin: 8px 0 6px;
   color: #fff8e6;
-  font-size: 22px;
-  font-weight: 500;
+  font-size: var(--type-size-xl);
+  font-weight: var(--type-weight-medium);
 }
 
 .living-hud p {
   margin: 0 0 4px;
   color: rgba(248, 243, 231, 0.72);
-  font-size: 12px;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .house-rail {
@@ -459,8 +459,8 @@ h1 {
   border-radius: 50%;
   color: rgba(248, 243, 231, 0.78);
   background: rgba(5, 8, 18, 0.55);
-  font-size: 11px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
   cursor: pointer;
 }
 
@@ -496,15 +496,15 @@ h1 {
 
 .dasha-progress span {
   color: rgba(200, 144, 255, 0.9);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .dasha-progress small {
   color: rgba(248, 243, 231, 0.55);
-  font-size: 11px;
+  font-size: var(--type-size-sm);
 }
 
 .dasha-progress .score-track i,
@@ -523,9 +523,9 @@ h1 {
   padding: 6px 10px;
   color: rgba(248, 243, 231, 0.78);
   background: rgba(12, 10, 24, 0.55);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  letter-spacing: 0;
 }
 
 .antar-strip button.current {
@@ -770,9 +770,9 @@ h1 {
 
 .kaala-words text {
   fill: rgba(247, 191, 99, 0.64);
-  font-family: 'Noto Sans Devanagari', 'Nirmala UI', sans-serif;
-  font-size: 17px;
-  font-weight: 600;
+  font-family: var(--font-app);
+  font-size: var(--type-size-base);
+  font-weight: var(--type-weight-semibold);
   letter-spacing: 0;
   opacity: 0;
   animation: kaalaWordDrift 15s ease-in-out infinite;
@@ -783,7 +783,7 @@ h1 {
 .kaala-words .word-janm { animation-delay: 2.5s; }
 .kaala-words .word-mrityu { animation-delay: 5s; }
 .kaala-words .word-grah { animation-delay: 7.5s; }
-.kaala-words .word-nakshatra { animation-delay: 10s; font-size: 15.5px; }
+.kaala-words .word-nakshatra { animation-delay: 10s; font-size: var(--type-size-base); }
 .kaala-words .word-karm { animation-delay: 12.5s; }
 
 .kaala-electric path {
@@ -1078,16 +1078,16 @@ h1 {
 
 .focus-whisper strong {
   color: #62e9ff;
-  font-size: clamp(24px, 3vw, 38px);
-  font-weight: 300;
+  font-size: clamp(var(--type-size-2xl), 3vw, var(--type-size-4xl));
+  font-weight: var(--type-weight-normal);
 }
 
 .focus-whisper p,
 .focus-whisper span {
   margin: 0;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.16em;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
 }
 
 .door-ahead {
@@ -1136,8 +1136,8 @@ h1 {
 
 .dasha-chip {
   color: #67f5bf;
-  font-size: clamp(18px, 2.4vw, 32px);
-  font-weight: 300;
+  font-size: clamp(var(--type-size-lg), 2.4vw, var(--type-size-3xl));
+  font-weight: var(--type-weight-normal);
   text-align: center;
   text-shadow: 0 0 18px rgba(103, 245, 191, 0.32);
 }
@@ -1154,9 +1154,9 @@ h1 {
   align-items: center;
   gap: 12px;
   color: rgba(248, 243, 231, 0.76);
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.12em;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
 }
 
 .score-track {
@@ -1172,7 +1172,7 @@ h1 {
 
 .score-line strong {
   color: #fff8e6;
-  font-size: 14px;
+  font-size: var(--type-size-sm);
   text-align: right;
 }
 
@@ -1191,9 +1191,9 @@ h1 {
   border: 0;
   color: rgba(248, 243, 231, 0.76);
   background: transparent;
-  font-size: 11px;
-  font-weight: 900;
-  letter-spacing: 0.16em;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  letter-spacing: 0;
   cursor: pointer;
 }
 
@@ -1224,8 +1224,8 @@ h1 {
 
 .progress-label {
   color: rgba(248, 243, 231, 0.42);
-  font-size: 11px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
 }
 
 .empty-state {
@@ -1241,8 +1241,8 @@ h1 {
 .empty-state p {
   margin: 0;
   color: #fff8e6;
-  font-size: clamp(26px, 4vw, 52px);
-  font-weight: 300;
+  font-size: clamp(var(--type-size-2xl), 4vw, var(--type-size-4xl));
+  font-weight: var(--type-weight-normal);
 }
 
 .empty-state span {
@@ -1713,7 +1713,7 @@ h1 {
   }
 
   .scene-controls > button {
-    font-size: 10px;
+    font-size: var(--type-size-sm);
   }
 
   .progress-label {
@@ -1743,9 +1743,9 @@ h1 {
   padding: 0 0 4px;
   color: var(--voice-color);
   background: transparent;
-  font-size: 11px;
-  font-weight: 900;
-  letter-spacing: 0.16em;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  letter-spacing: 0;
   cursor: pointer;
   text-shadow: 0 0 14px color-mix(in srgb, var(--voice-color), transparent 58%);
 }
@@ -1758,9 +1758,9 @@ h1 {
 .voice-ritual span {
   position: relative;
   color: rgba(248, 243, 231, 0.58);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.12em;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
 }
 
 .voice-ritual span.speaking::before {

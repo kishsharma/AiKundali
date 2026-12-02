@@ -12,16 +12,16 @@
 }
 
 .page-head h1 {
-  font-size: 1.7rem;
+  font-size: var(--type-size-3xl);
 }
 
 .eyebrow {
   margin: 0 0 4px;
   color: var(--theme-accent);
-  font-size: 0.75rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .page-head p,
@@ -32,7 +32,7 @@
 .status {
   margin: 6px 0 0;
   color: var(--theme-text-muted);
-  line-height: 1.45;
+  line-height: var(--type-line-body);
 }
 
 .status.error {
@@ -73,7 +73,7 @@
 }
 
 .chart-card strong {
-  font-size: 0.95rem;
+  font-size: var(--type-size-base);
 }
 
 .chart-card.active {
@@ -101,7 +101,7 @@
 .turn p {
   margin: 0;
   white-space: pre-wrap;
-  line-height: 1.5;
+  line-height: var(--type-line-body);
 }
 
 .turn-meta {
@@ -109,10 +109,10 @@
   justify-content: space-between;
   gap: 12px;
   color: var(--theme-text-muted);
-  font-size: 0.75rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .question,

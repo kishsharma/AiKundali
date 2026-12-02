@@ -44,13 +44,13 @@
 
 .dashboard-item span {
 
-  font-size: 11px;
+  font-size: var(--type-size-sm);
 
   color: #8a8a8a;
 
-  text-transform: uppercase;
+  text-transform: none;
 
-  letter-spacing: 0.5px;
+  letter-spacing: 0;
 
   margin-bottom: 3px;
 }
@@ -59,9 +59,9 @@
 
 .dashboard-item strong {
 
-  font-size: 12px;
+  font-size: var(--type-size-sm);
 
-  font-weight: 500;
+  font-weight: var(--type-weight-medium);
 
   color: #5c3b00;
 
@@ -82,7 +82,7 @@
 
 .score-wrapper .card-header h3 {
   margin: 0;
-  font-size: 16px;
+  font-size: var(--type-size-base);
   color: #5c3b00;
 }
 
@@ -100,15 +100,15 @@
 }
 
 .score-row span {
-  font-size: 11px;
+  font-size: var(--type-size-sm);
   color: #8a8a8a;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
+  text-transform: none;
+  letter-spacing: 0;
 }
 
 .score-row strong {
-  font-size: 13px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   color: #5c3b00;
 }
 
@@ -118,7 +118,7 @@
 
 .score-details h4 {
   margin-bottom: 0.5rem;
-  font-size: 13px;
+  font-size: var(--type-size-sm);
   color: #5c3b00;
 }
 
@@ -129,7 +129,7 @@
 
 .score-details li {
   margin-bottom: 0.35rem;
-  font-size: 12px;
+  font-size: var(--type-size-sm);
   color: #4b4b4b;
 }
 
@@ -154,6 +154,6 @@
 
   .dashboard-item strong {
 
-    font-size: 14px;
+    font-size: var(--type-size-sm);
   }
 }

@@ -7,6 +7,7 @@
 }
 
 .north-chart-canvas {
+  position: relative;
   display: block;
   width: 100%;
   max-width: 100%;
@@ -72,8 +73,8 @@
 }
 
 .house-label {
-  font-size: 1.1rem;
-  font-weight: 900;
+  font-size: var(--type-size-lg);
+  font-weight: var(--type-weight-medium);
   fill: #148A50;
   paint-order: stroke;
   stroke: var(--theme-input-bg);
@@ -82,14 +83,14 @@
 }
 
 .planet {
-  font-size: 1rem;
-  font-weight: 700;
+  font-size: var(--type-size-base);
+  font-weight: var(--type-weight-semibold);
   fill: var(--theme-success);
 }
 
 .planet-text {
-  font-size: 0.80rem;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   fill: var(--theme-text);
 }
 
@@ -114,29 +115,38 @@
 }
 
 .planet-degree {
-  font-size: 0.58rem;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .info-panel {
   margin-top: 1rem;
   text-align: center;
-  font-size: 1rem;
+  font-size: var(--type-size-base);
 }
 
 @media (max-width: 768px) {
   .house-label,
   .planet,
   .planet-text {
-    font-size: 0.78rem;
+    font-size: var(--type-size-sm);
   }
 }
 
 // .planet-text {
-//   font-size: 18px;
-//   font-weight: bold;
+//   font-size: var(--type-size-lg);
+//   font-weight: var(--type-weight-semibold);
 //   fill: #c62828;
 // }
 
 
 
+
+[data-aspect-planet][role="button"] {
+  cursor: pointer;
+}
+
+[data-aspect-planet][role="button"]:focus-visible {
+  outline: 2px solid var(--theme-accent);
+  outline-offset: 2px;
+}

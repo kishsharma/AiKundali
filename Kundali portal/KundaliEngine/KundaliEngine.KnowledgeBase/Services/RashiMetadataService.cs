@@ -68,6 +68,10 @@ namespace KundaliEngine.KnowledgeBase.Services
             public string Symbol { get; set; } = string.Empty;
             public string Element { get; set; } = string.Empty;
             public string Ruler { get; set; } = string.Empty;
+            public string Nature { get; set; } = string.Empty;
+            public string Quality { get; set; } = string.Empty;
+            public string Personality { get; set; } = string.Empty;
+            public string Relationships { get; set; } = string.Empty;
             public List<string> Strengths { get; set; } = new();
             public List<string> Weaknesses { get; set; } = new();
             public string Gemstone { get; set; } = string.Empty;

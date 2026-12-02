@@ -341,6 +341,28 @@ export interface NavItem {
                 <span class="nav-label">{{ 'sidebar.feedback' | transloco }}</span>
               </a>
             </li>
+            <li class="nav-item">
+              <a routerLink="/app/support" routerLinkActive="active" (click)="onClose.emit()">
+                <span class="nav-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.5A2.5 2.5 0 0 1 4 13.5z"></path>
+                    <path d="M8 8h8M8 11h5"></path>
+                  </svg>
+                </span>
+                <span class="nav-label">{{ 'sidebar.support' | transloco }}</span>
+              </a>
+            </li>
+            <li class="nav-item" *ngIf="isAdminUser">
+              <a routerLink="/app/support-inbox" routerLinkActive="active" (click)="onClose.emit()">
+                <span class="nav-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.5A2.5 2.5 0 0 1 4 13.5z"></path>
+                    <path d="m9 10 2 2 4-4"></path>
+                  </svg>
+                </span>
+                <span class="nav-label">{{ 'sidebar.supportInbox' | transloco }}</span>
+              </a>
+            </li>
             <li class="nav-item" *ngIf="isAdminUser">
               <a routerLink="/app/audit-logs" routerLinkActive="active" (click)="onClose.emit()">
                 <span class="nav-icon" aria-hidden="true">
@@ -378,6 +400,17 @@ export interface NavItem {
                   </svg>
                 </span>
                 <span class="nav-label">{{ 'sidebar.planOffers' | transloco }}</span>
+              </a>
+            </li>
+            <li class="nav-item" *ngIf="isAdminUser">
+              <a routerLink="/app/location-provider-settings" routerLinkActive="active" (click)="onClose.emit()">
+                <span class="nav-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 21s7-5.2 7-12a7 7 0 1 0-14 0c0 6.8 7 12 7 12Z"></path>
+                    <circle cx="12" cy="9" r="2.2"></circle>
+                  </svg>
+                </span>
+                <span class="nav-label">{{ 'sidebar.locationProvider' | transloco }}</span>
               </a>
             </li>
             <li class="nav-item">
@@ -447,6 +480,9 @@ export interface NavItem {
               <dd>{{ appVersion.formalVersioningStart }}</dd>
             </div>
           </dl>
+          <p class="about-data-credit">
+            <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a>
+          </p>
 
           <p class="about-popover-section-title about-popover-section-title--separated">{{ 'sidebar.systemDetails' | transloco }}</p>
           <dl class="about-popover-details about-popover-details--system">
@@ -661,11 +697,11 @@ export interface NavItem {
 
     .nav-section-title {
       margin: 0 0 0.75rem 1.5rem;
-      font-size: 0.75rem;
-      font-weight: 600;
-      text-transform: uppercase;
+      font-size: var(--type-size-nav-caption);
+      font-weight: var(--type-weight-semibold);
+      text-transform: none;
       color: #BDBDBD;
-      letter-spacing: 0.5px;
+      letter-spacing: 0;
     }
 
     .sidebar.compact .nav-section-title {
@@ -687,8 +723,9 @@ export interface NavItem {
         padding: 0.62rem 1.5rem;
         color: #424242;
         text-decoration: none;
-        font-size: 0.875rem;
-        font-weight: 500;
+        font-size: var(--type-size-sm);
+        font-weight: var(--type-weight-normal);
+        line-height: var(--type-line-body);
         border-left: 3px solid transparent;
         transition: all 300ms ease;
         cursor: pointer;
@@ -699,6 +736,7 @@ export interface NavItem {
         }
 
         &.active {
+          font-weight: var(--type-weight-medium);
           background: linear-gradient(90deg, rgba(126, 59, 168, 0.1), transparent);
           color: #7E3BA8;
           border-left-color: #7E3BA8;
@@ -718,11 +756,16 @@ export interface NavItem {
       background: transparent;
       color: #424242;
       font: inherit;
-      font-size: 0.875rem;
-      font-weight: 500;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-normal);
+      line-height: var(--type-line-body);
       text-align: left;
       cursor: pointer;
       transition: all 300ms ease;
+    }
+
+    .gyan-kosha-trigger.active {
+      font-weight: var(--type-weight-medium);
     }
 
     .gyan-kosha-trigger:hover,
@@ -762,7 +805,7 @@ export interface NavItem {
 
     .gyan-kosha-sublist a.active {
       color: #7E3BA8;
-      font-weight: 700;
+      font-weight: var(--type-weight-semibold);
     }
     .nav-parent-row {
       display: grid;
@@ -790,9 +833,9 @@ export interface NavItem {
       border-radius: 0.45rem;
       background: transparent;
       color: var(--theme-text-muted);
-      font-size: 1.18rem;
-      font-weight: 500;
-      line-height: 1;
+      font-size: var(--type-size-lg);
+      font-weight: var(--type-weight-medium);
+      line-height: var(--type-line-body);
       text-decoration: none;
       transition: opacity 160ms ease, background-color 160ms ease, color 160ms ease;
     }
@@ -824,7 +867,9 @@ export interface NavItem {
       min-height: 34px;
       padding: 0.35rem 1rem 0.35rem 0.5rem;
       border-left: none;
-      font-size: 0.78rem;
+      font-size: var(--type-size-nav-caption);
+      font-weight: var(--type-weight-medium);
+      overflow-wrap: anywhere;
     }
     .saved-row {
       display: grid;
@@ -854,9 +899,9 @@ export interface NavItem {
       background: transparent;
       color: var(--theme-text-muted);
       cursor: pointer;
-      font-size: 0.68rem;
-      font-weight: 700;
-      line-height: 1;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-medium);
+      line-height: var(--type-line-body);
     }
 
     .saved-delete-btn:hover:not(:disabled) {
@@ -910,10 +955,11 @@ export interface NavItem {
       padding: 0.35rem 0.5rem;
       color: var(--theme-text-muted, #8A8A8A);
       background: transparent;
-      font-size: 0.7rem;
-      font-weight: 800;
+      font-size: var(--type-size-nav-caption);
+      font-weight: var(--type-weight-medium);
       text-align: left;
-      text-transform: uppercase;
+      overflow-wrap: anywhere;
+      text-transform: none;
       cursor: pointer;
     }
 
@@ -927,14 +973,14 @@ export interface NavItem {
     .saved-count {
       display: inline-grid;
       min-width: 1.35rem;
-      height: 1.2rem;
+      min-height: 1.2rem;
       place-items: center;
       border-radius: 999px;
       padding: 0 0.35rem;
       color: var(--theme-accent, #7E3BA8);
       background: color-mix(in srgb, var(--theme-accent, #7E3BA8) 12%, transparent);
-      font-size: 0.65rem;
-      font-weight: 900;
+      font-size: var(--type-size-nav-caption);
+      font-weight: var(--type-weight-medium);
     }
 
     .saved-chevron {
@@ -963,15 +1009,15 @@ export interface NavItem {
       display: block;
       padding: 0.35rem 1rem 0.25rem 0.5rem;
       color: #8A8A8A;
-      font-size: 0.7rem;
-      font-weight: 700;
-      text-transform: uppercase;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      text-transform: none;
     }
 
     .saved-empty,
     .saved-status {
       text-transform: none;
-      font-weight: 500;
+      font-weight: var(--type-weight-medium);
     }
 
     .saved-status {
@@ -1010,9 +1056,9 @@ export interface NavItem {
     }
 
     .nav-label {
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      white-space: normal;
+      min-width: 0;
+      overflow-wrap: anywhere;
     }
 
     .nav-lock {
@@ -1039,9 +1085,9 @@ export interface NavItem {
       content: '›';
       margin-left: auto;
       color: var(--theme-text-muted);
-      font-size: 0.9rem;
-      font-weight: 700;
-      line-height: 1;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      line-height: var(--type-line-body);
       transition: transform 160ms ease, color 160ms ease;
     }
 
@@ -1114,17 +1160,17 @@ export interface NavItem {
     }
 
     .about-popover-header strong {
-      font-size: 0.74rem;
-      font-weight: 800;
-      line-height: 1.2;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      line-height: var(--type-line-body);
     }
 
     .about-popover-section-title {
       margin: 0 0 0.22rem;
       color: var(--theme-text-muted);
-      font-size: 0.5rem;
-      font-weight: 800;
-      text-transform: uppercase;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      text-transform: none;
       letter-spacing: 0;
     }
 
@@ -1150,20 +1196,36 @@ export interface NavItem {
 
     .about-popover-details dt {
       color: var(--theme-text-muted);
-      font-size: 0.49rem;
-      font-weight: 750;
-      line-height: 1.18;
-      text-transform: uppercase;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      line-height: var(--type-line-body);
+      text-transform: none;
       letter-spacing: 0;
     }
 
     .about-popover-details dd {
       margin: 0;
       color: var(--theme-text);
-      font-size: 0.63rem;
-      font-weight: 650;
-      line-height: 1.18;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      line-height: var(--type-line-body);
       overflow-wrap: anywhere;
+    }
+
+    .about-data-credit {
+      margin: 0.5rem 0 0;
+      font-size: var(--type-size-sm);
+      line-height: var(--type-line-body);
+      overflow-wrap: anywhere;
+    }
+
+    .nav-item .about-popover .about-data-credit a {
+      display: inline;
+      padding: 0;
+      border: 0;
+      font: inherit;
+      color: var(--theme-link, var(--theme-accent));
+      text-decoration: underline;
     }
 
     .about-popover-details--system div {
@@ -1171,7 +1233,7 @@ export interface NavItem {
     }
 
     .about-popover-details--system dd {
-      font-weight: 650;
+      font-weight: var(--type-weight-semibold);
     }
 
     @keyframes aboutPopoverIn {
@@ -1249,8 +1311,8 @@ export interface NavItem {
       border-radius: 50%;
       background: color-mix(in srgb, var(--theme-accent) 16%, var(--theme-surface));
       color: var(--theme-accent);
-      font-size: 0.85rem;
-      font-weight: 800;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
     }
 
     .user-avatar.has-photo {
@@ -1273,18 +1335,18 @@ export interface NavItem {
 
     .mobile-account-meta strong {
       color: var(--theme-text);
-      font-size: 0.875rem;
-      font-weight: 600;
-      line-height: 1.2;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      line-height: var(--type-line-body);
     }
 
     .mobile-account-meta small {
       overflow: hidden;
       color: var(--theme-text-muted);
-      font-size: 0.75rem;
+      font-size: var(--type-size-xs);
       text-overflow: ellipsis;
       white-space: nowrap;
-      line-height: 1.2;
+      line-height: var(--type-line-body);
     }
 
     .mobile-account-plan {
@@ -1351,8 +1413,8 @@ export interface NavItem {
       border-radius: 0.6rem;
       background: color-mix(in srgb, var(--theme-surface-2) 78%, transparent);
       color: var(--theme-text-muted);
-      font-size: 0.8rem;
-      font-weight: 600;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
     }
 
     .logout-btn--menu:hover {
@@ -1365,10 +1427,10 @@ export interface NavItem {
       display: block;
       margin-bottom: 0.35rem;
       color: var(--theme-text-muted);
-      font-size: 0.72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      text-transform: none;
+      letter-spacing: 0;
     }
 
     .mobile-option-list {
@@ -1386,8 +1448,8 @@ export interface NavItem {
       border-radius: 0.55rem;
       background: var(--theme-surface);
       color: var(--theme-text-muted);
-      font-size: 0.78rem;
-      font-weight: 600;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-medium);
       padding: 0.4rem 0.6rem;
       cursor: pointer;
     }
@@ -1434,8 +1496,8 @@ export interface NavItem {
       border: 1px solid #E0E0E0;
       border-radius: 0.5rem;
       color: #424242;
-      font-size: 0.875rem;
-      font-weight: 500;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-medium);
       cursor: pointer;
       transition: all 300ms ease;
 

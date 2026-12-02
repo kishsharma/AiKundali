@@ -11,15 +11,15 @@
 .notes-page__intro h2 {
   margin: 0;
   color: var(--theme-text);
-  font-size: 1.35rem;
-  font-weight: 850;
+  font-size: var(--type-size-xl);
+  font-weight: var(--type-weight-semibold);
 }
 
 .notes-page__intro p {
   margin: 0.35rem 0 0;
   color: var(--theme-text-muted);
-  font-size: 0.92rem;
-  line-height: 1.5;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .notes-grid {
@@ -54,15 +54,15 @@
 
 .note-card__source {
   color: var(--theme-accent);
-  font-size: 0.78rem;
-  font-weight: 850;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .note-card__date,
 .note-card__meta {
   color: var(--theme-text-muted);
-  font-size: 0.74rem;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 
@@ -78,21 +78,21 @@
   border-radius: 999px;
   background: color-mix(in srgb, var(--theme-accent) 5%, var(--theme-surface));
   color: var(--theme-text-muted);
-  font-size: 0.72rem;
-  font-weight: 750;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 .note-card p {
   margin: 0;
   color: var(--theme-text);
-  font-size: 0.9rem;
-  line-height: 1.48;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
   white-space: pre-line;
 }
 
 .notes-state {
   padding: 1rem;
   color: var(--theme-text-muted);
-  font-weight: 750;
+  font-weight: var(--type-weight-semibold);
 }
 
 .notes-state.error {
@@ -120,8 +120,8 @@
   background: color-mix(in srgb, var(--theme-accent) 7%, var(--theme-surface));
   color: var(--theme-accent);
   font: inherit;
-  font-size: 0.78rem;
-  font-weight: 850;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   cursor: pointer;
 }
 

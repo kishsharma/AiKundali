@@ -14,7 +14,7 @@
   width: 100%;
   min-width: 720px;
   border-collapse: collapse;
-  font-size: 12px;
+  font-size: var(--type-size-sm);
 }
 
 .planet-table th,
@@ -27,9 +27,9 @@
 
 .planet-table th {
   color: var(--theme-text-muted, #5d6689);
-  font-size: 10px;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .planet-cell {
@@ -58,7 +58,7 @@
 }
 
 .planet-name {
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
 }
 
 .badge {
@@ -66,8 +66,8 @@
   margin-right: 4px;
   padding: 1px 5px;
   border-radius: 999px;
-  font-size: 10px;
-  font-weight: 700;
+  font-size: var(--type-size-xs);
+  font-weight: var(--type-weight-semibold);
 }
 
 .badge.retro {
@@ -83,8 +83,8 @@
 .strength-pill,
 .aspect-pill,
 .strength-text {
-  font-size: 12px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .strength-pill.strong,
@@ -120,5 +120,5 @@
 
 .empty-note {
   margin: 0;
-  font-size: 13px;
+  font-size: var(--type-size-sm);
 }

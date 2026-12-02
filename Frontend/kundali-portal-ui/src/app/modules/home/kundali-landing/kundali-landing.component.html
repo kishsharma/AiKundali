@@ -11,6 +11,7 @@
     </div>
     <nav class="nav-links">
       <a routerLink="/for-astrologers">For Astrologers</a>
+      <a routerLink="/landing-preview" class="landing-preview-link">Try the new experience</a>
       <a href="#public-tools">Free Tools</a>
       <a href="#process">How It Works</a>
       <a href="#preview">Sample Report</a>
@@ -54,6 +55,7 @@
         <a routerLink="/register" class="btn-primary"><span class="desktop-cta-label">Generate My Kundali</span><span class="mobile-cta-label">Create Free Account</span></a>
         <a href="#public-tools" class="btn-secondary hero-secondary-cta">Explore Free Tools</a>
         <a href="#preview" class="btn-ghost hero-sample-cta">See a sample report</a>
+        <a routerLink="/landing-preview" class="btn-ghost">Try the new experience</a>
         <a routerLink="/login" class="hero-login-link">Already have an account? Login</a>
       </div>
       <div class="hero-note"><span class="dot"></span> Built on Bṛhat Parāśara Horā Śāstra, Jaimini Sūtras &amp; Phaladeepika</div>
@@ -71,7 +73,7 @@
           <polygon points="200,6 394,200 200,394 6,200" fill="none" stroke="#c9a24b" stroke-width="1.2" opacity="0.55"/>
 
           <!-- house numbers -->
-          <g font-family="IBM Plex Mono, monospace" font-size="11" fill="#c9bfa9" opacity="0.6">
+          <g style="font-family: var(--font-app)" font-size="11" fill="#c9bfa9" opacity="0.6">
             <text x="200" y="72" text-anchor="middle">1</text>
             <text x="118" y="54" text-anchor="middle">2</text>
             <text x="52" y="118" text-anchor="middle">3</text>
@@ -87,7 +89,7 @@
           </g>
 
           <!-- planet glyphs -->
-          <g font-family="Cormorant Garamond, serif" font-size="17" fill="#efe6d3">
+          <g style="font-family: var(--font-app)" font-size="17" fill="#efe6d3">
             <text x="200" y="118" text-anchor="middle">As</text>
             <text x="84" y="132" text-anchor="middle">Su · Me</text>
             <text x="200" y="336" text-anchor="middle">Ve · Mo</text>
@@ -97,8 +99,8 @@
           </g>
 
           <!-- highlighted houses -->
-          <text x="86" y="306" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="18" fill="#b8412f">Ma</text>
-          <text x="314" y="262" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="18" fill="#c9a24b">Ju</text>
+          <text x="86" y="306" text-anchor="middle" style="font-family: var(--font-app)" font-size="18" fill="#b8412f">Ma</text>
+          <text x="314" y="262" text-anchor="middle" style="font-family: var(--font-app)" font-size="18" fill="#c9a24b">Ju</text>
 
         </svg>
 
@@ -375,7 +377,7 @@
 
     <div class="preview-copy">
       <span class="eyebrow">Sample Report</span>
-      <h2 style="margin:18px 0 20px; font-size:32px;">Click into any house. See exactly why.</h2>
+      <h2 style="margin:18px 0 20px; font-size:var(--type-size-3xl);">Click into any house. See exactly why.</h2>
       <p>The interactive Bhava view is where the scoring stops being a number and starts being an argument — every figure traces to a rule you can read.</p>
       <ul>
         <li><span class="mark">01</span><div><h4>House lord condition</h4><p>Dignity, placement and strength of the ruling planet.</p></div></li>

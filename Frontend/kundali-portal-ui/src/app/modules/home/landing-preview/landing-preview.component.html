@@ -1,0 +1,149 @@
+<main class="preview-page">
+  <header class="topbar">
+    <a class="brand" routerLink="/" aria-label="HoraLife home"><span class="brand-mark">H</span><span>HoraLife</span></a>
+    <nav [attr.aria-label]="'landingPreview.mainNavigation' | transloco">
+      <a routerLink="/for-astrologers">{{ 'landingPreview.forAstrologers' | transloco }}</a>
+      <a href="#plans">{{ 'landingPreview.plans' | transloco }}</a>
+      <a routerLink="/login" class="login-link">{{ 'landingPreview.login' | transloco }}</a>
+    </nav>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <span class="eyebrow"><span class="sparkle">✦</span> {{ 'landingPreview.eyebrow' | transloco }}</span>
+      <h1 id="hero-title">{{ 'landingPreview.heroTitle' | transloco }}</h1>
+      <p class="hero-lede">{{ 'landingPreview.heroLede' | transloco }}</p>
+      <div class="hero-points" [attr.aria-label]="'landingPreview.expectations' | transloco">
+        <span><i aria-hidden="true">✓</i> {{ 'landingPreview.realCalculations' | transloco }}</span>
+        <span><i aria-hidden="true">✓</i> {{ 'landingPreview.noAccount' | transloco }}</span>
+        <span><i aria-hidden="true">✓</i> {{ 'landingPreview.notSaved' | transloco }}</span>
+      </div>
+    </div>
+
+    <form class="birth-form" (ngSubmit)="generatePreview()" #previewForm="ngForm" aria-labelledby="form-title">
+      <div class="form-heading">
+        <span class="step">01 <span>·</span> {{ 'landingPreview.yourDetails' | transloco }}</span>
+        <h2 id="form-title">{{ 'landingPreview.startDetails' | transloco }}</h2>
+        <p>{{ 'landingPreview.detailsUse' | transloco }}</p>
+      </div>
+
+      <div class="field-row">
+        <label class="field">
+          <span>{{ 'landingPreview.birthDate' | transloco }}</span>
+          <input type="date" name="birthDate" [(ngModel)]="birthDate" [max]="maxBirthDate" required />
+        </label>
+        <label class="field">
+          <span>{{ 'landingPreview.birthTime' | transloco }}</span>
+          <input type="time" name="birthTime" [(ngModel)]="birthTime" required />
+        </label>
+      </div>
+
+      <div class="field location-field">
+        <label for="birth-place">{{ 'landingPreview.birthPlace' | transloco }}</label>
+        <input id="birth-place" name="birthPlace" type="search" [ngModel]="placeQuery" (ngModelChange)="onPlaceInput($event)" autocomplete="off" [placeholder]="'landingPreview.cityPlaceholder' | transloco" [attr.aria-describedby]="'place-help'" aria-controls="location-results" [attr.aria-expanded]="locationResults.length > 0" required />
+        <small id="place-help">{{ 'landingPreview.placeHelp' | transloco }}</small>
+        <span class="selected-place" *ngIf="selectedLocation">{{ 'landingPreview.selected' | transloco }}: {{ selectedLocation.displayName }}</span>
+        <span class="location-status" *ngIf="locationBusy" role="status">{{ 'landingPreview.searching' | transloco }}</span>
+        <span class="location-status" *ngIf="!locationBusy && placeQuery.trim().length >= 3 && !locationResults.length && !selectedLocation" role="status">{{ 'landingPreview.noLocations' | transloco }}</span>
+        <div class="location-results" id="location-results" *ngIf="locationResults.length" role="listbox" [attr.aria-label]="'landingPreview.matchingLocations' | transloco">
+          <button type="button" role="option" *ngFor="let location of locationResults" (click)="selectLocation(location)">
+            <strong>{{ location.name }}</strong><span>{{ location.displayName }}</span>
+          </button>
+        </div>
+      </div>
+
+      <p class="form-error" *ngIf="errorMessage" role="alert">{{ errorMessage }}</p>
+      <button type="submit" class="primary-button" [disabled]="submitting || !previewForm.form.valid">
+        <span *ngIf="!submitting">{{ 'landingPreview.calculate' | transloco }} <span aria-hidden="true">→</span></span>
+        <span *ngIf="submitting" role="status">{{ 'landingPreview.calculating' | transloco }}</span>
+      </button>
+      <p class="privacy-note"><span aria-hidden="true">◈</span> {{ 'landingPreview.privacy' | transloco }}</p>
+    </form>
+  </section>
+
+  <section class="result-section" id="preview-result" *ngIf="chart" aria-labelledby="result-title" aria-live="polite">
+    <div class="section-label"><span>02</span> {{ 'landingPreview.chartFoundations' | transloco }}</div>
+    <div class="result-heading">
+      <div><h2 id="result-title">{{ 'landingPreview.resultTitle' | transloco }}</h2><p>{{ 'landingPreview.resultIntro' | transloco }}</p></div>
+      <span class="calculated-badge"><span></span> {{ 'landingPreview.calculationComplete' | transloco }}</span>
+    </div>
+    <div class="result-grid">
+      <article class="result-card ascendant-card">
+        <span class="result-symbol" aria-hidden="true">↗</span>
+        <span class="result-label">{{ 'landingPreview.ascendant' | transloco }}</span>
+        <strong>{{ ascendantLabel }}</strong>
+        <small>{{ 'landingPreview.risingSign' | transloco }}</small>
+      </article>
+      <article class="result-card">
+        <span class="result-symbol" aria-hidden="true">☾</span>
+        <span class="result-label">{{ 'landingPreview.moonSign' | transloco }}</span>
+        <strong>{{ moon?.sign || '—' }}</strong>
+        <small>{{ 'landingPreview.moonPosition' | transloco }}</small>
+      </article>
+      <article class="result-card">
+        <span class="result-symbol" aria-hidden="true">✦</span>
+        <span class="result-label">{{ 'landingPreview.birthStar' | transloco }}</span>
+        <strong>{{ moon?.nakshatra || '—' }}</strong>
+        <small *ngIf="moon">{{ 'landingPreview.pada' | transloco }} {{ moon.pada }} · {{ moon.sign }}</small>
+        <small *ngIf="!moon">{{ 'landingPreview.lunarMansion' | transloco }}</small>
+      </article>
+    </div>
+    <div class="chart-evidence" *ngIf="notablePlanets.length">
+      <div><span class="section-label">{{ 'landingPreview.visibleDetails' | transloco }}</span><p>{{ 'landingPreview.detailsIntro' | transloco }}</p></div>
+      <div class="planet-list">
+        <div class="planet-row" *ngFor="let planet of notablePlanets">
+          <span class="planet-name">{{ planet.planet }}</span><span>{{ planet.sign }} · {{ 'landingPreview.house' | transloco }} {{ planet.house }}</span><strong>{{ planetDetail(planet) }}</strong>
+        </div>
+      </div>
+    </div>
+    <div class="result-cta">
+      <div><strong>{{ 'landingPreview.fullExplanation' | transloco }}</strong><span>{{ 'landingPreview.saveAndExplore' | transloco }}</span></div>
+      <a routerLink="/register" [queryParams]="{ returnUrl: '/app/kundali' }" class="primary-button">{{ 'landingPreview.createFree' | transloco }} <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section class="how-section" aria-labelledby="how-title">
+    <div class="section-label"><span>03</span> {{ 'landingPreview.howLabel' | transloco }}</div>
+    <div class="how-grid">
+      <div><h2 id="how-title">{{ 'landingPreview.howTitle' | transloco }}</h2><p>{{ 'landingPreview.howIntro' | transloco }}</p></div>
+      <div class="how-steps">
+        <article><span>01</span><div><strong>{{ 'landingPreview.stepOne' | transloco }}</strong><p>{{ 'landingPreview.stepOneText' | transloco }}</p></div></article>
+        <article><span>02</span><div><strong>{{ 'landingPreview.stepTwo' | transloco }}</strong><p>{{ 'landingPreview.stepTwoText' | transloco }}</p></div></article>
+        <article><span>03</span><div><strong>{{ 'landingPreview.stepThree' | transloco }}</strong><p>{{ 'landingPreview.stepThreeText' | transloco }}</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="audience-section" aria-label="Choose how you will use Horalife">
+    <a class="audience-card" routerLink="/register">
+      <span class="section-label">{{ 'landingPreview.forMyChart' | transloco }}</span><span class="audience-icon" aria-hidden="true">☼</span>
+      <h2>{{ 'landingPreview.myChartTitle' | transloco }}</h2><p>{{ 'landingPreview.myChartText' | transloco }}</p><span class="text-link">{{ 'landingPreview.freeAccount' | transloco }} <b aria-hidden="true">→</b></span>
+    </a>
+    <a class="audience-card practitioner" routerLink="/for-astrologers">
+      <span class="section-label">{{ 'landingPreview.forAstrologers' | transloco }}</span><span class="audience-icon" aria-hidden="true">✧</span>
+      <h2>{{ 'landingPreview.practiceTitle' | transloco }}</h2><p>{{ 'landingPreview.practiceText' | transloco }}</p><span class="text-link">{{ 'landingPreview.exploreAstrologers' | transloco }} <b aria-hidden="true">→</b></span>
+    </a>
+  </section>
+
+  <section class="plans-section" id="plans" aria-labelledby="plans-title">
+    <div class="section-label"><span>04</span> {{ 'landingPreview.membership' | transloco }}</div>
+    <div class="plans-heading"><div><h2 id="plans-title">{{ 'landingPreview.plansTitle' | transloco }}</h2><p>{{ 'landingPreview.plansIntro' | transloco }}</p></div>
+      <div class="cycle-toggle" role="group" [attr.aria-label]="'landingPreview.billingPeriod' | transloco"><button type="button" [class.active]="billingCycle === 'monthly'" (click)="toggleCycle('monthly')">{{ 'landingPreview.monthly' | transloco }}</button><button type="button" [class.active]="billingCycle === 'yearly'" (click)="toggleCycle('yearly')">{{ 'landingPreview.yearly' | transloco }}</button></div>
+    </div>
+    <p class="plans-status" *ngIf="plansBusy" role="status">{{ 'landingPreview.loadingPlans' | transloco }}</p>
+    <p class="plans-status" *ngIf="plansUnavailable">{{ 'landingPreview.plansUnavailable' | transloco }} <a routerLink="/pricing">{{ 'landingPreview.viewPricing' | transloco }}</a>.</p>
+    <div class="plans-grid" *ngIf="!plansBusy && plans.length">
+      <article class="plan-card" *ngFor="let plan of plans" [class.featured]="plan.code.toLowerCase() === 'premium'">
+        <span class="plan-kicker" *ngIf="plan.code.toLowerCase() === 'premium'">{{ 'landingPreview.personalPlan' | transloco }}</span>
+        <span class="plan-kicker" *ngIf="plan.code.toLowerCase() === 'premiumplus'">{{ 'landingPreview.forAstrologers' | transloco }}</span>
+        <h3>{{ plan.name }}</h3><p class="plan-description">{{ planDescription(plan) }}</p>
+        <div class="plan-price">{{ priceLabel(plan) }} <small>{{ cycleLabel(plan) }}</small></div>
+        <ul><li>{{ plan.kundaliSaveLimit }} {{ 'landingPreview.savedCharts' | transloco }}</li><li>{{ plan.matchSaveLimit }} {{ 'landingPreview.savedMatches' | transloco }}</li><li *ngIf="plan.code.toLowerCase() !== 'free'">{{ 'landingPreview.fullTools' | transloco }}</li><li *ngIf="plan.code.toLowerCase() === 'premiumplus'">{{ 'landingPreview.whiteLabel' | transloco }}</li></ul>
+        <button type="button" class="plan-button" [class.secondary-button]="plan.code.toLowerCase() === 'free'" (click)="openPlan(plan)">{{ (plan.code.toLowerCase() === 'free' ? 'landingPreview.createFree' : 'landingPreview.explorePlan') | transloco }} <span aria-hidden="true">→</span></button>
+      </article>
+    </div>
+    <p class="checkout-note" *ngIf="plans.length">{{ 'landingPreview.checkoutNote' | transloco }}</p>
+  </section>
+
+  <footer class="page-footer"><a class="brand" routerLink="/"><span class="brand-mark">H</span><span>HoraLife</span></a><span>{{ 'landingPreview.footerTagline' | transloco }}</span><a routerLink="/">{{ 'landingPreview.returnHome' | transloco }}</a></footer>
+</main>

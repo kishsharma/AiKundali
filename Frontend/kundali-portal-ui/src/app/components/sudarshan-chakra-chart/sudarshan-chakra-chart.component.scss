@@ -44,13 +44,13 @@
 
 .house-number {
   fill: #475569;
-  font-size: 10px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .planet-label {
-  font-size: 10px;
-  font-weight: 900;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
   paint-order: stroke;
   stroke: #fff;
   stroke-width: 3px;
@@ -78,15 +78,15 @@
 .center-title,
 .center-subtitle {
   fill: #10143d;
-  font-weight: 900;
+  font-weight: var(--type-weight-semibold);
 }
 
 .center-title {
-  font-size: 13px;
+  font-size: var(--type-size-sm);
 }
 
 .center-subtitle {
-  font-size: 12px;
+  font-size: var(--type-size-sm);
 }
 
 .chakra-legend {
@@ -106,8 +106,8 @@
   padding: 0 10px;
   color: #263150;
   background: #fff;
-  font-size: 12px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .legend-item i {
@@ -137,8 +137,8 @@
   color: #5d6689;
   background: #fbfcff;
   text-align: center;
-  font-size: 13px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 .sudarshan-layout.clean {
   width: 100%;
@@ -168,16 +168,16 @@
 
 .sudarshan-text-panel h4 {
   margin: 0 0 8px;
-  font-size: 12px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   color: #0f172a;
-  letter-spacing: 0.02em;
+  letter-spacing: 0;
 }
 
 .sudarshan-text-panel p {
   margin: 0;
-  font-size: 11.5px;
-  line-height: 1.6;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
   color: #475569;
 }
 
@@ -187,7 +187,7 @@
 }
 
 .sudarshan-text-panel li {
-  font-size: 11.5px;
+  font-size: var(--type-size-sm);
   line-height: 1.7;
   color: #475569;
 }
@@ -201,14 +201,14 @@
 
 .layer-row strong {
   display: block;
-  font-size: 11.5px;
+  font-size: var(--type-size-sm);
   color: #0f172a;
   margin-bottom: 2px;
 }
 
 .layer-row p {
-  font-size: 11px;
-  line-height: 1.4;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .dot {
@@ -292,10 +292,10 @@
   }
 
   .planet-label {
-    font-size: 9px;
+    font-size: var(--type-size-sm);
   }
 
   .house-number {
-    font-size: 9px;
+    font-size: var(--type-size-sm);
   }
 }

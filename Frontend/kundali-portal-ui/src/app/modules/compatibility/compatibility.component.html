@@ -111,7 +111,7 @@
         <h2>{{ 'compatibility.birthDetails' | transloco }}</h2>
         <p>{{ 'compatibility.birthDetailsHelp' | transloco }}</p>
       </div>
-      <button type="button" class="primary-btn" (click)="analyzeCompatibility()" [disabled]="loading">
+      <button type="button" class="primary-btn" (click)="analyzeCompatibility()" [disabled]="loading || ageConfirmationPending">
         {{ loading ? ('compatibility.calculating' | transloco) : (result ? 'Update Report' : ('compatibility.generateReport' | transloco)) }}
       </button>
     </div>
@@ -122,6 +122,7 @@
           <h3>{{ 'compatibility.boyDetails' | transloco }}</h3>
           <app-saved-chart-selector
             label="Male saved chart"
+            gender="Male"
             [hideLabel]="true"
             placeholder="Search saved Kundali"
             [selectedId]="selectedBoyChartId"
@@ -150,6 +151,7 @@
           <h3>{{ 'compatibility.girlDetails' | transloco }}</h3>
           <app-saved-chart-selector
             label="Female saved chart"
+            gender="Female"
             [hideLabel]="true"
             placeholder="Search saved Kundali"
             [selectedId]="selectedGirlChartId"
@@ -242,8 +244,14 @@
             <div><dt>{{ 'compatibility.ascendant' | transloco }}</dt><dd>{{ getAscendant(personAchart) }}</dd></div>
             <div><dt>{{ 'compatibility.dateOfBirth' | transloco }}</dt><dd>{{ boy.birthDate }}, {{ boy.birthTime }}</dd></div>
             <div><dt>{{ 'compatibility.birthPlace' | transloco }}</dt><dd>{{ boy.birthPlace }}</dd></div>
-            <div><dt>{{ 'compatibility.age' | transloco }}</dt><dd>{{ getAge(form.value.boyBirthDate) ?? '—' }}</dd></div>
           </dl>
+          <section class="profile-nature" *ngIf="result?.personANature as nature">
+            <h3>{{ 'compatibility.natureSnapshot' | transloco }}</h3>
+            <p *ngIf="nature.lagna.personality"><strong>{{ 'compatibility.lagnaApproach' | transloco }}:</strong> {{ nature.lagna.personality }}</p>
+            <p *ngIf="nature.lagnaLord"><strong>{{ 'compatibility.lagnaLord' | transloco }}:</strong> {{ nature.lagnaLord.planet }} in {{ nature.lagnaLord.sign }}<span *ngIf="nature.lagnaLord.strength"> · {{ nature.lagnaLord.strength }}</span></p>
+            <p *ngIf="nature.moonRashi.personality"><strong>{{ 'compatibility.moonNature' | transloco }}:</strong> {{ nature.moonRashi.personality }}</p>
+            <p *ngIf="nature.nakshatra.name"><strong>{{ 'compatibility.nakshatraTendencies' | transloco }} ({{ nature.nakshatra.name }}):</strong> {{ nature.nakshatra.emotionalNature }}<span *ngIf="nature.nakshatra.communicationStyle"> · {{ 'compatibility.communication' | transloco }}: {{ nature.nakshatra.communicationStyle }}</span></p>
+          </section>
         </div>
       </article>
 
@@ -265,8 +273,14 @@
             <div><dt>{{ 'compatibility.ascendant' | transloco }}</dt><dd>{{ getAscendant(personBchart) }}</dd></div>
             <div><dt>{{ 'compatibility.dateOfBirth' | transloco }}</dt><dd>{{ girl.birthDate }}, {{ girl.birthTime }}</dd></div>
             <div><dt>{{ 'compatibility.birthPlace' | transloco }}</dt><dd>{{ girl.birthPlace }}</dd></div>
-            <div><dt>{{ 'compatibility.age' | transloco }}</dt><dd>{{ getAge(form.value.girlBirthDate) ?? '—' }}</dd></div>
           </dl>
+          <section class="profile-nature" *ngIf="result?.personBNature as nature">
+            <h3>{{ 'compatibility.natureSnapshot' | transloco }}</h3>
+            <p *ngIf="nature.lagna.personality"><strong>{{ 'compatibility.lagnaApproach' | transloco }}:</strong> {{ nature.lagna.personality }}</p>
+            <p *ngIf="nature.lagnaLord"><strong>{{ 'compatibility.lagnaLord' | transloco }}:</strong> {{ nature.lagnaLord.planet }} in {{ nature.lagnaLord.sign }}<span *ngIf="nature.lagnaLord.strength"> · {{ nature.lagnaLord.strength }}</span></p>
+            <p *ngIf="nature.moonRashi.personality"><strong>{{ 'compatibility.moonNature' | transloco }}:</strong> {{ nature.moonRashi.personality }}</p>
+            <p *ngIf="nature.nakshatra.name"><strong>{{ 'compatibility.nakshatraTendencies' | transloco }} ({{ nature.nakshatra.name }}):</strong> {{ nature.nakshatra.emotionalNature }}<span *ngIf="nature.nakshatra.communicationStyle"> · {{ 'compatibility.communication' | transloco }}: {{ nature.nakshatra.communicationStyle }}</span></p>
+          </section>
         </div>
       </article>
     </div>
@@ -553,11 +567,25 @@
 
     <section class="report-section ai-insights-section pdf-last-page-start" *ngIf="isPremiumUser && (!exportingPdf || houseSummaryAiText)">
       <h2>{{ 'compatibility.aiInsightsTitle' | transloco }}</h2>
-      <div class="ai-insights-panel">
+      <div class="ai-insights-panel" [class.is-narrating]="isHouseSummaryAiLoading">
+        <div class="ai-narration-sparkles" *ngIf="isHouseSummaryAiLoading" aria-hidden="true">
+          <span class="sparkle sparkle-one">✦</span>
+          <span class="sparkle sparkle-two">✧</span>
+          <span class="sparkle sparkle-three">✦</span>
+          <span class="sparkle sparkle-four">✧</span>
+          <span class="sparkle sparkle-five">✦</span>
+        </div>
         <div class="ai-insights-heading">
           <p>{{ 'compatibility.aiInsightsIntro' | transloco }}</p>
-          <button type="button" class="outline-btn" (click)="expandHouseSummaryWithAi()" [disabled]="isHouseSummaryAiLoading || !result?.relationshipHouseAnalysis?.length">
-            {{ (isHouseSummaryAiLoading ? 'compatibility.houseSummaryAiLoading' : 'compatibility.houseSummaryAiAction') | transloco }}
+          <button type="button" class="outline-btn ai-narration-action" (click)="expandHouseSummaryWithAi()" [disabled]="isHouseSummaryAiLoading || !!houseSummaryAiText || !result?.relationshipHouseAnalysis?.length" [attr.aria-busy]="isHouseSummaryAiLoading">
+            <span class="ai-summary-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M12 2.5 14.4 9.6 21.5 12l-7.1 2.4L12 21.5l-2.4-7.1L2.5 12l7.1-2.4L12 2.5Z" />
+                <path d="m19 2 .8 2.2L22 5l-2.2.8L19 8l-.8-2.2L16 5l2.2-.8L19 2Z" />
+              </svg>
+              <span>AI</span>
+            </span>
+            <span>{{ (isHouseSummaryAiLoading ? 'compatibility.houseSummaryAiLoading' : (houseSummaryAiText ? 'compatibility.houseSummaryAiReady' : 'compatibility.houseSummaryAiAction')) | transloco }}</span>
           </button>
         </div>
         <p *ngIf="!result?.relationshipHouseAnalysis?.length" class="house-summary-ai-error" role="status">{{ 'compatibility.houseSummaryAiUnavailable' | transloco }}</p>
@@ -573,7 +601,16 @@
             </span>
             {{ 'compatibility.houseSummaryAiTitle' | transloco }}
           </h3>
-          <p>{{ houseSummaryAiText }}</p>
+          <section class="ai-narration-section">
+            <h4>{{ 'compatibility.aiNatureSectionTitle' | transloco }}</h4>
+            <p *ngFor="let paragraph of houseSummaryAiNatureParagraphs">{{ paragraph }}</p>
+          </section>
+          <hr class="ai-narration-divider" *ngIf="houseSummaryAiCompatibilityParagraphs.length">
+          <section class="ai-narration-section" *ngIf="houseSummaryAiCompatibilityParagraphs.length">
+            <h4>{{ 'compatibility.aiCompatibilitySectionTitle' | transloco }}</h4>
+            <p *ngFor="let paragraph of houseSummaryAiCompatibilityParagraphs">{{ paragraph }}</p>
+          </section>
+          <p class="ai-guidance-note">{{ 'compatibility.aiNarrationGuidanceNote' | transloco }}</p>
         </div>
       </div>
     </section>

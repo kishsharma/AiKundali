@@ -53,8 +53,8 @@
   border-radius: 999px;
   background: color-mix(in srgb, var(--theme-surface, #fff) 82%, #fff7e6);
   color: inherit;
-  font-size: 1.2rem;
-  line-height: 1;
+  font-size: var(--type-size-xl);
+  line-height: var(--type-line-body);
   cursor: pointer;
   font-family: inherit;
 }
@@ -78,20 +78,20 @@
   border-radius: 999px;
   background: rgba(241, 184, 59, 0.12);
   color: #8e3b23;
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 0.66rem;
-  font-weight: 800;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .pricing-hero h1 {
   margin: 0.45rem 0 0.2rem;
   color: #263f87;
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: clamp(1.55rem, 3vw, 2.15rem);
-  font-weight: 700;
-  line-height: 1.1;
+  font-family: var(--font-app);
+  font-size: clamp(var(--type-size-2xl), 3vw, var(--type-size-4xl));
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .pricing-hero h1 span {
@@ -102,8 +102,8 @@
   max-width: 38rem;
   margin: 0 auto 0.8rem;
   color: var(--theme-text-muted, #5d6689);
-  font-size: 0.9rem;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .cycle-toggle {
@@ -121,8 +121,8 @@
   background: transparent;
   padding: 0.32rem 1rem;
   color: inherit;
-  font-weight: 800;
-  font-size: 0.82rem;
+  font-weight: var(--type-weight-medium);
+  font-size: var(--type-size-sm);
   cursor: pointer;
 }
 
@@ -200,11 +200,11 @@
   border-radius: 999px 0 0 999px;
   background: linear-gradient(90deg, #f1b83b, #e15f3d);
   color: #fff7e6;
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 0.62rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
   box-shadow: 0 8px 16px rgba(225, 95, 61, 0.22);
 }
 
@@ -230,10 +230,10 @@
 .plan-card h2 {
   margin: 0;
   color: #263f87;
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 1.28rem;
-  font-weight: 700;
-  line-height: 1.1;
+  font-family: var(--font-app);
+  font-size: var(--type-size-xl);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .current-badge {
@@ -242,16 +242,16 @@
   padding: 0.1rem 0.5rem;
   background: #263f87;
   color: #fff7e6;
-  font-size: 0.66rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: var(--type-size-xs);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .tagline {
   margin: 0.22rem 0 0;
   color: var(--theme-text-muted, #5d6689);
-  font-size: 0.78rem;
+  font-size: var(--type-size-sm);
 }
 
 .price {
@@ -263,10 +263,10 @@
 
 .price-amount {
   color: #263f87;
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 1.7rem;
-  font-weight: 700;
-  line-height: 1;
+  font-family: var(--font-app);
+  font-size: var(--type-size-3xl);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .plan-card.featured .price-amount {
@@ -275,13 +275,13 @@
 
 .price-cycle {
   color: var(--theme-text-muted, #5d6689);
-  font-size: 0.78rem;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .price-was {
   color: var(--theme-text-muted, #5d6689);
-  font-size: 0.9rem;
+  font-size: var(--type-size-sm);
   text-decoration: line-through;
 }
 
@@ -304,9 +304,9 @@
 
 .festive-celebrate h2 {
   margin: 0;
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 2.4rem;
-  line-height: 1;
+  font-family: var(--font-app);
+  font-size: var(--type-size-4xl);
+  line-height: var(--type-line-body);
 }
 
 .festive-celebrate p {
@@ -367,10 +367,10 @@
   justify-self: start;
   margin: 0;
   color: var(--theme-text-muted, #5d6689);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .coupon-controls input {
@@ -385,7 +385,7 @@
   background: color-mix(in srgb, var(--theme-surface, #fff) 88%, #fff7e6);
   color: inherit;
   font: inherit;
-  font-size: 0.84rem;
+  font-size: var(--type-size-base);
 }
 
 .coupon-controls button {
@@ -399,9 +399,9 @@
   background: #263f87;
   color: #fff7e6;
   font: inherit;
-  font-size: 0.78rem;
-  font-weight: 800;
-  line-height: 36px;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  line-height: var(--type-line-body);
   cursor: pointer;
 }
 
@@ -412,8 +412,8 @@
 
 .coupon-box p {
   margin: 0;
-  font-size: 0.78rem;
-  line-height: 1.3;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
   text-align: center;
 }
 
@@ -435,8 +435,8 @@
   grid-template-columns: 12px minmax(0, 1fr) auto;
   align-items: baseline;
   gap: 0.4rem;
-  font-size: 0.78rem;
-  line-height: 1.3;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .feat-mark {
@@ -465,7 +465,7 @@
 }
 
 .feat-value {
-  font-weight: 800;
+  font-weight: var(--type-weight-semibold);
   text-align: right;
   white-space: nowrap;
 }
@@ -476,7 +476,7 @@
 
 .plan-features li[data-tone='no'] .feat-value {
   color: #9aa0b6;
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
 }
 
 .plan-cta {
@@ -489,9 +489,9 @@
   background: linear-gradient(180deg, #324a96 0%, #263f87 100%);
   color: #fff7e6;
   font-family: inherit;
-  font-size: 0.88rem;
-  font-weight: 800;
-  letter-spacing: 0.01em;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
   cursor: pointer;
   box-shadow: 0 8px 16px rgba(38, 63, 135, 0.18);
 }
@@ -534,21 +534,21 @@
   border: 1px solid rgba(241, 184, 59, 0.28);
   border-radius: 12px;
   background: rgba(241, 184, 59, 0.1);
-  font-size: 0.86rem;
+  font-size: var(--type-size-sm);
 }
 
 .status-note button {
   border: 0;
   background: transparent;
   color: #8e3b23;
-  font-weight: 800;
+  font-weight: var(--type-weight-medium);
   cursor: pointer;
 }
 
 .pricing-footnote {
   margin: 0.85rem 0 0;
   color: var(--theme-text-muted, #5d6689);
-  font-size: 0.74rem;
+  font-size: var(--type-size-sm);
   text-align: center;
 }
 

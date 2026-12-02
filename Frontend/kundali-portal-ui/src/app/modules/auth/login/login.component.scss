@@ -142,17 +142,17 @@
 .auth-card h1 {
   margin: 0;
   color: var(--theme-text);
-  font-size: 1.65rem;
+  font-size: var(--type-size-2xl);
 
-  line-height: 1.15;
+  line-height: var(--type-line-body);
   letter-spacing: 0;
 }
 
 .auth-card p {
   margin: 0.65rem 0 1.7rem;
   color: var(--theme-text-muted);
-  font-size: 0.95rem;
-  line-height: 1.5;
+  font-size: var(--type-size-base);
+  line-height: var(--type-line-body);
 }
 
 .auth-option-tabs {
@@ -174,7 +174,7 @@
   background: transparent;
   color: var(--theme-text-muted);
   box-shadow: none;
-  font-size: 0.82rem;
+  font-size: var(--type-size-sm);
 }
 
 .auth-card .auth-option-tabs button.active {
@@ -196,8 +196,8 @@
 
 .form-group label {
   color: var(--theme-text);
-  font-size: 0.84rem;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
 }
 
 .auth-card .remember-me-option {
@@ -206,8 +206,8 @@
   gap: 0.6rem;
   margin: 0 0 1rem;
   color: var(--theme-text);
-  font-size: 0.88rem;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   cursor: pointer;
 }
 
@@ -263,8 +263,8 @@
 .error-message {
   margin: 0.25rem 0 1rem;
   color: var(--theme-danger);
-  font-size: 0.88rem;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .auth-card button {
@@ -274,7 +274,7 @@
   background: linear-gradient(135deg, var(--theme-warning) 0%, var(--theme-accent) 100%);
   color: var(--theme-bg);
   padding: 0.9rem 1rem;
-  font-weight: 900;
+  font-weight: var(--type-weight-medium);
   cursor: pointer;
   box-shadow: 0 16px 32px color-mix(in srgb, var(--theme-accent) 28%, transparent);
   transition: transform 160ms ease, box-shadow 160ms ease, opacity 160ms ease;
@@ -293,13 +293,13 @@
 .auth-switch {
   margin-top: 1.15rem;
   color: var(--theme-text-muted);
-  font-size: 0.92rem;
+  font-size: var(--type-size-sm);
   text-align: center;
 }
 
 .auth-switch a {
   color: var(--theme-accent);
-  font-weight: 900;
+  font-weight: var(--type-weight-semibold);
   text-decoration: none;
 }
 
@@ -320,8 +320,8 @@
   border-radius: var(--theme-radius-control);
   background: color-mix(in srgb, var(--theme-surface) 72%, transparent);
   color: var(--theme-text-muted);
-  font-size: 0.88rem;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .otp-context strong,
@@ -344,7 +344,7 @@
   color: transparent;
   caret-color: transparent;
   opacity: 0.01;
-  font-size: 1rem;
+  font-size: var(--type-size-base);
   outline: none;
   z-index: 2;
 }
@@ -368,7 +368,7 @@
   background: var(--theme-input-bg);
   color: var(--theme-text);
   font: inherit;
-  font-size: 1.15rem;
+  font-size: var(--type-size-lg);
 }
 
 .otp-entry:focus-within .otp-box {
@@ -378,7 +378,7 @@
 }
 
 .otp-box.filled {
-  font-weight: 800;
+  font-weight: var(--type-weight-semibold);
 }
 
 .auth-card .secondary-button {
@@ -401,7 +401,7 @@
   background: transparent;
   color: var(--theme-accent);
   box-shadow: none;
-  font-weight: 900;
+  font-weight: var(--type-weight-medium);
 }
 
 .auth-card .text-button:hover:not(:disabled) {
@@ -443,15 +443,15 @@
   width: fit-content;
   margin-bottom: 1.25rem;
   color: var(--theme-text-muted);
-  font-size: 0.82rem;
-  font-weight: 600;
-  line-height: 1;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   transition: color 160ms ease, transform 160ms ease;
 }
 
 .auth-back-link span {
-  font-size: 1.05rem;
-  line-height: 1;
+  font-size: var(--type-size-base);
+  line-height: var(--type-line-body);
 }
 
 .auth-back-link:hover,
@@ -672,18 +672,18 @@
 .auth-page .auth-back-link {
   margin-bottom: 1.5rem;
   padding: 0.25rem 0;
-  font-size: 0.86rem;
+  font-size: var(--type-size-sm);
 }
 
 .auth-page .auth-card h1 {
-  font-size: 1.75rem;
-  font-weight: 650;
-  line-height: 1.2;
+  font-size: var(--type-size-3xl);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .auth-page .auth-card > p {
   margin: 0.65rem 0 1.8rem;
-  font-size: 0.95rem;
+  font-size: var(--type-size-base);
 }
 
 .auth-page .form-group {
@@ -692,8 +692,8 @@
 }
 
 .auth-page .form-group label {
-  font-size: 0.84rem;
-  font-weight: 600;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
 }
 
 .auth-page .form-group input,
@@ -707,24 +707,24 @@
 .auth-page .auth-card button {
   min-height: 48px;
   border-radius: 6px;
-  font-size: 0.92rem;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
 }
 
 .auth-page .auth-card .text-button {
   min-height: 36px;
-  font-weight: 650;
+  font-weight: var(--type-weight-medium);
 }
 
 .auth-page .auth-switch {
   margin-top: 1.35rem;
-  line-height: 1.5;
+  line-height: var(--type-line-body);
 }
 
 .auth-page .auth-switch a {
   display: inline-block;
   padding: 0.2rem;
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
 }
 
 @media screen and (max-width: 650px) {
@@ -743,7 +743,7 @@
   }
 
   .auth-page .auth-card h1 {
-    font-size: 1.5rem;
+    font-size: var(--type-size-2xl);
   }
 
   .auth-page .auth-card > p {

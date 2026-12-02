@@ -3,6 +3,7 @@ using System.Net.Http.Json;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 using KundaliEngine.API.Services.Auth;
+using KundaliEngine.API.Services.Compatibility;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 
@@ -16,7 +17,7 @@ public interface IDhruvaNarrationService
 public sealed class DhruvaNarrationService : IDhruvaNarrationService
 {
     public const string Disclaimer = "For educational and spiritual guidance only. Not medical, legal, or financial advice. Outcomes are not guaranteed.";
-    public const string PromptVersion = "dhruva-tone-v4";
+    public const string PromptVersion = "dhruva-tone-v5";
 
     private static readonly HashSet<string> Modes = new(StringComparer.OrdinalIgnoreCase)
     {
@@ -31,19 +32,22 @@ public sealed class DhruvaNarrationService : IDhruvaNarrationService
     private readonly IWebHostEnvironment _environment;
     private readonly ILogger<DhruvaNarrationService> _logger;
     private readonly IDhruvaProviderUsageTracker _providerUsage;
+    private readonly CompatibilityNatureProfileBuilder? _natureProfileBuilder;
 
     public DhruvaNarrationService(
         HttpClient httpClient,
         IOptions<DhruvaNarrationOptions> options,
         IWebHostEnvironment environment,
         ILogger<DhruvaNarrationService> logger,
-        IDhruvaProviderUsageTracker providerUsage)
+        IDhruvaProviderUsageTracker providerUsage,
+        CompatibilityNatureProfileBuilder? natureProfileBuilder = null)
     {
         _httpClient = httpClient;
         _options = options.Value;
         _environment = environment;
         _logger = logger;
         _providerUsage = providerUsage;
+        _natureProfileBuilder = natureProfileBuilder;
     }
 
     public static bool IsSupportedMode(string? mode) =>
@@ -64,7 +68,7 @@ public sealed class DhruvaNarrationService : IDhruvaNarrationService
         var profile = promptCatalog.ResolveTone(request.Tone);
         var facts = DhruvaEvidenceSelector.OmitPastDates(
             DhruvaEvidenceSelector.Trim(
-                DhruvaChartFactBuilder.Build(request.Chart, mode, request.Question, referenceDate),
+                DhruvaChartFactBuilder.Build(request.Chart, mode, request.Question, referenceDate, _natureProfileBuilder, locale),
                 profile.EvidenceLimit),
             today);
         var feeling = profile.Tone == "corporate"

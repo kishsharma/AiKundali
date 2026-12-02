@@ -28,23 +28,23 @@
   border-radius: 999px;
   color: var(--theme-text, #263150);
   background: color-mix(in srgb, var(--brass) 12%, #f8faff);
-  font-size: 11px;
-  font-weight: 700;
-  line-height: 1.25;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   white-space: nowrap;
 }
 
 .current-dasha-summary p {
   margin: 0;
   color: #263150;
-  font-size: 12px;
-  font-weight: 600;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .dasha-highlight {
   color: #10143d;
-  font-weight: 800;
+  font-weight: var(--type-weight-semibold);
   background: linear-gradient(180deg, transparent 58%, #fff2c7 58%);
 }
 
@@ -54,7 +54,7 @@
 
   border-radius: 10px;
 
-  font-size: 12px;
+  font-size: var(--type-size-sm);
 }
 
 /* HEADER */
@@ -80,12 +80,12 @@
 
 .planet-name {
 
-  font-size: 15px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 
   color: #10143d;
 
-  letter-spacing: 0.3px;
+  letter-spacing: 0;
 }
 
 /* DATE RANGE */
@@ -97,12 +97,12 @@
   justify-content: flex-end;
   gap: 8px;
   color: #444;
-  font-size: 12px;
+  font-size: var(--type-size-sm);
 }
 
 .date-range {
 
-  font-size: 12px;
+  font-size: var(--type-size-sm);
 
   color: #666;
 
@@ -117,8 +117,8 @@
   border-radius: 999px;
   color: #30466b;
   background: #f5f8fc;
-  font-size: 11px;
-  font-weight: 700;
+  font-size: var(--type-size-xs);
+  font-weight: var(--type-weight-semibold);
   white-space: nowrap;
 }
 
@@ -127,15 +127,15 @@
   align-items: center;
   gap: 4px;
   color: #444;
-  font-size: 12px;
-  font-weight: 600;
+  font-size: var(--type-size-xs);
+  font-weight: var(--type-weight-semibold);
   white-space: nowrap;
 }
 
 .duration-chip::before {
   content: "|";
   color: #a7adbd;
-  font-weight: 400;
+  font-weight: var(--type-weight-normal);
 }
 
 /* TABLE */
@@ -156,12 +156,12 @@
   color: #10143d;
 
   
-  font-weight: 600;
+  font-weight: var(--type-weight-semibold);
 
   text-align: left;
   padding: 5px 7px;
 
-  font-size: 11px;
+  font-size: var(--type-size-sm);
 
   border-bottom: 1px solid #e6e9f4;
 }
@@ -172,7 +172,7 @@
 
     padding: 5px 7px;
 
-  font-size: 11px;
+  font-size: var(--type-size-sm);
 
   color: #444;
 
@@ -181,7 +181,7 @@
 
 .duration-cell {
   color: #263150;
-  font-weight: 600;
+  font-weight: var(--type-weight-semibold);
   white-space: nowrap;
 }
 
@@ -214,7 +214,7 @@
 .active-maha {
   background: #f2fff8;
   border-left: 4px solid #f59e0b;
-  font-weight: 600;
+  font-weight: var(--type-weight-semibold);
 }
 /* MOBILE */
 @media (max-width: 900px) {
@@ -236,7 +236,7 @@
   }
 
   .planet-name {
-    font-size: 14px;
+    font-size: var(--type-size-sm);
   }
 
   .period-summary {
@@ -245,7 +245,7 @@
 
   .date-range,
   .duration-chip {
-    font-size: 11px;
+    font-size: var(--type-size-xs);
   }
 
   .antardasha-table {
@@ -262,7 +262,7 @@
 
     padding: 7px 8px;
 
-    font-size: 11px;
+    font-size: var(--type-size-sm);
   }
 }
 
@@ -343,7 +343,7 @@
 }
 
 :host.compact-dasha .current-dasha-summary p {
-  font-size: 11px;
+  font-size: var(--type-size-sm);
 }
 
 :host.compact-dasha .mahadasha-card {
@@ -361,7 +361,7 @@
 }
 
 :host.compact-dasha .planet-name {
-  font-size: 13px;
+  font-size: var(--type-size-sm);
 }
 
 :host.compact-dasha .period-summary {
@@ -373,7 +373,7 @@
 :host.compact-dasha .antardasha-table th,
 :host.compact-dasha .antardasha-table td {
   padding: 4px 6px;
-  font-size: 10px;
+  font-size: var(--type-size-sm);
 }
 
 .dasha-tone-legend {
@@ -389,9 +389,9 @@
   align-items: center;
   border-radius: 999px;
   padding: 2px 8px;
-  font-size: 11px;
-  font-weight: 700;
-  line-height: 1.4;
+  font-size: var(--type-size-xs);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .tone-chip.tone-favourable {
@@ -424,9 +424,9 @@
   width: auto;
   margin: 0;
   color: var(--theme-text-muted, #667085);
-  font-size: 11px;
-  font-weight: 600;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .mahadasha-card.tone-favourable {
@@ -440,13 +440,13 @@
 .tone-chip.tone-best {
   background: #b7e8c6;
   color: #0b5a2a;
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
 }
 
 .antardasha-table tbody tr.tone-best td {
   background: #b7e8c6;
   color: #0b5a2a;
-  font-weight: 400;
+  font-weight: var(--type-weight-normal);
 }
 
 .antardasha-table tbody tr.tone-best td:first-child {
@@ -460,11 +460,11 @@
   background: #15803d;
   color: #fff;
   padding: 1px 6px;
-  font-size: 9px;
+  font-size: var(--type-size-sm);
   font-style: normal;
-  font-weight: 400;
-  letter-spacing: 0.02em;
-  line-height: 1.4;
+  font-weight: var(--type-weight-normal);
+  letter-spacing: 0;
+  line-height: var(--type-line-body);
   vertical-align: 1px;
 }
 
@@ -485,7 +485,7 @@
 }
 
 .antardasha-table tbody tr.active-maha td {
-  font-weight: 700;
+  font-weight: var(--type-weight-normal);
 }
 
 .antardasha-table tbody tr.active-maha td:first-child {

@@ -20,6 +20,8 @@ public class KundaliDbContext : DbContext
 
     public DbSet<AstrologerBrandingSetting> AstrologerBrandingSettings => Set<AstrologerBrandingSetting>();
 
+    public DbSet<LocationProviderSetting> LocationProviderSettings => Set<LocationProviderSetting>();
+
     public DbSet<Kundali> Kundalis => Set<Kundali>();
 
     public DbSet<PractitionerClient> PractitionerClients => Set<PractitionerClient>();
@@ -41,6 +43,10 @@ public class KundaliDbContext : DbContext
     public DbSet<DhruvaChatMessage> DhruvaChatMessages => Set<DhruvaChatMessage>();
 
     public DbSet<ProductFeedback> ProductFeedback => Set<ProductFeedback>();
+
+    public DbSet<SupportRequest> SupportRequests => Set<SupportRequest>();
+
+    public DbSet<SupportRequestMessage> SupportRequestMessages => Set<SupportRequestMessage>();
 
     public DbSet<BillingPlanConfig> BillingPlanConfigs => Set<BillingPlanConfig>();
 

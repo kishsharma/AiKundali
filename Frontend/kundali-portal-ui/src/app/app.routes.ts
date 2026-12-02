@@ -37,6 +37,13 @@ export const routes: Routes = [
     data: { title: 'HoraLife for Astrologers' },
   },
   {
+    path: 'landing-preview',
+    loadComponent: () =>
+      import('./modules/home/landing-preview/landing-preview.component')
+        .then(m => m.LandingPreviewComponent),
+    data: { title: 'Explore HoraLife' },
+  },
+  {
   path: 'login',
   loadComponent: () =>
     import('./modules/auth/login/login.component')
@@ -203,6 +210,16 @@ export const routes: Routes = [
         data: { title: 'Notes' },
       },
       {
+        path: 'support',
+        loadComponent: () => import('./modules/support/support-page.component').then(m => m.SupportPageComponent),
+        data: { title: 'Support' },
+      },
+      {
+        path: 'support/:id',
+        loadComponent: () => import('./modules/support/support-page.component').then(m => m.SupportPageComponent),
+        data: { title: 'Support ticket' },
+      },
+      {
         path: 'numerology',
         loadComponent: () =>
           import('./modules/numerology/numerology.component')
@@ -245,10 +262,24 @@ export const routes: Routes = [
         data: { title: 'Feedback' },
       },
       {
+        path: 'support-inbox',
+        loadComponent: () => import('./modules/support/support-admin-page.component').then(m => m.SupportAdminPageComponent),
+        canActivate: [adminGuard],
+        data: { title: 'Support tickets' },
+      },
+      {
         path: 'plan-offers',
         component: PlanOffersComponent,
         canActivate: [adminGuard],
         data: { title: 'Plans and offers' },
+      },
+      {
+        path: 'location-provider-settings',
+        loadComponent: () =>
+          import('./modules/location-provider-settings/location-provider-settings.component')
+            .then(m => m.LocationProviderSettingsComponent),
+        canActivate: [adminGuard],
+        data: { title: 'Location provider' },
       },
       {
         path: 'user-analysis',

@@ -9,20 +9,20 @@
 .plans-kicker {
   margin: 0 0 6px;
   color: var(--theme-accent);
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 h1 {
   margin: 0 0 8px;
-  font-size: 32px;
+  font-size: var(--type-size-3xl);
 }
 
 header p {
   margin: 0;
-  line-height: 1.6;
+  line-height: var(--type-line-body);
 }
 
 .cycle-switch {
@@ -39,7 +39,7 @@ header p {
 .plan-card button {
   border: 0;
   cursor: pointer;
-  font-weight: 800;
+  font-weight: var(--type-weight-medium);
 }
 
 .cycle-switch button {
@@ -73,22 +73,22 @@ header p {
 
 .plan-card h2 {
   margin: 0;
-  font-size: 20px;
+  font-size: var(--type-size-xl);
 }
 
 .plan-card p {
   margin: 0;
-  line-height: 1.5;
+  line-height: var(--type-line-body);
 }
 
 .plan-price {
-  font-size: 22px;
-  font-weight: 800;
+  font-size: var(--type-size-xl);
+  font-weight: var(--type-weight-semibold);
 }
 
 .plan-price span {
-  font-size: 13px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   color: var(--theme-text-muted);
 }
 

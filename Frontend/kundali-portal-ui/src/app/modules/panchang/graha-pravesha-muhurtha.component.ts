@@ -127,7 +127,7 @@ import { LocationService } from '../../core/services/location.service';
     .gp-dropdown button, .gp-card button, .gp-form button, .gp-close { cursor: pointer; }
     .gp-card { border: 1px solid #e6d7b8; border-radius: 12px; padding: 14px; margin-top: 12px; display: grid; gap: 6px; }
     .gp-card header { display: flex; justify-content: space-between; gap: 12px; }
-    .gp-status { font-size: 12px; letter-spacing: .04em; }
+    .gp-status { font-size: var(--type-size-sm); letter-spacing: 0; }
     .gp-status[data-status="RECOMMENDED"] { color: #1b7f3a; }
     .gp-status[data-status="SUITABLE"] { color: #8a5a12; }
     .gp-status[data-status="ACCEPTABLE"] { color: #555; }

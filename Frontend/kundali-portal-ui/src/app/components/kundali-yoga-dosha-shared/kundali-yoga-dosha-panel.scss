@@ -18,8 +18,8 @@
   padding: 4px 8px;
   color: var(--theme-info);
   background: color-mix(in srgb, var(--theme-info) 8%, transparent);
-  font-size: 11px;
-  font-weight: 700;
+  font-size: var(--type-size-xs);
+  font-weight: var(--type-weight-semibold);
 }
 
 .strength-pill.neutral,
@@ -77,7 +77,7 @@
 
 .aspect-pill {
   max-width: 170px;
-  line-height: 1.2;
+  line-height: var(--type-line-body);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -148,9 +148,9 @@ app-astrology-icon.combination-icon {
   flex-wrap: wrap;
   gap: 3px 10px;
   color: color-mix(in srgb, var(--parchment) 76%, transparent);
-  font-size: 11.5px;
-  font-weight: 400;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-normal);
+  line-height: var(--type-line-body);
 }
 .yoga-dosha-inline-meta .natal-inline-value {
   min-height: 0;
@@ -159,7 +159,7 @@ app-astrology-icon.combination-icon {
   padding: 0;
   background: transparent;
   font-size: inherit;
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
   line-height: inherit;
 }
 
@@ -168,18 +168,18 @@ app-astrology-icon.combination-icon {
 .item-actions .yoga-strength,
 .item-actions .dosha-severity {
   padding: 3px 7px;
-  font-size: 10px;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-heading);
 }
 
 .yoga-header h4,
 .dosha-title h4 {
   margin: 0;
   color: var(--parchment);
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 18px;
-  font-weight: 700;
-  line-height: 1.2;
+  font-family: var(--font-app);
+  font-size: var(--type-size-lg);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-heading);
 }
 
 .yoga-description,
@@ -187,8 +187,8 @@ app-astrology-icon.combination-icon {
 .impact-summary {
   margin: 0;
   color: var(--parchment-dim);
-  font-size: 13px;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .info-toggle {
@@ -200,9 +200,9 @@ app-astrology-icon.combination-icon {
   border-radius: 50%;
   color: var(--brass);
   background: transparent;
-  font-size: 13px;
-  font-weight: 900;
-  line-height: 1;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   cursor: pointer;
 }
 
@@ -250,8 +250,8 @@ app-astrology-icon.combination-icon {
 }
 
 .dosha-attention-line strong {
-  font-size: 0.95rem;
-  line-height: 1.2;
+  font-size: var(--type-size-base);
+  line-height: var(--type-line-body);
 }
 
 .dosha-attention-kicker,
@@ -261,9 +261,9 @@ app-astrology-icon.combination-icon {
   border-radius: 999px;
   background: var(--theme-warning);
   color: #1c1408;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.02em;
+  font-size: var(--type-size-xs);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
 }
 
 .dosha-attention p,
@@ -285,9 +285,9 @@ app-astrology-icon.combination-icon {
   border-radius: 999px;
   background: color-mix(in srgb, var(--theme-warning) 28%, var(--theme-surface, #fff));
   color: var(--theme-text, #1c1408);
-  font-size: 11px;
+  font-size: var(--type-size-sm);
   font-style: normal;
-  line-height: 1.4;
+  line-height: var(--type-line-body);
 }
 
 .dosha-attention-open {
@@ -297,9 +297,9 @@ app-astrology-icon.combination-icon {
   border-radius: 8px;
   background: #263f87;
   color: #fff7e6;
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   white-space: nowrap;
   cursor: pointer;
 }
@@ -310,8 +310,8 @@ app-astrology-icon.combination-icon {
   flex-wrap: wrap;
   gap: 6px 14px;
   align-items: baseline;
-  font-size: 13px;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .dosha-attention-meta {
@@ -320,7 +320,7 @@ app-astrology-icon.combination-icon {
 
 .dosha-attention-quiet {
   margin: 0 0 8px;
-  font-size: 13px;
+  font-size: var(--type-size-sm);
   opacity: 0.82;
 }
 
@@ -398,23 +398,23 @@ app-astrology-icon.combination-icon {
   gap: 5px 14px;
   margin: 0;
   color: var(--theme-text-muted);
-  font-size: 11.5px;
-  font-weight: 400;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-normal);
+  line-height: var(--type-line-body);
 }
 
 .activation-story-status {
   color: var(--activation-accent);
-  font-size: 9.5px;
-  font-weight: 750;
-  line-height: 1.3;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
+  text-transform: none;
 }
 
 .activation-story-period {
   color: var(--theme-text);
-  font-size: 12.5px;
-  font-weight: 650;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   white-space: nowrap;
 }
 
@@ -423,7 +423,7 @@ app-astrology-icon.combination-icon {
   align-items: baseline;
   gap: 5px;
   color: var(--theme-text-muted);
-  font-weight: 500;
+  font-weight: var(--type-weight-medium);
 }
 
 .activation-story-context::before {
@@ -437,8 +437,8 @@ app-astrology-icon.combination-icon {
 
 .activation-story-context small {
   color: color-mix(in srgb, var(--theme-text-muted) 78%, transparent);
-  font-size: 10px;
-  font-weight: 400;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-normal);
 }
 
 @media (max-width: 640px) {
@@ -462,9 +462,9 @@ app-astrology-icon.combination-icon {
   padding: 2px 8px;
   color: color-mix(in srgb, var(--parchment) 68%, #4c1d95 12%);
   background: color-mix(in srgb, #7c3aed 5%, var(--theme-surface));
-  font-size: 10.5px;
-  font-weight: 650;
-  line-height: 1.25;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   white-space: normal;
 }
 
@@ -475,19 +475,19 @@ app-astrology-icon.combination-icon {
 
 .activation-group-kicker {
   color: var(--activation-accent);
-  font-size: 10px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   letter-spacing: 0;
-  text-transform: uppercase;
+  text-transform: none;
 }
 
 .activation-period-header h3 {
   margin: 3px 0 0;
   color: var(--parchment);
   font-family: inherit;
-  font-size: 14px;
-  font-weight: 700;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .activation-group-meta {
@@ -495,9 +495,9 @@ app-astrology-icon.combination-icon {
   gap: 6px;
   max-width: none;
   color: var(--parchment-dim);
-  font-size: 11px;
-  font-weight: 650;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   text-align: left;
 }
 
@@ -544,8 +544,8 @@ app-astrology-icon.combination-icon {
   padding: 3px 7px;
   color: var(--activation-accent);
   background: color-mix(in srgb, var(--activation-accent) 10%, transparent);
-  font-size: 10px;
-  font-weight: 800;
+  font-size: var(--type-size-xs);
+  font-weight: var(--type-weight-semibold);
 }
 
 .activation-level-chip.strong {
@@ -591,13 +591,13 @@ app-astrology-icon.combination-icon {
 
 .impact-panel-header {
   color: var(--parchment);
-  font-size: 12px;
+  font-size: var(--type-size-sm);
 }
 
 .impact-panel-header span {
   color: var(--brass);
-  font-size: 11px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .impact-grid {
@@ -640,13 +640,13 @@ app-astrology-icon.combination-icon {
 
 .impact-area h5 {
   color: var(--parchment);
-  font-size: 12px;
+  font-size: var(--type-size-sm);
 }
 
 .impact-area p {
   color: var(--parchment-dim);
-  font-size: 11px;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 /* from kundali.component.scss L5847-6090 */
 
@@ -666,10 +666,10 @@ app-astrology-icon.combination-icon {
   gap: 6px;
   color: color-mix(in srgb, var(--theme-text) 92%, #7c3aed 8%);
   font-family: inherit;
-  font-size: 11px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   letter-spacing: 0;
-  line-height: 1.35;
+  line-height: var(--type-line-body);
   text-transform: none;
 }
 
@@ -682,8 +682,8 @@ app-astrology-icon.combination-icon {
   padding-top: 4px;
   border-top: 1px solid color-mix(in srgb, #7c3aed 18%, var(--line-soft));
   color: var(--parchment-dim);
-  font-size: 11px;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .activation-dasha-side {
@@ -696,7 +696,7 @@ app-astrology-icon.combination-icon {
 }
 
 .activation-planet {
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
   white-space: nowrap;
 }
 
@@ -704,7 +704,7 @@ app-astrology-icon.combination-icon {
   margin-left: 3px;
   color: var(--theme-text-muted);
   font-style: normal;
-  font-weight: 500;
+  font-weight: var(--type-weight-medium);
 }
 
 .premium-activation-row .activation-period {
@@ -716,13 +716,13 @@ app-astrology-icon.combination-icon {
   white-space: nowrap;
   padding: 1px 6px;
   border-radius: 999px;
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
 }
 
 .premium-activation-row .activation-level.is-quiet {
   padding: 0;
   color: var(--theme-text-muted);
-  font-weight: 500;
+  font-weight: var(--type-weight-medium);
 }
 
 .premium-activation-row.is-strong {
@@ -752,8 +752,8 @@ app-astrology-icon.combination-icon {
 
 .premium-activation-row strong {
   color: #d9b86c;
-  font-size: 11px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .premium-activation-row.is-current strong {
@@ -764,18 +764,18 @@ app-astrology-icon.combination-icon {
 .premium-activation-row small {
   min-width: 0;
   color: var(--theme-text);
-  font-size: 11px;
-  font-weight: 500;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  line-height: var(--type-line-body);
 }
 
 .premium-activation-card p,
 .premium-activation-locked span {
   margin: 6px 0 0;
   color: var(--theme-text-muted);
-  font-size: 11.5px;
-  font-weight: 400;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-normal);
+  line-height: var(--type-line-body);
 }
 
 
@@ -792,8 +792,8 @@ app-astrology-icon.combination-icon {
   background: color-mix(in srgb, #7c3aed 6%, white 94%);
   color: #4c1d95;
   box-shadow: none;
-  font-size: 9.5px;
-  line-height: 1.1;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
   vertical-align: middle;
 }
 
@@ -805,7 +805,7 @@ app-astrology-icon.combination-icon {
 .premium-activation-mini-lock strong {
   color: #4c1d95;
   font-size: inherit;
-  font-weight: 800;
+  font-weight: var(--type-weight-semibold);
   letter-spacing: 0;
   white-space: nowrap;
 }
@@ -844,8 +844,8 @@ app-astrology-icon.combination-icon {
 .premium-activation-section-cta strong {
   grid-area: title;
   color: #4c1d95;
-  font-size: 11.5px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .premium-activation-section-cta strong .prediction-badge-icon {
@@ -867,7 +867,7 @@ app-astrology-icon.combination-icon {
 .prediction-unlock-button.compact {
   min-height: 30px;
   padding: 0 10px;
-  font-size: 10.5px;
+  font-size: var(--type-size-sm);
 }
 
 @media (max-width: 900px) {
@@ -937,8 +937,8 @@ app-astrology-icon.combination-icon {
   border-radius: 999px;
   background: color-mix(in srgb, #7c3aed 10%, var(--theme-surface, #fff));
   color: #4c1d95;
-  font-size: 12px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
   cursor: pointer;
 }
 

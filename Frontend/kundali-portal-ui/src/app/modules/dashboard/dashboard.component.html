@@ -200,10 +200,10 @@
             <span>{{ 'dashboard.lifeQuestions' | transloco }}</span>
             <strong>{{ 'dashboard.leftCount' | transloco: { count: questionsLeft } }}</strong>
           </div>
-          <div class="usage-bar" [class.is-tight]="usageShare(questionsUsed, allowance?.lifeQuestionDailyLimit || 1) >= 80">
-            <span [style.width.%]="usageShare(questionsUsed, allowance?.lifeQuestionDailyLimit || 1)"></span>
+          <div class="usage-bar" [class.is-tight]="usageShare(questionsUsed, allowance.lifeQuestionDailyLimit || 1) >= 80">
+            <span [style.width.%]="usageShare(questionsUsed, allowance.lifeQuestionDailyLimit || 1)"></span>
           </div>
-          <small>{{ 'dashboard.usedOfLimit' | transloco: { used: questionsUsed, limit: allowance?.lifeQuestionDailyLimit || 0 } }}</small>
+          <small>{{ 'dashboard.usedOfLimit' | transloco: { used: questionsUsed, limit: allowance.lifeQuestionDailyLimit || 0 } }}</small>
         </ng-container>
       </a>
       <a class="usage-meter" routerLink="/app/kundali">
