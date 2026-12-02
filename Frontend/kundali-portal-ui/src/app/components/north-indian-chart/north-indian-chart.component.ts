@@ -5,10 +5,12 @@ import { CommonModule } from '@angular/common';
 import { TranslocoService } from '@jsverse/transloco';
 import { formatPlanetDegreeInSign } from '../../shared/utils/common.utils';
 
+import { HouseAspectOverlayComponent } from '../../shared/components/house-aspect-overlay.component';
+
 @Component({
   selector: 'app-north-indian-chart',
   standalone: true,
-  imports: [CommonModule],
+  imports: [HouseAspectOverlayComponent, CommonModule],
   templateUrl: './north-indian-chart.component.html',
   styleUrls: ['./north-indian-chart.component.scss']
 })
@@ -23,6 +25,10 @@ export class NorthIndianChartComponent implements OnChanges {
 @Input() ascendant: string | undefined = '';
 @Input() housesData: any[] = [];
 @Input() showDegrees = false;
+  @Input() showHouseAspects = false;
+  @Input() enablePlanetAspects = false;
+  @Input() aspectPlanet: { name: string; houses: number[] } | null = null;
+  @Output() aspectPlanetSelected = new EventEmitter<string>();
 @Output() houseSelected = new EventEmitter<any>();
 selectedHouseData: any = null;
 zodiacNumbers: number[] = [];
@@ -44,6 +50,11 @@ zodiacNumbers: number[] = [];
   };
 
   ngOnChanges(changes: SimpleChanges): void {
+    if (this.showHouseAspects && changes['housesData']) {
+      this.selectedHouse = null;
+      this.selectedHouseData = null;
+    }
+
 
     if (changes['planets'] || changes['housesData'] || changes['ascendant']) {
 
@@ -243,7 +254,7 @@ this.housePlanets[house].push(planet);
     return parts.filter(Boolean).join(' | ');
   }
 
-  private getPlanetName(planet: any): string {
+  getPlanetName(planet: any): string {
     if (!planet) {
       return '';
     }
@@ -318,6 +329,18 @@ this.housePlanets[house].push(planet);
 
   leaveHouse(): void {
     this.hoveredHouse = null;
+  }
+
+  selectAspectPlanet(event: Event, planet: any): void {
+    if (!this.enablePlanetAspects) return;
+    const name = this.getPlanetName(planet);
+    if (!name) return;
+
+    event.preventDefault();
+    event.stopPropagation();
+    this.selectedHouse = null;
+    this.selectedHouseData = null;
+    this.aspectPlanetSelected.emit(name);
   }
 
 selectHouse(house: number): void {

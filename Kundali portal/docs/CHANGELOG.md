@@ -12,6 +12,8 @@ Do not list planned versions as released.
 
 ### Added
 - Formal HoraLife versioning and release-planning documentation.
+- Offline India location search backed by a packaged SQLite catalog, with admin-controlled Nominatim provider selection and fallback.
+- Admin Location Provider configuration page and OpenStreetMap attribution for returned Nominatim locations.
 
 ### Changed
 - None.

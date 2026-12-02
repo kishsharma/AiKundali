@@ -68,6 +68,8 @@ export class LearningSessionComponent implements OnInit, OnDestroy {
   private routeSubscription?: Subscription;
   private languageSubscription?: Subscription;
   private sessionRequestId = 0;
+  private navigationRequestId = 0;
+  private loadedLevelLanguage?: LearningLanguage;
 
   constructor(
     private readonly route: ActivatedRoute,
@@ -313,17 +315,22 @@ export class LearningSessionComponent implements OnInit, OnDestroy {
   }
 
   private loadNavigationLevel(levelCode: string): void {
-    if (!levelCode || this.level?.code === levelCode) {
+    if (!levelCode || (this.level?.code === levelCode && this.loadedLevelLanguage === this.selectedLanguage)) {
       return;
     }
 
-    this.learningService.getLevel(levelCode).subscribe({
+    const requestId = ++this.navigationRequestId;
+    const language = this.selectedLanguage;
+    this.learningService.getLevel(levelCode, language).subscribe({
       next: level => {
+        if (requestId !== this.navigationRequestId || language !== this.selectedLanguage) return;
         this.level = level;
+        this.loadedLevelLanguage = language;
         this.manifestSession = level.sessions.find(item => item.id === this.session?.id) ?? this.manifestSession;
         this.cdr.markForCheck();
       },
       error: error => {
+        if (requestId !== this.navigationRequestId) return;
         console.error('Learning level navigation load error:', error);
       }
     });

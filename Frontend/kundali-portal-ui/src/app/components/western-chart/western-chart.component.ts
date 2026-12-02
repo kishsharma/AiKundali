@@ -29,10 +29,12 @@ type WheelSegment = {
   planetY: number;
 };
 
+import { HouseAspectOverlayComponent } from '../../shared/components/house-aspect-overlay.component';
+
 @Component({
   selector: 'app-western-chart',
   standalone: true,
-  imports: [CommonModule, TranslocoPipe],
+  imports: [HouseAspectOverlayComponent, CommonModule, TranslocoPipe],
   templateUrl: './western-chart.component.html',
   styleUrls: ['./western-chart.component.scss']
 })
@@ -43,6 +45,10 @@ export class WesternChartComponent implements OnChanges {
   @Input() ascendant: string = '';
   @Input() housesData: any[] = [];
   @Input() showDegrees = false;
+  @Input() showHouseAspects = false;
+  @Input() enablePlanetAspects = false;
+  @Input() aspectPlanet: { name: string; houses: number[] } | null = null;
+  @Output() aspectPlanetSelected = new EventEmitter<string>();
   @Input() placeByDegree = false;
   @Output() houseSelected = new EventEmitter<any>();
 
@@ -107,6 +113,11 @@ export class WesternChartComponent implements OnChanges {
   };
 
   ngOnChanges(changes: SimpleChanges): void {
+    if (this.showHouseAspects && changes['housesData']) {
+      this.selectedHouse = null;
+      this.selectedHouseData = null;
+    }
+
     if (changes['ascendant']) {
       this.ascendantSign = this.getSignNumber(this.ascendant);
     }
@@ -199,6 +210,18 @@ export class WesternChartComponent implements OnChanges {
 
   leaveHouse(): void {
     this.hoveredHouse = null;
+  }
+
+  selectAspectPlanet(event: Event, planet: any): void {
+    if (!this.enablePlanetAspects) return;
+    const name = this.getPlanetName(planet);
+    if (!name) return;
+
+    event.preventDefault();
+    event.stopPropagation();
+    this.selectedHouse = null;
+    this.selectedHouseData = null;
+    this.aspectPlanetSelected.emit(name);
   }
 
   selectHouse(house: number): void {
@@ -319,7 +342,7 @@ export class WesternChartComponent implements OnChanges {
     return Math.min(delta, 360 - delta);
   }
 
-  private getPlanetName(planet: any): string {
+  getPlanetName(planet: any): string {
     if (!planet) {
       return '';
     }

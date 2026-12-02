@@ -10,6 +10,7 @@
     <PackageReference Include="BCrypt.Net-Next" Version="4.2.0" />
     <PackageReference Include="Google.Apis.Auth" Version="1.77.0" />
     <PackageReference Include="MailKit" Version="4.17.0" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.10" />
     <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.0" />
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
   </ItemGroup>
@@ -26,6 +27,7 @@
   <ItemGroup>
     <Content Include="Templates\Reports\**\*" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="Prompts\**\*" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Data\Locations\locations-india.sqlite" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="..\KundaliEngine.KnowledgeBase\LearningContent\**\*.json" Link="LearningContent\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />

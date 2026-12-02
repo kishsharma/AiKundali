@@ -1,6 +1,14 @@
 @page {
   size: A4;
   margin: 18mm 10mm 18mm;
+
+  @bottom-right {
+    content: "Page " counter(page);
+    color: #5f6875;
+    font: 8px "Segoe UI", Arial, sans-serif;
+    vertical-align: top;
+    margin-top: -7mm;
+  }
 }
 
 :root {
@@ -79,9 +87,7 @@ body.report-shell {
   text-align: right;
 }
 
-.page-counter::after {
-  content: counter(page);
-}
+.page-counter { visibility: hidden; }
 
 .print-bw-hero {
   display: grid;
@@ -338,7 +344,11 @@ body.report-shell {
 }
 
 .print-bw-report .bhava-score-grid {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.print-bw-report .bhava-score-row {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
 .print-bw-report .bhava-card {
@@ -553,4 +563,20 @@ body.report-shell {
 .print-bw-report .report-contents {
   columns: 2;
   font-size: 12px;
+}
+
+@media print {
+  .print-bw-report .section-sudarshan-chakra,
+  .print-bw-report .section-bhava-details {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .print-bw-report .section-sudarshan-chakra .sudarshan-overview,
+  .print-bw-report .section-bhava-details,
+  .print-bw-report .section-bhava-details .sudarshan-emphasis-table,
+  .print-bw-report .bhava-score-row {
+    break-inside: avoid-page;
+    page-break-inside: avoid;
+  }
 }

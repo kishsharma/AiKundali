@@ -76,6 +76,10 @@ export class SubscriptionModalComponent implements OnDestroy {
       document.body.style.overflow = isOpen ? 'hidden' : '';
       if (isOpen) {
         this.cycleTouched = false;
+        if (this.subscriptionModal.requestedBillingCycle) {
+          this.billingCycle = this.subscriptionModal.requestedBillingCycle;
+          this.subscriptionModal.requestedBillingCycle = null;
+        }
         this.loadPlans();
       }
       this.paint();

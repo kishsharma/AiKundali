@@ -42,29 +42,29 @@
 .transit-note,
 .transit-row-head {
   color: #5d6689;
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 0.35px;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .transit-panel-header strong {
   color: #10143d;
-  font-size: 14px;
-  font-weight: 900;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .transit-panel-header small {
   color: #6b7280;
-  font-size: 11px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   text-align: right;
 }
 
 .transit-note {
   margin: 0;
-  font-size: 10px;
-  line-height: 1.4;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
   text-transform: none;
 }
 
@@ -78,13 +78,13 @@
   border-radius: 8px;
   background: #f8faff;
   color: #323a55;
-  font-size: 13px;
-  line-height: 1.5;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .transit-statement strong {
   color: #10143d;
-  font-weight: 900;
+  font-weight: var(--type-weight-semibold);
 }
 
 .transit-rows {
@@ -102,8 +102,8 @@
   padding: 8px 10px;
   border-bottom: 1px solid #edf0f8;
   color: #202640;
-  font-size: 12px;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .transit-row:last-child {
@@ -113,7 +113,7 @@
 .transit-row-head {
   background: #fbfcff;
   color: #5d6689;
-  font-size: 10px;
+  font-size: var(--type-size-sm);
 }
 
 .planet-cell {
@@ -125,7 +125,7 @@
 
 .planet-cell strong {
   color: #10143d;
-  font-weight: 800;
+  font-weight: var(--type-weight-semibold);
 }
 
 .planet-cell i {
@@ -137,9 +137,9 @@
   border-radius: 999px;
   background: #f6f1ff;
   color: #6d28d9;
-  font-size: 9px;
+  font-size: var(--type-size-sm);
   font-style: normal;
-  font-weight: 800;
+  font-weight: var(--type-weight-semibold);
 }
 
 .activation-cell {
@@ -149,14 +149,14 @@
 
 .activation-cell strong {
   color: #10143d;
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
 }
 
 .activation-cell small {
   color: #68708e;
-  font-size: 10px;
-  font-weight: 700;
-  line-height: 1.25;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .dasha-links {
@@ -174,9 +174,9 @@
   border-radius: 999px;
   background: #fbfcff;
   color: #44506f;
-  font-size: 9px;
+  font-size: var(--type-size-sm);
   font-style: normal;
-  font-weight: 800;
+  font-weight: var(--type-weight-semibold);
 }
 
 :host ::ng-deep app-north-indian-chart {
@@ -207,46 +207,46 @@
 
 :host-context(.pdf-mode) .transit-statement {
   padding: 5px 7px !important;
-  font-size: 8.5px !important;
-  line-height: 1.25 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
 }
 
 :host-context(.pdf-mode) .transit-row {
   grid-template-columns: minmax(54px, 0.75fr) minmax(28px, 0.32fr) minmax(28px, 0.32fr) minmax(86px, 1fr) minmax(78px, 0.9fr) minmax(72px, 0.8fr) !important;
   gap: 5px !important;
   padding: 4px 6px !important;
-  font-size: 8.5px !important;
-  line-height: 1.2 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
 }
 
 :host-context(.pdf-mode) .transit-panel-header span,
 :host-context(.pdf-mode) .transit-note,
 :host-context(.pdf-mode) .transit-row-head {
-  font-size: 8px !important;
+  font-size: var(--type-size-sm) !important;
   letter-spacing: 0 !important;
-  font-weight: 500 !important;
+  font-weight: var(--type-weight-medium) !important;
   text-transform: none !important;
 }
 
 :host-context(.pdf-mode) .transit-panel-header strong {
-  font-size: 9px !important;
-  font-weight: 600 !important;
+  font-size: var(--type-size-sm) !important;
+  font-weight: var(--type-weight-semibold) !important;
 }
 
 :host-context(.pdf-mode) .transit-panel-header small {
-  font-size: 8px !important;
+  font-size: var(--type-size-sm) !important;
 }
 
 :host-context(.pdf-mode) .planet-cell i {
   min-height: 14px !important;
   padding: 0 4px !important;
-  font-size: 7px !important;
+  font-size: var(--type-size-sm) !important;
 }
 
 :host-context(.pdf-mode) .activation-cell small,
 :host-context(.pdf-mode) .dasha-links i {
-  font-size: 7px !important;
-  line-height: 1.1 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
 }
 
 :host-context(.pdf-mode) .dasha-links i {

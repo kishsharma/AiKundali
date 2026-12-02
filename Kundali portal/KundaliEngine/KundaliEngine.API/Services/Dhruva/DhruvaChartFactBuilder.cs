@@ -1,6 +1,8 @@
 using System.Globalization;
 using System.Text.Json;
 using System.Text.Json.Nodes;
+using KundaliEngine.API.Services.Compatibility;
+using KundaliEngine.Domain.Models;
 
 namespace KundaliEngine.API.Services.Dhruva;
 
@@ -19,30 +21,47 @@ public static class DhruvaChartFactBuilder
         new("health", ["health", "vitality"], [1], ["Sun", "Moon"]),
     ];
 
-    public static string Build(JsonElement chart, string mode, string? question)
+    public static string Build(
+        JsonElement chart,
+        string mode,
+        string? question,
+        DateOnly? referenceDate = null,
+        CompatibilityNatureProfileBuilder? natureProfileBuilder = null,
+        string? locale = null)
     {
         var facts = new JsonObject();
-        var native = ReadNative(chart);
         var normalizedMode = (mode ?? "qa").Trim().ToLowerInvariant();
-        if (normalizedMode != "janma_story")
+        var asOfDate = referenceDate ?? DateOnly.FromDateTime(DateTime.UtcNow);
+        // Compatibility consultations use chart-derived nature evidence,
+        // Guna, dosha and relationship-house evidence. Birth metadata is omitted.
+        if (normalizedMode != "compatibility")
         {
-            native.Remove("birthDate");
-            native.Remove("birthTime");
-            native.Remove("birthPlace");
-        }
+            var native = ReadNative(chart);
+            if (TryReadAgeYears(chart, asOfDate, out var ageYears))
+            {
+                native["ageYears"] = ageYears;
+            }
 
-        if (native.Count > 0)
-        {
-            facts["native"] = native;
-        }
+            if (normalizedMode != "janma_story")
+            {
+                native.Remove("birthDate");
+                native.Remove("birthTime");
+                native.Remove("birthPlace");
+            }
 
-        Set(facts, "lagna", ReadSummaryText(chart, "ascendant", "lagna"));
-        Set(facts, "moonSign", ReadSummaryText(chart, "moonSign", "moon"));
-        Set(facts, "sunSign", ReadSummaryText(chart, "sunSign", "sun"));
-        var currentDasha = ReadCurrentDasha(chart);
-        if (currentDasha.Count > 0)
-        {
-            facts["currentDasha"] = currentDasha;
+            if (native.Count > 0)
+            {
+                facts["native"] = native;
+            }
+
+            Set(facts, "lagna", ReadSummaryText(chart, "ascendant", "lagna"));
+            Set(facts, "moonSign", ReadSummaryText(chart, "moonSign", "moon"));
+            Set(facts, "sunSign", ReadSummaryText(chart, "sunSign", "sun"));
+            var currentDasha = ReadCurrentDasha(chart);
+            if (currentDasha.Count > 0)
+            {
+                facts["currentDasha"] = currentDasha;
+            }
         }
 
         if (normalizedMode == "janma_story")
@@ -57,6 +76,9 @@ public static class DhruvaChartFactBuilder
         }
         else if (normalizedMode == "compatibility"
             && (Find(chart, "relationshipHouseAnalysis") is not null
+                || Find(chart, "ashtakoota") is not null
+                || Find(chart, "doshaAnalysis") is not null
+                || Find(chart, "individualTemperamentEvidence") is not null
                 || !string.IsNullOrWhiteSpace(ReadText(chart, "relationshipEvidenceSummary"))))
         {
             var partners = new JsonObject();
@@ -67,8 +89,20 @@ public static class DhruvaChartFactBuilder
                 facts["partners"] = partners;
             }
 
+            Set(facts, "overallCompatibilityScore", ReadInt(chart, "overallCompatibilityScore"));
+            SetNode(facts, "ashtakoota", ReadAshtakoota(chart));
+            SetNode(facts, "doshaAnalysis", ReadCompatibilityDoshaAnalysis(chart));
             Set(facts, "relationshipHouseAnalysis", ReadRelationshipHouseAnalysis(chart));
-            Set(facts, "relationshipEvidenceSummary", ReadText(chart, "relationshipEvidenceSummary"));
+            if (natureProfileBuilder is not null)
+            {
+                SetNode(facts, "individualTemperamentEvidence", ReadIndividualTemperamentEvidence(chart, natureProfileBuilder, locale));
+            }
+            if (Find(chart, "relationshipHouseAnalysis") is null)
+            {
+                // Keep older clients working when they only provide a text
+                // summary instead of the structured house analysis.
+                Set(facts, "relationshipEvidenceSummary", ReadLimitedText(chart, 1200, "relationshipEvidenceSummary"));
+            }
         }
         else
         {
@@ -92,8 +126,110 @@ public static class DhruvaChartFactBuilder
                 }
             }
 
-        AttachDashaInfluence(chart, facts, question);
+        if (normalizedMode != "compatibility")
+        {
+            AttachDashaInfluence(chart, facts, question);
+        }
         return facts.ToJsonString(new JsonSerializerOptions { WriteIndented = false });
+    }
+
+    private static JsonObject? ReadIndividualTemperamentEvidence(
+        JsonElement chart,
+        CompatibilityNatureProfileBuilder natureProfileBuilder,
+        string? locale)
+    {
+        var source = Find(chart, "individualTemperamentEvidence");
+        if (source is null)
+        {
+            return null;
+        }
+
+        var evidence = new JsonObject();
+        AddPerson("personA", "personAName");
+        AddPerson("personB", "personBName");
+        return evidence.Count == 0 ? null : evidence;
+
+        void AddPerson(string evidenceKey, string nameKey)
+        {
+            var anchors = Find(source, evidenceKey);
+            if (anchors is null)
+            {
+                return;
+            }
+
+            var profile = natureProfileBuilder.Build(
+                ReadText(anchors, "name") ?? ReadText(chart, nameKey),
+                ReadText(anchors, "ascendant", "lagnaSign"),
+                ReadText(anchors, "moonSign"),
+                ReadText(anchors, "birthStar", "janmaNakshatra"),
+                ReadInt(anchors, "birthStarPada", "pada") ?? 0,
+                locale);
+            var lagnaLord = Find(anchors, "lagnaLord");
+            if (lagnaLord is not null)
+            {
+                profile.LagnaLord = new CompatibilityLagnaLordEvidence
+                {
+                    Planet = ReadText(lagnaLord, "planet") ?? string.Empty,
+                    Sign = ReadText(lagnaLord, "sign") ?? string.Empty,
+                    House = ReadInt(lagnaLord, "house") ?? 0,
+                    Strength = ReadLimitedText(lagnaLord, 100, "strength") ?? string.Empty
+                };
+            }
+
+            if (string.IsNullOrWhiteSpace(profile.LagnaSign)
+                && string.IsNullOrWhiteSpace(profile.MoonSign)
+                && string.IsNullOrWhiteSpace(profile.JanmaNakshatra))
+            {
+                return;
+            }
+
+            var node = JsonSerializer.SerializeToNode(profile, new JsonSerializerOptions
+            {
+                PropertyNamingPolicy = JsonNamingPolicy.CamelCase
+            });
+            if (node is not null)
+            {
+                evidence[evidenceKey] = node;
+            }
+        }
+    }
+
+    public static bool IsMinorMarriageTimingQuestion(JsonElement chart, string? question, DateOnly referenceDate)
+    {
+        if (!TryReadAgeYears(chart, referenceDate, out var ageYears) || ageYears >= 18 || string.IsNullOrWhiteSpace(question))
+        {
+            return false;
+        }
+
+        var text = question.ToLowerInvariant();
+        return new[] { "marriage", "marry", "marital", "spouse", "wedding", "husband", "wife", "life partner" }
+            .Any(keyword => text.Contains(keyword, StringComparison.Ordinal));
+    }
+
+    private static bool TryReadAgeYears(JsonElement chart, DateOnly asOfDate, out int ageYears)
+    {
+        ageYears = 0;
+        var birthDateText = FirstText(chart, Find(chart, "native"), "birthDate", "dateOfBirth");
+        if (!DateOnly.TryParse(birthDateText, CultureInfo.InvariantCulture, DateTimeStyles.None, out var birthDate)
+            || birthDate > asOfDate)
+        {
+            return false;
+        }
+
+        ageYears = CalculateAge(birthDate, asOfDate);
+        return true;
+    }
+
+    private static int CalculateAge(DateOnly birthDate, DateOnly asOfDate)
+    {
+        var age = asOfDate.Year - birthDate.Year;
+        if (asOfDate.Month < birthDate.Month
+            || (asOfDate.Month == birthDate.Month && asOfDate.Day < birthDate.Day))
+        {
+            age--;
+        }
+
+        return age;
     }
 
     private static JsonArray ReadRelationshipHouseAnalysis(JsonElement chart)
@@ -114,19 +250,108 @@ public static class DhruvaChartFactBuilder
         return houses;
     }
 
+    private static JsonObject? ReadAshtakoota(JsonElement chart)
+    {
+        var source = Find(chart, "ashtakoota");
+        if (source is null)
+        {
+            return null;
+        }
+
+        var result = new JsonObject();
+        Set(result, "totalScore", ReadInt(source, "totalScore"));
+        Set(result, "maxScore", ReadInt(source, "maxScore"));
+        var scores = new JsonArray();
+        foreach (var sourceScore in Enumerate(Find(source, "scores")))
+        {
+            var score = new JsonObject();
+            Set(score, "name", ReadText(sourceScore, "name"));
+            Set(score, "score", ReadInt(sourceScore, "score"));
+            Set(score, "maxScore", ReadInt(sourceScore, "maxScore"));
+            Set(score, "grade", ReadText(sourceScore, "grade"));
+            Set(score, "nadiExceptionApplied", ReadBool(sourceScore, "nadiExceptionApplied"));
+            Set(score, "nadiExceptionReasons", ReadLimitedTextOrList(sourceScore, 2, 90, "nadiExceptionReasons"));
+            if (score.Count > 0)
+            {
+                scores.Add(score);
+            }
+        }
+
+        Set(result, "scores", scores);
+        return result.Count > 0 ? result : null;
+    }
+
+    private static JsonObject? ReadCompatibilityDoshaAnalysis(JsonElement chart)
+    {
+        var source = Find(chart, "doshaAnalysis");
+        if (source is null)
+        {
+            return null;
+        }
+
+        var result = new JsonObject();
+        Set(result, "overallDoshaScore", ReadInt(source, "overallDoshaScore"));
+        Set(result, "overallDoshaStatus", ReadText(source, "overallDoshaStatus"));
+        var items = new JsonArray();
+        foreach (var sourceDosha in Enumerate(Find(source, "items")))
+        {
+            var personA = Find(sourceDosha, "personA");
+            var personB = Find(sourceDosha, "personB");
+            var detected = ReadBool(sourceDosha, "detected") == true
+                || ReadBool(personA, "isPresent") == true
+                || ReadBool(personB, "isPresent") == true;
+            if (!detected || items.Count >= 4)
+            {
+                continue;
+            }
+
+            var item = new JsonObject();
+            Set(item, "key", ReadText(sourceDosha, "key"));
+            Set(item, "name", ReadText(sourceDosha, "name"));
+            Set(item, "severity", ReadText(sourceDosha, "severity"));
+            item["detected"] = true;
+            Set(item, "reason", ReadLimitedText(sourceDosha, 180, "reason"));
+            Set(item, "factors", ReadLimitedTextOrList(sourceDosha, 2, 90, "factors"));
+            Set(item, "remedies", ReadLimitedTextOrList(sourceDosha, 1, 90, "remedies"));
+            item["personA"] = ReadCompatibilityDoshaPerson(personA);
+            item["personB"] = ReadCompatibilityDoshaPerson(personB);
+            if (item.Count > 0)
+            {
+                items.Add(item);
+            }
+        }
+
+        Set(result, "items", items);
+        return result.Count > 0 ? result : null;
+    }
+
+    private static JsonObject ReadCompatibilityDoshaPerson(JsonElement? source)
+    {
+        var person = new JsonObject();
+        Set(person, "isPresent", ReadBool(source, "isPresent"));
+        Set(person, "reason", ReadLimitedText(source, 120, "reason"));
+        if (source is { } element)
+        {
+            Set(person, "involvedPlanets", ReadLimitedTextOrList(element, 2, 32, "involvedPlanets"));
+            Set(person, "mitigatingFactors", ReadLimitedTextOrList(element, 1, 80, "mitigatingFactors"));
+        }
+
+        return person;
+    }
+
     private static JsonObject ReadRelationshipHousePerson(JsonElement? source)
     {
         var person = new JsonObject();
         Set(person, "available", ReadBool(source, "isAvailable"));
         Set(person, "supportScore", ReadInt(source, "supportScore"));
         Set(person, "concern", ReadText(source, "concernLevel"));
-        Set(person, "houseLord", ReadText(source, "houseLord"));
+        Set(person, "houseLord", ReadLimitedText(source, 48, "houseLord"));
         Set(person, "houseLordStrength", ReadInt(source, "houseLordStrength"));
-        Set(person, "occupants", source is { } element ? ReadTextOrList(element, "occupants") : null);
-        Set(person, "beneficInfluences", source is { } benefic ? ReadTextOrList(benefic, "beneficInfluences") : null);
-        Set(person, "challengingInfluences", source is { } malefic ? ReadTextOrList(malefic, "maleficInfluences") : null);
-        Set(person, "mitigations", source is { } mitigations ? ReadTextOrList(mitigations, "mitigatingFactors") : null);
-        Set(person, "factors", source is { } factors ? ReadTextOrList(factors, "factors") : null);
+        Set(person, "occupants", source is { } element ? ReadLimitedTextOrList(element, 1, 42, "occupants") : null);
+        Set(person, "beneficInfluences", source is { } benefic ? ReadLimitedTextOrList(benefic, 1, 68, "beneficInfluences") : null);
+        Set(person, "challengingInfluences", source is { } malefic ? ReadLimitedTextOrList(malefic, 1, 68, "maleficInfluences") : null);
+        Set(person, "mitigations", source is { } mitigations ? ReadLimitedTextOrList(mitigations, 1, 72, "mitigatingFactors") : null);
+        Set(person, "factors", source is { } factors ? ReadLimitedTextOrList(factors, 1, 80, "factors") : null);
         return person;
     }
 
@@ -820,6 +1045,34 @@ public static class DhruvaChartFactBuilder
     {
         var values = ReadList(element, names);
         return values.Count == 0 ? ReadText(element, names) : string.Join(", ", values);
+    }
+
+    private static string? ReadLimitedText(JsonElement? element, int maxCharacters, params string[] names)
+    {
+        var value = ReadText(element, names)?.Trim();
+        if (string.IsNullOrWhiteSpace(value) || maxCharacters < 1)
+        {
+            return null;
+        }
+
+        return value.Length <= maxCharacters ? value : value[..maxCharacters].TrimEnd();
+    }
+
+    private static string? ReadLimitedTextOrList(JsonElement element, int maxItems, int maxItemCharacters, params string[] names)
+    {
+        var values = ReadList(element, names);
+        if (values.Count == 0)
+        {
+            return ReadLimitedText(element, maxItemCharacters, names);
+        }
+
+        var limited = values
+            .Take(Math.Max(1, maxItems))
+            .Select(value => value.Trim())
+            .Where(value => value.Length > 0)
+            .Select(value => value.Length <= maxItemCharacters ? value : value[..maxItemCharacters].TrimEnd())
+            .ToArray();
+        return limited.Length == 0 ? null : string.Join("; ", limited);
     }
 
     private static List<string> ReadList(JsonElement element, params string[] names)

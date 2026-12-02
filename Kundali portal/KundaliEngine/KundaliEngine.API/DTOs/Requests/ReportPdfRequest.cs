@@ -19,4 +19,7 @@ public class ReportPdfRequest
 
     [MaxLength(20)]
     public string? Audience { get; set; }
+
+    [MaxLength(10)]
+    public string? Language { get; set; }
 }

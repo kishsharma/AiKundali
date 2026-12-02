@@ -24,7 +24,6 @@ import {
 import { form } from '@angular/forms/signals';
 import { HouseDetailsCard } from "../../components/house-details-card/house-details-card";
 import { KundaliSummary } from "../../components/kundali-summary/kundali-summary";
-import { PanchangCardComponent } from "../../components/panchang-card/panchang-card.component";
 import { KundaliScoreCard } from "../../components/kundali-score-card/kundali-score-card";
 import { MahadashaAntardasha } from "../../components/mahadasha-antardasha/mahadasha-antardasha";
 import { buildDashaPlanetScores } from "../../components/mahadasha-antardasha/dasha-period-tone";
@@ -133,6 +132,8 @@ interface PredictionAreaDetailCard extends PredictionOutlookCard {
 }
 
 
+import { normalizeAspectingPlanets } from '../../shared/utils/house-aspects.util';
+
 @Component({
   selector: 'app-kundali',
   standalone: true,
@@ -147,7 +148,6 @@ interface PredictionAreaDetailCard extends PredictionOutlookCard {
     SudarshanChakraChartComponent,
     HouseDetailsCard,
     KundaliSummary,
-    PanchangCardComponent,
     KundaliScoreCard,
     MahadashaAntardasha,
     TranslocoPipe,
@@ -411,6 +411,7 @@ constructor(private translocoService: TranslocoService,private cdr: ChangeDetect
     return this.yogaAttention.quiet.map((entry) => entry.name).join(', ');
   }
   selectedHouseData: any;
+  selectedAspectPlanet: { chart: 'primary' | 'divisional'; name: string; houses: number[] } | null = null;
   activeChartType: 'north' | 'south' | 'western' = 'north';
   activeDivisionalChart = 'D9';
   readonly divisionalChartOptions = [
@@ -684,7 +685,8 @@ constructor(private translocoService: TranslocoService,private cdr: ChangeDetect
       birthPlace: value.birthPlace ?? '',
       latitude: this.toNumber(value.latitude),
       longitude: this.toNumber(value.longitude),
-      timeZoneOffset: 5.5
+      timeZoneOffset: 5.5,
+      language: this.translocoService.getActiveLang()
     };
   }
 
@@ -3101,6 +3103,7 @@ constructor(private translocoService: TranslocoService,private cdr: ChangeDetect
     this.showChart = false;
     this.dhruvaKundaliContext.clearContext();
     this.selectedHouseData = null;
+    this.selectedAspectPlanet = null;
     this.activeDivisionalChart = 'D9';
     this.currentLifeFocusResetKey++;
     this.generationMessage = '';
@@ -3296,6 +3299,7 @@ console.log('scoreslog'  , this.kundaliResponse?.scores);
     this.showChart = false;
     this.showBirthDetailsForm = true;
     this.selectedHouseData = null;
+    this.selectedAspectPlanet = null;
     this.savedKundaliId = null;
     this.openBirthKey = null;
     this.duplicateSavePrompt = null;
@@ -3350,6 +3354,7 @@ console.log('scoreslog'  , this.kundaliResponse?.scores);
     this.showBirthDetailsForm = false;
     this.dhruvaKundaliContext.clearContext();
     this.selectedHouseData = null;
+    this.selectedAspectPlanet = null;
     this.activeDivisionalChart = 'D9';
     this.saveMessage = '';
 
@@ -3462,7 +3467,30 @@ console.log('scoreslog'  , this.kundaliResponse?.scores);
     this.showBirthDetailsForm = true;
     this.cdr.detectChanges();
   }
+  selectChartAspectHouse(house: any): void {
+    this.selectedAspectPlanet = null;
+    this.selectedHouseData = house;
+  }
+
+  selectChartAspectPlanet(chart: 'primary' | 'divisional', name: string): void {
+    const current = this.selectedAspectPlanet;
+    this.selectedHouseData = null;
+    if (current?.chart === chart && current.name === name) {
+      this.selectedAspectPlanet = null;
+      return;
+    }
+
+    const data = chart === 'primary' ? this.primaryChartHouses : this.divisionalChartHouses;
+    const key = name.trim().toLowerCase();
+    const houses = data.filter(house => normalizeAspectingPlanets(house?.aspectedBy)
+      .some(planet => planet.toLowerCase() === key))
+      .map(house => Number(house.houseNumber))
+      .filter(house => Number.isInteger(house) && house >= 1 && house <= 12);
+    this.selectedAspectPlanet = { chart, name, houses: [...new Set(houses)].sort((a, b) => a - b) };
+  }
+
   setDefaultHouseSelection(): void {
+    this.selectedAspectPlanet = null;
     const availableHouses = this.primaryChartHouses?.length
       ? this.primaryChartHouses
       : this.kundaliResponse?.houses ?? this.houseScores ?? [];
@@ -3918,7 +3946,8 @@ console.log('scoreslog'  , this.kundaliResponse?.scores);
       },
       report: this.kundaliResponse,
       fileName: this.getPdfFilename(mode),
-      mode
+      mode,
+      language: this.translocoService.getActiveLang()
     };
   }
 

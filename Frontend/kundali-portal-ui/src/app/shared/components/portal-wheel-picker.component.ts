@@ -19,6 +19,7 @@ import { IonDatetime } from '@ionic/angular/standalone';
       <button
         type="button"
         class="wheel-trigger"
+        [class.desktop-hidden]="desktopNative"
         [class.empty]="!value"
         [disabled]="disabled"
         (click)="openPicker()"
@@ -26,6 +27,19 @@ import { IonDatetime } from '@ionic/angular/standalone';
         <span class="wheel-trigger-value">{{ displayValue || placeholder }}</span>
         <span class="wheel-trigger-icon" aria-hidden="true">{{ triggerBadge }}</span>
       </button>
+
+      <input
+        *ngIf="desktopNative"
+        class="native-picker desktop-visible"
+        [type]="nativeInputType"
+        [value]="value"
+        [min]="nativeMin"
+        [max]="nativeMax"
+        [disabled]="disabled"
+        [attr.aria-label]="label"
+        (input)="onNativeChanged($event)"
+        (blur)="onNativeBlur()"
+      />
 
       <div class="wheel-overlay" *ngIf="isOpen" (click)="closePicker()">
         <section class="wheel-dialog" role="dialog" [attr.aria-label]="label" (click)="$event.stopPropagation()">
@@ -94,15 +108,32 @@ import { IonDatetime } from '@ionic/angular/standalone';
       opacity: 0.68;
     }
 
+    .native-picker {
+      display: none;
+      width: 100%;
+      min-height: 44px;
+      border: 1px solid var(--theme-line, #d7d1c7);
+      border-radius: var(--theme-radius-control, 12px);
+      padding: 10px 12px;
+      background: var(--theme-input-bg, #fff);
+      color: var(--theme-text, #211a14);
+      font: inherit;
+      color-scheme: light;
+    }
+
+    :host-context(body[data-theme='dark']) .native-picker {
+      color-scheme: dark;
+    }
+
     .wheel-trigger-icon {
       flex: 0 0 auto;
       min-width: 40px;
       color: var(--theme-accent, #7c3aed);
-      font-size: 11px;
-      font-weight: 700;
+      font-size: var(--type-size-nav-caption);
+      font-weight: var(--type-weight-medium);
       letter-spacing: 0;
       text-align: right;
-      text-transform: uppercase;
+      text-transform: none;
     }
 
     .wheel-overlay {
@@ -137,17 +168,17 @@ import { IonDatetime } from '@ionic/angular/standalone';
 
     .wheel-header strong {
       display: block;
-      font-size: 18px;
-      font-weight: 700;
+      font-size: var(--type-size-lg);
+      font-weight: var(--type-weight-semibold);
     }
 
     .wheel-kicker {
       display: inline-block;
       margin-bottom: 4px;
       color: var(--theme-accent, #7c3aed);
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      text-transform: none;
     }
 
     .wheel-close {
@@ -158,8 +189,8 @@ import { IonDatetime } from '@ionic/angular/standalone';
       background: var(--theme-input-bg, #fff);
       color: var(--theme-text, #211a14);
       font: inherit;
-      font-size: 16px;
-      line-height: 1;
+      font-size: var(--type-size-base);
+      line-height: var(--type-line-body);
       cursor: pointer;
     }
 
@@ -194,6 +225,16 @@ import { IonDatetime } from '@ionic/angular/standalone';
         border-radius: 18px 18px 0 0;
       }
     }
+
+    @media (min-width: 768px) {
+      .wheel-trigger.desktop-hidden {
+        display: none;
+      }
+
+      .native-picker.desktop-visible {
+        display: block;
+      }
+    }
   `],
 })
 export class PortalWheelPickerComponent implements ControlValueAccessor {
@@ -202,6 +243,7 @@ export class PortalWheelPickerComponent implements ControlValueAccessor {
   @Input() placeholder = 'Select';
   @Input() minYear = 1900;
   @Input() maxYear = new Date().getFullYear() + 2;
+  @Input() desktopNative = false;
 
   value = '';
   disabled = false;
@@ -245,6 +287,20 @@ export class PortalWheelPickerComponent implements ControlValueAccessor {
 
   get maxValue(): string | undefined {
     return this.mode === 'time' ? undefined : `${this.maxYear}-12-31T23:59:00`;
+  }
+
+  get nativeInputType(): 'date' | 'time' | 'datetime-local' {
+    return this.mode === 'date-time' ? 'datetime-local' : this.mode;
+  }
+
+  get nativeMin(): string | undefined {
+    if (this.mode === 'time') return undefined;
+    return this.mode === 'date-time' ? `${this.minYear}-01-01T00:00` : `${this.minYear}-01-01`;
+  }
+
+  get nativeMax(): string | undefined {
+    if (this.mode === 'time') return undefined;
+    return this.mode === 'date-time' ? `${this.maxYear}-12-31T23:59` : `${this.maxYear}-12-31`;
   }
 
   get displayValue(): string {
@@ -332,6 +388,16 @@ export class PortalWheelPickerComponent implements ControlValueAccessor {
 
   onPickerCancelled(): void {
     this.closePicker();
+  }
+
+  onNativeChanged(event: Event): void {
+    const input = event.target as HTMLInputElement;
+    this.value = input.value;
+    this.onChange(this.value);
+  }
+
+  onNativeBlur(): void {
+    this.onTouched();
   }
 
   @HostListener('document:keydown.escape')

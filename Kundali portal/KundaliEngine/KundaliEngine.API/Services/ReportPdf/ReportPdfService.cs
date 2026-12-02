@@ -61,7 +61,7 @@ public class ReportPdfService : IReportPdfService
         {
             try
             {
-                chapters = _lifeChapterBuilder.Build(request.BirthProfile, report);
+                chapters = _lifeChapterBuilder.Build(request.BirthProfile, report, request.Language ?? "en");
             }
             catch (Exception ex)
             {
@@ -72,9 +72,10 @@ public class ReportPdfService : IReportPdfService
             {
                 additions = new ReportPdfAdditions
                 {
-                    Personality = _additionsBuilder.BuildPersonality(report),
-                    LifeAreaReadings = _additionsBuilder.BuildLifeAreaReadings(report),
-                    TwoYearForecast = _additionsBuilder.BuildTwoYearForecast(request.BirthProfile, report)
+                    StorySignals = _additionsBuilder.BuildStorySignals(report, request.Language ?? "en"),
+                    Personality = _additionsBuilder.BuildPersonality(report, request.Language ?? "en"),
+                    LifeAreaReadings = _additionsBuilder.BuildLifeAreaReadings(report, request.Language ?? "en"),
+                    TwoYearForecast = _additionsBuilder.BuildTwoYearForecast(request.BirthProfile, report, request.Language ?? "en")
                 };
             }
             catch (Exception ex)
@@ -87,7 +88,7 @@ public class ReportPdfService : IReportPdfService
         {
             try
             {
-                var html = _htmlTemplateService.BuildCorporateHtml(request.BirthProfile, report, includePremium, chapters, additions);
+                var html = _htmlTemplateService.BuildCorporateHtml(request.BirthProfile, report, includePremium, chapters, additions, request.Language ?? "en");
                 return _htmlPdfRenderer.RenderPdf(html, BuildFileName(request));
             }
             catch (Exception ex)
@@ -100,7 +101,7 @@ public class ReportPdfService : IReportPdfService
         {
             try
             {
-                var html = _htmlTemplateService.BuildPrintBlackWhiteHtml(request.BirthProfile, report, includePremium, chapters, additions);
+                var html = _htmlTemplateService.BuildPrintBlackWhiteHtml(request.BirthProfile, report, includePremium, chapters, additions, request.Language ?? "en");
                 return _htmlPdfRenderer.RenderPdf(html, BuildFileName(request));
             }
             catch (Exception ex)
@@ -113,7 +114,7 @@ public class ReportPdfService : IReportPdfService
         {
             try
             {
-                var html = _htmlTemplateService.BuildMobileFriendlyHtml(request.BirthProfile, report, includePremium, chapters, additions);
+                var html = _htmlTemplateService.BuildMobileFriendlyHtml(request.BirthProfile, report, includePremium, chapters, additions, request.Language ?? "en");
                 return _htmlPdfRenderer.RenderPdf(html, BuildFileName(request));
             }
             catch (Exception ex)
@@ -126,7 +127,7 @@ public class ReportPdfService : IReportPdfService
         {
             try
             {
-                var html = _htmlTemplateService.BuildDesktopColorHtml(request.BirthProfile, report, includePremium, chapters, additions);
+                var html = _htmlTemplateService.BuildDesktopColorHtml(request.BirthProfile, report, includePremium, chapters, additions, request.Language ?? "en");
                 return _htmlPdfRenderer.RenderPdf(html, BuildFileName(request));
             }
             catch (Exception ex)
@@ -368,10 +369,9 @@ public class ReportPdfService : IReportPdfService
     {
         var hasD1 = report.Planets?.Count > 0;
         var hasD9 = report.D9Chart?.Planets?.Count > 0;
-        var hasGochar = report.TransitInsight?.Planets?.Count > 0 || report.TransitInsight?.Activations?.Count > 0;
         var hasSudarshan = report.SudarshanChakra?.HouseEmphasis?.Count > 0;
 
-        if (!hasD1 && !hasD9 && !hasGochar && !hasSudarshan)
+        if (!hasD1 && !hasD9 && !hasSudarshan)
         {
             return;
         }
@@ -387,11 +387,6 @@ public class ReportPdfService : IReportPdfService
         if (hasD9)
         {
             lines.Add(PdfLine.ChartVisual("D9 Navamsa Kundali", FirstNonEmpty(report.D9Chart?.Description, report.D9Chart?.Ascendant), BuildPlanetHouseCells(report.D9Chart!.Planets)));
-        }
-
-        if (hasGochar)
-        {
-            lines.Add(PdfLine.ChartVisual("Gochar Kundali", BuildGocharNote(report.TransitInsight), BuildGocharHouseCells(report.TransitInsight)));
         }
 
         if (hasSudarshan)
@@ -416,27 +411,6 @@ public class ReportPdfService : IReportPdfService
         return houses;
     }
 
-    private static string[] BuildGocharHouseCells(TransitInsightDto? transit)
-    {
-        var houses = BuildPlanetHouseCells(transit?.Planets);
-        if (houses.Any(cell => cell != "-"))
-        {
-            return houses;
-        }
-
-        if (transit?.Activations is null)
-        {
-            return houses;
-        }
-
-        foreach (var group in transit.Activations.Where(a => a.NatalHouse >= 1 && a.NatalHouse <= 12).GroupBy(a => a.NatalHouse))
-        {
-            houses[group.Key - 1] = string.Join(" ", group.Take(5).Select(a => PlanetShortName(a.Planet)));
-        }
-
-        return houses;
-    }
-
     private static string[] BuildSudarshanHouseCells(SudarshanChakraDto? sudarshan)
     {
         var houses = EmptyHouseCells();
@@ -452,17 +426,6 @@ public class ReportPdfService : IReportPdfService
         }
 
         return houses;
-    }
-
-    private static string BuildGocharNote(TransitInsightDto? transit)
-    {
-        if (transit is null)
-        {
-            return "Current transit placements";
-        }
-
-        var date = transit.CalculatedAtUtc == default ? string.Empty : transit.CalculatedAtUtc.ToString("dd MMM yyyy", CultureInfo.InvariantCulture);
-        return FirstNonEmpty($"{date} {transit.Place}".Trim(), transit.NatalAscendant, "Current transit placements");
     }
 
     private static string[] EmptyHouseCells() => Enumerable.Repeat("-", 12).ToArray();

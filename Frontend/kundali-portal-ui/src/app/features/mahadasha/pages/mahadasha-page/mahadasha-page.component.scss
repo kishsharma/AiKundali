@@ -36,7 +36,7 @@
   padding: 0 18px;
   color: var(--ink);
   background: var(--surface);
-  font-weight: 700;
+  font-weight: var(--type-weight-medium);
   cursor: pointer;
 }
 
@@ -60,14 +60,14 @@ p {
 }
 
 h2 {
-  font-size: 16px;
-  line-height: 1.35;
-  font-weight: 800;
+  font-size: var(--type-size-base);
+  line-height: var(--type-line-heading);
+  font-weight: var(--type-weight-semibold);
 }
 
 h3 {
-  font-size: 14px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .muted,
@@ -97,16 +97,16 @@ small {
 }
 
 .current-row strong {
-  font-size: 22px;
+  font-size: var(--type-size-xl);
 }
 
 .current-row span {
   display: block;
   margin-top: 2px;
   color: var(--muted);
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 1.3;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .current-row--maha strong {
@@ -127,13 +127,13 @@ small {
   border-radius: 50%;
   color: var(--planet-color);
   background: color-mix(in srgb, var(--planet-color), white 92%);
-  font-weight: 900;
+  font-weight: var(--type-weight-semibold);
 }
 
 .planet-orb--small {
   width: 42px;
   height: 42px;
-  font-size: 12px;
+  font-size: var(--type-size-sm);
 }
 
 .planet-orb--small[data-planet='Sun'] {
@@ -180,7 +180,7 @@ small {
 }
 
 .remaining-block strong {
-  font-size: 17px;
+  font-size: var(--type-size-base);
 }
 
 .progress-shell {
@@ -216,7 +216,7 @@ small {
 .selected-period__head p {
   margin-top: 4px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: var(--type-size-sm);
 }
 
 .selected-period-grid {
@@ -240,25 +240,25 @@ small {
 .selected-period-card em,
 .selected-period-card small {
   color: var(--muted);
-  font-size: 12px;
+  font-size: var(--type-size-sm);
   font-style: normal;
 }
 
 .selected-period-card strong {
   color: var(--ink);
-  font-size: 16px;
+  font-size: var(--type-size-base);
 }
 
 .selected-period-result {
   color: #146c36;
-  font-size: 13px;
+  font-size: var(--type-size-sm);
 }
 
 .selected-period-card p {
   margin: 4px 0 0;
   color: var(--ink);
-  font-size: 13px;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .timeline-heading {
@@ -271,8 +271,8 @@ small {
 .timeline-heading p {
   margin-top: 4px;
   color: var(--muted);
-  font-size: 12px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .timeline-badge {
@@ -282,9 +282,9 @@ small {
   padding: 7px 11px;
   color: #1d4ed8;
   background: #eef4ff;
-  font-size: 11px;
-  font-weight: 900;
-  line-height: 1;
+  font-size: var(--type-size-xs);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .timeline-heading-badges {
@@ -416,13 +416,13 @@ small {
 .planet-step strong,
 .antar-step strong {
   color: var(--ink);
-  font-size: 12px;
+  font-size: var(--type-size-sm);
 }
 
 .planet-step span,
 .antar-step span {
-  font-size: 11px;
-  line-height: 1.4;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .planet-step::after,
@@ -432,9 +432,9 @@ small {
   bottom: 6px;
   border-radius: 999px;
   padding: 2px 6px;
-  font-size: 9px;
-  font-weight: 900;
-  line-height: 1;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .planet-step.is-current::before,
@@ -556,8 +556,8 @@ small {
 }
 
 .life-card__name {
-  font-size: 15px;
-  line-height: 1.25;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .life-card__score-row {
@@ -576,8 +576,8 @@ small {
   border-radius: 8px;
   color: var(--blue);
   background: #eef4ff;
-  font-size: 12px;
-  font-weight: 900;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .life-score {
@@ -588,8 +588,8 @@ small {
 }
 
 .life-score strong {
-  font-size: 28px;
-  line-height: 1;
+  font-size: var(--type-size-3xl);
+  line-height: var(--type-line-body);
 }
 
 .life-score.is-favourable strong {
@@ -610,9 +610,9 @@ small {
   border-radius: 999px;
   background: #e7f6ec;
   color: #15803d;
-  font-size: 11px;
-  font-weight: 700;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .life-status.is-mixed,
@@ -677,15 +677,15 @@ small {
   border-top: 1px solid #e6eeea;
   background: transparent;
   color: #334155;
-  font-size: 12px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   cursor: pointer;
 }
 
 .life-fact-toggle em {
   font-style: normal;
   color: #b45309;
-  font-size: 11px;
+  font-size: var(--type-size-sm);
 }
 
 .life-score-popover,
@@ -713,8 +713,8 @@ small {
   gap: 8px;
   margin: 0;
   color: #334155;
-  font-size: 12px;
-  font-weight: 600;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .life-score-popover header span,
@@ -724,8 +724,8 @@ small {
 .life-breakdown small,
 .life-breakdown footer span {
   color: #64748b;
-  font-size: 11px;
-  font-weight: 600;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .life-score-popover footer,
@@ -737,14 +737,14 @@ small {
 .life-score-popover footer strong,
 .life-breakdown footer strong {
   color: #1e293b;
-  font-size: 12px;
-  line-height: 1.4;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .result-text {
   color: #087f3d;
-  font-size: 12px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .strength-card {
@@ -772,8 +772,8 @@ small {
   border-radius: 50%;
   color: #24304b;
   background: #fff;
-  font-size: 36px;
-  font-weight: 800;
+  font-size: var(--type-size-4xl);
+  font-weight: var(--type-weight-semibold);
 }
 
 .result-text {
@@ -799,14 +799,14 @@ small {
 .strength-list dt,
 .date-row span {
   color: var(--ink);
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
 }
 
 .strength-list dd,
 .date-row strong {
   margin: 0;
   color: var(--ink);
-  font-weight: 500;
+  font-weight: var(--type-weight-medium);
   text-align: right;
 }
 
@@ -838,8 +838,8 @@ small {
   padding: 6px 12px;
   background: transparent;
   color: #24304b;
-  font-size: 12px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
   cursor: pointer;
 }
 
@@ -859,12 +859,12 @@ small {
   color: #5c3b08;
   background: linear-gradient(180deg, #fff8dc 0%, #f6d56a 46%, #e2b23c 100%);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 13px;
+  font-family: var(--font-app);
+  font-size: var(--type-size-xs);
   font-style: normal;
-  font-weight: 700;
-  letter-spacing: 0.03em;
-  line-height: 1.3;
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  line-height: var(--type-line-body);
   vertical-align: middle;
 }
 
@@ -905,8 +905,8 @@ small {
 .list-empty {
   margin: 0;
   color: #64748b;
-  font-size: 13px;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .list-card li,
@@ -914,14 +914,14 @@ small {
   position: relative;
   padding-left: 22px;
   color: #263150;
-  line-height: 1.45;
+  line-height: var(--type-line-body);
 }
 
 .list-card li::before,
 .actions-grid li::before {
   position: absolute;
   left: 0;
-  font-weight: 900;
+  font-weight: var(--type-weight-semibold);
 }
 
 .list-card--positive li::before,
@@ -992,7 +992,7 @@ small {
 
 .phase-grid span {
   color: var(--muted);
-  font-size: 12px;
+  font-size: var(--type-size-sm);
 }
 
 .phase-grid ul {
@@ -1002,7 +1002,7 @@ small {
 
 .phase-grid li {
   color: #263150;
-  line-height: 1.5;
+  line-height: var(--type-line-body);
 }
 
 .gochar-board {
@@ -1019,8 +1019,8 @@ small {
 
 .gochar-impact {
   margin: 0;
-  font-weight: 650;
-  line-height: 1.5;
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .gochar-areas {
@@ -1040,17 +1040,17 @@ small {
 
 .gochar-areas span {
   color: #3d5c54;
-  font-size: 12px;
+  font-size: var(--type-size-sm);
 }
 
 .gochar-areas strong {
-  font-size: 14px;
+  font-size: var(--type-size-sm);
 }
 
 .gochar-areas p {
   margin: 0;
-  font-size: 13px;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .gochar-areas article.is-support strong {
@@ -1063,7 +1063,7 @@ small {
 }
 
 .gochar-board li {
-  line-height: 1.5;
+  line-height: var(--type-line-body);
 }
 
 .gochar-board li.is-support {
@@ -1082,8 +1082,8 @@ small {
 .remedy-basis {
   margin: 0;
   color: #3d5c54;
-  font-size: 14px;
-  line-height: 1.5;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .remedy-grid {
@@ -1104,22 +1104,22 @@ small {
 
 .remedy-grid span {
   color: #64748b;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .remedy-grid strong {
-  font-size: 15px;
-  line-height: 1.3;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .remedy-grid p {
   margin: 0;
   color: #475569;
-  font-size: 12px;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .actions-grid {
@@ -1163,7 +1163,7 @@ small {
 
 .note-card p {
   color: #263150;
-  line-height: 1.5;
+  line-height: var(--type-line-body);
 }
 
 
@@ -1194,20 +1194,20 @@ small {
 
 .native-intro span {
   color: var(--muted);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.45px;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .native-intro h2 {
-  font-size: 24px;
+  font-size: var(--type-size-2xl);
 }
 
 .native-intro p {
   max-width: 760px;
   color: #263150;
-  line-height: 1.55;
+  line-height: var(--type-line-body);
 }
 
 .native-facts {
@@ -1227,18 +1227,18 @@ small {
 
 .native-facts dt {
   color: var(--muted);
-  font-size: 10px;
-  font-weight: 900;
-  letter-spacing: 0.35px;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .native-facts dd {
   margin: 5px 0 0;
   color: var(--ink);
-  font-size: 13px;
-  font-weight: 800;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 @media (max-width: 1180px) {
   .hero-grid,
@@ -1342,7 +1342,7 @@ small {
   }
 
   .current-row strong {
-    font-size: 18px;
+    font-size: var(--type-size-lg);
   }
 
   .note-card {
@@ -1697,21 +1697,21 @@ small {
 }
 
 .timeline-heading h2 {
-  font-size: 13px;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-heading);
 }
 
 .timeline-heading p {
   margin-top: 2px;
-  font-size: 10px;
-  line-height: 1.25;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-heading);
 }
 
 .timeline-badge {
   max-width: 42%;
   padding: 5px 8px;
   overflow: hidden;
-  font-size: 10px;
+  font-size: var(--type-size-xs);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -1754,15 +1754,15 @@ small {
 .planet-step strong,
 .antar-step strong,
 .pratyantar-step strong {
-  font-size: 11px;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .planet-step span,
 .antar-step span,
 .pratyantar-step span {
-  font-size: 10px;
-  line-height: 1.25;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .planet-step::after,
@@ -1774,7 +1774,7 @@ small {
   max-width: 100%;
   margin-top: 2px;
   padding: 2px 5px;
-  font-size: 8px;
+  font-size: var(--type-size-sm);
   white-space: normal;
 }
 
@@ -1790,7 +1790,7 @@ small {
 .planet-orb--small {
   width: 30px;
   height: 30px;
-  font-size: 10px;
+  font-size: var(--type-size-sm);
 }
 
 @media (max-width: 1180px) {
@@ -1825,9 +1825,9 @@ small {
   display: block;
   margin-top: 4px;
   color: var(--theme-text-muted, var(--muted));
-  font-size: 11px;
-  font-weight: 700;
-  line-height: 1.3;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 /* Compact planet-icon treatment for Dasha selectors and current side card. */
@@ -1843,8 +1843,8 @@ small {
 .current-row strong {
   display: block;
   overflow: hidden;
-  font-size: 14px;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -1852,8 +1852,8 @@ small {
 .current-row--pratyantar span {
   overflow: hidden;
   margin-top: 2px;
-  font-size: 10px;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -1862,7 +1862,7 @@ small {
   width: 36px;
   height: 36px;
   min-width: 36px;
-  font-size: 20px;
+  font-size: var(--type-size-xl);
 }
 
 .planet-orb app-astrology-icon {
@@ -1874,7 +1874,7 @@ small {
   width: 30px;
   height: 30px;
   min-width: 30px;
-  font-size: 16px;
+  font-size: var(--type-size-base);
 }
 
 .planet-step,
@@ -1888,15 +1888,15 @@ small {
 .antar-step strong,
 .pratyantar-step strong {
   max-width: 100%;
-  font-size: 11px;
-  line-height: 1.15;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .planet-step span,
 .antar-step span,
 .pratyantar-step span {
-  font-size: 10px;
-  line-height: 1.25;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .dasha-period-label {
@@ -1931,13 +1931,13 @@ small {
 .remaining-block span,
 .remaining-block small,
 .current-dasha .muted {
-  font-size: 10px;
-  line-height: 1.25;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .remaining-block strong {
-  font-size: 14px;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .dasha-progress-stack {
@@ -1970,15 +1970,15 @@ small {
   justify-content: space-between;
   gap: 8px;
   min-width: 0;
-  font-size: 10px;
-  line-height: 1.15;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .dasha-progress-meta span {
   overflow: hidden;
   min-width: 0;
   color: var(--muted);
-  font-weight: 800;
+  font-weight: var(--type-weight-semibold);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -1986,8 +1986,8 @@ small {
 .dasha-progress-meta strong {
   flex: 0 0 auto;
   color: var(--ink);
-  font-size: 10px;
-  font-weight: 900;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   white-space: nowrap;
 }
 
@@ -2003,9 +2003,9 @@ small {
 .dasha-progress-row small {
   overflow: hidden;
   color: var(--muted);
-  font-size: 10px;
-  font-weight: 700;
-  line-height: 1.15;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -2045,16 +2045,16 @@ small {
 .gauge__value--compact {
   width: 54px;
   color: var(--ink);
-  font-size: 15px;
-  line-height: 1;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .strength-gauge-item strong {
   overflow: hidden;
   max-width: 100%;
   color: var(--ink);
-  font-size: 11px;
-  line-height: 1.15;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -2063,9 +2063,9 @@ small {
   overflow: hidden;
   max-width: 100%;
   color: var(--muted);
-  font-size: 10px;
-  font-weight: 700;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -2100,7 +2100,7 @@ small {
   padding: 0;
   color: var(--blue);
   background: transparent;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--font-app);
   font-size: 12px;
   font-weight: 800;
   line-height: 1;
@@ -2126,9 +2126,9 @@ small {
   color: var(--ink);
   background: var(--surface);
   box-shadow: 0 14px 32px rgba(16, 20, 61, 0.16);
-  font-size: 11px;
-  font-weight: 700;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   opacity: 0;
   visibility: hidden;
   transform: translateY(-4px);
@@ -2182,23 +2182,23 @@ small {
 .strength-detail-row--head {
   padding-top: 0;
   color: var(--muted);
-  font-size: 10px;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  text-transform: none;
 }
 
 .strength-detail-row span {
   color: var(--ink);
-  font-size: 11px;
-  font-weight: 800;
-  line-height: 1.25;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .strength-detail-row strong {
   overflow: hidden;
   color: var(--ink);
-  font-size: 11px;
-  font-weight: 700;
-  line-height: 1.25;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   text-align: right;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -2207,8 +2207,8 @@ small {
 .strength-detail-row--head strong,
 .strength-detail-row--head span {
   color: var(--muted);
-  font-size: 10px;
-  font-weight: 900;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 @media (max-width: 760px) {
@@ -2249,19 +2249,19 @@ small {
 }
 
 .native-intro span {
-  font-size: 9px;
-  letter-spacing: 0.25px;
+  font-size: var(--type-size-sm);
+  letter-spacing: 0;
 }
 
 .native-intro h2 {
-  font-size: 15px;
-  line-height: 1.15;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .native-intro p {
   max-width: none;
-  font-size: 10.5px;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .native-facts {
@@ -2276,15 +2276,15 @@ small {
 }
 
 .native-facts dt {
-  font-size: 8.5px;
-  letter-spacing: 0.2px;
+  font-size: var(--type-size-sm);
+  letter-spacing: 0;
 }
 
 .native-facts dd {
   overflow: hidden;
   margin-top: 2px;
-  font-size: 10.5px;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -2303,8 +2303,8 @@ small {
 
 .strength-detail-row span,
 .strength-detail-row strong {
-  font-size: 9.5px;
-  line-height: 1.18;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .strength-detail-row strong {
@@ -2314,7 +2314,7 @@ small {
 
 .strength-detail-row--head strong,
 .strength-detail-row--head span {
-  font-size: 8.5px;
+  font-size: var(--type-size-sm);
 }
 
 @media (max-width: 1180px) {
@@ -2347,7 +2347,7 @@ small {
 
   .strength-detail-row span,
   .strength-detail-row strong {
-    font-size: 8.5px;
+    font-size: var(--type-size-sm);
   }
 }
 
@@ -2422,8 +2422,8 @@ small {
 
 :host ::ng-deep .mahadasha-page app-page-header .page-title {
   overflow: hidden;
-  font-size: 14px;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-heading);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -2446,8 +2446,8 @@ small {
 
 :host ::ng-deep .mahadasha-page app-page-header .breadcrumb-link,
 :host ::ng-deep .mahadasha-page app-page-header .breadcrumb-text {
-  font-size: 10px;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
   white-space: nowrap;
 }
 
@@ -2495,18 +2495,18 @@ small {
 /* Softer strength detail table typography. */
 .strength-detail-row span,
 .strength-detail-cell {
-  font-weight: 500;
+  font-weight: var(--type-weight-medium);
 }
 
 .strength-detail-row > span:first-child {
-  font-weight: 600;
+  font-weight: var(--type-weight-semibold);
 }
 
 .strength-detail-cell {
   overflow: hidden;
   color: var(--ink);
-  font-size: 9.5px;
-  line-height: 1.18;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
   text-align: right;
   white-space: normal;
 }
@@ -2514,8 +2514,8 @@ small {
 .strength-detail-cell--head,
 .strength-detail-row--head > span:first-child {
   color: var(--muted);
-  font-weight: 700;
-  text-transform: uppercase;
+  font-weight: var(--type-weight-semibold);
+  text-transform: none;
 }
 
 .strength-detail-cell {
@@ -2549,10 +2549,10 @@ small {
   padding: 0;
   color: var(--blue);
   background: transparent;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 9px;
-  font-weight: 800;
-  line-height: 1;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  line-height: var(--type-line-body);
   cursor: pointer;
 }
 
@@ -2577,9 +2577,9 @@ small {
   color: var(--ink);
   background: var(--surface);
   box-shadow: 0 14px 32px rgba(16, 20, 61, 0.16);
-  font-size: 10px;
-  font-weight: 600;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   text-align: left;
   white-space: normal;
   opacity: 0;
@@ -2590,9 +2590,9 @@ small {
 
 .association-tooltip span {
   color: var(--ink);
-  font-size: 10px;
-  font-weight: 600;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   white-space: normal;
 }
 
@@ -2758,23 +2758,23 @@ small {
 
 .dasha-select-prompt h2 {
   flex: 0 0 auto;
-  font-size: 14px;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
   white-space: nowrap;
 }
 
 .dasha-select-prompt p {
   flex: 1 1 auto;
   min-width: 0;
-  font-size: 12px;
-  line-height: 1.3;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .dasha-select-prompt .action-button {
   flex: 0 0 auto;
   min-height: 32px;
   padding: 0 12px;
-  font-size: 12px;
+  font-size: var(--type-size-sm);
 }
 
 @media (max-width: 760px) {

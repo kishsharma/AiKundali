@@ -30,6 +30,23 @@ public sealed class LearningLevelManifest : LearningLevelSummary
     public IReadOnlyList<LearningSessionSummary> Sessions { get; set; } = Array.Empty<LearningSessionSummary>();
 }
 
+public sealed class LearningLevelLocalization
+{
+    public string Code { get; set; } = string.Empty;
+    public string? Title { get; set; }
+    public string? Subtitle { get; set; }
+    public string? Description { get; set; }
+    public string? LearningOutcome { get; set; }
+    public string? RecommendedPaceNote { get; set; }
+    public IReadOnlyList<LearningSessionLocalization> Sessions { get; set; } = Array.Empty<LearningSessionLocalization>();
+}
+
+public sealed class LearningSessionLocalization
+{
+    public Guid Id { get; set; }
+    public string? Title { get; set; }
+}
+
 public sealed class LearningRecommendedPace
 {
     public int SessionsPerWeek { get; set; }

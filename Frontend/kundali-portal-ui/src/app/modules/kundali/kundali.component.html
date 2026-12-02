@@ -276,7 +276,7 @@
 
           <div class="form-group">
             <label>{{ 'kundali.birthDate' | transloco }}</label>
-            <app-portal-wheel-picker mode="date" [label]="'Birth Date'" [placeholder]="'Select birth date'" formControlName="birthDate"></app-portal-wheel-picker>
+            <app-portal-wheel-picker mode="date" [desktopNative]="true" [label]="'Birth Date'" [placeholder]="'Select birth date'" formControlName="birthDate"></app-portal-wheel-picker>
           </div>
 
           <div class="form-group">
@@ -547,7 +547,11 @@
                   [ascendant]="primaryChartAscendant"
                   [housesData]="primaryChartHouses"
                   [showDegrees]="showLagnaDegrees"
-                  (houseSelected)="selectedHouseData = $event"></app-north-indian-chart>
+                  [showHouseAspects]="!exportingPdf && primaryChartHouses.includes(selectedHouseData)"
+                  [enablePlanetAspects]="!exportingPdf"
+                  [aspectPlanet]="!exportingPdf && selectedAspectPlanet?.chart === 'primary' ? selectedAspectPlanet : null"
+                  (aspectPlanetSelected)="selectChartAspectPlanet('primary', $event)"
+                  (houseSelected)="selectChartAspectHouse($event)"></app-north-indian-chart>
 
                 <app-south-indian-chart
                   class="kundali-main-chart"
@@ -556,7 +560,11 @@
                   [ascendant]="primaryChartAscendant"
                   [housesData]="primaryChartHouses"
                   [showDegrees]="showLagnaDegrees"
-                  (houseSelected)="selectedHouseData = $event"></app-south-indian-chart>
+                  [showHouseAspects]="!exportingPdf && primaryChartHouses.includes(selectedHouseData)"
+                  [enablePlanetAspects]="!exportingPdf"
+                  [aspectPlanet]="!exportingPdf && selectedAspectPlanet?.chart === 'primary' ? selectedAspectPlanet : null"
+                  (aspectPlanetSelected)="selectChartAspectPlanet('primary', $event)"
+                  (houseSelected)="selectChartAspectHouse($event)"></app-south-indian-chart>
 
                 <app-western-chart
                   class="kundali-main-chart"
@@ -565,7 +573,11 @@
                   [ascendant]="primaryChartAscendant"
                   [housesData]="primaryChartHouses"
                   [showDegrees]="showLagnaDegrees"
-                  (houseSelected)="selectedHouseData = $event"></app-western-chart>
+                  [showHouseAspects]="!exportingPdf && primaryChartHouses.includes(selectedHouseData)"
+                  [enablePlanetAspects]="!exportingPdf"
+                  [aspectPlanet]="!exportingPdf && selectedAspectPlanet?.chart === 'primary' ? selectedAspectPlanet : null"
+                  (aspectPlanetSelected)="selectChartAspectPlanet('primary', $event)"
+                  (houseSelected)="selectChartAspectHouse($event)"></app-western-chart>
               </div>
             </div>
           </div>
@@ -608,7 +620,11 @@
                   [ascendant]="divisionalChartAscendant"
                   [housesData]="divisionalChartHouses"
                   [showDegrees]="showDivisionalDegrees"
-                  (houseSelected)="selectedHouseData = $event"></app-north-indian-chart>
+                  [showHouseAspects]="!exportingPdf && divisionalChartHouses.includes(selectedHouseData)"
+                  [enablePlanetAspects]="!exportingPdf"
+                  [aspectPlanet]="!exportingPdf && selectedAspectPlanet?.chart === 'divisional' ? selectedAspectPlanet : null"
+                  (aspectPlanetSelected)="selectChartAspectPlanet('divisional', $event)"
+                  (houseSelected)="selectChartAspectHouse($event)"></app-north-indian-chart>
 
                 <app-south-indian-chart
                   class="kundali-main-chart"
@@ -617,7 +633,11 @@
                   [ascendant]="divisionalChartAscendant"
                   [housesData]="divisionalChartHouses"
                   [showDegrees]="showDivisionalDegrees"
-                  (houseSelected)="selectedHouseData = $event"></app-south-indian-chart>
+                  [showHouseAspects]="!exportingPdf && divisionalChartHouses.includes(selectedHouseData)"
+                  [enablePlanetAspects]="!exportingPdf"
+                  [aspectPlanet]="!exportingPdf && selectedAspectPlanet?.chart === 'divisional' ? selectedAspectPlanet : null"
+                  (aspectPlanetSelected)="selectChartAspectPlanet('divisional', $event)"
+                  (houseSelected)="selectChartAspectHouse($event)"></app-south-indian-chart>
 
                 <app-western-chart
                   class="kundali-main-chart"
@@ -626,7 +646,11 @@
                   [ascendant]="divisionalChartAscendant"
                   [housesData]="divisionalChartHouses"
                   [showDegrees]="showDivisionalDegrees"
-                  (houseSelected)="selectedHouseData = $event"></app-western-chart>
+                  [showHouseAspects]="!exportingPdf && divisionalChartHouses.includes(selectedHouseData)"
+                  [enablePlanetAspects]="!exportingPdf"
+                  [aspectPlanet]="!exportingPdf && selectedAspectPlanet?.chart === 'divisional' ? selectedAspectPlanet : null"
+                  (aspectPlanetSelected)="selectChartAspectPlanet('divisional', $event)"
+                  (houseSelected)="selectChartAspectHouse($event)"></app-western-chart>
                 </ng-container>
                 <ng-template #divisionalUnavailable>
                   <p class="gochar-placeholder">This divisional chart is not available for this kundali.</p>
@@ -726,9 +750,13 @@
               <app-house-details-card [houseData]="selectedHouseData" [compact]="true" [inline]="true"></app-house-details-card>
             </ng-container>
             <ng-template #noHouseSelected>
-              <p class="house-placeholder">
-                {{ 'kundali.selectHousePrompt' | transloco }}
+              <p class="house-placeholder" *ngIf="selectedAspectPlanet as planet; else selectHousePrompt" aria-live="polite">
+                <strong>{{ 'chart.housesAspectedBy' | transloco: { planet: translatePlanetName(planet.name) } }}</strong>
+                {{ planet.houses.length ? planet.houses.join(', ') : ('common.none' | transloco) }}
               </p>
+              <ng-template #selectHousePrompt>
+                <p class="house-placeholder">{{ 'kundali.selectHousePrompt' | transloco }}</p>
+              </ng-template>
             </ng-template>
           </div>
         </div>

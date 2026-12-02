@@ -2,6 +2,7 @@
 import { CommonModule } from '@angular/common';
 import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 import { ApiTermTranslationService } from '../../core/services/api-term-translation.service';
+import { normalizeAspectingPlanets } from '../../shared/utils/house-aspects.util';
 @Component({
   selector: 'app-house-details-card',
   standalone: true,
@@ -17,7 +18,7 @@ export class HouseDetailsCard {
   constructor(private readonly translocoService: TranslocoService, private readonly apiTerms: ApiTermTranslationService) {}
 
   get aspectedByText(): string {
-    const planets = this.normalizePlanetList(this.houseData?.aspectedBy);
+    const planets = normalizeAspectingPlanets(this.houseData?.aspectedBy);
 
     if (!planets.length) {
       return this.translocoService.translate('common.none');
@@ -29,7 +30,7 @@ export class HouseDetailsCard {
   }
 
   get hasAspects(): boolean {
-    return this.normalizePlanetList(this.houseData?.aspectedBy).length > 0;
+    return normalizeAspectingPlanets(this.houseData?.aspectedBy).length > 0;
   }
 
   get houseName(): string {
@@ -59,19 +60,4 @@ export class HouseDetailsCard {
     return translated && translated !== key ? translated : '';
   }
 
-  private normalizePlanetList(value: any): string[] {
-    if (!value) {
-      return [];
-    }
-
-    if (Array.isArray(value)) {
-      return value.map(item => String(item).trim()).filter(Boolean);
-    }
-
-    if (typeof value === 'string') {
-      return value.split(',').map(item => item.trim()).filter(Boolean);
-    }
-
-    return [];
-  }
 }

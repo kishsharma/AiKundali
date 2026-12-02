@@ -22,6 +22,8 @@ namespace KundaliEngine.Domain.Models
 
         public KundaliChart PersonAchart { get; set; }
         public KundaliChart PersonBchart { get; set; }
+        public CompatibilityPersonNature PersonANature { get; set; } = new();
+        public CompatibilityPersonNature PersonBNature { get; set; } = new();
         public AshtakootaResult Ashtakoota { get; set; } = new();
 
         public CompatibilityDoshaAnalysis DoshaAnalysis { get; set; } = new();

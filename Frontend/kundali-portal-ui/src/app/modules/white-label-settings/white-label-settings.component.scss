@@ -6,17 +6,17 @@
 .page-intro h1 {
   margin: 0;
   color: var(--theme-text, #10143d);
-  font-size: 28px;
-  font-weight: 800;
-  line-height: 1.15;
+  font-size: var(--type-size-3xl);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 
 .page-intro p {
   max-width: 640px;
   margin: 8px 0 18px;
   color: var(--theme-text-muted, #5d6689);
-  font-size: 14px;
-  line-height: 1.5;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .settings-panel fieldset {
@@ -70,15 +70,15 @@
 }
 
 .panel-header h2 {
-  font-size: 18px;
-  font-weight: 900;
+  font-size: var(--type-size-lg);
+  font-weight: var(--type-weight-semibold);
 }
 
 .panel-header p {
   margin: 5px 0 0;
   color: var(--theme-text-muted, #5d6689);
-  font-size: 13px;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .active-badge {
@@ -89,8 +89,8 @@
   padding: 0 10px;
   color: var(--theme-success, #087f3d);
   background: color-mix(in srgb, var(--theme-success, #087f3d) 12%, var(--theme-surface, #ffffff));
-  font-size: 11px;
-  font-weight: 900;
+  font-size: var(--type-size-xs);
+  font-weight: var(--type-weight-semibold);
 }
 
 .active-badge.inactive {
@@ -116,10 +116,10 @@
 
 .form-field span {
   color: var(--theme-text-muted, #5d6689);
-  font-size: 11px;
-  font-weight: 900;
-  letter-spacing: 0.35px;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .form-field input,
@@ -143,8 +143,8 @@
 
 .form-field small {
   color: var(--theme-danger, #b91c1c);
-  font-size: 11px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .visibility-panel {
@@ -157,8 +157,8 @@
 }
 
 .visibility-panel h3 {
-  font-size: 14px;
-  font-weight: 900;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .toggle-row {
@@ -166,8 +166,8 @@
   align-items: center;
   gap: 10px;
   color: var(--theme-text, #202640);
-  font-size: 13px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .toggle-row input {
@@ -187,7 +187,7 @@
   min-height: 40px;
   border-radius: var(--theme-radius-card, 10px);
   padding: 0 16px;
-  font-weight: 900;
+  font-weight: var(--type-weight-medium);
   cursor: pointer;
 }
 
@@ -249,30 +249,30 @@
 .preview-logo.fallback {
   color: #fffdf8;
   background: linear-gradient(135deg, var(--theme-accent, #7e3ba8), var(--theme-warning, #d48b1f));
-  font-size: 28px;
-  font-weight: 900;
+  font-size: var(--type-size-3xl);
+  font-weight: var(--type-weight-semibold);
 }
 
 .preview-kicker {
   color: var(--theme-accent-soft, #8b5d1f);
-  font-size: 11px;
-  font-weight: 900;
-  letter-spacing: 0.35px;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .preview-card h2 {
   margin-top: 4px;
-  font-size: 20px;
-  font-weight: 900;
+  font-size: var(--type-size-xl);
+  font-weight: var(--type-weight-semibold);
 }
 
 .designation,
 .address {
   margin: 5px 0 0;
   color: var(--theme-text-muted, #5d6689);
-  font-size: 13px;
-  line-height: 1.45;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .preview-card dl {
@@ -289,16 +289,16 @@
 
 .preview-card dt {
   color: var(--theme-accent-soft, #8b5d1f);
-  font-size: 11px;
-  font-weight: 900;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  text-transform: none;
 }
 
 .preview-card dd {
   margin: 0;
   color: var(--theme-text, #10143d);
-  font-size: 13px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   overflow-wrap: anywhere;
 }
 
@@ -314,8 +314,8 @@
   padding: 6px 10px;
   color: var(--theme-text-muted, #7a8298);
   background: var(--theme-surface-2, #fbfcff);
-  font-size: 11px;
-  font-weight: 900;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .placement-list span.enabled {
@@ -328,8 +328,8 @@
   margin-bottom: 14px;
   border-radius: var(--theme-radius-card, 10px);
   padding: 11px 14px;
-  font-size: 13px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .status-banner.loading {
@@ -348,7 +348,7 @@
   background: transparent;
   color: inherit;
   font: inherit;
-  font-weight: 900;
+  font-weight: var(--type-weight-semibold);
   text-decoration: underline;
   cursor: pointer;
 }

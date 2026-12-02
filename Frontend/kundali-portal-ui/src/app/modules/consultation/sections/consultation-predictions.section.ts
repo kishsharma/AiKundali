@@ -43,9 +43,9 @@ import { TranslocoPipe } from '@jsverse/transloco';
       background: var(--theme-surface, #fff);
     }
     header { display: flex; gap: 10px; align-items: baseline; justify-content: space-between; }
-    header span, .empty { color: var(--theme-text-muted, #5d6689); font-size: 12px; }
-    p { margin: 8px 0 0; font-size: 13px; line-height: 1.45; }
-    ul { margin: 8px 0 0; padding-left: 18px; font-size: 13px; }
+    header span, .empty { color: var(--theme-text-muted, #5d6689); font-size: var(--type-size-sm); }
+    p { margin: 8px 0 0; font-size: var(--type-size-sm); line-height: var(--type-line-body); }
+    ul { margin: 8px 0 0; padding-left: 18px; font-size: var(--type-size-sm); }
     .teaser {
       display: grid;
       gap: 10px;
@@ -55,7 +55,7 @@ import { TranslocoPipe } from '@jsverse/transloco';
       background: var(--theme-surface, #fff);
     }
     .teaser p { margin: 0; }
-    .teaser a { color: var(--theme-accent, #c56f50); font-weight: 700; text-decoration: none; }
+    .teaser a { color: var(--theme-accent, #c56f50); font-weight: var(--type-weight-semibold); text-decoration: none; }
   `]
 })
 export class ConsultationPredictionsSection {

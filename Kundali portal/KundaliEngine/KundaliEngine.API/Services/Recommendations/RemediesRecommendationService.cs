@@ -5,6 +5,7 @@ using KundaliEngine.Domain.Enums;
 using KundaliEngine.Domain.Models;
 using KundaliEngine.KnowledgeBase.Models;
 using KundaliEngine.KnowledgeBase.Services;
+using KundaliEngine.API.Services.Localization;
 
 namespace KundaliEngine.API.Services.Recommendations
 {
@@ -26,7 +27,8 @@ namespace KundaliEngine.API.Services.Recommendations
             ZodiacSign moonSign,
             IReadOnlyList<PlanetPosition> planets,
             CurrentDashaDto currentDasha,
-            AdvancedStrengthTableDto strengthTables)
+            AdvancedStrengthTableDto strengthTables,
+            string language = "en")
         {
             var planetScores = _planetScoreService.CalculateMany(planets);
             Planet? lagnaLord = ParsePlanet(HelperData.GetSignOwner(ascendantSign));
@@ -68,8 +70,8 @@ namespace KundaliEngine.API.Services.Recommendations
 
             return new RemediesRecommendationDto
             {
-                Primary = primary == null ? null : BuildSelection(primary, "Primary"),
-                Alternative = alternative == null ? null : BuildSelection(alternative, "Alternative"),
+                Primary = primary == null ? null : BuildSelection(primary, "Primary", language),
+                Alternative = alternative == null ? null : BuildSelection(alternative, "Alternative", language),
                 Categories = categories,
                 Avoid = avoid,
                 CandidateEvidence = candidates.Select(BuildEligibilityEvidence).ToList(),
@@ -78,10 +80,10 @@ namespace KundaliEngine.API.Services.Recommendations
                     .Distinct(StringComparer.OrdinalIgnoreCase).Take(8).ToList(),
                 NoGemstoneReason = primary == null
                     ? eligibleCandidates.Any()
-                        ? "No candidate met the minimum recommendation score after the safety checks. Consider non-gem practices or ask a qualified astrologer to review the chart."
-                        : "No gemstone passed the suitability and safety checks with the available chart evidence."
+                        ? KundaliReportMessageCatalog.Format("remedy.no_candidate_reason", language)
+                        : KundaliReportMessageCatalog.Format("remedy.summary.no_candidate", language)
                     : string.Empty,
-                Summary = BuildSummary(primary, alternative)
+                Summary = BuildSummary(primary, alternative, language)
             };
         }
 
@@ -247,7 +249,7 @@ namespace KundaliEngine.API.Services.Recommendations
             });
         }
 
-        private static RemedySelectionDto BuildSelection(RemedyCandidate candidate, string role)
+        private static RemedySelectionDto BuildSelection(RemedyCandidate candidate, string role, string language)
         {
             GemstoneRecommendationItemKnowledge gemstone = candidate.Knowledge!.GemstoneRecommendation.PrimaryGemstone;
 
@@ -263,7 +265,7 @@ namespace KundaliEngine.API.Services.Recommendations
                 StrengthLevel = gemstone.StrengthLevel,
                 Confidence = candidate.Score,
                 Suitability = GetSuitability(candidate.Score),
-                Reason = BuildReason(candidate),
+                Reason = BuildReason(candidate, language),
                 Factors = candidate.Factors,
                 Remedies = MapRemedyCatalog(candidate.Knowledge.Remedies),
                 Evidence = candidate.Evidence
@@ -403,23 +405,35 @@ namespace KundaliEngine.API.Services.Recommendations
             };
         }
 
-        private static string BuildReason(RemedyCandidate candidate)
+        private static string BuildReason(RemedyCandidate candidate, string language)
         {
             string gemstone = candidate.Knowledge?.GemstoneRecommendation.PrimaryGemstone.Name ?? "the gemstone";
-            return $"{gemstone} is selected because {candidate.Planet} has the strongest overall remedy suitability after checking Lagna, Chandra Rashi, dasha, strength, and caution factors.";
+            return KundaliReportMessageCatalog.Format("remedy.reason", language, new Dictionary<string, string>
+            {
+                ["gemstone"] = gemstone,
+                ["planet"] = candidate.Planet.ToString()
+            });
         }
 
-        private static string BuildSummary(RemedyCandidate? primary, RemedyCandidate? alternative)
+        private static string BuildSummary(RemedyCandidate? primary, RemedyCandidate? alternative, string language)
         {
             if (primary == null)
             {
-                return "No gemstone is strongly recommended from the current first-pass remedy analysis; use yantra, daan, japa, or expert review before wearing gemstones.";
+                return KundaliReportMessageCatalog.Format("remedy.summary.none", language);
             }
 
-            string summary = $"Primary remedy recommendation is {primary.Knowledge?.GemstoneRecommendation.PrimaryGemstone.Name} for {primary.Planet}.";
+            string summary = KundaliReportMessageCatalog.Format("remedy.summary.primary", language, new Dictionary<string, string>
+            {
+                ["gemstone"] = primary.Knowledge?.GemstoneRecommendation.PrimaryGemstone.Name ?? "the gemstone",
+                ["planet"] = primary.Planet.ToString()
+            });
             if (alternative != null)
             {
-                summary += $" Alternative consideration is {alternative.Knowledge?.GemstoneRecommendation.PrimaryGemstone.Name} for {alternative.Planet}.";
+                summary += KundaliReportMessageCatalog.Format("remedy.summary.alternative", language, new Dictionary<string, string>
+                {
+                    ["gemstone"] = alternative.Knowledge?.GemstoneRecommendation.PrimaryGemstone.Name ?? "the gemstone",
+                    ["planet"] = alternative.Planet.ToString()
+                });
             }
 
             return summary;

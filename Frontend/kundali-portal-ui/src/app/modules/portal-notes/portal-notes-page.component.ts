@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component, OnInit, ViewChild, inject } from '@angular/core';
+import { ChangeDetectorRef, Component, OnInit, ViewChild, inject } from '@angular/core';
 import { RouterModule } from '@angular/router';
 import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 import { PortalNote, PortalNotesService } from '../../core/services/portal-notes.service';
@@ -22,6 +22,7 @@ export class PortalNotesPageComponent implements OnInit {
   @ViewChild(PortalNotesComponent) private notesPopup?: PortalNotesComponent;
 
   private readonly notesService = inject(PortalNotesService);
+  private readonly changeDetector = inject(ChangeDetectorRef);
   private readonly notifications = inject(NotificationService);
   private readonly transloco = inject(TranslocoService);
   private readonly authService = inject(AuthService);
@@ -54,14 +55,17 @@ export class PortalNotesPageComponent implements OnInit {
   loadNotes(): void {
     this.loading = true;
     this.errorMessage = '';
+    this.changeDetector.markForCheck();
     this.notesService.getAllNotes().subscribe({
       next: (notes) => {
         this.notes = notes || [];
         this.loading = false;
+        this.changeDetector.markForCheck();
       },
       error: () => {
         this.errorMessage = this.t('portalNotes.loadError');
         this.loading = false;
+        this.changeDetector.markForCheck();
       }
     });
   }
@@ -73,6 +77,7 @@ export class PortalNotesPageComponent implements OnInit {
 
   closeEditor(): void {
     this.isEditorOpen = false;
+    this.changeDetector.markForCheck();
     this.loadNotes();
   }
 
@@ -94,15 +99,18 @@ export class PortalNotesPageComponent implements OnInit {
     }
 
     this.deletingContextKey = key;
+    this.changeDetector.markForCheck();
     this.notesService.deleteNote(note.contextType, note.contextId || null).subscribe({
       next: () => {
         this.notes = this.notes.filter((item) => this.contextKey(item) !== key);
         this.deletingContextKey = '';
         this.notifications.success(this.t('portalNotes.deleted'));
+        this.changeDetector.markForCheck();
       },
       error: () => {
         this.deletingContextKey = '';
         this.notifications.error(this.t('portalNotes.deleteError'));
+        this.changeDetector.markForCheck();
       }
     });
   }

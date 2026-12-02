@@ -18,8 +18,8 @@
   box-shadow: 0 10px 24px var(--theme-shadow);
   cursor: pointer;
   font: inherit;
-  font-size: 13px;
-  font-weight: 800;
+  font-size: var(--type-size-xs);
+  font-weight: var(--type-weight-semibold);
 }
 
 .improve-badge svg {
@@ -64,8 +64,8 @@
 }
 
 .improve-popup h2 {
-  font-size: 18px;
-  font-weight: 800;
+  font-size: var(--type-size-lg);
+  font-weight: var(--type-weight-semibold);
 }
 
 .improve-close,
@@ -79,8 +79,8 @@
   color: var(--theme-text);
   cursor: pointer;
   font: inherit;
-  font-size: 12px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
 }
 
 .improve-close {
@@ -120,8 +120,8 @@
 
 .improve-prompt,
 .improve-thanks {
-  font-size: 14px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .improve-thanks {
@@ -132,8 +132,8 @@
   display: grid;
   gap: 6px;
   color: var(--theme-text-muted);
-  font-size: 12px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .improve-note textarea {
@@ -144,13 +144,13 @@
   background: var(--theme-input-bg);
   color: var(--theme-text);
   font: inherit;
-  font-size: 13px;
+  font-size: var(--type-size-base);
 }
 
 .improve-error {
   color: var(--theme-danger, #b42318);
-  font-size: 13px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .improve-send:disabled {

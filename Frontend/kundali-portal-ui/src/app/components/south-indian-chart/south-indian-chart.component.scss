@@ -6,6 +6,7 @@
 }
 
 .south-chart-wrapper {
+  position: relative;
   display: block;
   width: 100%;
   max-width: 100%;
@@ -37,9 +38,9 @@
   gap: 0.12rem;
   text-align: left;
   transition: background-color 0.2s ease;
-   font-family: "Work Sans", "Segoe UI", sans-serif;
-    font-size: 0.875rem;
-    font-weight: 500;
+   font-family: var(--font-app);
+    font-size: var(--type-size-sm);
+    font-weight: var(--type-weight-medium);
     cursor: pointer;
     border-radius:0;
     transition: all 300ms ease-in-out;
@@ -55,22 +56,22 @@
 }
 
 .sign-number {
-  font-size: 0.92rem;
-  font-weight: 900;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   color: var(--theme-success);
   text-shadow: none;
 }
 
 .sign-label,
 .house-label {
-  font-size: 0.75rem;
-  line-height: 1.1;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .house-label {
   color: var(--theme-success);
-  font-size: 0.82rem;
-  font-weight: 900;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
   text-shadow: none;
 }
 
@@ -80,9 +81,9 @@
   gap: 0.2rem;
   margin-top: auto;
   color: var(--theme-text);
-  font-size: 0.75rem;
-  font-weight: 700;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
   overflow-wrap: anywhere;
 }
 
@@ -108,7 +109,7 @@
 
 .planet-degree {
   font-size: 0.62em;
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
 }
 
 .chart-center {
@@ -122,17 +123,17 @@
   justify-content: center;
   text-align: center;
   color: var(--theme-text);
-  font-size: 0.9rem;
+  font-size: var(--type-size-sm);
 }
 
 .chart-center strong {
-  font-size: 1rem;
+  font-size: var(--type-size-base);
 }
 
 .info-panel {
   margin-top: 1rem;
   text-align: center;
-  font-size: 18px;
+  font-size: var(--type-size-lg);
 }
 
 @media (max-width: 768px) {
@@ -142,12 +143,34 @@
 
   .sign-label,
   .planet-list {
-    font-size: 0.68rem;
+    font-size: var(--type-size-sm);
   }
 
   .house-label,
   .sign-number {
-    font-size: 0.74rem;
+    font-size: var(--type-size-sm);
   }
 }
 
+
+[data-aspect-planet][role="button"] {
+  cursor: pointer;
+}
+
+[data-aspect-planet][role="button"]:focus-visible {
+  outline: 2px solid var(--theme-accent);
+  outline-offset: 2px;
+}
+
+.chart-house-target {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.planet-token[role="button"] {
+  position: relative;
+  z-index: 1;
+}

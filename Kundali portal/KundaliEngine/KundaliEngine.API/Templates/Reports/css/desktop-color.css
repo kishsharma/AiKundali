@@ -611,6 +611,12 @@ body.report-shell {
 
 .bhava-score-grid {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+}
+
+.bhava-score-row {
+  display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 8px;
 }
@@ -1326,9 +1332,29 @@ body.report-shell {
   .section-planet-positions-house-highlights,
   .section-mahadasha-antardasha,
   .section-sudarshan-chakra,
+  .section-bhava-details,
+  .section-12-bhava-score,
   .section-remedies-recommendation {
     break-before: auto;
     page-break-before: auto;
+  }
+
+  .section-sudarshan-chakra,
+  .section-bhava-details {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .section-sudarshan-chakra .sudarshan-overview,
+  .section-bhava-details {
+    break-inside: avoid-page;
+    page-break-inside: avoid;
+  }
+
+  .section-bhava-details .sudarshan-emphasis-table,
+  .bhava-score-row {
+    break-inside: avoid-page;
+    page-break-inside: avoid;
   }
 }
 
@@ -1355,7 +1381,7 @@ body.report-shell {
 
   .grid-4,
   .score-strip,
-  .bhava-score-grid {
+  .bhava-score-row {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }

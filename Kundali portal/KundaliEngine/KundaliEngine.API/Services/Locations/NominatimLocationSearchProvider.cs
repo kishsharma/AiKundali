@@ -15,6 +15,10 @@ public sealed class NominatimLocationSearchProvider : ILocationSearchProvider
         _logger = logger;
     }
 
+    public string ProviderId => LocationProviderIds.Nominatim;
+
+    public string DisplayName => "Nominatim (OpenStreetMap)";
+
     public async Task<IReadOnlyList<LocationSearchResult>> SearchAsync( string query, string countryCode, int limit, CancellationToken cancellationToken)
     {
         var requestUri =
@@ -66,7 +70,9 @@ public sealed class NominatimLocationSearchProvider : ILocationSearchProvider
             State = address?.State,
             Country = address?.Country,
             CountryCode = countryCode,
-            Timezone = string.Equals(countryCode, "IN", StringComparison.OrdinalIgnoreCase) ? "Asia/Kolkata" : null
+            Timezone = string.Equals(countryCode, "IN", StringComparison.OrdinalIgnoreCase) ? "Asia/Kolkata" : null,
+            Attribution = "© OpenStreetMap contributors",
+            AttributionUrl = "https://www.openstreetmap.org/copyright"
         };
     }
 

@@ -6,8 +6,8 @@
 .feedback-status,
 .feedback-error {
   margin: 0 0 12px;
-  font-size: 13px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .feedback-error {
@@ -24,7 +24,7 @@
 table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 13px;
+  font-size: var(--type-size-sm);
 }
 
 th,
@@ -37,9 +37,9 @@ td {
 
 th {
   color: var(--theme-text-muted);
-  font-size: 11px;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 td strong,

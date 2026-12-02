@@ -30,7 +30,21 @@ export interface UserAnalysisRow {
   totalTokens: number;
 }
 
+export interface DhruvaProviderUsageSnapshot {
+  provider: string;
+  model: string;
+  usagePool: string;
+  tokensPerMinuteLimit: number | null;
+  tokensPerMinuteRemaining: number | null;
+  tokensResetAfter: string | null;
+  requestsPerDayLimit: number | null;
+  requestsPerDayRemaining: number | null;
+  requestsResetAfter: string | null;
+  observedAtUtc: string;
+}
+
 export interface UserAnalysisResponse {
+  providerUsage: DhruvaProviderUsageSnapshot[];
   plans: UserAnalysisPlanTile[];
   users: UserAnalysisRow[];
 }

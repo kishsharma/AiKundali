@@ -13,7 +13,7 @@
   min-height: 100dvh;
   color: var(--parchment);
   background: var(--ink);
-  font-family: "Work Sans", "Segoe UI", sans-serif;
+  font-family: var(--font-app);
 }
 
 .root-shell {
@@ -152,7 +152,7 @@
 .brand-copy {
   display: flex;
   flex-direction: column;
-  line-height: 1.08;
+  line-height: var(--type-line-body);
   min-width: 0;
 }
 
@@ -161,32 +161,32 @@
   align-items: baseline;
   gap: 7px;
   margin: 0;
-  line-height: 1;
+  line-height: var(--type-line-body);
 }
 
 .brand-hora {
   color: var(--brass);
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 28px;
-  font-weight: 700;
+  font-family: var(--font-app);
+  font-size: var(--type-size-3xl);
+  font-weight: var(--type-weight-semibold);
 }
 
 .brand-score {
   border: 1px solid var(--line);
   padding: 3px 7px;
   color: var(--parchment-dim);
-  font-family: "Cinzel", Georgia, serif;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .brand-copy small {
   margin-top: 4px;
   color: var(--brass-soft);
-  font-size: 11px;
-  letter-spacing: 0.04em;
+  font-size: var(--type-size-sm);
+  letter-spacing: 0;
 }
 
 .language-switcher {
@@ -206,9 +206,9 @@
   padding: 0 12px;
   color: var(--parchment-dim);
   background: transparent;
-  font-family: "Work Sans", "Segoe UI", sans-serif;
-  font-size: 12px;
-  font-weight: 600;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
   cursor: pointer;
 }
 
@@ -238,9 +238,9 @@
   padding: 0 8px;
   background: transparent;
   color: var(--parchment-dim);
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 13px;
-  font-weight: 800;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
   cursor: pointer;
 }
 
@@ -302,7 +302,7 @@
   padding: 0 26px 0 10px;
   background: color-mix(in srgb, var(--theme-surface-soft) 88%, transparent);
   color: var(--parchment);
-  font: 600 12px "Work Sans", "Segoe UI", sans-serif;
+  font: var(--type-weight-normal) var(--type-size-base)/var(--type-line-body) var(--font-app);
   cursor: pointer;
 }
 
@@ -333,8 +333,8 @@
   border-radius: var(--theme-radius-control);
   background: color-mix(in srgb, var(--theme-surface-soft) 88%, transparent);
   color: var(--parchment);
-  font-size: 16px;
-  line-height: 1;
+  font-size: var(--type-size-base);
+  line-height: var(--type-line-body);
   cursor: pointer;
 }
 
@@ -412,8 +412,8 @@
 .dropdown-avatar {
   display: grid;
   place-items: center;
-  font-weight: 800;
-  text-transform: uppercase;
+  font-weight: var(--type-weight-semibold);
+  text-transform: none;
 }
 
 .user-avatar {
@@ -444,7 +444,7 @@
   display: flex;
   flex-direction: column;
   gap: 3px;
-  line-height: 1.1;
+  line-height: var(--type-line-body);
   min-width: 0;
 }
 
@@ -459,8 +459,8 @@
   max-width: 120px;
   overflow: hidden;
   color: var(--parchment);
-  font-size: 14px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -488,11 +488,11 @@
   align-items: center;
   gap: 3px;
   flex: 0 0 auto;
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  line-height: 1;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  line-height: var(--type-line-body);
+  text-transform: none;
   white-space: nowrap;
 }
 
@@ -505,11 +505,11 @@
   border: 1px solid color-mix(in srgb, var(--theme-accent, #c9a24b) 55%, transparent);
   background: color-mix(in srgb, var(--theme-accent, #c9a24b) 18%, transparent);
   color: var(--theme-accent, #c9a24b);
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 0.05em;
-  line-height: 1.2;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  line-height: var(--type-line-body);
+  text-transform: none;
   white-space: nowrap;
 }
 
@@ -545,9 +545,9 @@
 
 .user-plan-fee {
   flex: 0 0 auto;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.02em;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
   white-space: nowrap;
 }
 
@@ -573,7 +573,7 @@
   max-width: 176px;
   overflow: hidden;
   color: color-mix(in srgb, var(--parchment-dim) 86%, transparent);
-  font-size: 11px;
+  font-size: var(--type-size-sm);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -607,13 +607,13 @@
 }
 
 .dropdown-account-name {
-  font-size: 15px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .dropdown-account small {
   color: color-mix(in srgb, var(--parchment-dim) 86%, transparent);
-  font-size: 12px;
+  font-size: var(--type-size-xs);
 }
 
 .dropdown-plan-row {
@@ -649,8 +649,8 @@
   border-radius: 10px;
   background: #f8fafc;
   color: #374151;
-  font-size: 14px;
-  font-weight: 600;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .dropdown-user-info {
@@ -667,14 +667,14 @@
 
 .dropdown-user-info strong {
   color: #374151;
-  font-size: 14px;
-  font-weight: 600;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .dropdown-user-info small {
   margin-top: 3px;
   color: #6b7280;
-  font-size: 12px;
+  font-size: var(--type-size-sm);
 }
 
 .user-dropdown button {
@@ -688,7 +688,7 @@
   background: transparent;
   color: #374151;
   font: inherit;
-  font-size: 14px;
+  font-size: var(--type-size-sm);
   text-align: left;
   cursor: pointer;
   transition:
@@ -829,13 +829,13 @@
 
 .dropdown-header strong {
   color: var(--parchment);
-  font-size: 14px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .dropdown-header small {
   color: var(--parchment-dim);
-  font-size: 11px;
+  font-size: var(--type-size-sm);
 }
 
 .user-dropdown button {
@@ -893,10 +893,10 @@
 .menu-pref span {
   flex: 0 0 68px;
   color: var(--parchment-dim);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .user-dropdown .menu-pref button {
@@ -907,9 +907,9 @@
   padding: 0;
   background: transparent;
   color: var(--parchment);
-  font-size: 15px;
-  font-weight: 800;
-  line-height: 1;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  line-height: var(--type-line-body);
   text-align: center;
 }
 
@@ -923,8 +923,8 @@
   background: transparent;
   color: var(--parchment);
   font: inherit;
-  font-size: 12px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .user-dropdown .menu-pref button.is-on,
@@ -952,8 +952,8 @@
   display: block;
   margin: 0 0 6px;
   color: var(--parchment);
-  font-size: 11px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .mobile-option-list {
@@ -967,9 +967,9 @@
   min-height: 30px;
   padding: 6px 10px;
   border-color: var(--line-soft);
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 1.1;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
+  line-height: var(--type-line-body);
   text-align: left;
 }
 
@@ -1016,7 +1016,7 @@
   }
 
   .brand-hora {
-    font-size: 22px;
+    font-size: var(--type-size-xl);
   }
 
   .brand-copy small {
@@ -1038,7 +1038,7 @@
     min-width: 64px;
     min-height: 36px;
     padding-inline: 5px 18px;
-    font-size: 10px;
+    font-size: var(--type-size-base);
   }
 
   .user-menu,
@@ -1119,16 +1119,16 @@
   }
 
   .mobile-option-list--theme button > span {
-    font-size: 13px;
-    line-height: 1;
+    font-size: var(--type-size-sm);
+    line-height: var(--type-line-body);
   }
 
   .mobile-option-list--theme small {
     overflow: hidden;
     max-width: 100%;
-    font-size: 9px;
-    font-weight: 700;
-    line-height: 1.05;
+    font-size: var(--type-size-sm);
+    font-weight: var(--type-weight-semibold);
+    line-height: var(--type-line-body);
     text-overflow: ellipsis;
     white-space: nowrap;
   }

@@ -33,7 +33,9 @@ namespace KundaliEngine.KnowledgeBase.Services
             _rashiDataPath = rashiDataPath;
         }
 
-        public RashiMeta? GetRashiBySign(string signName)
+        public RashiMeta? GetRashiBySign(string signName) => GetRashiBySign(signName, "en");
+
+        public RashiMeta? GetRashiBySign(string signName, string? language)
         {
             if (string.IsNullOrWhiteSpace(signName))
             {
@@ -44,8 +46,13 @@ namespace KundaliEngine.KnowledgeBase.Services
                 ? mappedName
                 : signName;
 
-            var path = Path.Combine(_rashiDataPath, $"{fileName}.json");
-            if (!File.Exists(path))
+            var basePath = Path.Combine(_rashiDataPath, $"{fileName}.json");
+            string path;
+            try
+            {
+                path = LocalizedJsonFileResolver.Resolve(basePath, language);
+            }
+            catch (FileNotFoundException)
             {
                 return null;
             }
@@ -61,6 +68,10 @@ namespace KundaliEngine.KnowledgeBase.Services
             public string Symbol { get; set; } = string.Empty;
             public string Element { get; set; } = string.Empty;
             public string Ruler { get; set; } = string.Empty;
+            public string Nature { get; set; } = string.Empty;
+            public string Quality { get; set; } = string.Empty;
+            public string Personality { get; set; } = string.Empty;
+            public string Relationships { get; set; } = string.Empty;
             public List<string> Strengths { get; set; } = new();
             public List<string> Weaknesses { get; set; } = new();
             public string Gemstone { get; set; } = string.Empty;

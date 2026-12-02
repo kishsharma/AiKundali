@@ -7,7 +7,7 @@
     <div class="card-sparkles" aria-hidden="true"><i>✦</i><i>✧</i><i>·</i><i>✦</i></div>
     <header class="card-brand"><img src="assets/brand/horalife/horalife-share-lockup-white.svg" [attr.alt]="'horoscope.share.brandAlt' | transloco"></header>
     <div class="card-rule"><span></span><i>✦</i><span></span></div>
-    <div class="card-period">{{ horizonLabel() | uppercase }} {{ 'horoscope.share.rashifal' | transloco | uppercase }} <span *ngIf="formattedPeriod">· {{ formattedPeriod }}</span></div>
+    <div class="card-period">{{ horizonLabel() }} {{ 'horoscope.share.rashifal' | transloco }} <span *ngIf="formattedPeriod">· {{ formattedPeriod }}</span></div>
     <div class="card-sign"><img [src]="zodiacIconPath" alt="" /></div>
     <h4>{{ indianRashiName }}</h4>
     <div class="card-tone"><span>{{ 'horoscope.share.tone' | transloco }}: {{ toneLabel(item.tone) }}</span><b></b><strong>{{ 'horoscope.share.overallScore' | transloco }}: {{ item.score }} / 100</strong></div>

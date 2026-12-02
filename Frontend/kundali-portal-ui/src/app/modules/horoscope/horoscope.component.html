@@ -121,7 +121,7 @@
             <p class="area-detail" [title]="areaPrediction(area)">{{ areaPrediction(area) }}</p>
             <div class="area-actions">
               <em class="area-meta">{{ area.tone }}</em>
-              <div class="rule-info-wrap" *ngIf="area.facts?.length">
+              <div class="rule-info-wrap" *ngIf="area.facts.length">
                 <button
                   type="button"
                   class="rule-info-btn"
@@ -141,7 +141,7 @@
           </article>
         </section>
 
-        <section class="evidence" *ngIf="response.gocharaHits?.length" [class.open]="gocharaOpen">
+        <section class="evidence" *ngIf="response.gocharaHits.length" [class.open]="gocharaOpen">
           <button type="button" class="evidence-toggle" (click)="toggleGocharaSection()" [attr.aria-expanded]="gocharaOpen">
             <h2>{{ 'horoscope.gochara' | transloco }}</h2>
             <span class="evidence-count">{{ response.gocharaHits.length }}</span>
@@ -168,7 +168,7 @@
           </p>
         </section>
 
-        <section class="formations" *ngIf="response.activeFormations?.length">
+        <section class="formations" *ngIf="response.activeFormations.length">
           <h2>{{ 'horoscope.activeFormations' | transloco }}</h2>
           <ul>
             <li *ngFor="let item of response.activeFormations" [ngClass]="toneClass(item.tone)">
@@ -182,10 +182,10 @@
 
     <p class="disclaimer">{{ response.disclaimer || ('horoscope.disclaimer' | transloco) }}</p>
 
-    <footer class="limits-strip" *ngIf="response.limitations?.length">
+    <footer class="limits-strip" *ngIf="response.limitations.length">
       <strong>{{ 'horoscope.limitations' | transloco }}</strong>
       <span *ngFor="let item of response.limitations; let last = last">{{ item }}<ng-container *ngIf="!last"> · </ng-container></span>
-      <em *ngIf="response.tithiPravesha?.message">{{ response.tithiPravesha.message }}</em>
+      <em *ngIf="response.tithiPravesha.message">{{ response.tithiPravesha.message }}</em>
     </footer>
   </article>
 

@@ -62,14 +62,14 @@ import { CommonModule } from '@angular/common';
 
     .card-title {
       margin: 0;
-      font-size: 1.125rem;
-      font-weight: 600;
+      font-size: var(--type-size-lg);
+      font-weight: var(--type-weight-semibold);
       color: #212121;
     }
 
     .card-content {
       color: #424242;
-      line-height: 1.5;
+      line-height: var(--type-line-body);
     }
 
     .card-footer {

@@ -50,6 +50,10 @@
 }
 
 .mobile-friendly-report .bhava-score-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.mobile-friendly-report .bhava-score-row {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
@@ -100,6 +104,8 @@
 .mobile-friendly-report .section-planet-positions-house-highlights,
 .mobile-friendly-report .section-mahadasha-antardasha,
 .mobile-friendly-report .section-sudarshan-chakra,
+.mobile-friendly-report .section-bhava-details,
+.mobile-friendly-report .section-12-bhava-score,
 .mobile-friendly-report .section-remedies-recommendation {
   break-before: auto;
   page-break-before: auto;
@@ -112,6 +118,21 @@
 .mobile-friendly-report .brand-mark svg {
   width: 46px;
   height: 46px;
+}
+
+@media print {
+  .mobile-friendly-report .section-sudarshan-chakra,
+  .mobile-friendly-report .section-bhava-details {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .mobile-friendly-report .section-sudarshan-chakra .sudarshan-overview,
+  .mobile-friendly-report .section-bhava-details,
+  .mobile-friendly-report .bhava-score-row {
+    break-inside: avoid-page;
+    page-break-inside: avoid;
+  }
 }
 
 .mobile-friendly-report .brand-name {

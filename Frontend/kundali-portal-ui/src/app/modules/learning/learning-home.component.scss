@@ -42,9 +42,9 @@
 
 .level-switcher small {
   color: var(--theme-text-muted, #6d6472);
-  font-size: 0.76rem;
-  font-weight: 800;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  text-transform: none;
 }
 .level-header {
   display: grid;
@@ -58,9 +58,9 @@
 .eyebrow {
   margin: 0 0 0.4rem;
   color: var(--theme-accent, #7e3ba8);
-  font-size: 0.78rem;
-  font-weight: 800;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  text-transform: none;
 }
 
 h1,
@@ -71,14 +71,14 @@ p {
 
 h1 {
   margin-bottom: 0.35rem;
-  font-size: 2rem;
-  line-height: 1.1;
+  font-size: var(--type-size-3xl);
+  line-height: var(--type-line-heading);
 }
 
 .subtitle {
   margin-bottom: 0.65rem;
   color: var(--theme-text, #24242a);
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
 }
 
 .description,
@@ -103,12 +103,12 @@ h1 {
   border-radius: 0.5rem;
   background: var(--theme-surface, #ffffff);
   color: var(--theme-text-muted, #6d6472);
-  font-size: 0.78rem;
+  font-size: var(--type-size-sm);
 }
 
 .level-stats strong {
   color: var(--theme-text, #24242a);
-  font-size: 1.1rem;
+  font-size: var(--type-size-lg);
 }
 
 .outcome-band {
@@ -171,7 +171,7 @@ h1 {
   border-radius: 50%;
   background: color-mix(in srgb, var(--theme-accent, #7e3ba8) 14%, transparent);
   color: var(--theme-accent, #7e3ba8);
-  font-weight: 800;
+  font-weight: var(--type-weight-semibold);
 }
 
 .session-copy {
@@ -191,8 +191,8 @@ h1 {
 }
 
 .status {
-  font-size: 0.78rem;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .state {

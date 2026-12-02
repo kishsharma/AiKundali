@@ -1,8 +1,8 @@
 <section class="learning-home">
-  <div class="state" *ngIf="loading">Loading Jyotish Study...</div>
-  <div class="state error" *ngIf="!loading && errorMessage">{{ errorMessage }}</div>
+  <div class="state" *ngIf="loading">{{ 'learning.home.loading' | transloco }}</div>
+  <div class="state error" *ngIf="!loading && errorMessage">{{ errorMessage | transloco }}</div>
 
-    <nav class="level-switcher" *ngIf="levels.length" aria-label="Learning levels">
+    <nav class="level-switcher" *ngIf="levels.length" [attr.aria-label]="'learning.home.levelsAria' | transloco">
     <button
       type="button"
       *ngFor="let item of levels"
@@ -10,33 +10,33 @@
       [class.locked]="!isLevelAvailable(item)"
       (click)="selectLevel(item)">
       <strong>{{ item.title }}</strong>
-      <small>{{ isLevelAvailable(item) ? item.status : 'planned' }}</small>
+      <small>{{ (isLevelAvailable(item) ? levelStatusKey(item.status) : 'learning.home.planned') | transloco }}</small>
     </button>
   </nav>
 
   <ng-container *ngIf="!loading && !errorMessage && level">
     <header class="level-header">
       <div>
-        <p class="eyebrow">Learning by HoraLife</p>
+        <p class="eyebrow">{{ 'learning.home.eyebrow' | transloco }}</p>
         <h1>{{ level.title }}</h1>
         <p class="subtitle">{{ level.subtitle }}</p>
         <p class="description">{{ level.description }}</p>
       </div>
-      <div class="level-stats" aria-label="Level details">
-        <span><strong>{{ level.sessionCount }}</strong> sessions</span>
-        <span><strong>{{ level.estimatedHours }}</strong> hours</span>
-        <span><strong>{{ level.languages.supported.length }}</strong> languages</span>
+      <div class="level-stats" [attr.aria-label]="'learning.home.levelDetailsAria' | transloco">
+        <span><strong>{{ level.sessionCount }}</strong> {{ 'learning.home.sessionsCount' | transloco }}</span>
+        <span><strong>{{ level.estimatedHours }}</strong> {{ 'learning.home.hoursCount' | transloco }}</span>
+        <span><strong>{{ level.languages.supported.length }}</strong> {{ 'learning.home.languagesCount' | transloco }}</span>
       </div>
     </header>
 
     <section class="outcome-band">
-      <h2>Learning outcome</h2>
+      <h2>{{ 'learning.home.outcome' | transloco }}</h2>
       <p>{{ level.learningOutcome }}</p>
     </section>
 
-    <section class="session-list" aria-label="Level sessions">
+    <section class="session-list" [attr.aria-label]="'learning.home.sessionListAria' | transloco">
       <div class="section-heading">
-        <h2>{{ level.code === 'bonus-bridge' ? 'Bridge Session' : level.title + ' Sessions' }}</h2>
+        <h2>{{ (level.code === 'bonus-bridge' ? 'learning.home.bridgeSession' : 'learning.home.levelSessions') | transloco: { title: level.title } }}</h2>
         <p>{{ level.recommendedPace?.note }}</p>
       </div>
 
@@ -49,9 +49,9 @@
         <span class="session-number">{{ session.sessionNumber }}</span>
         <span class="session-copy">
           <strong>{{ session.title }}</strong>
-          <small>{{ session.estimatedMinutes }} min &middot; {{ session.difficulty }}</small>
+          <small>{{ session.estimatedMinutes }} {{ 'learning.home.minutesShort' | transloco }} &middot; {{ (session.difficulty === 'foundation' ? 'learning.home.difficulty.foundation' : session.difficulty) | transloco }}</small>
         </span>
-        <span class="status">{{ isSessionAvailable(session) ? 'Open' : 'Planned' }}</span>
+        <span class="status">{{ (isSessionAvailable(session) ? 'learning.home.open' : 'learning.home.planned') | transloco }}</span>
       </button>
     </section>
   </ng-container>

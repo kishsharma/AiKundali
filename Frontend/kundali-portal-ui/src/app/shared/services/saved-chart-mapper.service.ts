@@ -7,6 +7,7 @@ export interface SavedKundaliListItem {
   id: string;
   displayName: string;
   fullName: string;
+  gender?: string | null;
   dateOfBirth: string;
   timeOfBirth: string;
   birthPlace: string;

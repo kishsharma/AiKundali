@@ -1,0 +1,628 @@
+{
+  "Version": "1.0-draft",
+  "Note": "Interpretive dosha metadata for reporting. Detection logic remains in KundaliEngine.Astrology.",
+  "Items": [
+    {
+      "Key": "manglik",
+      "Name": "Manglik Dosha",
+      "Category": "ಸಂಬಂಧ ಮತ್ತು ವಿವಾಹ",
+      "Nature": "ಸವಾಲಿನ",
+      "Description": "ಮದುವೆ, ಗೃಹಸಾಮರಸ್ಯ ಮತ್ತು ಸಂಬಂಧದ ಸ್ಥಿರತೆಗೆ ಸಂಬಂಧಿಸಿದ ಸೂಕ್ಷ್ಮ ಭಾವಗಳ ಮೇಲೆ ಮಂಗಳ ಪ್ರಭಾವ ಬೀರಿದಾಗ ಮಾಂಗಲಿಕ ದೋಷವನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ.",
+      "ImpactAreas": [
+        {
+          "Category": "ಸಂಬಂಧಗಳು",
+          "Statements": [
+            "ಸಂಬಂಧಗಳಲ್ಲಿ ತಾಳ್ಮೆ, ನೇರ ಸಂವಹನ ಮತ್ತು ಕೋಪದ ಜಾಗೃತ ನಿಯಂತ್ರಣ ಅಗತ್ಯವಾಗಬಹುದು.",
+            "ವಿವಾದದ ಸಂದರ್ಭದಲ್ಲಿ ಭಾವನಾತ್ಮಕ ಪ್ರತಿಕ್ರಿಯೆಗಳು ತೀವ್ರವಾಗಬಹುದು.",
+            "ವಿವಾಹದ ನಿರ್ಧಾರಕ್ಕೆ ಹೊಂದಾಣಿಕೆಯ ಜಾಗರೂಕ ಪರಿಶೀಲನೆ ಮತ್ತು ಪ್ರೌಢತೆ ಸಹಾಯಕವಾಗುತ್ತದೆ."
+          ]
+        },
+        {
+          "Category": "ಕುಟುಂಬ ಮತ್ತು ಗೃಹಜೀವನ",
+          "Statements": [
+            "ಅವಸರದ ಅಥವಾ ಅಹಂಕಾರದಿಂದ ಮಾಡಿದ ನಿರ್ಧಾರಗಳಿಂದ ಮನೆಯ ಶಾಂತಿ ಏರುಪೇರಾಗಬಹುದು.",
+            "ಕುಟುಂಬದ ಹೊಂದಾಣಿಕೆಗೆ ಗಮನವಿಟ್ಟು ಕೇಳುವುದು ಮತ್ತು ಸ್ಥಿರ ಮಿತಿಗಳನ್ನು ಕಾಯ್ದುಕೊಳ್ಳುವುದು ಸಹಾಯಕ.",
+            "ಶಿಸ್ತಿನ ಜೀವನಶೈಲಿ ಮನೆಯ ಘರ್ಷಣೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+          ]
+        },
+        {
+          "Category": "ವೃತ್ತಿ ಮತ್ತು ಚುರುಕುತನ",
+          "Statements": [
+            "ಮಂಗಳವು ಬಲವಾದ ಮಹತ್ವಾಕಾಂಕ್ಷೆ, ಧೈರ್ಯ ಮತ್ತು ಒತ್ತಡದಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುವ ಸಾಮರ್ಥ್ಯ ನೀಡಬಹುದು.",
+            "ಆವೇಗದ ವೃತ್ತಿಪರ ನಿರ್ಧಾರಗಳು ತಪ್ಪಿಸಬಹುದಾದ ಒತ್ತಡವನ್ನು ಉಂಟುಮಾಡಬಹುದು.",
+            "ಯೋಜನೆಯೊಂದಿಗೆ ಶಕ್ತಿಯನ್ನು ಬಳಸಿದಾಗ ನಾಯಕತ್ವ ಸುಧಾರಿಸುತ್ತದೆ."
+          ]
+        },
+        {
+          "Category": "ಆರೋಗ್ಯ",
+          "Statements": [
+            "ಒತ್ತಡ, ಉಷ್ಣತೆ, ಉರಿಯೂತ ಅಥವಾ ಅಪಘಾತದ ಪ್ರವೃತ್ತಿಗಳ ಬಗ್ಗೆ ಗಮನ ಅಗತ್ಯವಾಗಬಹುದು.",
+            "ವ್ಯಾಯಾಮ ಮತ್ತು ಶಿಸ್ತಿನ ದಿನಚರಿಯು ಮಂಗಳನ ಹೆಚ್ಚುವರಿ ಶಕ್ತಿಯನ್ನು ಸರಿಯಾದ ದಿಕ್ಕಿನಲ್ಲಿ ಹರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತವೆ.",
+            "ಕೋಪ ಮತ್ತು ಅಸಹನೆ ನಿದ್ರೆ ಹಾಗೂ ದೈಹಿಕ ಚೇತರಿಕೆಗೆ ಅಡ್ಡಿಯಾಗಬಹುದು."
+          ]
+        },
+        {
+          "Category": "ಆಧ್ಯಾತ್ಮಿಕ",
+          "Statements": [
+            "ನಿಯಮಿತ ಪ್ರಾರ್ಥನೆ ಮತ್ತು ಸೇವೆಯು ಮಂಗಳನ ತೀವ್ರ ಅಭಿವ್ಯಕ್ತಿಯನ್ನು ಮೃದುಗೊಳಿಸಬಹುದು.",
+            "ಶಿಸ್ತು, ವಿನಯ ಮತ್ತು ಸಂಯಮವು ಪ್ರಮುಖ ಆಧ್ಯಾತ್ಮಿಕ ಪರಿಹಾರಗಳಾಗುತ್ತವೆ.",
+            "ಮಂಗಳವಾರದ ಆರಾಧನಾ ಕ್ರಮವು ಭಾವನಾತ್ಮಕ ಸಮತೋಲನಕ್ಕೆ ನೆರವಾಗಬಹುದು."
+          ]
+        }
+      ],
+      "Remedies": [
+        "ಮಂಗಳವಾರದಂದು ಹನುಮಂತ ಅಥವಾ ಸುಬ್ರಹ್ಮಣ್ಯನನ್ನು ಪೂಜಿಸಿ.",
+        "ಶಿಸ್ತಿನಿಂದ ಮಂಗಳ ಮಂತ್ರ ಅಥವಾ ಹನುಮಾನ್ ಚಾಲೀಸಾವನ್ನು ಪಠಿಸಿ.",
+        "ಅಂತಿಮ ನಿರ್ಧಾರಕ್ಕೂ ಮೊದಲು ಮತ್ತೊಂದು ಮಾಂಗಲಿಕ ಜಾತಕದೊಂದಿಗೆ ಹೊಂದಿಸಿ ಅಥವಾ ದೋಷಭಂಗ ಅಂಶಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+      ],
+      "Shloka": {
+        "SourceText": "Brihat Parashara Hora Shastra",
+        "Chapter": 80,
+        "ChapterTitle": "Female Horoscopy",
+        "Verses": "47-49",
+        "Sanskrit": "लग्ने व्यये सुखे वापि सप्तमे चाऽष्टमे कुजे ।\nशुभदृग्योगहीने च पतिं हन्ति न संशयः ॥४७॥\nयस्मिन् योगे समुत्पन्ना पतिं हन्ति कुमारिका ।\nतस्मिन् योगे समुत्पन्नो पत्नीं हन्ति नरोऽपि च ॥४८॥\nस्त्रीहन्त्रा परिणीता चेत् पतिहन्त्री कुमारिका ।\nतदा वैधव्ययोगस्य भङ्गो भवति निश्चयात् ॥४९॥",
+        "Transliteration": "lagne vyaye sukhe vāpi saptame cā'ṣṭame kuje | śubhadṛgyogahīne ca patiṃ hanti na saṃśayaḥ ||47|| yasmin yoge samutpannā patiṃ hanti kumārikā | tasmin yoge samutpanno patnīṃ hanti naro'pi ca ||48|| strīhantrā pariṇītā cet patihantrī kumārikā | tadā vaidhavyayogasya bhaṅgo bhavati niścayāt ||49||",
+        "SimpleMeaning": "Mars in the first, fourth, seventh, eighth, or twelfth house, when devoid of benefic aspect or conjunction, is described as a serious marital affliction. The following verses extend the rule to both genders and state a matching-based cancellation.",
+        "ReferenceType": "DirectReference",
+        "VerificationStatus": "Verified",
+        "ScopeNote": "The benefic-aspect or benefic-conjunction condition in verse 47 must be evaluated. The classical wording is severe and should be presented in the portal using careful, non-fatalistic language.",
+        "EditionNote": "Chapter and verse numbering follows the verified 97-chapter online Sanskrit recension; numbering may vary across printed editions."
+      },
+      "References": [
+        "Traditional Vedic astrology practice"
+      ]
+    },
+    {
+      "Key": "kaal_sarpa",
+      "Name": "Kaal Sarpa Dosha",
+      "Category": "ಕರ್ಮ ಸಂಬಂಧಿತ",
+      "Nature": "ಸವಾಲಿನ",
+      "Description": "ಎಲ್ಲಾ ಗೋಚರ ಗ್ರಹಗಳು ರಾಹು-ಕೇತು ಅಕ್ಷದೊಳಗೆ ಸುತ್ತುವರಿದಾಗ ಕಾಲಸರ್ಪ ದೋಷದ ಸೂಚನೆ ಎಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ.",
+      "ImpactAreas": [
+        {
+          "Category": "ಮಾನಸಿಕ ಮತ್ತು ಭಾವನಾತ್ಮಕ",
+          "Statements": [
+            "ಜಾತಕನಿಗೆ ಆಂತರಿಕ ಒತ್ತಡ, ಚಂಚಲತೆ ಅಥವಾ ಮರುಕಳಿಸುವ ಆಲೋಚನೆಗಳು ಕಾಡಬಹುದು.",
+            "ರಾಹು ಮತ್ತು ಕೇತು ದಶೆಗಳಲ್ಲಿ ಜೀವನದ ಅನುಭವಗಳು ತೀವ್ರವಾಗಿರಬಹುದು.",
+            "ಕ್ರಮಬದ್ಧತೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ನೆಲೆಯಿಂದ ಭಾವನಾತ್ಮಕ ಸ್ಥಿರತೆ ಉತ್ತಮಗೊಳ್ಳುತ್ತದೆ."
+          ]
+        },
+        {
+          "Category": "ವೃತ್ತಿ",
+          "Statements": [
+            "ವಿಳಂಬ, ಹಿನ್ನಡೆ ಅಥವಾ ಅಸಾಮಾನ್ಯ ತಿರುವುಗಳ ನಂತರ ಪ್ರಗತಿ ದೊರೆಯಬಹುದು.",
+            "ಗಮನ ಮತ್ತು ದಿಕ್ಕು ಸ್ಥಿರವಾದಾಗ ಗುರುತింపు ಸುಧಾರಿಸಬಹುದು.",
+            "ಅಸಾಂಪ್ರದಾಯಿಕ ಕ್ಷೇತ್ರಗಳು, ಸಂಶೋಧನೆ, ತಂತ್ರಜ್ಞಾನ ಅಥವಾ ಗುಪ್ತ ವಿಷಯಗಳು ಜಾತಕನನ್ನು ಆಕರ್ಷಿಸಬಹುದು."
+          ]
+        },
+        {
+          "Category": "ಸಂಬಂಧಗಳು",
+          "Statements": [
+            "ನಂಬಿಕೆ ಮತ್ತು ನಿರೀಕ್ಷೆಗಳನ್ನು ಜಾಗರೂಕತೆಯಿಂದ ನಿರ್ವಹಿಸಬೇಕಾಗಬಹುದು.",
+            "ಸಂಬಂಧಗಳು ಕರ್ಮಸಂಬಂಧಿತ, ತೀವ್ರ ಅಥವಾ ಪರಿವರ್ತನಾತ್ಮಕವಾಗಿ ಅನಿಸಬಹುದು.",
+            "ಒತ್ತಡದ ಸಮಯದಲ್ಲಿ ಸ್ಪಷ್ಟ ಸಂವಹನವು ತಪ್ಪುಗ್ರಹಿಕೆಗಳನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ."
+          ]
+        },
+        {
+          "Category": "ಹಣಕಾಸಿನ",
+          "Statements": [
+            "ಹಣಕಾಸಿನಲ್ಲಿ ಹಠಾತ್ ಲಾಭ ಮತ್ತು ಖರ್ಚುಗಳು ಕಾಣಿಸಬಹುದು.",
+            "ಊಹಾತ್ಮಕ ನಿರ್ಧಾರಗಳನ್ನು ಎಚ್ಚರಿಕೆಯಿಂದ ಕೈಗೊಳ್ಳಬೇಕು.",
+            "ದೀರ್ಘಕಾಲದ ಯೋಜನೆಯು ರಾಹು-ಕೇತುಗಳ ಏರಿಳಿತವನ್ನು ಕಡಿಮೆ ಮಾಡಲು ನೆರವಾಗುತ್ತದೆ."
+          ]
+        },
+        {
+          "Category": "ಆಧ್ಯಾತ್ಮಿಕ",
+          "Statements": [
+            "ಈ ದೋಷವು ಜಾತಕನನ್ನು ಆಳವಾದ ಆತ್ಮಪರಿಶೀಲನೆ ಮತ್ತು ವೈರಾಗ್ಯದತ್ತ ಕೊಂಡೊಯ್ಯಬಹುದು.",
+            "ರಾಹು-ಕೇತು ಪರಿಹಾರಗಳು ಮತ್ತು ಮಂತ್ರಾಭ್ಯಾಸ ಸ್ಥಿರತೆ ತರಬಹುದು.",
+            "ಸೇವೆ, ದಾನ ಮತ್ತು ಶಿಸ್ತಿನ ದಿನಚರಿಗಳು ಕರ್ಮದ ಒತ್ತಡವನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತವೆ."
+          ]
+        }
+      ],
+      "Remedies": [
+        "ಅರ್ಹ ಪುರೋಹಿತರ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ರಾಹು-ಕೇತು ಶಾಂತಿ ಅಥವಾ ನವಗ್ರಹ ಶಾಂತಿ ನೆರವೇರಿಸಿ.",
+        "ಶಿವನನ್ನು ಆರಾಧಿಸಿ ಮತ್ತು ಮಹಾಮೃತ್ಯುಂಜಯ ಮಂತ್ರವನ್ನು ಪಠಿಸಿ.",
+        "ರಾಹು/ಕೇತು ದಶೆಗಳಲ್ಲಿ ಶಿಸ್ತಿನ ಸೇವೆ, ದಾನ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಅಭ್ಯಾಸವನ್ನು ಬಲಪಡಿಸಿ."
+      ],
+      "Shloka": {
+        "SourceText": "Brihat Parashara Hora Shastra",
+        "Chapter": 84,
+        "ChapterTitle": "Pacification of Planetary Afflictions",
+        "Verses": "1",
+        "Sanskrit": "ग्रहाणां दोषशान्त्यर्थं तेषां पूजाविधिं वद ।\nमानवानां हितार्थाय संक्षेपात् कृपया मुने ॥१॥",
+        "Transliteration": "grahāṇāṃ doṣaśāntyarthaṃ teṣāṃ pūjāvidhiṃ vada | mānavānāṃ hitārthāya saṃkṣepāt kṛpayā mune ||1||",
+        "SimpleMeaning": "Maitreya asks Parashara to explain the worship procedures used for pacifying planetary afflictions for human welfare.",
+        "ReferenceType": "GeneralRemedialReference",
+        "VerificationStatus": "VerifiedRelatedVerse",
+        "ScopeNote": "No direct named Kaal Sarpa Dosha formation has been verified in Brihat Parashara Hora Shastra. This is a general graha-dosha pacification reference and must not be displayed as Parashara's definition of Kaal Sarpa Dosha.",
+        "EditionNote": "Chapter and verse numbering follows the verified 97-chapter online Sanskrit recension; numbering may vary across printed editions."
+      },
+      "References": [
+        "Traditional Vedic astrology practice"
+      ],
+      "ExcludeFromCompatibility": true
+    },
+    {
+      "Key": "chandra_grahan",
+      "Name": "Chandra Grahan Dosha",
+      "Category": "ಮನಸ್ಸು",
+      "Nature": "ಸವಾಲಿನ",
+      "Description": "ಚಂದ್ರನು ರಾಹು ಅಥವಾ ಕೇತುಗಳೊಂದಿಗೆ ನಿಕಟ ಸಂಬಂಧ ಹೊಂದಿದಾಗ ಚಂದ್ರಗ್ರಹಣ ದೋಷವನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಇದು ಭಾವನಾತ್ಮಕ ಸ್ಪಷ್ಟತೆ, ಮನಶ್ಶಾಂತಿ ಮತ್ತು ಮಾನಸಿಕ ಸ್ಥಿರತೆಯ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಬಹುದು.",
+      "ImpactAreas": [
+        {
+          "Category": "ಮಾನಸಿಕ ಮತ್ತು ಭಾವನಾತ್ಮಕ",
+          "Statements": [
+            "ಭಾವನಾತ್ಮಕ ಏರಿಳಿತ, ಅತಿಯಾದ ಚಿಂತನೆ ಅಥವಾ ಕಳವಳ ಹೆಚ್ಚಾಗಿ ಕಾಣಿಸಬಹುದು.",
+            "ಒತ್ತಡದ ಅವಧಿಯಲ್ಲಿ ಜಾತಕನಿಗೆ ಮನಶ್ಶಾಂತಿ ಕಾಪಾಡಿಕೊಳ್ಳುವುದು ಕಷ್ಟವಾಗಬಹುದು.",
+            "ಚಂದ್ರ ಸಕ್ರಿಯವಾದಾಗ ಮನಸ್ಥಿತಿಯ ಏರಿಳಿತ, ನಿದ್ರೆಯ ತೊಂದರೆ ಅಥವಾ ಸ್ಪಷ್ಟ ಕನಸುಗಳು ಕಾಣಿಸಬಹುದು."
+          ]
+        },
+        {
+          "Category": "ಸಂಬಂಧಗಳು",
+          "Statements": [
+            "ತಾಯಿ ಅಥವಾ ತಾಯಿ ಸಮಾನ ವ್ಯಕ್ತಿಗಳೊಂದಿಗಿನ ಸಂಬಂಧ ಭಾವನಾತ್ಮಕವಾಗಿ ಏರಿಳಿತಗೊಳ್ಳಬಹುದು.",
+            "ನಿಕಟ ಸಂಬಂಧಗಳಲ್ಲಿ ನಂಬಿಕೆಯ ಸಮಸ್ಯೆ, ಭಾವನಾತ್ಮಕ ಅವಲಂಬನೆ ಅಥವಾ ದೂರವು ಕಾಣಿಸಬಹುದು.",
+            "ಭಾವನೆಗಳನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ವ್ಯಕ್ತಪಡಿಸಲು ಉದ್ದೇಶಪೂರ್ವಕ ಪ್ರಯತ್ನ ಮತ್ತು ಪ್ರಬುದ್ಧತೆ ಅಗತ್ಯವಾಗಬಹುದು."
+          ]
+        },
+        {
+          "Category": "ವೃತ್ತಿ",
+          "Statements": [
+            "ಭಾವನೆಗಳು ಮತ್ತು ಭಯವು ವಿವೇಚನೆಯನ್ನು ಆವರಿಸಿದಾಗ ನಿರ್ಧಾರ ಕೈಗೊಳ್ಳುವುದು ಗೊಂದಲಕರವಾಗಬಹುದು.",
+            "ವಿಶೇಷವಾಗಿ ರಾಹು ಅಥವಾ ಕೇತು ದಶೆಯಲ್ಲಿ ಪ್ರಯತ್ನಗಳಿದ್ದರೂ ಗುರುತింపు ತಡವಾಗಬಹುದು.",
+            "ಮಾನಸಿಕ ಪ್ರಬುದ್ಧತೆ ಮತ್ತು ಸ್ಥಿರ ದಿಕ್ಕು ರೂಪುಗೊಂಡ ನಂತರ ಯಶಸ್ಸು ಸಾಮಾನ್ಯವಾಗಿ ಸುಧಾರಿಸುತ್ತದೆ."
+          ]
+        },
+        {
+          "Category": "ಹಣಕಾಸಿನ",
+          "Statements": [
+            "ಮನಸ್ಥಿತಿ, ಆತಂಕ ಅಥವಾ ಆವೇಗವು ಹಣಕಾಸಿನ ನಿರ್ಧಾರಗಳ ಮೇಲೆ ಪ್ರಭಾವ ಬೀರಬಹುದು.",
+            "ಸ್ಪಷ್ಟ ಯೋಜನೆಯಿಲ್ಲದಿದ್ದರೆ ಉಳಿತಾಯದ ಅಭ್ಯಾಸಗಳು ಅಸ್ಥಿರವಾಗಬಹುದು.",
+            "ರಾಹು ಅಥವಾ ಕೇತು ದಶೆಗಳಲ್ಲಿ ಅನಿರೀಕ್ಷಿತ ಲಾಭ ಮತ್ತು ನಷ್ಟಗಳು ಕಾಣಿಸಬಹುದು."
+          ]
+        },
+        {
+          "Category": "ಆರೋಗ್ಯ",
+          "Statements": [
+            "ಒತ್ತಡಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ತೊಂದರೆಗಳು, ತಲೆನೋವು ಅಥವಾ ಮೈಗ್ರೇನ್ ಬಗ್ಗೆ ಗಮನ ಅಗತ್ಯವಾಗಬಹುದು.",
+            "ಭಾವನಾತ್ಮಕ ಒತ್ತಡದಲ್ಲಿ ನಿದ್ರೆಯ ತೊಂದರೆ ಅಥವಾ ಮನೋದೈಹಿಕ ಸಮಸ್ಯೆಗಳು ಉಂಟಾಗಬಹುದು.",
+            "ಶಾಂತ ದಿನಚರಿ ಮತ್ತು ಭಾವನಾತ್ಮಕ ನಿಯಂತ್ರಣವು ಒಟ್ಟಾರೆ ಆರೋಗ್ಯಕ್ಕೆ ಬೆಂಬಲ ನೀಡುತ್ತವೆ."
+          ]
+        },
+        {
+          "Category": "ಆಧ್ಯಾತ್ಮಿಕ",
+          "Statements": [
+            "ಈ ಸ್ಥಾನವು ಧ್ಯಾನ, ಮಂತ್ರ ಮತ್ತು ಆಂತರಿಕ ಚೇತರಿಕೆಯಲ್ಲಿ ಆಸಕ್ತಿಯನ್ನು ಹೆಚ್ಚಿಸಬಹುದು.",
+            "ಚಂದ್ರನ ಬಲವರ್ಧಕ ಆಚರಣೆಗಳು ಭಾವನಾತ್ಮಕ ಸ್ಥಿರತೆಯನ್ನು ಬೆಳೆಸುತ್ತವೆ.",
+            "ಶಿವನ ಆರಾಧನೆ ಮತ್ತು ಸೋಮವಾರದ ಶಿಸ್ತಿನ ಆಚರಣೆಗಳು ಮನಶ್ಶಾಂತಿಗೆ ನೆರವಾಗಬಹುದು."
+          ]
+        }
+      ],
+      "Remedies": [
+        "ಶಿವನನ್ನು ಆರಾಧಿಸಿ ಮತ್ತು ಮಹಾಮೃತ್ಯುಂಜಯ ಮಂತ್ರವನ್ನು ಪಠಿಸಿ.",
+        "ಸೋಮವಾರದಂದು ಅಕ್ಕಿ, ಹಾಲು ಅಥವಾ ಬಟ್ಟೆಯಂತಹ ಬಿಳಿ ವಸ್ತುಗಳನ್ನು ದಾನ ಮಾಡಿ.",
+        "ಧ್ಯಾನ, ಜಲಾರ್ಪಣೆ ಮತ್ತು ಶಿಸ್ತಿನ ನಿದ್ರೆಯಂತಹ ಚಂದ್ರಬಲ ಹೆಚ್ಚಿಸುವ ಆಚರಣೆಗಳನ್ನು ಅನುಸರಿಸಿ."
+      ],
+      "Shloka": {
+        "SourceText": "Brihat Parashara Hora Shastra",
+        "Chapter": 84,
+        "ChapterTitle": "Pacification of Planetary Afflictions",
+        "Verses": "1",
+        "Sanskrit": "ग्रहाणां दोषशान्त्यर्थं तेषां पूजाविधिं वद ।\nमानवानां हितार्थाय संक्षेपात् कृपया मुने ॥१॥",
+        "Transliteration": "grahāṇāṃ doṣaśāntyarthaṃ teṣāṃ pūjāvidhiṃ vada | mānavānāṃ hitārthāya saṃkṣepāt kṛpayā mune ||1||",
+        "SimpleMeaning": "Maitreya asks Parashara to explain the worship procedures used for pacifying planetary afflictions for human welfare.",
+        "ReferenceType": "GeneralRemedialReference",
+        "VerificationStatus": "VerifiedRelatedVerse",
+        "ScopeNote": "No direct named Chandra Grahan Dosha definition based on Moon-Rahu or Moon-Ketu conjunction has been verified in this BPHS recension. Use this only as a general planetary-affliction and pacification reference.",
+        "EditionNote": "Chapter and verse numbering follows the verified 97-chapter online Sanskrit recension; numbering may vary across printed editions."
+      },
+      "References": [
+        "Traditional Vedic astrology practice"
+      ],
+      "ExcludeFromCompatibility": true
+    },
+    {
+      "Key": "surya_grahan",
+      "Name": "Surya Grahan Dosha",
+      "Category": "ಅಧಿಕಾರ ಮತ್ತು ಜೀವಶಕ್ತಿ",
+      "Nature": "ಸವಾಲಿನ",
+      "Description": "ಸೂರ್ಯನು ರಾಹು ಅಥವಾ ಕೇತುವಿನೊಂದಿಗೆ ನಿಕಟ ಸಂಬಂಧ ಹೊಂದಿದಾಗ ಸೂರ್ಯ ಗ್ರಹಣ ದೋಷವನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಇದು ಆತ್ಮವಿಶ್ವಾಸ, ಅಧಿಕಾರ, ತಂದೆಯ ಬೆಂಬಲ, ಗುರುತಿಸಿಕೊಳ್ಳುವಿಕೆ ಮತ್ತು ಆಂತರಿಕ ಸ್ಪಷ್ಟತೆಯ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಬಹುದು.",
+      "ImpactAreas": [
+        {
+          "Category": "ಸ್ವಯಂ ಮತ್ತು ಆತ್ಮವಿಶ್ವಾಸ",
+          "Statements": [
+            "ಆತ್ಮವಿಶ್ವಾಸವು ಬಲವಾದ ಮಹತ್ವಾಕಾಂಕ್ಷೆ ಮತ್ತು ಸ್ವಯಂ-ಸಂದೇಹದ ನಡುವೆ ಏರುಪೇರಾಗಬಹುದು.",
+            "ಅಧಿಕಾರದಲ್ಲಿರುವವರು ಗಮನಿಸದಿರುವಂತೆ ಅಥವಾ ತಪ್ಪಾಗಿ ಅರ್ಥೈಸಿದಂತೆ ಅನಿಸಬಹುದು.",
+            "ಅಹಂ, ಕರ್ತವ್ಯ ಮತ್ತು ಶಿಸ್ತು ಸಮತೋಲನದಲ್ಲಿದ್ದಾಗ ವ್ಯಕ್ತಿತ್ವದ ನೆಲೆ ಬಲವಾಗುತ್ತದೆ."
+          ]
+        },
+        {
+          "Category": "ವೃತ್ತಿ",
+          "Statements": [
+            "ಗುರುತಿಸುವಿಕೆ ವಿಳಂಬ ಅಥವಾ ಅಸಾಮಾನ್ಯ ತಿರುವುಗಳ ನಂತರ ದೊರೆಯಬಹುದು.",
+            "ಅಹಂಕಾರದಿಂದ ಮಾಡಿದ ನಿರ್ಧಾರಗಳು ಅಧಿಕಾರ ಸಂಘರ್ಷಕ್ಕೆ ಕಾರಣವಾಗಬಹುದು.",
+            "ಪಾರದರ್ಶಕತೆ ಮತ್ತು ಹೊಣೆಗಾರಿಕೆಯನ್ನು ಪಾಲಿಸಿದಾಗ ನಾಯಕತ್ವ ಉತ್ತಮಗೊಳ್ಳುತ್ತದೆ."
+          ]
+        },
+        {
+          "Category": "ಕುಟುಂಬ",
+          "Statements": [
+            "ತಂದೆ, ಮಾರ್ಗದರ್ಶಕರು ಅಥವಾ ಹಿರಿಯರೊಂದಿಗಿನ ಸಂಬಂಧಗಳನ್ನು ಗುಣಪಡಿಸುವ ಅಗತ್ಯವಿರಬಹುದು.",
+            "ಸೂರ್ಯ, ರಾಹು ಅಥವಾ ಕೇತು ದಶೆಯ ಸಮಯದಲ್ಲಿ ಕುಟುಂಬದ ನಿರೀಕ್ಷೆಗಳು ಭಾರವಾಗಿ ಅನಿಸಬಹುದು.",
+            "ಗೌರವಪೂರ್ಣ ಸಂವಹನವು ಅಹಂಕಾರದಿಂದ ಉಂಟಾದ ಅಂತರವನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ."
+          ]
+        },
+        {
+          "Category": "ಆರೋಗ್ಯ",
+          "Statements": [
+            "ಚೈತನ್ಯ, ಕಣ್ಣುಗಳು, ತಲೆನೋವು ಅಥವಾ ಉಷ್ಣತೆಗೆ ಸಂಬಂಧಿಸಿದ ಒತ್ತಡದ ಬಗ್ಗೆ ಗಮನ ಅಗತ್ಯವಾಗಬಹುದು.",
+            "ನಿಯಮಿತ ದಿನಚರಿ ಮತ್ತು ಸೂರ್ಯಪ್ರಕಾಶದ ಶಿಸ್ತಿನ ಬಳಕೆ ಸ್ಥಿರತೆಗೆ ನೆರವಾಗುತ್ತದೆ.",
+            "ಅತಿಯಾದ ಕೆಲಸವು ಸಹಜ ತೇಜಸ್ಸು ಮತ್ತು ಆತ್ಮವಿಶ್ವಾಸವನ್ನು ಕಡಿಮೆ ಮಾಡಬಹುದು."
+          ]
+        },
+        {
+          "Category": "ಆಧ್ಯಾತ್ಮಿಕ",
+          "Statements": [
+            "ಸೂರ್ಯ ಸಂಬಂಧಿತ ಶಿಸ್ತು ವಿನಯ ಮತ್ತು ಸ್ಪಷ್ಟತೆಗೆ ಬೆಂಬಲ ನೀಡುತ್ತದೆ.",
+            "ತಂದೆ ಸಮಾನ ವ್ಯಕ್ತಿಗಳು, ಶಿಕ್ಷಕರು ಅಥವಾ ಹಿರಿಯರ ಸೇವೆ ಪ್ರಯೋಜನಕಾರಿ.",
+            "ಸೂರ್ಯೋದಯದ ಸಮಯದ ನಿತ್ಯ ಪ್ರಾರ್ಥನೆಯು ಸೂರ್ಯ ತತ್ತ್ವವನ್ನು ಸ್ಥಿರಗೊಳಿಸಲು ನೆರವಾಗಬಹುದು."
+          ]
+        }
+      ],
+      "Remedies": [
+        "ಶಿಸ್ತು ಮತ್ತು ವಿನಯದಿಂದ ಉದಯಿಸುವ ಸೂರ್ಯನಿಗೆ ಅರ್ಘ್ಯ ನೀಡಿ.",
+        "ಭಾನುವಾರದಂದು ಆದಿತ್ಯ ಹೃದಯಂ ಅಥವಾ ಸೂರ್ಯ ಮಂತ್ರವನ್ನು ಪಠಿಸಿ.",
+        "ಅಹಂಕಾರವಿಲ್ಲದೆ ತಂದೆ, ಶಿಕ್ಷಕರು, ಹಿರಿಯರು ಅಥವಾ ಸಾರ್ವಜನಿಕ ಹಿತದ ಕಾರ್ಯಗಳಿಗೆ ಸೇವೆ ಮಾಡಿ."
+      ],
+      "Shloka": {
+        "SourceText": "Brihat Parashara Hora Shastra",
+        "Chapter": 84,
+        "ChapterTitle": "Pacification of Planetary Afflictions",
+        "Verses": "1",
+        "Sanskrit": "ग्रहाणां दोषशान्त्यर्थं तेषां पूजाविधिं वद ।\nमानवानां हितार्थाय संक्षेपात् कृपया मुने ॥१॥",
+        "Transliteration": "grahāṇāṃ doṣaśāntyarthaṃ teṣāṃ pūjāvidhiṃ vada | mānavānāṃ hitārthāya saṃkṣepāt kṛpayā mune ||1||",
+        "SimpleMeaning": "Maitreya asks Parashara to explain the worship procedures used for pacifying planetary afflictions for human welfare.",
+        "ReferenceType": "GeneralRemedialReference",
+        "VerificationStatus": "VerifiedRelatedVerse",
+        "ScopeNote": "No direct named Surya Grahan Dosha definition based on Sun-Rahu or Sun-Ketu conjunction has been verified in this BPHS recension. Use this only as a general planetary-affliction and pacification reference.",
+        "EditionNote": "Chapter and verse numbering follows the verified 97-chapter online Sanskrit recension; numbering may vary across printed editions."
+      },
+      "References": [
+        "Traditional Vedic astrology practice"
+      ],
+      "ExcludeFromCompatibility": true
+    },
+    {
+      "Key": "guru_chandal",
+      "Name": "Guru Chandal Dosha",
+      "Category": "ಜ್ಞಾನ ಮತ್ತು ವಿವೇಚನೆ",
+      "Nature": "ಸವಾಲಿನ",
+      "Description": "ಗುರುವು ರಾಹು ಅಥವಾ ಕೇತುಗಳೊಂದಿಗೆ ನಿಕಟ ಸಂಬಂಧ ಹೊಂದಿದಾಗ ಗುರು ಚಾಂಡಾಲ ದೋಷವನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಇದು ವಿವೇಚನೆ, ನಂಬಿಕೆ, ಗುರುಗಳು, ನೈತಿಕತೆ ಮತ್ತು ಮಾರ್ಗದರ್ಶನದ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಬಹುದು.",
+      "ImpactAreas": [
+        {
+          "Category": "ಜ್ಞಾನ ಮತ್ತು ನಂಬಿಕೆ",
+          "Statements": [
+            "ನಂಬಿಕೆಗಳು ಅಸಾಂಪ್ರದಾಯಿಕ ಅಥವಾ ತೀವ್ರವಾಗಬಹುದು, ಅಥವಾ ಅವುಗಳನ್ನು ಆಗಾಗ್ಗೆ ಪ್ರಶ್ನಿಸಬಹುದು.",
+            "ಜಾತಕನಿಗೆ ಶಿಕ್ಷಕರು ಅಥವಾ ಸಾಂಪ್ರದಾಯಿಕ ಮಾರ್ಗದರ್ಶನವನ್ನು ನಂಬಲು ಕಷ್ಟವಾಗಬಹುದು.",
+            "ಕುತೂಹಲದೊಂದಿಗೆ ವಿನಯವನ್ನು ಸಮತೋಲನಗೊಳಿಸಿದಾಗ ಜ್ಞಾನ ಪ್ರಬುದ್ಧವಾಗುತ್ತದೆ."
+          ]
+        },
+        {
+          "Category": "ವೃತ್ತಿ",
+          "Statements": [
+            "ಸಲಹೆ, ಬೋಧನೆ, ಕಾನೂನು, ಹಣಕಾಸು ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪಾತ್ರಗಳಲ್ಲಿ ನೈತಿಕ ಸ್ಪಷ್ಟತೆ ವಿಶೇಷವಾಗಿ ಅಗತ್ಯ.",
+            "ಸುಲಭಮಾರ್ಗಗಳು ಮತ್ತು ಅತಿರಂಜಿತ ಭರವಸೆಗಳನ್ನು ತಪ್ಪಿಸಬೇಕು.",
+            "ಅರ್ಹ ಮಾರ್ಗದರ್ಶಕರು ಮತ್ತು ಶಿಸ್ತಿನ ಅಧ್ಯಯನದಿಂದ ಪ್ರಗತಿ ಸುಧಾರಿಸುತ್ತದೆ."
+          ]
+        },
+        {
+          "Category": "ಸಂಬಂಧಗಳು",
+          "Statements": [
+            "ಮೌಲ್ಯಗಳು ಅಥವಾ ನಂಬಿಕೆಗಳಲ್ಲಿನ ಭಿನ್ನತೆಗಳು ನಿಕಟ ಸಂಬಂಧಗಳ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಬಹುದು.",
+            "ಜಾತಕನಿಗೆ ವಿಶಿಷ್ಟ ಶಿಕ್ಷಕರು, ಮಾರ್ಗದರ್ಶಕರು ಅಥವಾ ಸಲಹೆಗಾರರು ಎದುರಾಗಬಹುದು.",
+            "ಕುರುಡು ನಂಬಿಕೆಯಿಲ್ಲದೆ ಜ್ಞಾನ ಪರಂಪರೆಗಳನ್ನು ಗೌರವಿಸುವುದು ಸಮತೋಲನ ತರುತ್ತದೆ."
+          ]
+        },
+        {
+          "Category": "ಹಣಕಾಸಿನ",
+          "Statements": [
+            "ಪ್ರಚಾರ ಅಥವಾ ಅತಿಯಾದ ಆತ್ಮವಿಶ್ವಾಸದ ಆಧಾರದ ಊಹಾತ್ಮಕ ನಿರ್ಧಾರಗಳು ಅಪಾಯ ತರಬಹುದು.",
+            "ಪರಿಶೀಲಿತ ಮಾಹಿತಿಯಿಂದ ಹಣಕಾಸಿನ ವಿವೇಚನೆ ಸುಧಾರಿಸುತ್ತದೆ.",
+            "ಹಠಾತ್ ಬೆಳವಣಿಗೆಯ ಭರವಸೆಗಳಿಗಿಂತ ದೀರ್ಘಕಾಲದ ಯೋಜನೆ ಉತ್ತಮ."
+          ]
+        },
+        {
+          "Category": "ಆಧ್ಯಾತ್ಮಿಕ",
+          "Statements": [
+            "ಗೊಂದಲದ ನಂತರ ಈ ಸ್ಥಾನವು ಆಳವಾದ ಆಧ್ಯಾತ್ಮಿಕ ಅನ್ವೇಷಣೆಗೆ ಪ್ರೇರೇಪಿಸಬಹುದು.",
+            "ಗುರುಪೂಜೆ ಮತ್ತು ಶಿಕ್ಷಕರ ಸೇವೆಯು ಸುಧಾರಣೆಗೆ ನೆರವಾಗುತ್ತವೆ.",
+            "ಸತ್ಯನಿಷ್ಠೆ ಮತ್ತು ದಾನವು ಗುರುವಿನ ಉನ್ನತ ಅಭಿವ್ಯಕ್ತಿಯನ್ನು ಬಲಪಡಿಸುತ್ತವೆ."
+          ]
+        }
+      ],
+      "Remedies": [
+        "ನಿಜವಾದ ಶಿಕ್ಷಕರು, ಹಿರಿಯರು ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಮಾರ್ಗದರ್ಶಕರನ್ನು ಗೌರವಿಸಿ ಸೇವೆ ಮಾಡಿ.",
+        "ಗುರುವಾರದಂದು ಗುರು ಮಂತ್ರ ಅಥವಾ ವಿಷ್ಣು ಸಹಸ್ರನಾಮವನ್ನು ಪಠಿಸಿ.",
+        "ಸಾಮರ್ಥ್ಯಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಹಳದಿ ಆಹಾರ, ಪುಸ್ತಕಗಳು ಅಥವಾ ಶಿಕ್ಷಣ ನೆರವನ್ನು ದಾನ ಮಾಡಿ."
+      ],
+      "Shloka": {
+        "SourceText": "Brihat Parashara Hora Shastra",
+        "Chapter": 84,
+        "ChapterTitle": "Pacification of Planetary Afflictions",
+        "Verses": "1",
+        "Sanskrit": "ग्रहाणां दोषशान्त्यर्थं तेषां पूजाविधिं वद ।\nमानवानां हितार्थाय संक्षेपात् कृपया मुने ॥१॥",
+        "Transliteration": "grahāṇāṃ doṣaśāntyarthaṃ teṣāṃ pūjāvidhiṃ vada | mānavānāṃ hitārthāya saṃkṣepāt kṛpayā mune ||1||",
+        "SimpleMeaning": "No direct named Guru Chandal Yoga or Dosha definition for Jupiter with Rahu or Ketu has been verified in this BPHS recension. Do not present this verse as its formation rule.",
+        "ReferenceType": "GeneralRemedialReference",
+        "VerificationStatus": "VerifiedRelatedVerse",
+        "ScopeNote": "No direct named Guru Chandal Yoga or Dosha definition for Jupiter with Rahu or Ketu has been verified in this BPHS recension. Do not present this verse as its formation rule.",
+        "EditionNote": "Chapter and verse numbering follows the verified 97-chapter online Sanskrit recension; numbering may vary across printed editions."
+      },
+      "References": [
+        "Traditional Vedic astrology practice"
+      ],
+      "ExcludeFromCompatibility": true
+    },
+    {
+      "Key": "pitra",
+      "Name": "Pitra Dosha",
+      "Category": "ವಂಶ ಮತ್ತು ಪೂರ್ವಜರು",
+      "Nature": "ಸವಾಲಿನ",
+      "Description": "ಸೂರ್ಯ, ಒಂಬತ್ತನೇ ಭಾವ ಅಥವಾ ಅದರ ಅಧಿಪತಿ ಪೀಡಿತವಾಗಿದ್ದಾಗ ಪಿತೃ ದೋಷವನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಇದು ತಂದೆ, ಪೂರ್ವಜರು, ವಂಶದ ಆಶೀರ್ವಾದ, ಕರ್ತವ್ಯ ಮತ್ತು ವಂಶಪಾರಂಪರ್ಯ ಕರ್ಮ ಮಾದರಿಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ಒತ್ತಡವನ್ನು ಸೂಚಿಸಬಹುದು.",
+      "ImpactAreas": [
+        {
+          "Category": "ಕುಟುಂಬ ಮತ್ತು ವಂಶ",
+          "Statements": [
+            "ಜಾತಕನಿಗೆ ಕುಟುಂಬ ಅಥವಾ ಪೂರ್ವಜರ ಬಗ್ಗೆ ಬಗೆಹರಿಯದ ಹೊಣೆಗಾರಿಕೆ ಅನಿಸಬಹುದು.",
+            "ತಂದೆ ಅಥವಾ ಪಿತೃಪಕ್ಷದ ಹಿರಿಯರೊಂದಿಗಿನ ಸಂಬಂಧಕ್ಕೆ ಪ್ರಬುದ್ಧತೆ ಮತ್ತು ಕ್ಷಮೆ ಅಗತ್ಯವಾಗಬಹುದು.",
+            "ಕುಟುಂಬದ ಹಳೆಯ ನಡೆಗಳ ಮಾದರಿಗಳನ್ನು ಜಾಗರೂಕತೆಯಿಂದ ಎದುರಿಸದಿದ್ದರೆ ಅವು ಪುನರಾವರ್ತಿಸಬಹುದು."
+          ]
+        },
+        {
+          "Category": "ಭಾಗ್ಯ ಮತ್ತು ಧರ್ಮ",
+          "Statements": [
+            "ಶಿಸ್ತು ಮತ್ತು ಸೇವೆಯ ನಂತರ ಆಶೀರ್ವಾದ ಹಾಗೂ ಅವಕಾಶಗಳು ಹೆಚ್ಚಾಗಬಹುದು.",
+            "ಕರ್ತವ್ಯಗಳನ್ನು ನಿರ್ಲಕ್ಷಿಸಿದರೆ ಭಾಗ್ಯ ವಿಳಂಬವಾದಂತೆ ಅನಿಸಬಹುದು.",
+            "ಪರಂಪರೆಯನ್ನು ಗೌರವಿಸಿ ನೈತಿಕವಾಗಿ ನಡೆದುಕೊಳ್ಳುವುದು ಧರ್ಮಕ್ಕೆ ಬೆಂಬಲ ನೀಡುತ್ತದೆ."
+          ]
+        },
+        {
+          "Category": "ವೃತ್ತಿ",
+          "Statements": [
+            "ಮಾರ್ಗದರ್ಶಕರ ಬೆಂಬಲ ಏರುಪೇರಾಗಬಹುದು ಅಥವಾ ಜೀವನದಲ್ಲಿ ತಡವಾಗಿ ದೊರೆಯಬಹುದು.",
+            "ಬದ್ಧತೆಗಳನ್ನು ಗೌರವಿಸಿದಾಗ ವೃತ್ತಿಜೀವನದ ಸ್ಥಿರತೆ ಹೆಚ್ಚುತ್ತದೆ.",
+            "ಸಾರ್ವಜನಿಕ ಕರ್ತವ್ಯ, ಸೇವೆ ಅಥವಾ ಮಾರ್ಗದರ್ಶನಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಕೆಲಸ ಬೆಳವಣಿಗೆಗೆ ಉತ್ತೇಜನ ನೀಡಬಹುದು."
+          ]
+        },
+        {
+          "Category": "ಆಧ್ಯಾತ್ಮಿಕ",
+          "Statements": [
+            "ಪೂರ್ವಜರ ಸ್ಮರಣೆ ಮತ್ತು ಕೃತಜ್ಞತೆ ಪ್ರಮುಖ ಪರಿಹಾರಗಳಾಗುತ್ತವೆ.",
+            "ಪಿತೃ ಸಂಬಂಧಿತ ವಿಧಿಗಳು ಭಾವನಾತ್ಮಕ ಸಮಾಧಾನಕ್ಕೆ ಸಹಾಯ ಮಾಡಬಹುದು.",
+            "ಪೂರ್ವಜರ ಹೆಸರಿನಲ್ಲಿ ದಾನ ಮಾಡುವುದು ವಂಶಪಾರಂಪರ್ಯದ ನೋವು ಗುಣವಾಗಲು ನೆರವಾಗುತ್ತದೆ."
+          ]
+        }
+      ],
+      "Remedies": [
+        "ಸೂಕ್ತ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ಪೂರ್ವಜರ ಸ್ಮರಣೆ, ತರ್ಪಣ ಅಥವಾ ಪಿತೃ ಶಾಂತಿ ಮಾಡಿ.",
+        "ಪೋಷಕರು, ಹಿರಿಯರು ಮತ್ತು ಅಗತ್ಯವಿರುವವರಿಗೆ ಪ್ರಾಮಾಣಿಕವಾಗಿ ಸೇವೆ ಮಾಡಿ.",
+        "ಪೂರ್ವಜರ ಹೆಸರಿನಲ್ಲಿ ಆಹಾರ, ಬಟ್ಟೆ ಅಥವಾ ಅಗತ್ಯ ವಸ್ತುಗಳನ್ನು ದಾನ ಮಾಡಿ."
+      ],
+      "Shloka": {
+        "SourceText": "Brihat Parashara Hora Shastra",
+        "Chapter": 83,
+        "ChapterTitle": "Effects of Curses from Previous Birth",
+        "Verses": "22",
+        "Sanskrit": "भानुराशिस्थिते जीवे पुत्रेशे भानुसंयुते ।\nपुत्रे लग्ने च पापाढ्ये पितृशापात् सुतक्षयः ॥२२॥",
+        "Transliteration": "bhānurāśisthite jīve putreśe bhānusaṃyute | putre lagne ca pāpāḍhye pitṛśāpāt sutakṣayaḥ ||22||",
+        "SimpleMeaning": "When Jupiter is in a solar sign, the fifth lord is joined with the Sun, and both the fifth house and Ascendant are afflicted by malefics, loss of progeny is described as arising from a father's curse.",
+        "ReferenceType": "RelatedDirectReference",
+        "VerificationStatus": "Verified",
+        "ScopeNote": "This verse concerns a specific pitṛ-śāpa combination affecting progeny. It does not define the broader modern Pitra Dosha rule based on any affliction to the Sun, ninth house, or ninth lord.",
+        "EditionNote": "Chapter and verse numbering follows the verified 97-chapter online Sanskrit recension; numbering may vary across printed editions."
+      },
+      "References": [
+        "Traditional Vedic astrology practice"
+      ],
+      "ExcludeFromCompatibility": true
+    },
+    {
+      "Key": "shani",
+      "Name": "Shani Dosha",
+      "Category": "ವಿಳಂಬ ಮತ್ತು ಶಿಸ್ತು",
+      "Nature": "ಸವಾಲಿನ",
+      "Description": "ಶನಿಯು ಸೂಕ್ಷ್ಮ ಭಾವಗಳು ಅಥವಾ ಚಂದ್ರನ ಮೇಲೆ ಬಲವಾದ ಒತ್ತಡ ನೀಡಿದಾಗ ಶನಿ ದೋಷವನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಇದು ವಿಳಂಬ, ಹೊಣೆಗಾರಿಕೆ, ಭಯ, ಭಾರ, ಶಿಸ್ತು ಮತ್ತು ಕರ್ಮಸಂಬಂಧಿ ತಿದ್ದುಪಡಿಯ ಸೂಚನೆ ನೀಡಬಹುದು.",
+      "ImpactAreas": [
+        {
+          "Category": "ಮಾನಸಿಕ ಮತ್ತು ಭಾವನಾತ್ಮಕ",
+          "Statements": [
+            "ಜಾತಕನಿಗೆ ಭಾರ, ಒಂಟಿತನ, ಭಯ ಅಥವಾ ಭಾವನಾತ್ಮಕ ನೆಮ್ಮದಿ ತಡವಾಗುವ ಅನುಭವವಾಗಬಹುದು.",
+            "ತಾಳ್ಮೆಯು ಜೀವನದ ಪ್ರಮುಖ ಪಾಠವಾಗುತ್ತದೆ.",
+            "ಕ್ರಮಬದ್ಧತೆ ಮತ್ತು ವಾಸ್ತವಿಕ ನಿರೀಕ್ಷೆಗಳಿಂದ ಮಾನಸಿಕ ಸ್ಥಿರತೆ ಸುಧಾರಿಸುತ್ತದೆ."
+          ]
+        },
+        {
+          "Category": "ವೃತ್ತಿ",
+          "Statements": [
+            "ನಿರಂತರ ಪ್ರಯತ್ನದಿಂದ ಬೆಳವಣಿಗೆ ನಿಧಾನವಾದರೂ ದೀರ್ಘಕಾಲಿಕವಾಗಬಹುದು.",
+            "ಹೊಣೆಗಾರಿಕೆಗಳು ಬೇಗ ಬರಬಹುದು ಅಥವಾ ನಿರೀಕ್ಷೆಗಿಂತ ಭಾರವಾಗಿ ಅನಿಸಬಹುದು.",
+            "ದೀರ್ಘಕಾಲದ ಕೆಲಸ, ವ್ಯವಸ್ಥಿತ ಪ್ರಯತ್ನ, ಸೇವೆ ಮತ್ತು ಶಿಸ್ತು ಯಶಸ್ಸಿಗೆ ಬೆಂಬಲ ನೀಡುತ್ತವೆ."
+          ]
+        },
+        {
+          "Category": "ಸಂಬಂಧಗಳು",
+          "Statements": [
+            "ಸಂಬಂಧಗಳಿಗೆ ತಾಳ್ಮೆ, ನಿಷ್ಠೆ ಮತ್ತು ಪ್ರಾಯೋಗಿಕ ಬದ್ಧತೆ ಅಗತ್ಯವಾಗಬಹುದು.",
+            "ಭಯವನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ವ್ಯಕ್ತಪಡಿಸದಿದ್ದರೆ ಭಾವನಾತ್ಮಕ ಅಂತರ ಉಂಟಾಗಬಹುದು.",
+            "ಕಾಲಕ್ರಮೇಣ ಬೆಳೆದ ನಂಬಿಕೆಯಿಂದ ಸಂಬಂಧಗಳು ಬಲವಾಗುತ್ತವೆ."
+          ]
+        },
+        {
+          "Category": "ಆರೋಗ್ಯ",
+          "Statements": [
+            "ಮೂಳೆ, ಕೀಲು, ದೀರ್ಘಕಾಲದ ಆಯಾಸ ಅಥವಾ ಒತ್ತಡದ ಬಿಗಿತದ ಬಗ್ಗೆ ಕಾಳಜಿ ಅಗತ್ಯವಾಗಬಹುದು.",
+            "ನಿಯಮಿತ ಚಲನೆ ಮತ್ತು ಶಿಸ್ತಿನ ನಿದ್ರೆ ಶನಿಯ ಸಮತೋಲನಕ್ಕೆ ನೆರವಾಗುತ್ತವೆ.",
+            "ನಿರ್ಲಕ್ಷಿಸಿದ ಅಭ್ಯಾಸಗಳು ದೀರ್ಘಕಾಲದ ಭಾರವಾಗಬಹುದು."
+          ]
+        },
+        {
+          "Category": "ಆಧ್ಯಾತ್ಮಿಕ",
+          "Statements": [
+            "ಬಡವರು, ಹಿರಿಯರು, ಕಾರ್ಮಿಕರು ಮತ್ತು ಹಿಂದುಳಿದವರ ಸೇವೆಯು ಕಠಿಣತೆಯನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ.",
+            "ವಿನಯ ಮತ್ತು ಕರ್ತವ್ಯನಿಷ್ಠೆಯು ಪ್ರಮುಖ ಆಧ್ಯಾತ್ಮಿಕ ಪರಿಹಾರಗಳಾಗಿವೆ.",
+            "ಶನಿವಾರದ ಶಿಸ್ತಿನ ಆಚರಣೆ ಶಾಂತಿ ಮತ್ತು ಸಹನೆಯನ್ನು ತರಬಹುದು."
+          ]
+        }
+      ],
+      "Remedies": [
+        "ಶನಿವಾರದಂದು ಹಿರಿಯರು, ಕಾರ್ಮಿಕರು ಅಥವಾ ಬಡವರಿಗೆ ಸೇವೆ ಮಾಡಿ.",
+        "ಶಿಸ್ತಿನಿಂದ ಶನಿ ಮಂತ್ರ ಅಥವಾ ಹನುಮಾನ್ ಚಾಲೀಸಾವನ್ನು ಪಠಿಸಿ.",
+        "ಸಾಮರ್ಥ್ಯಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಕಪ್ಪು ಎಳ್ಳು, ಎಣ್ಣೆ, ಹೊದಿಕೆ ಅಥವಾ ಪಾದರಕ್ಷೆಗಳನ್ನು ದಾನ ಮಾಡಿ."
+      ],
+      "Shloka": {
+        "SourceText": "Brihat Parashara Hora Shastra",
+        "Chapter": 84,
+        "ChapterTitle": "Pacification of Planetary Afflictions",
+        "Verses": "26",
+        "Sanskrit": "यस्य यश्च यदा दुःस्थः स तं यत्नेन पूजयेत् ।\nएषां धात्रा वरो दत्तः पूजिताः पूजयिष्यथ ॥२६॥",
+        "Transliteration": "yasya yaśca yadā duḥsthaḥ sa taṃ yatnena pūjayet | eṣāṃ dhātrā varo dattaḥ pūjitaḥ pūjayiṣyatha ||26||",
+        "SimpleMeaning": "Whenever a planet is ill-placed for a person, that planet should be worshipped diligently; the Creator granted that honored planets should in turn bestow favor.",
+        "ReferenceType": "GeneralRemedialReference",
+        "VerificationStatus": "VerifiedRelatedVerse",
+        "ScopeNote": "This is a general rule for an ill-placed planet, applicable to Saturn among other planets. No single generic named Shani Dosha formation is defined by this verse.",
+        "EditionNote": "Chapter and verse numbering follows the verified 97-chapter online Sanskrit recension; numbering may vary across printed editions."
+      },
+      "References": [
+        "Traditional Vedic astrology practice"
+      ],
+      "ExcludeFromCompatibility": true
+    },
+    {
+      "Key": "kemadruma",
+      "Name": "Kemadruma Dosha",
+      "Category": "ಮನಸ್ಸು ಮತ್ತು ಬೆಂಬಲ",
+      "Nature": "ಸವಾಲಿನ",
+      "Description": "ಚಂದ್ರನ ಪಕ್ಕದ ಭಾವಗಳಲ್ಲಿ ಬೆಂಬಲದ ಗ್ರಹಗಳಿಲ್ಲದಾಗ ಕೇಮದ್ರುಮ ದೋಷವನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಇದು ಭಾವನಾತ್ಮಕ ಒಂಟಿತನ, ಅನಿಯಮಿತ ಬೆಂಬಲ ಮತ್ತು ಮನಸ್ಸು ನೆಲೆಗೊಳ್ಳಲು ಕಷ್ಟವಾಗುವುದನ್ನು ಸೂಚಿಸಬಹುದು.",
+      "ImpactAreas": [
+        {
+          "Category": "ಮಾನಸಿಕ ಮತ್ತು ಭಾವನಾತ್ಮಕ",
+          "Statements": [
+            "ಜನರಿದ್ದರೂ ಜಾತಕನಿಗೆ ಭಾವನಾತ್ಮಕ ಬೆಂಬಲವಿಲ್ಲವೆಂದು ಅನಿಸಬಹುದು.",
+            "ಪರಿಸರಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಮನಸ್ಥಿತಿ ಮತ್ತು ಆತ್ಮವಿಶ್ವಾಸದಲ್ಲಿ ಏರಿಳಿತವಾಗಬಹುದು.",
+            "ದಿನಚರಿ, ಸಮುದಾಯ ಮತ್ತು ಸ್ವಯಂ ಆರೈಕೆಯಿಂದ ಆಂತರಿಕ ಸ್ಥಿರತೆ ಬೆಳೆಯುತ್ತದೆ."
+          ]
+        },
+        {
+          "Category": "ಕುಟುಂಬ ಮತ್ತು ಸಂಬಂಧಗಳು",
+          "Statements": [
+            "ಕುಟುಂಬ ಅಥವಾ ಆಪ್ತ ಸ್ನೇಹಿತರ ಬೆಂಬಲ ಸ್ಥಿರವಾಗಿಲ್ಲವೆಂದು ಅನಿಸಬಹುದು.",
+            "ಜಾತಕನು ಸ್ವಾತಂತ್ರ್ಯವನ್ನು ಇಷ್ಟಪಟ್ಟರೂ ಭಾವನಾತ್ಮಕ ಭರವಸೆಯ ಅಗತ್ಯವಿರಬಹುದು.",
+            "ಆರೋಗ್ಯಕರ ಭಾವನಾತ್ಮಕ ಸಂವಹನವು ಒಂಟಿತನವನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ."
+          ]
+        },
+        {
+          "Category": "ಹಣಕಾಸಿನ",
+          "Statements": [
+            "ಭಾವನಾತ್ಮಕ ನಿರ್ಧಾರಗಳಿಂದ ಖರ್ಚು ಮಾಡಿದರೆ ಆದಾಯ ಮತ್ತು ಉಳಿತಾಯದಲ್ಲಿ ಏರಿಳಿತವಾಗಬಹುದು.",
+            "ಸರಳ ಬಜೆಟ್ ಮತ್ತು ನಿರಂತರ ಅಭ್ಯಾಸಗಳಿಂದ ಸ್ಥಿರತೆ ಸುಧಾರಿಸುತ್ತದೆ.",
+            "ಆವೇಗದ ನಿರ್ಧಾರಗಳನ್ನು ತಪ್ಪಿಸಲು ಪ್ರಾಯೋಗಿಕ ಬೆಂಬಲ ವ್ಯವಸ್ಥೆ ನೆರವಾಗುತ್ತದೆ."
+          ]
+        },
+        {
+          "Category": "ಆಧ್ಯಾತ್ಮಿಕ",
+          "Statements": [
+            "ಚಂದ್ರ ಸಂಬಂಧಿತ ಪರಿಹಾರಗಳು ಮತ್ತು ಧ್ಯಾನವು ಮನಸ್ಸನ್ನು ಸ್ಥಿರಗೊಳಿಸಲು ನೆರವಾಗುತ್ತವೆ.",
+            "ಆಹಾರ, ನೀರು ಅಥವಾ ಆರೈಕೆಗೆ ಸಂಬಂಧಿಸಿದ ಸೇವೆಯು ಭಾವನಾತ್ಮಕ ಚೇತರಿಕೆಗೆ ನೆರವಾಗುತ್ತದೆ.",
+            "ಕೃತಜ್ಞತೆಯ ನಿಯಮಿತ ಅಭ್ಯಾಸವು ಕೊರತೆಯ ಭಾವನೆಯನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ."
+          ]
+        }
+      ],
+      "Remedies": [
+        "ಸೋಮವಾರದ ಪ್ರಾರ್ಥನೆ, ಧ್ಯಾನ ಮತ್ತು ಶಿಸ್ತಿನ ನಿದ್ರೆಯಿಂದ ಚಂದ್ರನನ್ನು ಬಲಪಡಿಸಿ.",
+        "ಸಾಮರ್ಥ್ಯಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಅಕ್ಕಿ, ಹಾಲು ಅಥವಾ ಬಿಳಿ ಆಹಾರವನ್ನು ದಾನ ಮಾಡಿ.",
+        "ನೀರಿನ ಸಮೀಪ ಸಮಯ ಕಳೆಯಿರಿ ಮತ್ತು ಶಾಂತಿದಾಯಕ ದಿನಚರಿಯನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿ."
+      ],
+      "Shloka": {
+        "SourceText": "Brihat Parashara Hora Shastra",
+        "Chapter": 37,
+        "ChapterTitle": "Lunar Yogas",
+        "Verses": "11-12",
+        "Sanskrit": "चन्द्रादाद्यधनाऽन्त्यस्थो विना भानुं न चेद्ग्रहः ।\nकश्चित् स्याद्वा विना चन्द्रं लग्नात् केन्द्रगतोऽथ वा ॥११॥\nयोगः केमद्रुमो नाम तत्र जातोऽतिगर्हितः ।\nबुद्धिविद्याविहीनश्च दरिद्रापत्तिसंयुतः ॥१२॥",
+        "Transliteration": "candrādādyadhanā'ntyastho vinā bhānuṃ na cedgrahaḥ | kaścit syādvā vinā candraṃ lagnāt kendragato'tha vā ||11|| yogaḥ kemadrumo nāma tatra jāto'tigarhitaḥ | buddhividyāvihīnaśca daridrāpattisaṃyutaḥ ||12||",
+        "SimpleMeaning": "The verses describe the absence of planets other than the Sun in the second and twelfth from the Moon, together with the stated Kendra condition, and name the resulting lunar combination Kemadruma.",
+        "ReferenceType": "DirectReference",
+        "VerificationStatus": "Verified",
+        "ScopeNote": "The complete verse 11 condition must be implemented; checking only empty adjacent houses from the Moon can produce false positives. Cancellation and overall Moon strength should be evaluated separately before reporting severity.",
+        "EditionNote": "Chapter and verse numbering follows the verified 97-chapter online Sanskrit recension; numbering may vary across printed editions."
+      },
+      "References": [
+        "Traditional Vedic astrology practice"
+      ],
+      "ExcludeFromCompatibility": true
+    },
+    {
+      "Key": "daridra",
+      "Name": "Daridra Dosha",
+      "Category": "ಹಣಕಾಸು ಮತ್ತು ಸ್ಥಿರತೆ",
+      "Nature": "ಸವಾಲಿನ",
+      "Description": "ಧನಾಧಿಪತಿಗಳು ಅಥವಾ ಧನ ಭಾವಗಳು ದುಸ್ಥಾನ, ಶನಿ ಅಥವಾ ರಾಹು-ಕೇತುಗಳ ಒತ್ತಡದಲ್ಲಿದ್ದಾಗ ದರಿದ್ರ ದೋಷವನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಇದು ಉಳಿತಾಯ, ಲಾಭ ಮತ್ತು ಭೌತಿಕ ಸೌಕರ್ಯಗಳಲ್ಲಿ ಅಸ್ಥಿರತೆಯನ್ನು ಸೂಚಿಸಬಹುದು.",
+      "ImpactAreas": [
+        {
+          "Category": "ಹಣಕಾಸಿನ",
+          "Statements": [
+            "ಆದಾಯ ಅಥವಾ ಕುಟುಂಬದ ಸಂಪನ್ಮೂಲಗಳ ಮೇಲಿನ ಒತ್ತಡದಿಂದ ಉಳಿತಾಯದಲ್ಲಿ ಏರಿಳಿತವಾಗಬಹುದು.",
+            "ಕಷ್ಟದ ಅವಧಿಯಲ್ಲಿ ಹಠಾತ್ ವೆಚ್ಚಗಳು ಅಥವಾ ಅಸ್ಥಿರ ಲಾಭಗಳು ಕಾಣಿಸಬಹುದು.",
+            "ಹಣಕಾಸಿನ ಶಿಸ್ತು, ಬಜೆಟ್ ಮತ್ತು ಎಚ್ಚರಿಕೆಯ ಯೋಜನೆ ಮುಖ್ಯವಾಗುತ್ತವೆ."
+          ]
+        },
+        {
+          "Category": "ವೃತ್ತಿ",
+          "Statements": [
+            "ವಿಳಂಬಗಳ ನಂತರ ಕೌಶಲ್ಯಾಭಿವೃದ್ಧಿ ಮತ್ತು ನಿರಂತರ ಕೆಲಸದಿಂದ ಆದಾಯ ಸುಧಾರಿಸಬಹುದು.",
+            "ಊಹಾತ್ಮಕ ಅಥವಾ ಅಸ್ಪಷ್ಟ ಹಣಕಾಸಿನ ಅವಕಾಶಗಳನ್ನು ಎಚ್ಚರಿಕೆಯಿಂದ ಪರಿಶೀಲಿಸಿ.",
+            "ಸುಲಭಮಾರ್ಗಗಳಿಗಿಂತ ಪ್ರಾಯೋಗಿಕ ಯೋಜನೆಯಿಂದ ಸ್ಥಿರ ಆದಾಯ ಬೆಳೆಯುತ್ತದೆ."
+          ]
+        },
+        {
+          "Category": "ಕುಟುಂಬ",
+          "Statements": [
+            "ಕುಟುಂಬದ ಹೊಣೆಗಾರಿಕೆಗಳು ಉಳಿತಾಯ ಮತ್ತು ಸಂಪನ್ಮೂಲಗಳ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಬಹುದು.",
+            "ಮಾತು, ಮೌಲ್ಯಗಳು ಮತ್ತು ಹಣದ ಅಭ್ಯಾಸಗಳಲ್ಲಿ ಜಾಗರೂಕ ತಿದ್ದುಪಡಿ ಅಗತ್ಯವಾಗಬಹುದು.",
+            "ಸ್ಪಷ್ಟ ಒಪ್ಪಂದಗಳು ಹಣಕಾಸಿನ ತಪ್ಪುಗ್ರಹಿಕೆಗಳನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತವೆ."
+          ]
+        },
+        {
+          "Category": "ಆಧ್ಯಾತ್ಮಿಕ",
+          "Statements": [
+            "ದಾನ ಮತ್ತು ಕೃತಜ್ಞತೆಯು ಕೊರತೆಯ ಮನೋಭಾವವನ್ನು ಕಡಿಮೆ ಮಾಡಲು ನೆರವಾಗುತ್ತವೆ.",
+            "ಲಕ್ಷ್ಮಿ ಮತ್ತು ವಿಷ್ಣುವಿನ ಆರಾಧನೆಯು ಸಮೃದ್ಧಿಗೆ ಸಂಬಂಧಿಸಿದ ಶಿಸ್ತಿಗೆ ಬೆಂಬಲ ನೀಡಬಹುದು.",
+            "ತೋರಿಕೆಗಿಂತ ತಮ್ಮ ಸಾಮರ್ಥ್ಯಕ್ಕೆ ತಕ್ಕಂತೆ ನೀಡುವುದು ಮುಖ್ಯ."
+          ]
+        }
+      ],
+      "Remedies": [
+        "ಶಿಸ್ತಿನ ಬಜೆಟ್ ಪಾಲಿಸಿ ಮತ್ತು ಊಹಾಪೋಹದ ಆರ್ಥಿಕ ನಿರ್ಧಾರಗಳನ್ನು ತಪ್ಪಿಸಿ.",
+        "ಶುಕ್ರವಾರ ಅಥವಾ ಗುರುವಾರದಂದು ಲಕ್ಷ್ಮೀ ದೇವಿ ಅಥವಾ ವಿಷ್ಣುವನ್ನು ಪೂಜಿಸಿ.",
+        "ಸಾಮರ್ಥ್ಯಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಅಗತ್ಯವಿರುವವರಿಗೆ ಆಹಾರ, ಧಾನ್ಯ ಅಥವಾ ಪ್ರಾಯೋಗಿಕ ನೆರವು ನೀಡಿ."
+      ],
+      "Shloka": {
+        "SourceText": "Brihat Parashara Hora Shastra",
+        "Chapter": 42,
+        "ChapterTitle": "Combinations Producing Poverty",
+        "Verses": "5-6",
+        "Sanskrit": "षष्ठाष्टमव्ययगते लग्नपे पापसंयुते ।\nधनेशे रिपुभे नीचे राजवंश्योऽपि निर्धनः ॥५॥\nत्रिकेशेन समायुक्ते पापदृष्टे विलग्नपे ।\nशनियुक्तेऽधवा सौम्यैरदृष्टे निर्धनो नरः ॥६॥",
+        "Transliteration": "ṣaṣṭhāṣṭamavyayagate lagnape pāpasaṃyute | dhaneśe ripubhe nīce rājavaṃśyo'pi nirdhanaḥ ||5|| trikeśena samāyukte pāpadṛṣṭe vilagnape | śaniyukte'dhavā saumyairadṛṣṭe nirdhano naraḥ ||6||",
+        "SimpleMeaning": "Poverty-producing combinations are described when the Ascendant lord is afflicted in difficult houses and the wealth lord is weak, or when the Ascendant lord is joined with a trika lord, afflicted by malefics or Saturn, and lacks benefic aspect.",
+        "ReferenceType": "DirectReference",
+        "VerificationStatus": "Verified",
+        "ScopeNote": "These are two specific Daridra Yoga rules among several rules in Chapter 42. The portal should report the exact matched rule rather than treating every weakness of a wealth house as the same Dosha.",
+        "EditionNote": "Chapter and verse numbering follows the verified 97-chapter online Sanskrit recension; numbering may vary across printed editions."
+      },
+      "References": [
+        "Traditional Vedic astrology practice"
+      ],
+      "ExcludeFromCompatibility": true
+    }
+  ]
+}

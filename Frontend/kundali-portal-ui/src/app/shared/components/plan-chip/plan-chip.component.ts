@@ -73,18 +73,18 @@ import { SubscriptionModalService } from '../../../core/services/subscription-mo
 
     .plan-kicker {
       color: rgba(255, 247, 230, 0.62);
-      font-family: "IBM Plex Mono", monospace;
-      font-size: 8px;
-      font-weight: 800;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
+      font-family: var(--font-app);
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      letter-spacing: 0;
+      text-transform: none;
     }
 
     .plan-name {
       overflow: hidden;
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 0.02em;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      letter-spacing: 0;
       text-overflow: ellipsis;
       white-space: nowrap;
     }
@@ -92,10 +92,10 @@ import { SubscriptionModalService } from '../../../core/services/subscription-mo
     .plan-cta {
       margin-left: auto;
       color: #e15f3d;
-      font-size: 10px;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      letter-spacing: 0;
+      text-transform: none;
       white-space: nowrap;
     }
 
@@ -121,10 +121,10 @@ import { SubscriptionModalService } from '../../../core/services/subscription-mo
 
     .plan-chip[data-plan='Premium'] .plan-name {
       color: #5c3b08;
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: 15px;
-      font-weight: 700;
-      letter-spacing: 0.03em;
+      font-family: var(--font-app);
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      letter-spacing: 0;
     }
 
     .plan-chip[data-plan='Premium'] .plan-dot,
@@ -153,10 +153,10 @@ import { SubscriptionModalService } from '../../../core/services/subscription-mo
 
     .plan-chip[data-plan='PremiumPlus'] .plan-name {
       color: #fff6e8;
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: 15px;
-      font-weight: 700;
-      letter-spacing: 0.03em;
+      font-family: var(--font-app);
+      font-size: var(--type-size-sm);
+      font-weight: var(--type-weight-semibold);
+      letter-spacing: 0;
     }
 
     .plan-chip[data-plan='PremiumPlus'] .plan-dot {
@@ -188,7 +188,7 @@ import { SubscriptionModalService } from '../../../core/services/subscription-mo
 
     .plan-chip--sidebar[data-plan='Premium'] .plan-name,
     .plan-chip--sidebar[data-plan='PremiumPlus'] .plan-name {
-      font-size: 18px;
+      font-size: var(--type-size-lg);
     }
 
     .plan-chip--compact {

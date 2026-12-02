@@ -10,10 +10,12 @@ type ChartCell = {
   col: number;
 };
 
+import { HouseAspectOverlayComponent } from '../../shared/components/house-aspect-overlay.component';
+
 @Component({
   selector: 'app-south-indian-chart',
   standalone: true,
-  imports: [CommonModule, TranslocoPipe],
+  imports: [HouseAspectOverlayComponent, CommonModule, TranslocoPipe],
   templateUrl: './south-indian-chart.component.html',
   styleUrls: ['./south-indian-chart.component.scss']
 })
@@ -24,6 +26,10 @@ export class SouthIndianChartComponent implements OnChanges {
   @Input() ascendant: string = '';
   @Input() housesData: any[] = [];
   @Input() showDegrees = false;
+  @Input() showHouseAspects = false;
+  @Input() enablePlanetAspects = false;
+  @Input() aspectPlanet: { name: string; houses: number[] } | null = null;
+  @Output() aspectPlanetSelected = new EventEmitter<string>();
   @Output() houseSelected = new EventEmitter<any>();
 
   hoveredHouse: number | null = null;
@@ -78,6 +84,11 @@ export class SouthIndianChartComponent implements OnChanges {
   housePlanets: Record<number, any[]> = {};
 
   ngOnChanges(changes: SimpleChanges): void {
+    if (this.showHouseAspects && changes['housesData']) {
+      this.selectedHouse = null;
+      this.selectedHouseData = null;
+    }
+
     if (changes['ascendant']) {
       this.ascendantSign = this.getSignNumber(this.ascendant);
     }
@@ -171,6 +182,18 @@ export class SouthIndianChartComponent implements OnChanges {
     this.hoveredHouse = null;
   }
 
+  selectAspectPlanet(event: Event, planet: any): void {
+    if (!this.enablePlanetAspects) return;
+    const name = this.getPlanetName(planet);
+    if (!name) return;
+
+    event.preventDefault();
+    event.stopPropagation();
+    this.selectedHouse = null;
+    this.selectedHouseData = null;
+    this.aspectPlanetSelected.emit(name);
+  }
+
   selectHouse(house: number): void {
     this.selectedHouse = house;
     this.selectedHouseData = this.housesData.find(h => h.houseNumber === house);
@@ -195,7 +218,7 @@ export class SouthIndianChartComponent implements OnChanges {
     });
   }
 
-  private getPlanetName(planet: any): string {
+  getPlanetName(planet: any): string {
     if (!planet) {
       return '';
     }

@@ -5,6 +5,8 @@ using KundaliEngine.Astrology.Services.Scoring;
 using KundaliEngine.Domain.Enums;
 using KundaliEngine.Domain.Models;
 using KundaliEngine.Domain.Rules;
+using KundaliEngine.API.Services.Localization;
+using System.Globalization;
 
 namespace KundaliEngine.API.Services.AdvancedStrength
 {
@@ -60,26 +62,28 @@ namespace KundaliEngine.API.Services.AdvancedStrength
         public AdvancedStrengthTableDto Build(
             IReadOnlyList<PlanetPosition> planets,
             IReadOnlyList<ApiHouseDto> houses,
-            AspectCalculationResult aspectResult)
+            AspectCalculationResult aspectResult,
+            string language = "en")
         {
             var sunLongitude = planets.FirstOrDefault(planet => planet.Planet == Planet.Sun)?.Longitude ?? 0;
             var moonLongitude = planets.FirstOrDefault(planet => planet.Planet == Planet.Moon)?.Longitude ?? 0;
 
             return new AdvancedStrengthTableDto
             {
-                MethodNote = "Shadbala uses six-fold strength in virupas from dignity, direction, time, motion, natural force and aspects. Ashtakavarga house points remain estimated from house scores.",
-                PlanetaryStrengths = planets.Select(planet => BuildPlanetRow(planet, aspectResult)).ToList(),
+                MethodNote = KundaliReportMessageCatalog.Format("strength.method_note", language),
+                PlanetaryStrengths = planets.Select(planet => BuildPlanetRow(planet, aspectResult, language)).ToList(),
                 Shadbala = planets
                     .Where(planet => planet.Planet is not Planet.Rahu and not Planet.Ketu)
-                    .Select(planet => BuildShadbalaRow(planet, aspectResult, sunLongitude, moonLongitude))
+                    .Select(planet => BuildShadbalaRow(planet, aspectResult, sunLongitude, moonLongitude, language))
                     .ToList(),
-                HouseSupport = houses.Select(BuildHouseRow).ToList()
+                HouseSupport = houses.Select(house => BuildHouseRow(house, language)).ToList()
             };
         }
 
         private PlanetaryStrengthRowDto BuildPlanetRow(
             PlanetPosition planet,
-            AspectCalculationResult aspectResult)
+            AspectCalculationResult aspectResult,
+            string language)
         {
             var planetScore = _planetScoreService.Calculate(planet);
             var aspectingPlanets = aspectResult.PlanetAspects
@@ -100,14 +104,14 @@ namespace KundaliEngine.API.Services.AdvancedStrength
                 Sign = planet.Sign.ToString(),
                 House = (int)planet.House,
                 TotalScore = planetScore.Score,
-                StrengthLevel = ScoreToLevel(planetScore.Score),
+                StrengthLevel = KundaliReportMessageCatalog.LocalizeText(ScoreToLevel(planetScore.Score), language),
                 SthanaBala = planet.DetailedStrength,
                 DigBala = _planetStrengthService.GetDigbala(planet.Planet, planet.House),
-                KalaBala = planet.IsCombust ? "Combust pressure" : "Unafflicted by combustion",
-                CheshtaBala = planet.IsRetrograde ? "Retrograde emphasis" : "Direct motion",
+                KalaBala = KundaliReportMessageCatalog.Format(planet.IsCombust ? "strength.kala.combust" : "strength.kala.unafflicted", language),
+                CheshtaBala = KundaliReportMessageCatalog.Format(planet.IsRetrograde ? "strength.cheshta.retrograde" : "strength.cheshta.direct", language),
                 NaisargikaBala = $"{NaisargikaVirupas.GetValueOrDefault(planet.Planet, 20):0}/60",
-                DrikBala = drikBala,
-                Interpretation = BuildPlanetInterpretation(planet, planetScore.Score, drikBala)
+                DrikBala = KundaliReportMessageCatalog.LocalizeText(drikBala, language),
+                Interpretation = BuildPlanetInterpretation(planet, planetScore.Score, drikBala, language)
             };
         }
 
@@ -115,7 +119,8 @@ namespace KundaliEngine.API.Services.AdvancedStrength
             PlanetPosition planet,
             AspectCalculationResult aspectResult,
             double sunLongitude,
-            double moonLongitude)
+            double moonLongitude,
+            string language)
         {
             var sthana = RoundVirupa(CalculateSthanaBala(planet));
             var dig = RoundVirupa(CalculateDigBala(planet));
@@ -142,8 +147,15 @@ namespace KundaliEngine.API.Services.AdvancedStrength
                 Total = total,
                 Required = required,
                 Percent = percent,
-                StrengthLevel = level,
-                Interpretation = $"{planet.Planet} holds {percent}% of required Shadbala ({total:0.0}/{required:0} virupas) from house {(int)planet.House}."
+                StrengthLevel = KundaliReportMessageCatalog.LocalizeText(level, language),
+                Interpretation = KundaliReportMessageCatalog.Format("strength.shadbala_interpretation", language, new Dictionary<string, string>
+                {
+                    ["planet"] = planet.Planet.ToString(),
+                    ["percent"] = percent.ToString(CultureInfo.InvariantCulture),
+                    ["total"] = total.ToString("0.0", CultureInfo.InvariantCulture),
+                    ["required"] = required.ToString("0", CultureInfo.InvariantCulture),
+                    ["house"] = ((int)planet.House).ToString(CultureInfo.InvariantCulture)
+                })
             };
         }
 
@@ -259,7 +271,7 @@ namespace KundaliEngine.API.Services.AdvancedStrength
 
         private static double RoundVirupa(double value) => Math.Round(value, 1, MidpointRounding.AwayFromZero);
 
-        private static HouseSupportRowDto BuildHouseRow(ApiHouseDto house)
+        private static HouseSupportRowDto BuildHouseRow(ApiHouseDto house, string language)
         {
             var score = Math.Clamp(house.Score, 0, 100);
             var supportLevel = ScoreToLevel(score);
@@ -272,54 +284,57 @@ namespace KundaliEngine.API.Services.AdvancedStrength
                 Score = score,
                 EstimatedBavPoints = Math.Clamp((int)Math.Round(score / 12.5), 0, 8),
                 EstimatedSavPoints = Math.Clamp(18 + (int)Math.Round(score * 0.25), 18, 43),
-                SupportLevel = supportLevel,
+                SupportLevel = KundaliReportMessageCatalog.LocalizeText(supportLevel, language),
                 LifeAreas = string.Join(", ", house.LifeAreas.Take(3)),
-                TransitUsefulness = BuildTransitUsefulness(score, house.HouseName)
+                TransitUsefulness = BuildTransitUsefulness(score, house.HouseName, language)
             };
         }
 
         private static string BuildPlanetInterpretation(
             PlanetPosition planet,
             int score,
-            string drikBala)
+            string drikBala,
+            string language)
         {
-            var delivery = score switch
+            var deliveryKey = score switch
             {
-                >= 80 => "can deliver results strongly",
-                >= 65 => "can deliver results with good support",
-                >= 50 => "delivers mixed but workable results",
-                >= 35 => "needs care before depending on its results",
-                _ => "is sensitive and should be judged with caution"
+                >= 80 => "strength.delivery.very_strong",
+                >= 65 => "strength.delivery.supportive",
+                >= 50 => "strength.delivery.mixed",
+                >= 35 => "strength.delivery.care",
+                _ => "strength.delivery.caution"
             };
 
-            var condition = new List<string>();
-            if (planet.IsCombust)
+            var conditionsKey = (planet.IsCombust, planet.IsRetrograde) switch
             {
-                condition.Add("combustion");
-            }
-
-            if (planet.IsRetrograde)
+                (true, true) => "strength.conditions.both",
+                (true, false) => "strength.conditions.combust",
+                (false, true) => "strength.conditions.retrograde",
+                _ => string.Empty
+            };
+            var conditions = string.IsNullOrEmpty(conditionsKey) ? string.Empty : KundaliReportMessageCatalog.Format(conditionsKey, language);
+            var localizedDrikBala = KundaliReportMessageCatalog.LocalizeText(drikBala, language).ToLowerInvariant();
+            return KundaliReportMessageCatalog.Format("strength.planet_interpretation", language, new Dictionary<string, string>
             {
-                condition.Add("retrograde motion");
-            }
-
-            var conditionText = condition.Count == 0
-                ? string.Empty
-                : $" with {string.Join(" and ", condition)}";
-
-            return $"{planet.Planet} {delivery} from house {(int)planet.House}{conditionText}; Drik Bala is {drikBala.ToLowerInvariant()}.";
+                ["planet"] = planet.Planet.ToString(),
+                ["delivery"] = KundaliReportMessageCatalog.Format(deliveryKey, language),
+                ["house"] = ((int)planet.House).ToString(CultureInfo.InvariantCulture),
+                ["conditions"] = conditions,
+                ["drik"] = localizedDrikBala
+            });
         }
 
-        private static string BuildTransitUsefulness(int score, string houseName)
+        private static string BuildTransitUsefulness(int score, string houseName, string language)
         {
-            return score switch
+            var key = score switch
             {
-                >= 80 => $"Very supportive for transits activating {houseName}.",
-                >= 65 => $"Generally supportive for {houseName} results.",
-                >= 50 => $"Usable with mixed outcomes for {houseName}.",
-                >= 35 => $"Requires patience when {houseName} is activated.",
-                _ => $"Sensitive for transits; avoid over-reliance on {houseName} timing."
+                >= 80 => "strength.transit.very",
+                >= 65 => "strength.transit.supportive",
+                >= 50 => "strength.transit.mixed",
+                >= 35 => "strength.transit.patience",
+                _ => "strength.transit.caution"
             };
+            return KundaliReportMessageCatalog.Format(key, language, new Dictionary<string, string> { ["house"] = houseName });
         }
 
         private static string BuildDrikBala(int beneficAspects, int maleficAspects)

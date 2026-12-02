@@ -17,6 +17,7 @@ export interface MatchRequestPerson {
 }
 
 export interface CompatibilityRequest {
+  language?: string;
   personA: MatchRequestPerson;
   personB: MatchRequestPerson;
 }

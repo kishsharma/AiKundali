@@ -5,17 +5,44 @@ namespace KundaliEngine.KnowledgeBase.Services
 {
     public class DoshaMetadataService
     {
-        private readonly Dictionary<string, DoshaMeta> _doshas;
+        private readonly string _jsonPath;
+        private readonly System.Collections.Concurrent.ConcurrentDictionary<string, Dictionary<string, DoshaMeta>> _catalogs = new();
 
         public DoshaMetadataService(string jsonPath)
         {
-            var json = File.ReadAllText(jsonPath);
-            var root = JsonSerializer.Deserialize<DoshaJsonRoot>(json);
-            _doshas = root?.Items?.ToDictionary(d => d.Key, d => d) ?? new();
+            _jsonPath = jsonPath;
+            _ = GetCatalog("en");
         }
 
-        public DoshaMeta? GetDosha(string key) => _doshas.TryGetValue(key, out var dosha) ? dosha : null;
-        public IEnumerable<DoshaMeta> GetAllDoshas() => _doshas.Values;
+        public DoshaMeta? GetDosha(string key) => GetDosha(key, "en");
+
+        public DoshaMeta? GetDosha(string key, string? language)
+        {
+            var locale = LocalizedJsonFileResolver.NormalizeLanguage(language);
+            if (GetCatalog(locale).TryGetValue(key, out var dosha))
+            {
+                return dosha;
+            }
+
+            return locale == "en" || !GetCatalog("en").TryGetValue(key, out var englishDosha)
+                ? null
+                : englishDosha;
+        }
+
+        public IEnumerable<DoshaMeta> GetAllDoshas() => GetCatalog("en").Values;
+
+        public IEnumerable<DoshaMeta> GetAllDoshas(string? language) => GetCatalog(language).Values;
+
+        private Dictionary<string, DoshaMeta> GetCatalog(string? language)
+        {
+            var locale = LocalizedJsonFileResolver.NormalizeLanguage(language);
+            return _catalogs.GetOrAdd(locale, value =>
+            {
+                var path = LocalizedJsonFileResolver.Resolve(_jsonPath, value);
+                var root = JsonSerializer.Deserialize<DoshaJsonRoot>(File.ReadAllText(path));
+                return root?.Items?.ToDictionary(d => d.Key, d => d, StringComparer.OrdinalIgnoreCase) ?? new();
+            });
+        }
     }
 
     public class DoshaJsonRoot

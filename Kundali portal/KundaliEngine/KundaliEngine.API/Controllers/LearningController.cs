@@ -33,16 +33,16 @@ public sealed class LearningController : ControllerBase
     }
 
     [HttpGet("levels")]
-    public async Task<IActionResult> GetLevels(CancellationToken cancellationToken)
+    public async Task<IActionResult> GetLevels([FromQuery] string? language, CancellationToken cancellationToken)
     {
-        var levels = await _learningContentService.GetLevelsAsync(cancellationToken);
+        var levels = await _learningContentService.GetLevelsAsync(language, cancellationToken);
         return Ok(levels);
     }
 
     [HttpGet("levels/{levelCode}")]
-    public async Task<IActionResult> GetLevel(string levelCode, CancellationToken cancellationToken)
+    public async Task<IActionResult> GetLevel(string levelCode, [FromQuery] string? language, CancellationToken cancellationToken)
     {
-        var level = await _learningContentService.GetLevelAsync(levelCode, cancellationToken);
+        var level = await _learningContentService.GetLevelAsync(levelCode, language, cancellationToken);
         return level is null
             ? NotFound(new { message = $"Learning level '{levelCode}' was not found." })
             : Ok(level);

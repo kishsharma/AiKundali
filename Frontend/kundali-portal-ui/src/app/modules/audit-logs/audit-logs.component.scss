@@ -29,7 +29,7 @@
   padding: 0 14px;
   color: var(--theme-text-muted, #5d6689);
   background: transparent;
-  font-weight: 900;
+  font-weight: var(--type-weight-medium);
   cursor: pointer;
 }
 
@@ -53,10 +53,10 @@
 
 .filters span {
   color: var(--theme-text-muted, #5d6689);
-  font-size: 11px;
-  font-weight: 900;
-  letter-spacing: 0.35px;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .filters input,
@@ -94,8 +94,8 @@
 .summary-row {
   justify-content: space-between;
   color: var(--theme-text-muted, #5d6689);
-  font-size: 13px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .pagination {
@@ -107,7 +107,7 @@
   min-height: 40px;
   border-radius: var(--theme-radius-card, 10px);
   padding: 0 16px;
-  font-weight: 900;
+  font-weight: var(--type-weight-medium);
   cursor: pointer;
 }
 
@@ -158,10 +158,10 @@
   background: var(--theme-surface-2, #fbfcff);
   border: 1px solid var(--theme-line, #edf0f8);
   border-radius: 10px 10px 0 0;
-  font-size: 11px;
-  font-weight: 900;
-  letter-spacing: 0.35px;
-  text-transform: uppercase;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .table-row {
@@ -179,26 +179,26 @@
 
 .table-row strong {
   color: var(--theme-text, #10143d);
-  font-size: 12px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
   overflow-wrap: anywhere;
 }
 
 .muted {
   color: var(--theme-text-muted, #5d6689);
-  font-size: 12px;
+  font-size: var(--type-size-sm);
   overflow-wrap: anywhere;
 }
 
 .wrap {
-  line-height: 1.45;
+  line-height: var(--type-line-body);
 }
 
 small {
   display: block;
   margin-top: 3px;
   color: var(--theme-text-muted, #5d6689);
-  font-size: 11px;
+  font-size: var(--type-size-sm);
   overflow-wrap: anywhere;
 }
 
@@ -211,8 +211,8 @@ small {
   padding: 0 7px;
   color: var(--theme-success, #087f3d);
   background: color-mix(in srgb, var(--theme-success, #087f3d) 12%, var(--theme-surface, #ffffff));
-  font-size: 10px;
-  font-weight: 800;
+  font-size: var(--type-size-xs);
+  font-weight: var(--type-weight-semibold);
 }
 
 .status-pill.failed {
@@ -229,8 +229,8 @@ small {
 .status-banner {
   border-radius: var(--theme-radius-card, 10px);
   padding: 11px 14px;
-  font-size: 13px;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .empty-state {
@@ -289,7 +289,7 @@ small {
     flex: 1;
     min-height: 34px;
     padding: 0 10px;
-    font-size: 12px;
+    font-size: var(--type-size-sm);
   }
 
   .filters {
@@ -298,7 +298,7 @@ small {
   }
 
   .filters span {
-    font-size: 10px;
+    font-size: var(--type-size-sm);
   }
 
   .filters input,
@@ -306,7 +306,7 @@ small {
     min-height: 36px;
     border-radius: 8px;
     padding: 0 9px;
-    font-size: 12px;
+    font-size: var(--type-size-base);
   }
 
   .filter-actions {
@@ -318,7 +318,7 @@ small {
     align-items: center;
     flex-direction: row;
     gap: 8px;
-    font-size: 12px;
+    font-size: var(--type-size-sm);
   }
 
   .pagination {
@@ -332,7 +332,7 @@ small {
   .table-head {
     padding: 5px 8px;
     border-radius: 8px 8px 0 0;
-    font-size: 10px;
+    font-size: var(--type-size-sm);
   }
 
   .table-row {
@@ -342,22 +342,22 @@ small {
 
   .table-row strong,
   .muted {
-    font-size: 11px;
+    font-size: var(--type-size-sm);
   }
 
   .wrap {
-    line-height: 1.3;
+    line-height: var(--type-line-body);
   }
 
   small {
     margin-top: 2px;
-    font-size: 10px;
+    font-size: var(--type-size-sm);
   }
 
   .status-pill {
     min-height: 22px;
     padding: 0 8px;
-    font-size: 10px;
+    font-size: var(--type-size-xs);
   }
 }
 
@@ -390,10 +390,10 @@ small {
     margin-bottom: 2px;
     color: var(--theme-text-muted, #5d6689);
     content: attr(data-label);
-    font-size: 9px;
-    font-weight: 900;
-    letter-spacing: 0.35px;
-    text-transform: uppercase;
+    font-size: var(--type-size-sm);
+    font-weight: var(--type-weight-semibold);
+    letter-spacing: 0;
+    text-transform: none;
   }
 
   .audit-table .table-row > :nth-child(3),

@@ -29,6 +29,7 @@ export interface GenerateKundaliRequest {
   latitude: number;
   longitude: number;
   timeZoneOffset: number;
+  language?: string;
 }
 
 @Injectable({

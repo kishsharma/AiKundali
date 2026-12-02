@@ -74,9 +74,9 @@ import { CommonModule } from '@angular/common';
 
     .spinner-message {
       color: #424242;
-      font-size: 0.875rem;
+      font-size: var(--type-size-sm);
       margin: 0;
-      font-weight: 500;
+      font-weight: var(--type-weight-medium);
     }
   `],
 })

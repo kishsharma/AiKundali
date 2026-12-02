@@ -3,6 +3,7 @@ using System.Security.Claims;
 using KundaliEngine.API.DTOs.Requests;
 using KundaliEngine.API.DTOs.Responses;
 using KundaliEngine.API.Services.Audit;
+using KundaliEngine.API.Services.Auth;
 using KundaliEngine.API.Services.Entitlements;
 using KundaliEngine.API.Services.ReportPdf;
 using KundaliEngine.API.Services.ReportShare;
@@ -77,6 +78,9 @@ public class ReportShareController : ControllerBase
         }
 
         request.Audience = isPaid ? "paid" : "free";
+        request.Language = PreferredLanguageHelper.Normalize(request.Language)
+            ?? PreferredLanguageHelper.Normalize(user.PreferredLanguage)
+            ?? "en";
 
         try
         {

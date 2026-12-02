@@ -14,12 +14,16 @@ export interface LocationSearchResult {
   country?: string | null;
   countryCode?: string | null;
   timezone?: string | null;
+  attribution?: string | null;
+  attributionUrl?: string | null;
 }
 
 interface LocationSearchResponse {
   success: boolean;
   data: LocationSearchResult[];
   message?: string;
+  attribution?: string | null;
+  attributionUrl?: string | null;
 }
 
 @Injectable({

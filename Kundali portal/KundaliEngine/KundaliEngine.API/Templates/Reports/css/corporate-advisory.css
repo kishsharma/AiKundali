@@ -1,6 +1,14 @@
 @page {
   size: A4;
   margin: 18mm 10mm 18mm;
+
+  @bottom-right {
+    content: "Page " counter(page);
+    color: #4f596b;
+    font: 8px "Segoe UI", Arial, sans-serif;
+    vertical-align: top;
+    margin-top: -7mm;
+  }
 }
 
 :root {
@@ -71,9 +79,7 @@ body.report-shell {
   text-align: right;
 }
 
-.page-counter::after {
-  content: counter(page);
-}
+.page-counter { visibility: hidden; }
 
 .document-footer {
   margin-top: 10px;
@@ -284,6 +290,7 @@ body.report-shell {
 .grid-4,
 .score-strip,
 .bhava-score-grid,
+.bhava-score-row,
 .two-col-report,
 .dasha-grid,
 .insight-grid {
@@ -295,7 +302,8 @@ body.report-shell {
 .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .score-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.bhava-score-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.bhava-score-grid { grid-template-columns: minmax(0, 1fr); }
+.bhava-score-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .two-col-report { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .dasha-grid,
 .insight-grid,
@@ -906,6 +914,93 @@ body.report-shell {
   margin-inline: auto;
 }
 
+/* The corporate skin has its own stylesheet, so keep the Sudarshan chart
+   readable and compact without relying on the desktop skin's SVG rules. */
+.corporate-report .sudarshan-large-wrap {
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  justify-items: center;
+  padding: 0 0 4px;
+}
+
+.corporate-report .sudarshan-large-wrap .sudarshan-chart-svg {
+  display: block;
+  width: min(100%, 340px);
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  overflow: visible;
+}
+
+.corporate-report .chakra-sector {
+  stroke: #8b95a5;
+  stroke-width: 1.2;
+}
+
+.corporate-report .lagna-ring {
+  fill: #e4f1ee;
+  stroke: #4f8f87;
+}
+
+.corporate-report .moon-ring {
+  fill: #eee7f8;
+  stroke: #9270b7;
+}
+
+.corporate-report .sun-ring {
+  fill: #f7f0df;
+  stroke: #b99555;
+}
+
+.corporate-report .chakra-house-number {
+  fill: #111827;
+  font-size: 7px;
+  font-weight: 900;
+  text-anchor: middle;
+  dominant-baseline: middle;
+}
+
+.corporate-report .chakra-planet-label {
+  font-size: 7.2px;
+  font-weight: 900;
+  text-anchor: middle;
+  dominant-baseline: middle;
+  paint-order: stroke;
+  stroke: #fff;
+  stroke-width: 1.8px;
+  stroke-linejoin: round;
+}
+
+.corporate-report .lagna-label { fill: #2f6f69; }
+.corporate-report .moon-label { fill: #74519a; }
+.corporate-report .sun-label { fill: #8a6426; }
+
+.corporate-report .chakra-center-disc {
+  fill: #fff;
+  stroke: #d9deee;
+  stroke-width: 1.4;
+}
+
+.corporate-report .chakra-center-title,
+.corporate-report .chakra-center-subtitle {
+  fill: #111827;
+  text-anchor: middle;
+  font-weight: 900;
+}
+
+.corporate-report .chakra-center-title { font-size: 9px; }
+.corporate-report .chakra-center-subtitle { font-size: 8px; }
+
+.corporate-report .section-12-bhava-score .bhava-score-row {
+  padding-top: 8mm;
+}
+
+.corporate-report .section-12-bhava-score .bhava-score-row:nth-child(2) {
+  break-before: page;
+  page-break-before: always;
+}
+
 /* Footer content should remain aligned even when labels are long. */
 .report-footer,
 .running-header,
@@ -958,7 +1053,7 @@ body.report-shell {
   .corporate-hero,
   .grid-4,
   .score-strip,
-  .bhava-score-grid {
+  .bhava-score-row {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -976,6 +1071,7 @@ body.report-shell {
   .grid-4,
   .score-strip,
   .bhava-score-grid,
+  .bhava-score-row,
   .two-col-report,
   .dasha-grid,
   .insight-grid {
@@ -1086,6 +1182,20 @@ body.report-shell {
   .insight-card {
     break-inside: auto;
     page-break-inside: auto;
+  }
+
+  .section-sudarshan-chakra,
+  .section-bhava-details {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .section-sudarshan-chakra .sudarshan-overview,
+  .section-bhava-details,
+  .section-bhava-details .sudarshan-emphasis-table,
+  .bhava-score-row {
+    break-inside: avoid-page;
+    page-break-inside: avoid;
   }
 
   a,

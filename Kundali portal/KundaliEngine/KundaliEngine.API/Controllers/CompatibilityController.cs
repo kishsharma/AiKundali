@@ -16,6 +16,7 @@ using KundaliEngine.Infrastructure.Data;
 using KundaliEngine.Domain.Entities;
 using KundaliEngine.API.Services.Audit;
 using KundaliEngine.API.Services.Entitlements;
+using KundaliEngine.API.Services.Compatibility;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.EntityFrameworkCore;
 using System.Security.Claims;
@@ -37,6 +38,7 @@ namespace KundaliEngine.API.Controllers
         private readonly DoshaMetadataService _doshaMetadataService;
         private readonly HouseScoreService _houseScoreservice;
         private readonly NakshatraMetadataService _nakshatraMetadataService;
+        private readonly CompatibilityNatureProfileBuilder _natureProfileBuilder;
         private readonly IEphemerisProvider _ephemerisProvider;
         private readonly KundaliDbContext _dbContext;
         private readonly IAuditLogService _auditLogService;
@@ -51,6 +53,7 @@ namespace KundaliEngine.API.Controllers
             DoshaMetadataService doshaMetadataService,
             HouseScoreService houseScoreservice,
             NakshatraMetadataService nakshatraMetadataService,
+            CompatibilityNatureProfileBuilder natureProfileBuilder,
             IEphemerisProvider ephemerisProvider,
             KundaliDbContext dbContext,
             IAuditLogService auditLogService,
@@ -65,6 +68,7 @@ namespace KundaliEngine.API.Controllers
             _doshaMetadataService = doshaMetadataService;
             _houseScoreservice = houseScoreservice;
             _nakshatraMetadataService = nakshatraMetadataService;
+            _natureProfileBuilder = natureProfileBuilder;
             _ephemerisProvider = ephemerisProvider;
             _dbContext = dbContext;
             _auditLogService = auditLogService;
@@ -86,6 +90,8 @@ namespace KundaliEngine.API.Controllers
                 var profileB = BuildProfile(request.PersonB, request.PersonB.Name ?? "Person B");
 
                 var result = _compatibilityService.CalculateCompatibility(profileA, profileB);
+                result.PersonANature = _natureProfileBuilder.Build(profileA.Name, profileA.Chart, request.Language);
+                result.PersonBNature = _natureProfileBuilder.Build(profileB.Name, profileB.Chart, request.Language);
                 var personADoshas = _doshaDetectionService.DetectDoshas(
                     profileA.Chart.PlanetPositions,
                     profileA.Chart.Houses);

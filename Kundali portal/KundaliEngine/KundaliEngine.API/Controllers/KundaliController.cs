@@ -37,6 +37,8 @@ using HoraLife.PredictionEngine.Enums;
 using HoraLife.PredictionEngine.Models;
 using KundaliEngine.API.Prediction.DTOs;
 using KundaliEngine.API.Services.KundaliSave;
+using KundaliEngine.API.Services.Auth;
+using KundaliEngine.API.Services.Localization;
 
 namespace KundaliEngine.API.Controllers
 {
@@ -138,6 +140,10 @@ namespace KundaliEngine.API.Controllers
                 return Unauthorized();
             }
 
+            var language = PreferredLanguageHelper.Normalize(request.Language)
+                ?? PreferredLanguageHelper.Normalize(user.PreferredLanguage)
+                ?? "en";
+
             var isPremiumUser = _entitlementService.IsPremium(user);
 
             // Generate planet positions (Kundali chart)
@@ -159,8 +165,8 @@ namespace KundaliEngine.API.Controllers
             // Dasha
             var moonPos = planets.First(p => p.Planet == Planet.Moon);
             var birthDasha = _dashaService.GetBirthMahadasha(moonPos);
-            var rashiInsight = BuildRashiInsight(moonPos.Sign.ToString());
-            var nakshatraInsight = BuildNakshatraInsight(panchang.Nakshatra, panchang.Pada);
+            var rashiInsight = BuildRashiInsight(moonPos.Sign.ToString(), language);
+            var nakshatraInsight = BuildNakshatraInsight(panchang.Nakshatra, panchang.Pada, language);
 
             // Ascendant
             var location = new GeoLocation(request.Latitude, request.Longitude);
@@ -174,7 +180,7 @@ namespace KundaliEngine.API.Controllers
             // Houses and house scores
             var aspectResult = _aspectService.CalculateGrahaDrishti(planets);
             var houseScores = _houseScoreservice.CalculateAllHouseScores(ascendantSign, planets, aspectResult);
-            var sudarshanChakra = _sudarshanChakraService.Calculate(planets, ascendantSign);
+            var sudarshanChakra = _sudarshanChakraService.Calculate(planets, ascendantSign, language);
 
             // Compute house signs (house N sign = ascendantSign + (N-1))
             var houseDtos = new List<DTOs.Responses.HouseDto>();
@@ -255,14 +261,15 @@ namespace KundaliEngine.API.Controllers
                 AntardashaEndDate = dashaCalculation.CurrentAntardasha.EndDate,
                 Summary = string.Empty
             };
-            var transitInsight = BuildTransitInsight(request, ascendantSign, currentDashaDto, currentUtc, planets, houseDtos);
-            var advancedStrengthTables = _advancedStrengthTableService.Build(planets, houseDtos, aspectResult);
+            var transitInsight = BuildTransitInsight(request, ascendantSign, currentDashaDto, currentUtc, planets, houseDtos, language);
+            var advancedStrengthTables = _advancedStrengthTableService.Build(planets, houseDtos, aspectResult, language);
             var remediesRecommendation = _remediesRecommendationService.Recommend(
                 ascendantSign,
                 moonPos.Sign,
                 planets,
                 currentDashaDto,
-                advancedStrengthTables);
+                advancedStrengthTables,
+                language);
             var houseDomainDtos = houseDtos.Select(h => new Domain.Models.HouseDto
             {
                 HouseNumber = (HouseNumber)h.HouseNumber,
@@ -330,7 +337,7 @@ namespace KundaliEngine.API.Controllers
 
             // Map to YogaDto
             var yogas = detectedYogas
-                .Select(match => new { Match = match, Meta = _yogaMetadataService.GetYoga(match.Key) })
+                .Select(match => new { Match = match, Meta = _yogaMetadataService.GetYoga(match.Key, language) })
                 .Where(item => item.Meta != null)
                 .Select(item => new YogaDto
                 {
@@ -351,10 +358,10 @@ namespace KundaliEngine.API.Controllers
                             .ToList()
                         : new(),
                     References = item.Meta.References,
-                    Strength = item.Match.Strength,
+                    Strength = KundaliReportMessageCatalog.LocalizeText(item.Match.Strength, language),
                     InvolvedPlanets = item.Match.InvolvedPlanets,
                     InvolvedHouses = item.Match.InvolvedHouses,
-                    Reason = item.Match.Reason,
+                    Reason = KundaliReportMessageCatalog.LocalizeText(item.Match.Reason, language),
                     ActivationPeriods = isPremiumUser
                         ? _yogaDoshaActivationService.CalculateActivationPeriods(
                             item.Meta!.Key,
@@ -368,16 +375,16 @@ namespace KundaliEngine.API.Controllers
                 .ToList();
 
             var doshas = _doshaDetectionService.DetectDoshas(planets, houseDomainDtos)
-                .Select(match => new { Match = match, Meta = _doshaMetadataService.GetDosha(match.Key) })
+                .Select(match => new { Match = match, Meta = _doshaMetadataService.GetDosha(match.Key, language) })
                 .Select(item => new DoshaDto
                 {
                     Key = item.Match.Key,
                     Name = item.Meta?.Name ?? item.Match.Key,
                     Category = item.Meta?.Category ?? string.Empty,
-                    Severity = item.Match.Severity,
+                    Severity = KundaliReportMessageCatalog.Format($"dosha.severity.{item.Match.Severity.ToLowerInvariant()}", language),
                     IsPresent = item.Match.IsPresent,
                     Description = item.Meta?.Description ?? string.Empty,
-                    Reason = item.Match.Reason,
+                    Reason = KundaliReportMessageCatalog.LocalizeText(item.Match.Reason, language),
                     InvolvedPlanets = item.Match.InvolvedPlanets,
                     InvolvedHouses = item.Match.InvolvedHouses,
                     ImpactAreas = isPremiumUser
@@ -655,6 +662,7 @@ namespace KundaliEngine.API.Controllers
                     Id = k.Id,
                     ClientId = k.ClientId,
                     FullName = k.FullName,
+                    Gender = k.Gender,
                     DateOfBirth = k.DateOfBirth,
                     TimeOfBirth = k.TimeOfBirth,
                     BirthPlace = k.BirthPlace,
@@ -896,9 +904,9 @@ namespace KundaliEngine.API.Controllers
 
             return $"UTC{sign}{hours:00}:{minutes:00}";
         }
-        private RashiInsightDto? BuildRashiInsight(string moonSign)
+        private RashiInsightDto? BuildRashiInsight(string moonSign, string language)
         {
-            var rashi = _rashiMetadataService.GetRashiBySign(moonSign);
+            var rashi = _rashiMetadataService.GetRashiBySign(moonSign, language);
             if (rashi == null)
             {
                 return null;
@@ -944,9 +952,9 @@ namespace KundaliEngine.API.Controllers
             };
         }
 
-        private NakshatraInsightDto? BuildNakshatraInsight(string nakshatraName, int pada)
+        private NakshatraInsightDto? BuildNakshatraInsight(string nakshatraName, int pada, string language)
         {
-            var nakshatra = _nakshatraMetadataService.GetNakshatra(nakshatraName);
+            var nakshatra = _nakshatraMetadataService.GetNakshatra(nakshatraName, language);
             if (nakshatra == null)
             {
                 return null;
@@ -1017,7 +1025,8 @@ namespace KundaliEngine.API.Controllers
             CurrentDashaDto currentDasha,
             DateTime currentUtc,
             List<PlanetPosition> natalPlanets,
-            List<DTOs.Responses.HouseDto> natalHouses)
+            List<DTOs.Responses.HouseDto> natalHouses,
+            string language)
         {
             var transitPlanets = _chartService.GenerateChart(currentUtc, request.Latitude, request.Longitude);
 
@@ -1029,7 +1038,7 @@ namespace KundaliEngine.API.Controllers
             var transitAspectResult = _aspectService.CalculateGrahaDrishti(transitPlanets);
             var moonSign = natalPlanets.First(planet => planet.Planet == Planet.Moon).Sign;
             var activations = transitPlanets
-                .Select(planet => BuildTransitActivation(planet, natalPlanets, natalHouses, currentDasha, moonSign))
+                .Select(planet => BuildTransitActivation(planet, natalPlanets, natalHouses, currentDasha, moonSign, language))
                 .OrderByDescending(GetTransitPriority)
                 .ThenBy(item => item.NatalHouse)
                 .ToList();
@@ -1050,7 +1059,8 @@ namespace KundaliEngine.API.Controllers
             List<PlanetPosition> natalPlanets,
             List<DTOs.Responses.HouseDto> natalHouses,
             CurrentDashaDto currentDasha,
-            ZodiacSign moonSign)
+            ZodiacSign moonSign,
+            string language)
         {
             var natalHouse = (int)transitPlanet.House;
             var natalPlanetsInHouse = natalPlanets
@@ -1080,7 +1090,7 @@ namespace KundaliEngine.API.Controllers
                 IsRetrograde = transitPlanet.IsRetrograde
             };
 
-            activation.InterpretationHint = BuildTransitInterpretationHint(activation);
+            activation.InterpretationHint = BuildTransitInterpretationHint(activation, language);
             return activation;
         }
 
@@ -1128,18 +1138,28 @@ namespace KundaliEngine.API.Controllers
             return score;
         }
 
-        private static string BuildTransitInterpretationHint(TransitActivationDto activation)
+        private static string BuildTransitInterpretationHint(TransitActivationDto activation, string language)
         {
             var natalActivation = activation.NatalPlanetsInHouse.Count > 0
-                ? $" activating natal {string.Join(", ", activation.NatalPlanetsInHouse)}"
+                ? KundaliReportMessageCatalog.Format("report.transit.activation", language, new Dictionary<string, string>
+                {
+                    ["planets"] = string.Join(", ", activation.NatalPlanetsInHouse)
+                })
                 : string.Empty;
             var dashaLink = activation.IsMahadashaPlanet || activation.IsAntardashaPlanet ||
                             activation.ActivatesNatalMahadashaPlanet || activation.ActivatesNatalAntardashaPlanet ||
                             activation.IsHouseLordMahadashaPlanet || activation.IsHouseLordAntardashaPlanet
-                ? " with an active Dasha link"
+                ? KundaliReportMessageCatalog.Format("report.transit.dasha_link", language)
                 : string.Empty;
 
-            return $"{activation.Planet} is transiting your {activation.NatalHouse} house{natalActivation}, bringing focus to {activation.FocusArea}{dashaLink}.";
+            return KundaliReportMessageCatalog.Format("report.transit.hint", language, new Dictionary<string, string>
+            {
+                ["planet"] = activation.Planet,
+                ["house"] = activation.NatalHouse.ToString(),
+                ["activation"] = natalActivation,
+                ["focus"] = KundaliReportMessageCatalog.LocalizeText(activation.FocusArea, language),
+                ["dasha"] = dashaLink
+            });
         }
 
         private static string GetTransitFocusArea(int houseNumber)
@@ -1390,7 +1410,10 @@ namespace KundaliEngine.API.Controllers
             var ascendantLongitude = _ephemerisProvider.GetAscendant(birthUtc, location).Longitude;
             var ascendantIndex = (int)(ascendantLongitude / 30.0);
             var ascendantSign = (ZodiacSign)((ascendantIndex % 12) + 1);
-            var result = _sudarshanChakraService.Calculate(planets, ascendantSign);
+            var result = _sudarshanChakraService.Calculate(
+                planets,
+                ascendantSign,
+                PreferredLanguageHelper.Normalize(request.Language) ?? "en");
 
             return Ok(MapSudarshanChakraDto(result));
         }

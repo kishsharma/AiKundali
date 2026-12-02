@@ -36,7 +36,7 @@
   margin-bottom: 0.25rem !important;
 }
 .pdf-mode .card-title {
-  font-size: 12px !important;
+  font-size: var(--type-size-sm) !important;
   margin-bottom: 0.25rem !important;
 }
 .pdf-mode .detail-grid {
@@ -84,7 +84,7 @@
 }
 .pdf-mode .chart-title {
   margin-bottom: 0.2rem !important;
-  font-size: 11px !important;
+  font-size: var(--type-size-sm) !important;
 }
 .pdf-mode .left,
 .pdf-mode .right,
@@ -152,8 +152,8 @@
 :host ::ng-deep .pdf-mode .sudarshan-pdf-section .legend-item {
   min-height: 16px !important;
   padding: 0 5px !important;
-  font-size: 8px !important;
-  font-weight: 600 !important;
+  font-size: var(--type-size-sm) !important;
+  font-weight: var(--type-weight-semibold) !important;
 }
 :host ::ng-deep .pdf-mode .sudarshan-pdf-section .legend-item i {
   width: 6px !important;
@@ -174,8 +174,8 @@
 }
 .pdf-mode .planet-table th,
 .pdf-mode .planet-table td {
-  font-size: 9px;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 .pdf-mode .report-author-block {
   gap: 3px;
@@ -211,19 +211,19 @@
   padding: 0.25rem 0;
 }
 .pdf-mode .report-author-name {
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.2px;
-  line-height: 1.2;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  line-height: var(--type-line-body);
 }
 .pdf-mode .report-author-role,
 .pdf-mode .report-author-contact,
 .pdf-mode .report-generated-on {
   display: block;
   width: 100%;
-  font-size: 10px;
-  line-height: 1.35;
-  font-weight: 600;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
+  font-weight: var(--type-weight-semibold);
 }
 .pdf-mode .report-author-contact {
   margin-top: 0.08rem;
@@ -241,11 +241,11 @@
 }
 .pdf-mode .brand-left-details h2 {
   margin: 0;
-  font-size: 11px;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 .pdf-mode .brand-left-details > span {
-  font-size: 8.5px;
+  font-size: var(--type-size-sm);
 }
 .pdf-mode .person-details-block {
   display: flex;
@@ -257,12 +257,12 @@
   border-top: 0.5px solid #d9d9d9;
 }
 .pdf-mode .person-detail-value {
-  font-size: 9px;
-  font-weight: 600;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  line-height: var(--type-line-body);
 }
 .pdf-mode .person-detail-value strong {
-  font-weight: 700;
+  font-weight: var(--type-weight-semibold);
 }
 .pdf-mode-print-bw,
 .pdf-mode-print-bw * {
@@ -326,13 +326,13 @@
   border: 1px solid #000000 !important;
   background: #ffffff !important;
   color: #000000 !important;
-  font-weight: 600 !important;
+  font-weight: var(--type-weight-semibold) !important;
 }
 .pdf-mode-print-bw th,
 .pdf-mode-print-bw .planet-table th,
 .pdf-mode-print-bw .antardasha-table th {
   background: #eeeeee !important;
-  font-weight: 800 !important;
+  font-weight: var(--type-weight-semibold) !important;
 }
 .pdf-mode-print-bw .badge,
 .pdf-mode-print-bw .strength-pill,
@@ -522,8 +522,8 @@
 #kundali-report.pdf-mode-mobile .planet-table th,
 #kundali-report.pdf-mode-mobile .planet-table td {
   padding: 4px 3px !important;
-  font-size: 8.5px !important;
-  line-height: 1.25 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
   white-space: normal !important;
   overflow-wrap: anywhere !important;
 }
@@ -542,7 +542,7 @@
   min-width: 0 !important;
   max-width: 100% !important;
   padding: 2px 4px !important;
-  font-size: 8px !important;
+  font-size: var(--type-size-sm) !important;
   white-space: normal !important;
 }
 #kundali-report.pdf-mode-mobile .card-title,
@@ -662,15 +662,15 @@
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile .planet-label {
   fill: #5a421f !important;
-  font-size: 6.5px !important;
-  font-weight: 500 !important;
+  font-size: var(--type-size-sm) !important;
+  font-weight: var(--type-weight-medium) !important;
   opacity: 0.86 !important;
   text-shadow: none !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile .house-number {
   fill: #7a4f0f !important;
-  font-size: 7px !important;
-  font-weight: 600 !important;
+  font-size: var(--type-size-sm) !important;
+  font-weight: var(--type-weight-semibold) !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile .chakra-sector.lagna-ring {
   fill: #fff3d6 !important;
@@ -692,7 +692,7 @@
   background: #fffaf0 !important;
   color: #5a421f !important;
   border-color: #ead7ae !important;
-  font-size: 8px !important;
+  font-size: var(--type-size-sm) !important;
 }
 #kundali-report.pdf-mode-mobile .section-card,
 #kundali-report.pdf-mode-mobile .card,
@@ -708,16 +708,16 @@
 #kundali-report.pdf-mode-mobile .card-title,
 #kundali-report.pdf-mode-mobile .chart-title {
   margin-bottom: 0.16rem !important;
-  font-size: 11px !important;
-  line-height: 1.18 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-heading) !important;
 }
 #kundali-report.pdf-mode-mobile p,
 #kundali-report.pdf-mode-mobile span,
 #kundali-report.pdf-mode-mobile li,
 #kundali-report.pdf-mode-mobile td,
 #kundali-report.pdf-mode-mobile th {
-  font-size: 8.5px !important;
-  line-height: 1.2 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
 }
 #kundali-report.pdf-mode-mobile .detail-grid,
 #kundali-report.pdf-mode-mobile .kundaliscore-grid,
@@ -752,8 +752,8 @@
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile .kundali-summary-content span {
   margin-bottom: 1px !important;
-  font-size: 6.5px !important;
-  line-height: 1.1 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile .kundali-summary-content strong,
 :host ::ng-deep #kundali-report.pdf-mode-mobile .kundali-summary-content .summary-lord {
@@ -761,14 +761,14 @@
   text-overflow: clip !important;
   white-space: normal !important;
   overflow-wrap: anywhere !important;
-  font-size: 8.5px !important;
-  line-height: 1.15 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
 }
 #kundali-report.pdf-mode-mobile .planet-table th,
 #kundali-report.pdf-mode-mobile .planet-table td {
   padding: 2px 2px !important;
-  font-size: 7px !important;
-  line-height: 1.12 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
 }
 #kundali-report.pdf-mode-mobile .planet-table th:nth-child(5),
 #kundali-report.pdf-mode-mobile .planet-table td:nth-child(5) {
@@ -817,8 +817,8 @@
   stroke: #fffaf0 !important;
   stroke-width: 1.4px !important;
   paint-order: stroke !important;
-  font-size: 9px !important;
-  font-weight: 700 !important;
+  font-size: var(--type-size-sm) !important;
+  font-weight: var(--type-weight-medium) !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-south-indian-chart .planet-list,
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-south-indian-chart .planet-token,
@@ -826,9 +826,9 @@
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-south-indian-chart .house-label,
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-south-indian-chart .sign-number {
   color: #3a250f !important;
-  font-size: 8px !important;
-  line-height: 1.05 !important;
-  font-weight: 700 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
+  font-weight: var(--type-weight-medium) !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-south-indian-chart .chart-cell {
   padding: 0.18rem !important;
@@ -836,8 +836,8 @@
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile .planet-label {
   fill: #60461d !important;
-  font-size: 6px !important;
-  font-weight: 500 !important;
+  font-size: var(--type-size-sm) !important;
+  font-weight: var(--type-weight-medium) !important;
   opacity: 0.7 !important;
 }
 #kundali-report.pdf-mode-mobile,
@@ -876,7 +876,7 @@
 #kundali-report.pdf-mode-mobile h3,
 #kundali-report.pdf-mode-mobile h4 {
   margin: 0 0 0.12rem !important;
-  line-height: 1.12 !important;
+  line-height: var(--type-line-heading) !important;
 }
 #kundali-report.pdf-mode-mobile p,
 #kundali-report.pdf-mode-mobile li,
@@ -944,13 +944,13 @@
   overflow-wrap: anywhere !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile .kundali-summary-content span {
-  font-size: 6px !important;
-  line-height: 1.05 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile .kundali-summary-content strong,
 :host ::ng-deep #kundali-report.pdf-mode-mobile .kundali-summary-content .summary-lord {
-  font-size: 7.8px !important;
-  line-height: 1.08 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
 }
 #kundali-report.pdf-mode-mobile .planet-table,
 #kundali-report.pdf-mode-mobile .antardasha-table {
@@ -963,8 +963,8 @@
 #kundali-report.pdf-mode-mobile .antardasha-table th,
 #kundali-report.pdf-mode-mobile .antardasha-table td {
   padding: 1.5px 1.5px !important;
-  font-size: 6.6px !important;
-  line-height: 1.08 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
   vertical-align: top !important;
   min-width: 0 !important;
   max-width: none !important;
@@ -1005,7 +1005,7 @@
   text-overflow: clip !important;
   white-space: normal !important;
   overflow-wrap: anywhere !important;
-  line-height: 1.05 !important;
+  line-height: var(--type-line-body) !important;
 }
 #kundali-report.pdf-mode-mobile .planet-cell {
   display: block !important;
@@ -1021,7 +1021,7 @@
   display: inline-block !important;
   padding: 1px 2px !important;
   border-radius: 4px !important;
-  font-size: 6.5px !important;
+  font-size: var(--type-size-sm) !important;
 }
 #kundali-report.pdf-mode-mobile .chart-with-house-details {
   gap: 0.18rem !important;
@@ -1044,8 +1044,8 @@
   stroke: #fffaf0 !important;
   stroke-width: 1px !important;
   paint-order: stroke !important;
-  font-size: 8px !important;
-  font-weight: 700 !important;
+  font-size: var(--type-size-sm) !important;
+  font-weight: var(--type-weight-medium) !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile .chakra-center,
 :host ::ng-deep #kundali-report.pdf-mode-mobile .chakra-center svg {
@@ -1062,8 +1062,8 @@
   stroke: #fffaf0 !important;
   stroke-width: 0.75px !important;
   paint-order: stroke !important;
-  font-size: 5.4px !important;
-  font-weight: 650 !important;
+  font-size: var(--type-size-sm) !important;
+  font-weight: var(--type-weight-medium) !important;
   opacity: 0.92 !important;
   letter-spacing: 0 !important;
 }
@@ -1072,8 +1072,8 @@
   stroke: #fffaf0 !important;
   stroke-width: 0.55px !important;
   paint-order: stroke !important;
-  font-size: 6.4px !important;
-  font-weight: 700 !important;
+  font-size: var(--type-size-sm) !important;
+  font-weight: var(--type-weight-semibold) !important;
 }
 #kundali-report.pdf-mode-mobile,
 .pdf-mode-mobile #kundali-report,
@@ -1082,12 +1082,12 @@
   max-width: 600px !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile .kundali-summary-content span {
-  font-size: 6.6px !important;
+  font-size: var(--type-size-sm) !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile .kundali-summary-content strong,
 :host ::ng-deep #kundali-report.pdf-mode-mobile .kundali-summary-content .summary-lord {
-  font-size: 8.6px !important;
-  line-height: 1.12 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
 }
 #kundali-report.pdf-mode-mobile app-section-card.full-row .planet-table-wrapper {
   padding: 0 !important;
@@ -1101,15 +1101,15 @@
 #kundali-report.pdf-mode-mobile .planet-table th,
 #kundali-report.pdf-mode-mobile .planet-table td {
   padding: 0.75px 1px !important;
-  font-size: 8px !important;
-  line-height: 1.08 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
   vertical-align: middle !important;
   border-width: 1px !important;
 }
 #kundali-report.pdf-mode-mobile .planet-table th {
-  font-size: 7.4px !important;
-  line-height: 1 !important;
-  font-weight: 800 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
+  font-weight: var(--type-weight-semibold) !important;
 }
 #kundali-report.pdf-mode-mobile .planet-table td:nth-child(1),
 #kundali-report.pdf-mode-mobile .planet-table th:nth-child(1) { width: 13% !important; }
@@ -1137,8 +1137,8 @@
 #kundali-report.pdf-mode-mobile .kundaliscore-grid h3,
 #kundali-report.pdf-mode-mobile .kundaliscore-grid h4,
 #kundali-report.pdf-mode-mobile app-section-card.full-row .card-title {
-  font-size: 9.5px !important;
-  line-height: 1.08 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-heading) !important;
   margin-bottom: 0.08rem !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-kundali-score-card .score-wrapper {
@@ -1168,15 +1168,15 @@
   gap: 2px !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-kundali-score-card .score-label-group span {
-  font-size: 6.1px !important;
-  line-height: 1.05 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
   letter-spacing: 0 !important;
   white-space: normal !important;
   overflow-wrap: anywhere !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-kundali-score-card .score-row strong {
-  font-size: 13px !important;
-  line-height: 0.95 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-kundali-score-card .info-icon-btn,
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-kundali-score-card .score-tooltip {
@@ -1193,14 +1193,14 @@
   border-radius: 4px !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-kundali-score-card .score-details h4 {
-  font-size: 8.2px !important;
-  line-height: 1.05 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-kundali-score-card .score-details li {
   margin-bottom: 0.04rem !important;
   padding-left: 7px !important;
-  font-size: 6.4px !important;
-  line-height: 1.12 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-panchang-card .panchang-card {
   padding: 0.16rem !important;
@@ -1224,14 +1224,14 @@
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-panchang-card .panchang-content span {
   margin-bottom: 1px !important;
-  font-size: 6.3px !important;
-  line-height: 1.05 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
   letter-spacing: 0 !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-panchang-card .panchang-content strong {
-  font-size: 8.4px !important;
-  line-height: 1.12 !important;
-  font-weight: 650 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
+  font-weight: var(--type-weight-semibold) !important;
 }
 #kundali-report.pdf-mode-mobile #pdfHeader,
 #kundali-report.pdf-mode-mobile .premium-header {
@@ -1252,8 +1252,8 @@
 }
 #kundali-report.pdf-mode-mobile .brand-name,
 #kundali-report.pdf-mode-mobile .astrologer-name {
-  font-size: 10px !important;
-  line-height: 1.05 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
   margin: 0 !important;
 }
 #kundali-report.pdf-mode-mobile .brand-tagline,
@@ -1265,8 +1265,8 @@
 #kundali-report.pdf-mode-mobile .intro-date,
 #kundali-report.pdf-mode-mobile .intro-time,
 #kundali-report.pdf-mode-mobile .intro-place {
-  font-size: 7px !important;
-  line-height: 1.08 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-heading) !important;
 }
 #kundali-report.pdf-mode-mobile > app-section-card:first-of-type .section-card,
 #kundali-report.pdf-mode-mobile > app-section-card:first-of-type .card {
@@ -1291,8 +1291,8 @@
   min-height: 0 !important;
 }
 #kundali-report.pdf-mode-mobile > app-section-card:first-of-type .chart-title {
-  font-size: 8px !important;
-  line-height: 1.05 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-heading) !important;
   margin-bottom: 0.06rem !important;
 }
 #kundali-report.pdf-mode-mobile > app-section-card:first-of-type app-north-indian-chart,
@@ -1330,8 +1330,8 @@
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-kundali-metadata-insights .metadata-value,
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-kundali-metadata-insights .metadata-card-header span,
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-kundali-metadata-insights .metadata-card-header strong {
-  font-size: 6.8px !important;
-  line-height: 1.08 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
   letter-spacing: 0 !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-kundali-metadata-insights .metadata-icon {
@@ -1367,24 +1367,24 @@
   width: 15px !important;
   height: 15px !important;
   min-width: 15px !important;
-  font-size: 7px !important;
-  line-height: 15px !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-house-score-overview .score {
-  font-size: 12px !important;
-  line-height: 0.95 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-house-score-overview .house-name {
-  font-size: 7px !important;
-  line-height: 1.05 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
   margin-bottom: 0.05rem !important;
   overflow-wrap: anywhere !important;
 }
 :host ::ng-deep #kundali-report.pdf-mode-mobile app-house-score-overview .status {
   padding: 0 2px !important;
   border-radius: 3px !important;
-  font-size: 6.2px !important;
-  line-height: 1.05 !important;
+  font-size: var(--type-size-sm) !important;
+  line-height: var(--type-line-body) !important;
   white-space: normal !important;
   overflow-wrap: anywhere !important;
 }
@@ -1410,7 +1410,7 @@
 #kundali-report.pdf-mode-mobile .planet-table td:nth-child(8),#kundali-report.pdf-mode-mobile .planet-table th:nth-child(8){width:21%!important}
 #kundali-report.pdf-mode-mobile .planet-table .planet-cell{display:block!important;white-space:nowrap!important;overflow-wrap:normal!important;word-break:keep-all!important}
 #kundali-report.pdf-mode-mobile .planet-table .planet-icon{display:none!important}
-#kundali-report.pdf-mode-mobile .planet-table .planet-name{display:block!important;white-space:nowrap!important;overflow-wrap:normal!important;word-break:keep-all!important;font-size:7.6px!important;line-height:1.05!important}
+#kundali-report.pdf-mode-mobile .planet-table .planet-name{display:block!important;white-space:nowrap!important;overflow-wrap:normal!important;word-break:keep-all!important;font-size:var(--type-size-sm)!important;line-height:var(--type-line-body)!important}
 #kundali-report.pdf-mode-mobile .planet-table td:nth-child(1){white-space:nowrap!important;overflow-wrap:normal!important;word-break:keep-all!important}
 
 

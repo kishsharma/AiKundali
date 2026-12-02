@@ -152,8 +152,8 @@ import { RouterModule } from '@angular/router';
     }
 
     .brand-name {
-      font-weight: 600;
-      font-size: 1.125rem;
+      font-weight: var(--type-weight-semibold);
+      font-size: var(--type-size-lg);
       background: linear-gradient(135deg, #7E3BA8, #FF1E64);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
@@ -172,7 +172,7 @@ import { RouterModule } from '@angular/router';
         padding: 0.5rem 1rem;
         color: #424242;
         text-decoration: none;
-        font-size: 0.875rem;
+        font-size: var(--type-size-sm);
         font-weight: 500;
         border-bottom: 2px solid transparent;
         transition: all 300ms ease;
@@ -228,7 +228,7 @@ import { RouterModule } from '@angular/router';
       border: none;
       cursor: pointer;
       font-weight: 600;
-      font-size: 0.875rem;
+      font-size: var(--type-size-sm);
       display: flex;
       align-items: center;
       justify-content: center;

@@ -52,8 +52,8 @@
   h2 {
     margin: 0;
     color: #10143d;
-    font-size: 20px;
-    font-weight: 800;
+    font-size: var(--type-size-xl);
+    font-weight: var(--type-weight-semibold);
   }
 }
 
@@ -103,15 +103,15 @@
     box-shadow: 0 8px 24px rgba(16, 20, 61, 0.1);
 
     .score-value {
-      font-size: 48px;
-      font-weight: 900;
-      line-height: 1;
+      font-size: var(--type-size-4xl);
+      font-weight: var(--type-weight-semibold);
+      line-height: var(--type-line-body);
     }
 
     .score-unit {
-      font-size: 12px;
+      font-size: var(--type-size-sm);
       color: #5d6689;
-      font-weight: 600;
+      font-weight: var(--type-weight-semibold);
       margin-top: 4px;
     }
   }
@@ -122,10 +122,10 @@
   h3 {
     margin: 0 0 12px;
     color: #10143d;
-    font-size: 14px;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.3px;
+    font-size: var(--type-size-sm);
+    font-weight: var(--type-weight-semibold);
+    text-transform: none;
+    letter-spacing: 0;
   }
 }
 
@@ -145,8 +145,8 @@
   padding: 8px 10px;
   background: #fff;
   border-bottom: 1px solid #e6e9f4;
-  font-size: 12px;
-  line-height: 1.35;
+  font-size: var(--type-size-sm);
+  line-height: var(--type-line-body);
 }
 
 .breakdown-item:last-child {
@@ -155,19 +155,19 @@
 
 .breakdown-label {
   color: #10143d;
-  font-weight: 700;
+  font-weight: var(--type-weight-medium);
 }
 
 .breakdown-score {
   color: #6d28d9;
-  font-weight: 800;
+  font-weight: var(--type-weight-semibold);
   white-space: nowrap;
 }
 
 .breakdown-weight,
 .breakdown-contribution {
   color: #5d6689;
-  font-weight: 600;
+  font-weight: var(--type-weight-semibold);
   white-space: nowrap;
 }
 
@@ -187,9 +187,9 @@
     border-left: 3px solid #2563eb;
     border-bottom: 1px solid #e6e9f4;
     color: #263150;
-    font-size: 12px;
-    font-weight: 600;
-    line-height: 1.35;
+    font-size: var(--type-size-sm);
+    font-weight: var(--type-weight-semibold);
+    line-height: var(--type-line-body);
   }
 
   li:last-child {
@@ -226,8 +226,8 @@
   border-radius: 8px;
   background: #fff;
   color: #6d28d9;
-  font-weight: 800;
-  font-size: 13px;
+  font-weight: var(--type-weight-medium);
+  font-size: var(--type-size-sm);
   cursor: pointer;
   transition: all 0.18s ease;
 
@@ -254,7 +254,7 @@
     height: 100px;
 
     .score-value {
-      font-size: 36px;
+      font-size: var(--type-size-4xl);
     }
   }
 

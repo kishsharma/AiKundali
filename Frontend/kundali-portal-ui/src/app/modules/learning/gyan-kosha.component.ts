@@ -220,7 +220,7 @@ export class GyanKoshaComponent implements OnInit, OnDestroy {
     this.loading = true;
     this.errorMessage = '';
     forkJoin({
-      level: this.learningService.getLevel('level-1').pipe(catchError(error => {
+      level: this.learningService.getLevel('level-1', this.language).pipe(catchError(error => {
         console.error('Gyan Kosha Level 1 load error:', error);
         return of(null);
       })),

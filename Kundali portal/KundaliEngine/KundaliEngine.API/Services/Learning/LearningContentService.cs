@@ -31,11 +31,28 @@ public sealed class LearningContentService : ILearningContentService
 
     public async Task<IReadOnlyList<LearningLevelSummary>> GetLevelsAsync(CancellationToken cancellationToken)
     {
+        return await GetLevelsAsync(null, cancellationToken);
+    }
+
+    public async Task<IReadOnlyList<LearningLevelSummary>> GetLevelsAsync(string? language, CancellationToken cancellationToken)
+    {
         var manifests = await LoadManifestsAsync(cancellationToken);
-        return manifests.Select(ToSummary).ToList();
+        var summaries = new List<LearningLevelSummary>(manifests.Count);
+        foreach (var manifest in manifests)
+        {
+            var localized = await LocalizeManifestAsync(manifest, language, cancellationToken);
+            summaries.Add(ToSummary(localized));
+        }
+
+        return summaries;
     }
 
     public async Task<LearningLevelManifest?> GetLevelAsync(string levelCode, CancellationToken cancellationToken)
+    {
+        return await GetLevelAsync(levelCode, null, cancellationToken);
+    }
+
+    public async Task<LearningLevelManifest?> GetLevelAsync(string levelCode, string? language, CancellationToken cancellationToken)
     {
         if (string.IsNullOrWhiteSpace(levelCode))
         {
@@ -43,7 +60,119 @@ public sealed class LearningContentService : ILearningContentService
         }
 
         var manifests = await LoadManifestsAsync(cancellationToken);
-        return manifests.FirstOrDefault(level => string.Equals(level.Code, levelCode.Trim(), StringComparison.OrdinalIgnoreCase));
+        var manifest = manifests.FirstOrDefault(level => string.Equals(level.Code, levelCode.Trim(), StringComparison.OrdinalIgnoreCase));
+        return manifest is null ? null : await LocalizeManifestAsync(manifest, language, cancellationToken);
+    }
+
+    private async Task<LearningLevelManifest> LocalizeManifestAsync(
+        LearningLevelManifest manifest,
+        string? requestedLanguage,
+        CancellationToken cancellationToken)
+    {
+        var language = ResolveRequestedLanguage(requestedLanguage, "en");
+        if (language == "en")
+        {
+            return manifest;
+        }
+
+        var localizationPath = Path.Combine(_contentRoot, "Levels", "Translations", $"{manifest.Code}.{language}.json");
+        if (!File.Exists(localizationPath))
+        {
+            _logger.LogWarning("Learning level translation {Language} is missing for {LevelCode}; English metadata will be used.", language, manifest.Code);
+            return manifest;
+        }
+
+        try
+        {
+            await using var stream = File.OpenRead(localizationPath);
+            var localization = await JsonSerializer.DeserializeAsync<LearningLevelLocalization>(stream, _jsonOptions, cancellationToken);
+            if (localization is null || !string.Equals(localization.Code, manifest.Code, StringComparison.OrdinalIgnoreCase))
+            {
+                _logger.LogWarning("Learning level translation {LocalizationPath} has an invalid level code; English metadata will be used.", localizationPath);
+                return manifest;
+            }
+
+            return new LearningLevelManifest
+            {
+                Id = manifest.Id,
+                Code = manifest.Code,
+                Slug = manifest.Slug,
+                Title = LocalizedOrDefault(localization.Title, manifest.Title),
+                Subtitle = LocalizedOrDefaultNullable(localization.Subtitle, manifest.Subtitle),
+                Description = LocalizedOrDefault(localization.Description, manifest.Description),
+                SessionCount = manifest.SessionCount,
+                EstimatedMinutes = manifest.EstimatedMinutes,
+                EstimatedHours = manifest.EstimatedHours,
+                Languages = manifest.Languages,
+                Status = manifest.Status,
+                Audience = manifest.Audience,
+                LearningOutcome = LocalizedOrDefault(localization.LearningOutcome, manifest.LearningOutcome),
+                RecommendedPace = manifest.RecommendedPace is null
+                    ? null
+                    : new LearningRecommendedPace
+                    {
+                        SessionsPerWeek = manifest.RecommendedPace.SessionsPerWeek,
+                        EstimatedWeeks = manifest.RecommendedPace.EstimatedWeeks,
+                        Note = LocalizedOrDefaultNullable(localization.RecommendedPaceNote, manifest.RecommendedPace.Note)
+                    },
+                Access = manifest.Access,
+                Navigation = manifest.Navigation,
+                ContentRules = manifest.ContentRules,
+                CompletionRules = manifest.CompletionRules,
+                Sessions = LocalizeSessionTitles(manifest.Sessions, localization.Sessions, language, manifest.Code)
+            };
+        }
+        catch (JsonException ex)
+        {
+            _logger.LogWarning(ex, "Learning level translation {LocalizationPath} could not be loaded; English metadata will be used.", localizationPath);
+            return manifest;
+        }
+    }
+
+    private static string LocalizedOrDefault(string? localized, string fallback) =>
+        string.IsNullOrWhiteSpace(localized) ? fallback : localized;
+
+    private static string? LocalizedOrDefaultNullable(string? localized, string? fallback) =>
+        string.IsNullOrWhiteSpace(localized) ? fallback : localized;
+
+    private IReadOnlyList<LearningSessionSummary> LocalizeSessionTitles(
+        IReadOnlyList<LearningSessionSummary> sessions,
+        IReadOnlyList<LearningSessionLocalization>? translations,
+        string language,
+        string levelCode)
+    {
+        var titlesById = (translations ?? Array.Empty<LearningSessionLocalization>())
+            .Where(translation => translation.Id != Guid.Empty && !string.IsNullOrWhiteSpace(translation.Title))
+            .GroupBy(translation => translation.Id)
+            .ToDictionary(group => group.Key, group => group.First().Title!);
+
+        return sessions.Select(session =>
+        {
+            if (!titlesById.TryGetValue(session.Id, out var localizedTitle))
+            {
+                _logger.LogWarning(
+                    "Learning session title translation {Language} is missing for {LevelCode} session {SessionId}; English title will be used.",
+                    language,
+                    levelCode,
+                    session.Id);
+                return session;
+            }
+
+            return new LearningSessionSummary
+            {
+                Id = session.Id,
+                SessionNumber = session.SessionNumber,
+                Slug = session.Slug,
+                Title = localizedTitle,
+                EstimatedMinutes = session.EstimatedMinutes,
+                Difficulty = session.Difficulty,
+                Status = session.Status,
+                Languages = session.Languages,
+                ContentPathPattern = session.ContentPathPattern,
+                PrerequisiteSessionIds = session.PrerequisiteSessionIds,
+                IsPreviewAvailable = session.IsPreviewAvailable
+            };
+        }).ToList();
     }
 
     public async Task<LearningKnowledgeMapResponse?> GetKnowledgeMapAsync(string? language, CancellationToken cancellationToken)
@@ -335,4 +464,5 @@ public sealed class LearningContentService : ILearningContentService
             Status = manifest.Status
         };
     }
+
 }

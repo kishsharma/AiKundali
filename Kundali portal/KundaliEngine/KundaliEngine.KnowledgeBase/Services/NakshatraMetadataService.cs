@@ -54,15 +54,22 @@ namespace KundaliEngine.KnowledgeBase.Services
             return padaMeta?.Syllable ?? padaMeta?.Akshara ?? string.Empty;
         }
 
-        public NakshatraMeta? GetNakshatra(string nakshatraName)
+        public NakshatraMeta? GetNakshatra(string nakshatraName) => GetNakshatra(nakshatraName, "en");
+
+        public NakshatraMeta? GetNakshatra(string nakshatraName, string? language)
         {
             if (string.IsNullOrWhiteSpace(nakshatraName))
             {
                 return null;
             }
 
-            var path = Path.Combine(_nakshatraDataPath, $"{nakshatraName}.json");
-            if (!File.Exists(path))
+            var basePath = Path.Combine(_nakshatraDataPath, $"{nakshatraName}.json");
+            string path;
+            try
+            {
+                path = LocalizedJsonFileResolver.Resolve(basePath, language);
+            }
+            catch (FileNotFoundException)
             {
                 return null;
             }
@@ -73,9 +80,24 @@ namespace KundaliEngine.KnowledgeBase.Services
 
         public sealed class NakshatraMeta
         {
+            public string Name { get; set; } = string.Empty;
             public List<NakshatraPadaMeta> Padas { get; set; } = new();
             public string Lord { get; set; } = string.Empty;
             public string Symbol { get; set; } = string.Empty;
+            public string Nature { get; set; } = string.Empty;
+            public string EmotionalNature { get; set; } = string.Empty;
+            public string CommunicationStyle { get; set; } = string.Empty;
+            public string DecisionMaking { get; set; } = string.Empty;
+            [JsonConverter(typeof(FlexibleStringListConverter))]
+            public List<string> Relationships { get; set; } = new();
+            [JsonConverter(typeof(FlexibleStringListConverter))]
+            public List<string> PositiveTraits { get; set; } = new();
+            [JsonConverter(typeof(FlexibleStringListConverter))]
+            public List<string> NegativeTraits { get; set; } = new();
+            [JsonConverter(typeof(FlexibleStringListConverter))]
+            public List<string> Strengths { get; set; } = new();
+            [JsonConverter(typeof(FlexibleStringListConverter))]
+            public List<string> Weaknesses { get; set; } = new();
             public string Gana { get; set; } = string.Empty;
             public string Yoni { get; set; } = string.Empty;
             public string Nadi { get; set; } = string.Empty;

@@ -88,7 +88,7 @@
           <p class="step-body">{{ report.timing }}</p>
         </li>
 
-        <li class="story-step" *ngFor="let period of report.periods ?? []" [attr.data-tone]="period.tone">
+        <li class="story-step" *ngFor="let period of report.periods" [attr.data-tone]="period.tone">
           <div class="step-row">
             <span class="step-kicker">{{ 'lifeArea.period' | transloco }}</span>
             <em>{{ ('lifeArea.tone.' + toneKey(period.tone)) | transloco }}</em>

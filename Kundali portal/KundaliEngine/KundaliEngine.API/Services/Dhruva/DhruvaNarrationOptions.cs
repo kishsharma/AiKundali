@@ -8,6 +8,8 @@ public sealed class DhruvaNarrationOptions
 
     public string ApiKey { get; set; } = string.Empty;
 
+    public string UsagePool { get; set; } = "shared";
+
     public string SystemPromptPath { get; set; } = "Prompts/dhruva_system.txt";
 
     public double Temperature { get; set; } = 0.4;

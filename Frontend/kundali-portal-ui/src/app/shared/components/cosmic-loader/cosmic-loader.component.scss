@@ -22,14 +22,14 @@
 }
 
 .brand {
-  font-size: 30px;
-  font-weight: 700;
+  font-size: var(--type-size-3xl);
+  font-weight: var(--type-weight-semibold);
   color: #d4af37;
   margin-bottom: 16px;
 }
 
 h2 {
-  font-size: 28px;
+  font-size: var(--type-size-3xl);
   margin: 0;
   color: #ffe7a3;
 }
@@ -38,7 +38,7 @@ h2 {
   margin: 14px auto 28px;
   color: #cbd5e1;
   max-width: 520px;
-  line-height: 1.6;
+  line-height: var(--type-line-body);
 }
 
 .zodiac-wheel {
@@ -66,7 +66,7 @@ h2 {
 .zodiac-wheel span {
   position: absolute;
   color: #d4af37;
-  font-size: 22px;
+  font-size: var(--type-size-xl);
 }
 
 .zodiac-wheel span:nth-child(2) { top: 14px; left: 50%; }
@@ -119,13 +119,13 @@ h2 {
 
 .step h4 {
   margin: 0 0 4px;
-  font-size: 15px;
+  font-size: var(--type-size-sm);
   color: #ffffff;
 }
 
 .step p {
   margin: 0;
-  font-size: 13px;
+  font-size: var(--type-size-sm);
   color: #aeb8c7;
 }
 
@@ -135,7 +135,7 @@ h2 {
   border-radius: 14px;
   background: rgba(212, 175, 55, 0.1);
   color: #ffe7a3;
-  font-weight: 600;
+  font-weight: var(--type-weight-semibold);
 }
 .step.active .step-icon {
   animation: pulse 1.2s infinite;

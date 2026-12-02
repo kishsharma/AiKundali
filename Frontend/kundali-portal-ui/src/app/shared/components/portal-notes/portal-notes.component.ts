@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component, EventEmitter, Input, OnChanges, OnDestroy, Output, SimpleChanges, inject } from '@angular/core';
+import { ChangeDetectorRef, Component, EventEmitter, Input, OnChanges, OnDestroy, Output, SimpleChanges, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { PortalNoteVoiceRecording, PortalNotesService } from '../../../core/services/portal-notes.service';
 import { NotificationService } from '../../services/notification.service';
@@ -58,6 +58,7 @@ export class PortalNotesComponent implements OnChanges, OnDestroy {
   private recordingTimer?: ReturnType<typeof setInterval>;
   private stopRecordingTimer?: ReturnType<typeof setTimeout>;
   private readonly objectUrls: string[] = [];
+  private readonly changeDetector = inject(ChangeDetectorRef);
   private readonly notesService = inject(PortalNotesService);
   private readonly notifications = inject(NotificationService);
 
@@ -127,12 +128,14 @@ export class PortalNotesComponent implements OnChanges, OnDestroy {
           this.contextTitle = note.contextTitle || '';
           this.contextDetails = note.contextDetails || [];
           this.saving = false;
+          this.changeDetector.markForCheck();
           this.uploadPendingVoiceRecordings(contextId || null);
           this.notifications.success('Notes saved.');
         },
         error: () => {
           this.saving = false;
           this.notifications.error('Unable to save notes.');
+          this.changeDetector.markForCheck();
         }
       });
       return;
@@ -157,10 +160,12 @@ export class PortalNotesComponent implements OnChanges, OnDestroy {
         this.contextDetails = [];
         this.deleting = false;
         this.notifications.success('Notes cleared.');
+        this.changeDetector.markForCheck();
       },
       error: () => {
         this.deleting = false;
         this.notifications.error('Unable to clear notes.');
+        this.changeDetector.markForCheck();
       }
     });
   }
@@ -189,8 +194,10 @@ export class PortalNotesComponent implements OnChanges, OnDestroy {
           this.maxVoiceDurationSeconds,
           Math.floor((Date.now() - this.recordingStartedAt) / 1000)
         );
+        this.changeDetector.markForCheck();
       }, 500);
       this.stopRecordingTimer = setTimeout(() => this.stopVoiceRecording(), this.maxVoiceDurationSeconds * 1000);
+      this.changeDetector.markForCheck();
     }).catch(() => {
       this.notifications.error('Microphone permission is required to record voice notes.');
     });
@@ -225,10 +232,12 @@ export class PortalNotesComponent implements OnChanges, OnDestroy {
         this.objectUrls.push(url);
         recording.audioUrl = url;
         recording.loadingAudio = false;
+        this.changeDetector.markForCheck();
       },
       error: () => {
         recording.loadingAudio = false;
         this.notifications.error('Unable to load voice recording.');
+        this.changeDetector.markForCheck();
       }
     });
   }
@@ -241,8 +250,12 @@ export class PortalNotesComponent implements OnChanges, OnDestroy {
         }
         this.voiceRecordings = this.voiceRecordings.filter((item) => item.id !== recording.id);
         this.notifications.success('Voice recording deleted.');
+        this.changeDetector.markForCheck();
       },
-      error: () => this.notifications.error('Unable to delete voice recording.')
+      error: () => {
+        this.notifications.error('Unable to delete voice recording.');
+        this.changeDetector.markForCheck();
+      }
     });
   }
 
@@ -265,6 +278,7 @@ export class PortalNotesComponent implements OnChanges, OnDestroy {
         this.content = '';
       }
       this.loading = false;
+      this.changeDetector.markForCheck();
       return;
     }
 
@@ -276,6 +290,7 @@ export class PortalNotesComponent implements OnChanges, OnDestroy {
     this.loading = true;
     this.content = '';
     this.savedContent = '';
+    this.changeDetector.markForCheck();
 
     this.notesService.getNote(this.contextType, this.contextId || null).subscribe({
       next: (note) => {
@@ -284,10 +299,12 @@ export class PortalNotesComponent implements OnChanges, OnDestroy {
         this.contextTitle = note.contextTitle || '';
         this.contextDetails = note.contextDetails || [];
         this.loading = false;
+        this.changeDetector.markForCheck();
       },
       error: () => {
         this.loading = false;
         this.notifications.error('Unable to load notes.');
+        this.changeDetector.markForCheck();
       }
     });
   }
@@ -296,23 +313,28 @@ export class PortalNotesComponent implements OnChanges, OnDestroy {
     this.notesService.getVoiceOptions().subscribe({
       next: (options) => {
         this.maxVoiceDurationSeconds = options.maxDurationSeconds || 120;
+        this.changeDetector.markForCheck();
       }
     });
 
     if (!this.canPersistNotes) {
       this.voiceRecordings = [];
+      this.changeDetector.markForCheck();
       return;
     }
 
     this.loadingVoice = true;
+    this.changeDetector.markForCheck();
     this.notesService.getVoiceRecordings(this.contextType, this.contextId || null).subscribe({
       next: (recordings) => {
         this.voiceRecordings = recordings;
         this.loadingVoice = false;
+        this.changeDetector.markForCheck();
       },
       error: () => {
         this.loadingVoice = false;
         this.notifications.error('Unable to load voice recordings.');
+        this.changeDetector.markForCheck();
       }
     });
   }
@@ -340,11 +362,13 @@ export class PortalNotesComponent implements OnChanges, OnDestroy {
           this.removePendingVoiceRecording(recording.id);
           completed += 1;
           this.finishPendingVoiceUploadIfDone(completed, pending.length, failed, '');
+          this.changeDetector.markForCheck();
         },
         error: (error) => {
           failed = true;
           completed += 1;
           this.finishPendingVoiceUploadIfDone(completed, pending.length, failed, this.voiceUploadError(error));
+          this.changeDetector.markForCheck();
         }
       });
     });
@@ -356,6 +380,7 @@ export class PortalNotesComponent implements OnChanges, OnDestroy {
     }
 
     this.uploadingVoice = false;
+    this.changeDetector.markForCheck();
     if (failed) {
       this.notifications.error(message || 'Some voice recordings could not be saved.');
       return;
@@ -431,6 +456,7 @@ export class PortalNotesComponent implements OnChanges, OnDestroy {
     this.recordingSeconds = durationSeconds;
     this.stopRecordingTracks();
     this.clearRecordingTimers();
+    this.changeDetector.markForCheck();
   }
 
   private clearPendingVoiceRecordings(): void {

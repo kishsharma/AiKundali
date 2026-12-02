@@ -120,7 +120,9 @@ export class RashifalShareCardComponent {
     }
     this.busy = true;
     try {
-      return await html2canvas(this.shareCard.nativeElement, {
+      const card = this.shareCard.nativeElement;
+      await card.ownerDocument.fonts?.ready;
+      return await html2canvas(card, {
         backgroundColor: '#111a30',
         scale: 2,
         useCORS: true

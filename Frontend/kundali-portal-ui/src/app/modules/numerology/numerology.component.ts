@@ -189,6 +189,7 @@ export class NumerologyComponent implements OnInit, OnDestroy {
 
     try {
       await new Promise(resolve => setTimeout(resolve, 120));
+      await report.ownerDocument.fonts?.ready;
       const canvas = await html2canvas(report, {
         scale: 2,
         backgroundColor: '#ffffff',

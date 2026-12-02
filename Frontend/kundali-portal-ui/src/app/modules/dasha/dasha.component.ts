@@ -26,10 +26,10 @@ import { SectionCardComponent } from '../../shared/components/section-card.compo
 
       p {
         margin: 0.5rem 0;
-        font-size: 1rem;
+        font-size: var(--type-size-base);
 
         &.subtitle {
-          font-size: 0.875rem;
+          font-size: var(--type-size-sm);
           color: #757575;
         }
       }

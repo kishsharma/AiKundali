@@ -4,6 +4,8 @@ export interface CompatibilityResponse {
 
   personAchart: BirthChart;
   personBchart: BirthChart;
+  personANature?: CompatibilityPersonNature | null;
+  personBNature?: CompatibilityPersonNature | null;
   ashtakoota: AshtakootaResult;
   doshaAnalysis: CompatibilityDoshaAnalysis;
   relationshipHouseAnalysis: CompatibilityRelationshipHouseAnalysis[];
@@ -20,6 +22,45 @@ export interface CompatibilityResponse {
 
   analyzedAtUtc: string;
   engineVersion: string;
+}
+
+export interface CompatibilityPersonNature {
+  name: string;
+  lagnaSign: string;
+  moonSign: string;
+  janmaNakshatra: string;
+  pada: number;
+  lagnaLord: CompatibilityLagnaLordEvidence | null;
+  lagna: CompatibilitySignNature;
+  moonRashi: CompatibilitySignNature;
+  nakshatra: CompatibilityNakshatraNature;
+}
+
+export interface CompatibilityLagnaLordEvidence {
+  planet: string;
+  sign: string;
+  house: number;
+  strength: string;
+}
+
+export interface CompatibilitySignNature {
+  sign: string;
+  quality: string;
+  personality: string;
+  relationships: string;
+  strengths: string[];
+  growthAreas: string[];
+}
+
+export interface CompatibilityNakshatraNature {
+  name: string;
+  nature: string;
+  emotionalNature: string;
+  communicationStyle: string;
+  decisionMaking: string;
+  relationships: string;
+  positiveTraits: string[];
+  growthAreas: string[];
 }
 
 export interface BirthChart {
@@ -251,4 +292,6 @@ export interface KutaScore {
   maxScore: number;
   grade: string;
   detail: string;
+  nadiExceptionApplied?: boolean;
+  nadiExceptionReasons?: string[];
 }

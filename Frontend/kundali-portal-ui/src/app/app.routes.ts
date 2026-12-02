@@ -7,6 +7,7 @@ import { PanchangComponent } from './modules/panchang/panchang.component';
 import { MuhurthaComponent } from './modules/panchang/muhurtha.component';
 import { MahadashaPageComponent } from './features/mahadasha/pages/mahadasha-page/mahadasha-page.component';
 import { KundaliLandingComponent } from './modules/home/kundali-landing/kundali-landing.component';
+import { AstrologerLandingComponent } from './modules/home/astrologer-landing/astrologer-landing.component';
 import { adminGuard, authGuard, premiumPlusGuard } from './core/auth/auth.guard';
 import { preferredLanguageGuard } from './core/auth/preferred-language.guard';
 import { WhiteLabelSettingsComponent } from './modules/white-label-settings/white-label-settings.component';
@@ -29,6 +30,18 @@ export const routes: Routes = [
     component: KundaliLandingComponent,
     pathMatch: 'full',
     data: { title: 'KundaliScore' },
+  },
+  {
+    path: 'for-astrologers',
+    component: AstrologerLandingComponent,
+    data: { title: 'HoraLife for Astrologers' },
+  },
+  {
+    path: 'landing-preview',
+    loadComponent: () =>
+      import('./modules/home/landing-preview/landing-preview.component')
+        .then(m => m.LandingPreviewComponent),
+    data: { title: 'Explore HoraLife' },
   },
   {
   path: 'login',
@@ -197,6 +210,16 @@ export const routes: Routes = [
         data: { title: 'Notes' },
       },
       {
+        path: 'support',
+        loadComponent: () => import('./modules/support/support-page.component').then(m => m.SupportPageComponent),
+        data: { title: 'Support' },
+      },
+      {
+        path: 'support/:id',
+        loadComponent: () => import('./modules/support/support-page.component').then(m => m.SupportPageComponent),
+        data: { title: 'Support ticket' },
+      },
+      {
         path: 'numerology',
         loadComponent: () =>
           import('./modules/numerology/numerology.component')
@@ -239,10 +262,24 @@ export const routes: Routes = [
         data: { title: 'Feedback' },
       },
       {
+        path: 'support-inbox',
+        loadComponent: () => import('./modules/support/support-admin-page.component').then(m => m.SupportAdminPageComponent),
+        canActivate: [adminGuard],
+        data: { title: 'Support tickets' },
+      },
+      {
         path: 'plan-offers',
         component: PlanOffersComponent,
         canActivate: [adminGuard],
         data: { title: 'Plans and offers' },
+      },
+      {
+        path: 'location-provider-settings',
+        loadComponent: () =>
+          import('./modules/location-provider-settings/location-provider-settings.component')
+            .then(m => m.LocationProviderSettingsComponent),
+        canActivate: [adminGuard],
+        data: { title: 'Location provider' },
       },
       {
         path: 'user-analysis',

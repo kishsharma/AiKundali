@@ -190,7 +190,7 @@
         </div>
         <p class="formation"><strong>{{ 'gyanKosha.formation' | transloco }}:</strong> {{ yoga.description }}</p>
         <p class="detail-impact" *ngIf="yoga.impact">{{ yoga.impact }}</p>
-        <p class="source-line" *ngIf="yoga.references?.length"><strong>{{ 'gyanKosha.sources' | transloco }}:</strong> {{ yoga.references.join(', ') }}</p>
+        <p class="source-line" *ngIf="yoga.references.length"><strong>{{ 'gyanKosha.sources' | transloco }}:</strong> {{ yoga.references.join(', ') }}</p>
       </article>
       <p class="state empty-state" *ngIf="filteredYogas.length === 0">{{ 'gyanKosha.noYogas' | transloco }}</p>
     </div>
@@ -213,7 +213,7 @@
           <span class="nature-pill">{{ dosha.nature }}</span>
         </div>
         <p class="formation"><strong>{{ 'gyanKosha.consideredWhen' | transloco }}:</strong> {{ dosha.description }}</p>
-        <p class="source-line" *ngIf="dosha.references?.length"><strong>{{ 'gyanKosha.sources' | transloco }}:</strong> {{ dosha.references.join(', ') }}</p>
+        <p class="source-line" *ngIf="dosha.references.length"><strong>{{ 'gyanKosha.sources' | transloco }}:</strong> {{ dosha.references.join(', ') }}</p>
       </article>
       <p class="state empty-state" *ngIf="filteredDoshas.length === 0">{{ 'gyanKosha.noDoshas' | transloco }}</p>
     </div>

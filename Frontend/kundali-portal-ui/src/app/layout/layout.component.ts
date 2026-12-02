@@ -37,6 +37,7 @@ import { FeedbackBadgeComponent } from '../shared/components/feedback-badge/feed
           <div
             class="content-wrapper"
             [class.content-wrapper--wide]="wideContent()"
+            [class.content-wrapper--full]="fullWidthContent()"
             [class.content-wrapper--fixed]="fixedViewport()">
             <router-outlet></router-outlet>
           </div>
@@ -83,6 +84,11 @@ import { FeedbackBadgeComponent } from '../shared/components/feedback-badge/feed
       padding: 1.15rem 1.5rem 2rem;
     }
 
+    .content-wrapper.content-wrapper--full {
+      max-width: none;
+      padding: 1.25rem clamp(1rem, 2vw, 2.5rem) 2rem;
+    }
+
     @media (max-width: 768px) {
       .content {
         margin-left: 0;
@@ -95,6 +101,10 @@ import { FeedbackBadgeComponent } from '../shared/components/feedback-badge/feed
       }
 
       .content-wrapper {
+        padding: 1rem;
+      }
+
+      .content-wrapper.content-wrapper--full {
         padding: 1rem;
       }
     }
@@ -235,6 +245,13 @@ export class LayoutComponent {
     ),
     { initialValue: this.isWideContentUrl(this.router.url) }
   );
+  readonly fullWidthContent = toSignal(
+    this.router.events.pipe(
+      filter((event): event is NavigationEnd => event instanceof NavigationEnd),
+      map((event) => this.isFullWidthContentUrl(event.urlAfterRedirects))
+    ),
+    { initialValue: this.isFullWidthContentUrl(this.router.url) }
+  );
   readonly fixedViewport = toSignal(
     this.router.events.pipe(
       filter((event): event is NavigationEnd => event instanceof NavigationEnd),
@@ -267,6 +284,10 @@ export class LayoutComponent {
 
   private isWideContentUrl(url: string): boolean {
     return url.includes('/app/kundali') || url.includes('/app/user-login-control');
+  }
+
+  private isFullWidthContentUrl(url: string): boolean {
+    return url.includes('/app/user-analysis');
   }
 
   private isFixedViewportUrl(url: string): boolean {

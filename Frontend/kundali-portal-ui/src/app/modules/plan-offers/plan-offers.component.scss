@@ -58,19 +58,19 @@
   border-radius: 999px;
   background: rgba(241, 184, 59, 0.12);
   color: #8e3b23;
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 0.66rem;
-  font-weight: 800;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  font-family: var(--font-app);
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .plan-board__hero h2 {
   margin: 0.4rem 0 0.2rem;
   color: #263f87;
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 2rem;
-  font-weight: 700;
+  font-family: var(--font-app);
+  font-size: var(--type-size-3xl);
+  font-weight: var(--type-weight-semibold);
 }
 
 .plan-board__hero h2 span {
@@ -104,8 +104,8 @@
 
 .plan-labels span {
   color: #263f87;
-  font-size: 0.78rem;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .plan-column {
@@ -148,9 +148,9 @@
   padding-bottom: 0.35rem;
   border-bottom: 1px solid color-mix(in srgb, var(--theme-line, #e6e9f4) 70%, #f1b83b);
   text-align: center;
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 1.35rem;
-  font-weight: 700;
+  font-family: var(--font-app);
+  font-size: var(--type-size-xl);
+  font-weight: var(--type-weight-semibold);
 }
 
 .plan-column[data-plan='Free'] h3 {
@@ -174,7 +174,7 @@
   background: #fff;
   color: var(--theme-text, #10143d);
   font: inherit;
-  font-size: 0.84rem;
+  font-size: var(--type-size-base);
 }
 
 .plan-column .num-input {
@@ -236,8 +236,8 @@
   background: linear-gradient(180deg, #f8d56a 0%, #e2a82a 100%);
   color: #1c2748;
   font: inherit;
-  font-size: 0.82rem;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
   cursor: pointer;
   box-shadow: 0 6px 16px rgba(226, 168, 42, 0.28);
 }
@@ -304,8 +304,8 @@
 
 .offer-choice span {
   color: #263f87;
-  font-size: 0.78rem;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-semibold);
 }
 
 .choice-toggles {
@@ -364,8 +364,8 @@ label {
   display: grid;
   gap: 0.25rem;
   color: var(--theme-text-muted);
-  font-size: 0.75rem;
-  font-weight: 700;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
 }
 
 input[type='text'],
@@ -389,8 +389,8 @@ button {
   background: var(--theme-accent);
   color: var(--theme-bg);
   font: inherit;
-  font-size: 0.78rem;
-  font-weight: 800;
+  font-size: var(--type-size-sm);
+  font-weight: var(--type-weight-medium);
   cursor: pointer;
 }
 
@@ -429,8 +429,8 @@ button.ghost,
 
 .coupon-list article strong {
   color: #263f87;
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 1.05rem;
+  font-family: var(--font-app);
+  font-size: var(--type-size-base);
   white-space: nowrap;
 }
 

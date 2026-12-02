@@ -12,4 +12,6 @@ public sealed class LocationSearchResult
     public string? Country { get; init; }
     public string? CountryCode { get; init; }
     public string? Timezone { get; init; }
+    public string? Attribution { get; init; }
+    public string? AttributionUrl { get; init; }
 }

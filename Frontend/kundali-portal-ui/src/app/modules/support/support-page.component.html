@@ -1,0 +1,76 @@
+<app-page-header [title]="'support.title' | transloco" [subtitle]="'support.subtitle' | transloco"></app-page-header>
+
+<main class="support-page">
+  <section class="support-panel submit-panel">
+    <header class="panel-heading">
+      <span class="panel-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.5A2.5 2.5 0 0 1 4 13.5z"/><path d="M8 8h8M8 11h5"/></svg>
+      </span>
+      <div><h2>{{ 'support.newTicket' | transloco }}</h2><p>{{ 'support.newTicketDescription' | transloco }}</p></div>
+    </header>
+
+    <p class="feedback error" role="alert" *ngIf="errorMessage">{{ errorMessage | transloco }}</p>
+    <p class="feedback success" role="status" *ngIf="successMessage">{{ successMessage | transloco }}</p>
+
+    <form (ngSubmit)="submit()">
+      <label class="form-field">
+        <span>{{ 'support.categoryLabel' | transloco }}</span>
+        <select name="category" [(ngModel)]="selectedCategory" required>
+          <option *ngFor="let category of categories" [value]="category">{{ categoryKey(category) | transloco }}</option>
+        </select>
+      </label>
+      <label class="form-field">
+        <span>{{ 'support.subjectLabel' | transloco }}</span>
+        <input name="subject" [(ngModel)]="subject" maxlength="160" minlength="3" required [placeholder]="'support.subjectPlaceholder' | transloco" />
+      </label>
+      <label class="form-field">
+        <span>{{ 'support.descriptionLabel' | transloco }}</span>
+        <textarea name="description" [(ngModel)]="description" rows="5" maxlength="5000" minlength="10" required [placeholder]="'support.descriptionPlaceholder' | transloco"></textarea>
+      </label>
+      <div class="form-footer">
+        <span class="priority-hint"><span class="priority-dot"></span>{{ 'support.highPriorityHint' | transloco }}</span>
+        <button type="submit" [disabled]="submitting || !subject.trim() || description.trim().length < 10">
+          <span aria-hidden="true">↗</span>{{ (submitting ? 'support.submitting' : 'support.submit') | transloco }}
+        </button>
+      </div>
+    </form>
+  </section>
+
+  <section class="support-panel tickets-panel">
+    <header class="panel-heading tickets-heading">
+      <span class="panel-icon panel-icon--list" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>
+      </span>
+      <div><h2>{{ 'support.myTickets' | transloco }}</h2><p>{{ 'support.myTicketsDescription' | transloco }}</p></div>
+      <span class="ticket-count">{{ tickets.length }}</span>
+    </header>
+
+    <div class="ticket-list" *ngIf="!loading && tickets.length; else ticketState">
+      <button type="button" class="ticket-row" *ngFor="let ticket of tickets" [class.active]="selectedTicket?.id === ticket.id" (click)="openTicket(ticket)">
+        <span class="ticket-row__main"><strong>{{ ticket.subject }}</strong><small>{{ ticket.ticketNumber }} · {{ categoryKey(ticket.category) | transloco }}</small></span>
+        <span class="ticket-row__meta"><span class="status-pill" [attr.data-status]="ticket.status">{{ statusKey(ticket.status) | transloco }}</span><time>{{ formatTimestamp(ticket.createdAtUtc) }}</time></span>
+      </button>
+    </div>
+    <ng-template #ticketState>
+      <p class="empty-state" *ngIf="loading">{{ 'support.loading' | transloco }}</p>
+      <p class="empty-state" *ngIf="!loading && !tickets.length">{{ 'support.emptyTickets' | transloco }}</p>
+    </ng-template>
+
+    <section class="ticket-detail" *ngIf="selectedTicket || detailLoading">
+      <p class="empty-state" *ngIf="detailLoading">{{ 'support.loadingTicket' | transloco }}</p>
+      <ng-container *ngIf="selectedTicket as ticket">
+        <div class="detail-title-row">
+          <div><small>{{ ticket.ticketNumber }}</small><h3>{{ ticket.subject }}</h3></div>
+          <span class="status-pill" [attr.data-status]="ticket.status">{{ statusKey(ticket.status) | transloco }}</span>
+        </div>
+        <div class="detail-meta"><span>{{ categoryKey(ticket.category) | transloco }}</span><span>{{ formatTimestamp(ticket.createdAtUtc) }}</span></div>
+        <article class="message-card message-card--user"><strong>{{ 'support.yourRequest' | transloco }}</strong><p>{{ ticket.description }}</p></article>
+        <article class="message-card" *ngFor="let message of ticket.messages" [class.message-card--admin]="message.senderRole === 'admin'">
+          <header><strong>{{ message.senderRole === 'admin' ? ('support.supportTeam' | transloco) : message.senderDisplayName }}</strong><time>{{ formatTimestamp(message.createdAtUtc) }}</time></header>
+          <p>{{ message.body }}</p>
+        </article>
+        <p class="closed-note" *ngIf="ticket.status === 'closed'">{{ 'support.closedNote' | transloco }}</p>
+      </ng-container>
+    </section>
+  </section>
+</main>
